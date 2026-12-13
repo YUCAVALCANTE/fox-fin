@@ -53,11 +53,19 @@ grant execute on function public.apagar_minha_conta() to authenticated;
 --    em dados.missoes; o curso fecha com as 8 missões do MVP (mundos 01 a 04). Ao acrescentar missões, suba o mínimo.
 ------------------------------------------------------------------------------------------
 -- O check de certificado_cursos.tabela (code-fauna-tudo.sql) só aceita tabelas conhecidas; recria com progresso_fin.
-alter table public.certificado_cursos drop constraint if exists certificado_cursos_tabela_check;
-alter table public.certificado_cursos add constraint certificado_cursos_tabela_check
-  check (tabela in ('progresso', 'progresso_web', 'progresso_sepia', 'progresso_rs', 'progresso_sql', 'progresso_flow',
-                    'progresso_sec', 'progresso_net', 'progresso_sh', 'progresso_math', 'progresso_ux', 'progresso_stat',
-                    'progresso_alg', 'progresso_sys', 'progresso_fin'));
+-- Recria a trava com a lista conhecida + o que já estiver cadastrado (assim rodar este arquivo nunca derruba
+-- a linha de um jogo que outro esquema acrescentou depois).
+do $$
+declare lista text;
+begin
+  select string_agg(quote_literal(t), ', ' order by t) into lista from (
+    select unnest(array['progresso', 'progresso_web', 'progresso_sepia', 'progresso_rs', 'progresso_sql', 'progresso_flow',
+                        'progresso_sec', 'progresso_net', 'progresso_sh', 'progresso_math', 'progresso_ux', 'progresso_stat',
+                        'progresso_alg', 'progresso_sys', 'progresso_money', 'progresso_fin']) as t
+    union select tabela from public.certificado_cursos) x;
+  alter table public.certificado_cursos drop constraint if exists certificado_cursos_tabela_check;
+  execute format('alter table public.certificado_cursos add constraint certificado_cursos_tabela_check check (tabela in (%s))', lista);
+end $$;
 insert into public.certificado_cursos (jogo, sigla, curso_pt, curso_en, tabela, chave, campo_ok, minimo)
 values ('fin', 'FFN', 'Fox.fin · Modelagem financeira', 'Fox.fin · Financial modelling', 'progresso_fin', 'missoes', 'concluida', 8)
 on conflict (jogo) do update set curso_pt = excluded.curso_pt, curso_en = excluded.curso_en,
@@ -67,7 +75,14 @@ on conflict (jogo) do update set curso_pt = excluded.curso_pt, curso_en = exclud
 -- 4. Métricas anônimas: a tabela eventos (code-fauna-tudo.sql) passa a aceitar jogo = 'fin'.
 --    Nunca se grava o que a pessoa digita, só eventos (missão aberta, etapa concluída, erro de tipo X).
 ------------------------------------------------------------------------------------------
-alter table public.eventos drop constraint if exists eventos_jogo;
-alter table public.eventos drop constraint if exists eventos_jogo_check;
-alter table public.eventos add constraint eventos_jogo
-  check (jogo in ('py', 'web', 'lab', 'rs', 'sql', 'flow', 'sec', 'net', 'sh', 'math', 'ux', 'stat', 'alg', 'sys', 'fin'));
+-- Mesma ideia: lista conhecida + jogos que já têm eventos gravados.
+do $$
+declare lista text;
+begin
+  select string_agg(quote_literal(j), ', ' order by j) into lista from (
+    select unnest(array['py', 'web', 'lab', 'rs', 'sql', 'flow', 'sec', 'net', 'sh', 'math', 'ux', 'stat', 'alg', 'sys', 'money', 'fin']) as j
+    union select distinct jogo from public.eventos) x;
+  alter table public.eventos drop constraint if exists eventos_jogo;
+  alter table public.eventos drop constraint if exists eventos_jogo_check;
+  execute format('alter table public.eventos add constraint eventos_jogo check (jogo in (%s))', lista);
+end $$;
