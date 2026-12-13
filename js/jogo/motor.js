@@ -11,6 +11,13 @@ import { idsGanhas, novasDesde, avisoNovas } from './conquistas.js';
 import { conferirNumero, nivel, xp, milhar } from './logica.js';
 import { tocar } from './sons.js';
 
+// Leva a tela até o que acabou de aparecer (no celular a bancada e o retorno ficam abaixo da dobra).
+function rolarPara(el, bloco = 'start') {
+  if (!el) return;
+  const parado = document.documentElement.classList.contains('sem-movimento') || matchMedia('(prefers-reduced-motion: reduce)').matches;
+  requestAnimationFrame(() => el.scrollIntoView({ behavior: parado ? 'auto' : 'smooth', block: bloco }));
+}
+
 // ---------- caderno (palavras da missão) ----------
 export function cartaoTermo(tm, compacto = false) {
   return h('div', { class: `termo${compacto ? ' compacto' : ''}` },
@@ -197,7 +204,8 @@ export function abrirMissao(C, id, raiz, { aoTerminar, aoProxima }) {
         et.previsao ? retornoPrevisao(et.previsao, previsto) : null,
         et.regra ? h('div', { class: 'regra' }, h('p', { class: 'regra-tit' }, t('regraTitulo')), rico(et.regra)) : null);
       seguir.hidden = false;
-      seguir.focus();
+      seguir.focus({ preventScroll: true });
+      rolarPara(ret, 'nearest');
     };
     const pistas = blocoPistas(et.pistas || [], { aoAbrir: (n, ultimo) => { pistaMax = n; if (ultimo) demo = true; } });
 
@@ -270,7 +278,8 @@ export function abrirMissao(C, id, raiz, { aoTerminar, aoProxima }) {
       blocoBancada.hidden = false;
       if (!temMeta) blocoResposta.hidden = false;
       montarBancada();
-      blocoBancada.querySelector('button, input, [tabindex="0"]')?.focus();
+      blocoBancada.querySelector('button, input, [tabindex="0"]')?.focus({ preventScroll: true });
+      rolarPara(blocoBancada);
     }) : null;
     if (et.previsao && !previsto) { blocoBancada.hidden = true; if (!temMeta) blocoResposta.hidden = true; }
     else montarBancada();

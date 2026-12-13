@@ -177,7 +177,7 @@ function telaInicio() {
   const painel = h('section', { class: 'painel-jornada', 'aria-labelledby': 'jornada-t' },
     h('div', { class: 'jornada-fala' }, ave,
       h('div', { class: 'jornada-balao' },
-        def ? h('p', { class: 'sobre' }, `${t('mundo', { n: mundo.numero })} · `, h('span', { lang: 'en' }, mundo.nome), ` · ${L('uns', 'about')} ${minutos(def)} min`) : h('p', { class: 'sobre' }, L('Jornada concluída', 'Journey complete')),
+        def ? h('p', { class: 'sobre' }, `${t('mundo', { n: mundo.numero })} · `, h('span', { lang: 'en' }, mundo.nome), ` · ${L('cerca de', 'about')} ${minutos(def)} min`) : h('p', { class: 'sobre' }, L('Jornada concluída', 'Journey complete')),
         h('h2', { id: 'jornada-t' }, def ? tx(def.titulo) : L('Mundos 01 a 04 concluídos', 'Worlds 01 to 04 completed')),
         h('p', {}, fala))),
     botao,

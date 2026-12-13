@@ -50,6 +50,10 @@ Resultado: **0 problemas** nas três larguras.
 - O idioma da página muda junto com o texto (`lang`), e nomes em inglês dentro do texto em português têm `lang="en"`.
 - A opção "Reduzir movimento" nos ajustes funciona mesmo sem a preferência do sistema, e os sons podem ser desligados.
 
+## Auditoria de UI/UX
+
+A revisão de experiência (cara de app no celular, alvos de 44 px, hierarquia, estados, textos) está em [AUDITORIA-UIUX.md](AUDITORIA-UIUX.md).
+
 ## O que ainda falta
 
 - Teste com leitor de tela de verdade (NVDA, VoiceOver no iPhone e TalkBack), principalmente na planilha.

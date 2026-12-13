@@ -49,8 +49,8 @@ h1, h2, h3, h4 { font-family: var(--serifa); font-weight: 600; line-height: 1.1;
 p { margin: 0 0 1em; }
 .wrap { max-width: var(--larg); margin: 0 auto; padding: 0 24px; }
 .so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
-.pular { position: absolute; left: 12px; top: -60px; z-index: 50; background: var(--grafite); color: var(--marfim); padding: 10px 16px; border-radius: var(--raio); }
-.pular:focus { top: 12px; }
+.pular { position: absolute; left: 12px; right: 12px; max-width: max-content; top: 0; transform: translateY(-140%); z-index: 50; background: var(--grafite); color: var(--marfim); padding: 10px 16px; border-radius: var(--raio); }
+.pular:focus { transform: translateY(12px); }
 .rotulo, .mini-tit { font: 500 .78rem/1.3 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--ocre-txt); margin: 0 0 .9em; }
 .nota-sim { font-size: .88rem; color: var(--grafite-2); font-style: italic; }
 
