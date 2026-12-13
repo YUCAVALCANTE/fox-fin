@@ -50,19 +50,9 @@ Resultado: **0 problemas** nas três larguras.
 - O idioma da página muda junto com o texto (`lang`), e nomes em inglês dentro do texto em português têm `lang="en"`.
 - A opção "Reduzir movimento" nos ajustes funciona mesmo sem a preferência do sistema, e os sons podem ser desligados.
 
-## Auditoria de UI/UX (13/12/2026)
+## Auditoria de UI/UX
 
-Além das regras WCAG, o jogo foi revisado como app no celular (iPhone 13 e 320 px), no modelo do Coral.py e do Silk.web. Achados e correções:
-
-| Achado | Correção |
-|---|---|
-| Topo ocupava três linhas no celular | Topo numa linha; a navegação (Início, Caderno do analista, Revisão) virou barra fixa embaixo, com alvos de 44 px e respeito à área segura |
-| "Começar a jornada" ficava abaixo da dobra | No celular, o cartão da jornada vem antes do mapa ilustrado |
-| Depois de prever ou responder, a bancada e o retorno apareciam fora da tela | A tela rola até a bancada e até o retorno (sem animação quando "reduzir movimento" está ligado) |
-| Coluna de fórmulas da planilha cortada no celular | Colunas fixas e quebra das fórmulas quando estão visíveis |
-| Comemoração com folhas (herança de outro jogo) | Moedas e notas, no tema de finanças |
-
-Conferido também: botão fixo embaixo na lição e na missão, barra de progresso no topo da tela focada, Fox reagindo a acerto e erro, sons desligáveis em Ajustes, estados de botão travado ("Resolva a etapa para continuar") e foco visível.
+A revisão de experiência (cara de app no celular, alvos de 44 px, hierarquia, estados, textos) está em [AUDITORIA-UIUX.md](AUDITORIA-UIUX.md).
 
 ## O que ainda falta
 

@@ -24,7 +24,7 @@ const T = {
     previsaoCerta: 'Sua previsão estava certa.', previsaoErrada: 'Sua previsão não bateu.', previsaoSurpresa: 'Você tinha certeza e não bateu. Ótimo: essa é a surpresa que mais ensina. Guarde o porquê.',
     bancada: 'Bancada', simulacao: 'Caso fictício', conferir: 'Conferir', responder: 'Responder', suaResposta: 'Sua resposta',
     pista: 'Preciso de uma pista ({a} de {b})', pistaN: 'Pista {n}', exemploComentado: 'Exemplo resolvido',
-    seguir: 'Seguir', ok: 'Certo!', quase: 'Quase', nao: 'Ainda não', metaFeita: 'Meta da bancada cumprida.',
+    seguir: 'Continuar', ok: 'Certo!', quase: 'Quase', nao: 'Ainda não', metaFeita: 'Meta da bancada cumprida.',
     numeroInvalido: 'Escreva um número, como 1210 ou 12,59.', regraTitulo: 'Para o caderno do analista',
     transfTitulo: 'Agora num caso novo', transfTx: 'Uma pergunta parecida, em outro negócio. É aqui que dá para ver se a ideia ficou: tente sem abrir o exemplo resolvido.',
     resultadoTitulo: 'Missão concluída', nivelTitulo: 'Nível: {n}', nivelExp1: 'Você concluiu usando algum exemplo resolvido. Tente de novo mais tarde, sem ele, para subir de nível.', nivelExp2: 'Você resolveu as etapas por conta própria. Resolva o caso novo sem exemplo para chegar a Transferir.', nivelExp3: 'Você resolveu tudo e ainda aplicou a ideia num caso novo.',

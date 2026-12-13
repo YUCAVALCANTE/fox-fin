@@ -119,7 +119,7 @@ async function jogarMissao(p, id) {
   for (let i = 0; i < etapas.length; i++) {
     const et = etapas[i];
     await p.waitForSelector('.etapa-rotulo');
-    ok(!(await p.locator('.foco-rodape .btn.primario').isVisible()), `${id}.${i}: “Seguir” só aparece depois de resolver`);
+    ok(!(await p.locator('.foco-rodape .btn.primario').isVisible()), `${id}.${i}: “Continuar” só aparece depois de resolver`);
     if (et.previsao) {
       ok(await p.locator('.bancada-bloco').isHidden(), `${id}.${i}: bancada escondida antes da previsão`);
       await p.locator('.previsao .opcao').nth(et.previsao.certa === 0 ? 1 : 0).click(); // previsão errada de propósito
