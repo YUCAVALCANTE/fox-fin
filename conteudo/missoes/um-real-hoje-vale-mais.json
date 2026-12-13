@@ -1,0 +1,483 @@
+{
+ "id": "um-real-hoje-vale-mais",
+ "mundo": "03",
+ "quem": "fox",
+ "titulo": {
+  "pt": "Um real hoje vale mais",
+  "en": "A real today is worth more"
+ },
+ "seo": {
+  "slug": "juros-simples-e-compostos",
+  "titulo": {
+   "pt": "Juros simples e compostos: aula grátis",
+   "en": "Simple and compound interest: free lesson"
+  },
+  "descricao": {
+   "pt": "Aprenda juros simples e compostos, valor presente, valor futuro e a regra de 72, comparando as duas curvas num gráfico interativo.",
+   "en": "Learn simple and compound interest, present and future value and the rule of 72, comparing both curves on an interactive chart."
+  }
+ },
+ "abertura": {
+  "pt": "O comitê precisa comparar dinheiro que entra em datas diferentes: um pagamento hoje, outro daqui a três anos. A Fox desenha uma linha no quadro: “Antes de somar valores de datas diferentes, a gente precisa falar de tempo”.",
+  "en": "The committee needs to compare money that comes in on different dates: one payment today, another in three years. Fox draws a line on the board: “Before adding values from different dates, we need to talk about time”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Um real hoje vale mais que um real daqui a um ano: hoje ele pode render. Quem empresta cobra **juros** pelo tempo.",
+    "en": "A real today is worth more than a real a year from now: today it can earn. Whoever lends charges **interest** for the time."
+   },
+   {
+    "pt": "**Juros simples** incidem só sobre o valor inicial. **Juros compostos** incidem sobre o saldo, que já inclui os juros anteriores: juros sobre juros. Por isso o valor futuro é **VF = VP × (1 + i)ⁿ**.",
+    "en": "**Simple interest** applies only to the starting amount. **Compound interest** applies to the balance, which already includes earlier interest: interest on interest. That's why future value is **FV = PV × (1 + i)ⁿ**."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Valor presente (VP)",
+     "en": "Present value (PV)"
+    },
+    "def": {
+     "pt": "Quanto um valor vale hoje, na data zero.",
+     "en": "What an amount is worth today, at date zero."
+    },
+    "dia": {
+     "pt": "O dinheiro que você tem na mão agora.",
+     "en": "The money in your hand right now."
+    },
+    "reserva": {
+     "pt": "Os R$ 300 mil que a Praça Aurora investe hoje.",
+     "en": "The R$ 300k Praça Aurora invests today."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Valor futuro (VF)",
+     "en": "Future value (FV)"
+    },
+    "def": {
+     "pt": "Quanto um valor de hoje vira depois de n períodos rendendo a uma taxa.",
+     "en": "What today's amount becomes after n periods earning at a rate."
+    },
+    "dia": {
+     "pt": "Quanto a poupança terá daqui a 5 anos.",
+     "en": "How much the savings will hold in 5 years."
+    },
+    "reserva": {
+     "pt": "R$ 1.000 a 10% ao ano viram R$ 1.210 em 2 anos.",
+     "en": "R$ 1,000 at 10% a year becomes R$ 1,210 in 2 years."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Taxa de juros",
+     "en": "Interest rate"
+    },
+    "def": {
+     "pt": "O rendimento por período, sempre com o período junto: 10% ao ano, 1% ao mês.",
+     "en": "The return per period, always stated with its period: 10% a year, 1% a month."
+    },
+    "dia": {
+     "pt": "O “x% ao mês” do cartão de crédito.",
+     "en": "The credit card's “x% a month”."
+    },
+    "reserva": {
+     "pt": "A taxa de 12% ao ano que o comitê exige.",
+     "en": "The 12% a year rate the committee requires."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Juros compostos",
+     "en": "Compound interest"
+    },
+    "def": {
+     "pt": "Juros calculados sobre o saldo, que inclui os juros já ganhos. Crescem cada vez mais rápido.",
+     "en": "Interest calculated on the balance, which includes interest already earned. It grows faster and faster."
+    },
+    "dia": {
+     "pt": "Uma bola de neve que pega mais neve quanto maior fica.",
+     "en": "A snowball that picks up more snow the bigger it gets."
+    },
+    "reserva": {
+     "pt": "Em 20 anos a 10%, R$ 1.000 viram R$ 6.727 compostos contra R$ 3.000 simples.",
+     "en": "Over 20 years at 10%, R$ 1,000 becomes R$ 6,727 compounded against R$ 3,000 simple."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "**R$ 1.000** aplicados a **10% ao ano**, por 2 anos.",
+    "en": "**R$ 1,000** invested at **10% a year**, for 2 years."
+   },
+   "passos": [
+    {
+     "pt": "**Simples:** 10% de 1.000 = 100 por ano. Em 2 anos, 1.000 + 200 = **R$ 1.200**.",
+     "en": "**Simple:** 10% of 1,000 = 100 a year. In 2 years, 1,000 + 200 = **R$ 1,200**."
+    },
+    {
+     "pt": "**Compostos, ano 1:** 1.000 × 1,10 = 1.100.",
+     "en": "**Compound, year 1:** 1,000 × 1.10 = 1,100."
+    },
+    {
+     "pt": "**Compostos, ano 2:** 1.100 × 1,10 = **R$ 1.210**. Os R$ 10 a mais são juros sobre os juros do ano 1.",
+     "en": "**Compound, year 2:** 1,100 × 1.10 = **R$ 1,210**. The extra R$ 10 is interest on year 1's interest."
+    }
+   ],
+   "conclusao": {
+    "pt": "Em 2 anos a diferença é pequena. Em 20, o composto passa do dobro do simples. Modelos financeiros usam juros compostos.",
+    "en": "Over 2 years the gap is small. Over 20, compound is more than double simple. Financial models use compound interest."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "**R$ 100** a **10% ao ano**, juros compostos, por **2 anos**. Quanto no fim?",
+    "en": "**R$ 100** at **10% a year**, compound, for **2 years**. How much at the end?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "R$ 120",
+      "en": "R$ 120"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Isso é juros simples: 10 + 10.",
+      "en": "That's simple interest: 10 + 10."
+     }
+    },
+    {
+     "texto": {
+      "pt": "R$ 121",
+      "en": "R$ 121"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: 100 × 1,1 × 1,1 = 121.",
+      "en": "Right: 100 × 1.1 × 1.1 = 121."
+     }
+    },
+    {
+     "texto": {
+      "pt": "R$ 110",
+      "en": "R$ 110"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Isso é um ano só.",
+      "en": "That's just one year."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "Para começar: **R$ 1.000** por **2 anos** a **10% ao ano**, juros compostos. Qual o valor futuro?",
+     "en": "To start: **R$ 1,000** for **2 years** at **10% a year**, compound. What's the future value?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 1210,
+    "tol": 0.5,
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 1200,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Esse é o resultado com juros simples. No composto, o ano 2 rende sobre 1.100.",
+       "en": "That's the simple-interest result. With compounding, year 2 earns on 1,100."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "R$",
+     "en": "R$"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Ano 1: 1.000 × 1,10.",
+     "en": "Year 1: 1,000 × 1.10."
+    },
+    {
+     "pt": "Ano 2: o resultado do ano 1 × 1,10.",
+     "en": "Year 2: year 1's result × 1.10."
+    },
+    {
+     "pt": "Exemplo resolvido: 1.000 × 1,1² = 1.000 × 1,21 = R$ 1.210.",
+     "en": "Worked example: 1,000 × 1.1² = 1,000 × 1.21 = R$ 1,210."
+    }
+   ],
+   "regra": {
+    "pt": "Composto: VF = VP × (1 + i)ⁿ. Cada período rende sobre o saldo, juros inclusos.",
+    "en": "Compound: FV = PV × (1 + i)ⁿ. Each period earns on the balance, interest included."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "Simples ou composto, tanto faz: a diferença é só uns trocados, né?",
+     "en": "Simple or compound, it doesn't matter: the difference is just pocket change, right?"
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Com **R$ 1.000** a **10% ao ano** por **20 anos**, o composto termina com…",
+     "en": "With **R$ 1,000** at **10% a year** for **20 years**, compound ends up with…"
+    },
+    "opcoes": [
+     {
+      "pt": "Uns 10% a mais que o simples",
+      "en": "About 10% more than simple"
+     },
+     {
+      "pt": "Mais que o dobro do simples",
+      "en": "More than double simple"
+     },
+     {
+      "pt": "O mesmo que o simples",
+      "en": "The same as simple"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "Simples: R$ 3.000. Composto: R$ 6.727. Juros sobre juros fazem a curva acelerar com o tempo.",
+     "en": "Simple: R$ 3,000. Compound: R$ 6,727. Interest on interest makes the curve speed up over time."
+    }
+   },
+   "bancada": {
+    "tipo": "juros",
+    "titulo": {
+     "pt": "Simples contra compostos",
+     "en": "Simple against compound"
+    },
+    "instrucao": {
+     "pt": "Mexa na taxa e no prazo. Depois ache a **menor taxa inteira** que **dobra** os R$ 1.000 em **6 anos** com juros compostos.",
+     "en": "Move the rate and the term. Then find the **smallest whole rate** that **doubles** the R$ 1,000 in **6 years** with compound interest."
+    },
+    "principal": 1000,
+    "taxa": 10,
+    "anos": 20,
+    "taxaMax": 20,
+    "anosMax": 30,
+    "meta": {
+     "ano": 6,
+     "serie": "composto",
+     "min": 2000,
+     "taxaMaxima": 13
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "A **regra de 72** diz: anos para dobrar ≈ 72 ÷ taxa. Em quanto tempo dobra um dinheiro a **8% ao ano**?",
+     "en": "The **rule of 72** says: years to double ≈ 72 ÷ rate. How long does money take to double at **8% a year**?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Uns 9 anos",
+       "en": "About 9 years"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: 72 ÷ 8 = 9 (na conta exata, 9,006).",
+       "en": "Right: 72 ÷ 8 = 9 (exactly, 9.006)."
+      }
+     },
+     {
+      "texto": {
+       "pt": "12,5 anos",
+       "en": "12.5 years"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Isso é 100 ÷ 8, o tempo com juros simples.",
+       "en": "That's 100 ÷ 8, the time with simple interest."
+      }
+     },
+     {
+      "texto": {
+       "pt": "8 anos",
+       "en": "8 years"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "A regra divide 72 pela taxa.",
+       "en": "The rule divides 72 by the rate."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Ponha o prazo em 6 anos e suba a taxa de 1 em 1.",
+     "en": "Set the term to 6 years and raise the rate one point at a time."
+    },
+    {
+     "pt": "A 12% ao ano ainda falta um pouco (R$ 1.974).",
+     "en": "At 12% a year it's still a bit short (R$ 1,974)."
+    },
+    {
+     "pt": "Exemplo resolvido: a 13% ao ano, 1.000 × 1,13⁶ ≈ R$ 2.082. É a menor taxa inteira que dobra em 6 anos. A regra de 72 dava 72 ÷ 6 = 12%, quase lá.",
+     "en": "Worked example: at 13% a year, 1,000 × 1.13⁶ ≈ R$ 2,082. It's the smallest whole rate that doubles in 6 years. The rule of 72 gave 72 ÷ 6 = 12%, almost there."
+    }
+   ],
+   "regra": {
+    "pt": "No longo prazo, juros compostos se afastam muito dos simples. Regra de 72: anos para dobrar ≈ 72 ÷ taxa (% por período).",
+    "en": "Over the long run, compound interest pulls far away from simple. Rule of 72: years to double ≈ 72 ÷ rate (% per period)."
+   }
+  },
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "Agora o caminho de volta. Você vai receber **R$ 13.310 daqui a 3 anos**. Com taxa de **10% ao ano**, quanto isso vale **hoje**?",
+     "en": "Now the way back. You'll receive **R$ 13,310 in 3 years**. At a rate of **10% a year**, what's that worth **today**?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 10000,
+    "tol": 0.5,
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 10238.461538,
+      "tol": 1,
+      "fb": {
+       "pt": "Você descontou com juros simples (÷ 1,3). Com compostos, divide por 1,1 três vezes.",
+       "en": "You discounted with simple interest (÷ 1.3). With compounding, divide by 1.1 three times."
+      }
+     },
+     {
+      "valor": 9317.0,
+      "tol": 1,
+      "fb": {
+       "pt": "Tirar 30% não é o mesmo que descontar. Divida por 1,1³.",
+       "en": "Taking off 30% isn't the same as discounting. Divide by 1.1³."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "R$",
+     "en": "R$"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Se VF = VP × 1,1³, então VP = VF ÷ 1,1³.",
+     "en": "If FV = PV × 1.1³, then PV = FV ÷ 1.1³."
+    },
+    {
+     "pt": "1,1³ = 1,331.",
+     "en": "1.1³ = 1.331."
+    },
+    {
+     "pt": "Exemplo resolvido: 13.310 ÷ 1,331 = R$ 10.000. Esse é o valor presente.",
+     "en": "Worked example: 13,310 ÷ 1.331 = R$ 10,000. That's the present value."
+    }
+   ],
+   "regra": {
+    "pt": "Descontar é o caminho inverso de render: VP = VF ÷ (1 + i)ⁿ.",
+    "en": "Discounting is the reverse of earning: PV = FV ÷ (1 + i)ⁿ."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "Caso novo, em meses: uma aplicação rende **1% ao mês**, juros compostos. Quanto **R$ 5.000** viram em **12 meses**?",
+    "en": "New case, in months: an investment earns **1% a month**, compound. What does **R$ 5,000** become in **12 months**?"
+   }
+  ],
+  "resposta": {
+   "tipo": "numero",
+   "valor": 5634.125151,
+   "tol": 1,
+   "casas": 2,
+   "erros": [
+    {
+     "valor": 5600,
+     "tol": 1,
+     "fb": {
+      "pt": "Isso é juros simples (1% × 12 = 12%). Com compostos, 1,01 elevado a 12.",
+      "en": "That's simple interest (1% × 12 = 12%). With compounding, 1.01 to the power of 12."
+     }
+    }
+   ],
+   "unidade": {
+    "pt": "R$",
+    "en": "R$"
+   }
+  },
+  "pistas": [
+   {
+    "pt": "A fórmula é a mesma; o período agora é o mês.",
+    "en": "The formula is the same; the period is now the month."
+   },
+   {
+    "pt": "VF = 5.000 × 1,01¹².",
+    "en": "FV = 5,000 × 1.01¹²."
+   },
+   {
+    "pt": "Exemplo resolvido: 1,01¹² ≈ 1,126825; 5.000 × 1,126825 ≈ R$ 5.634,13.",
+    "en": "Worked example: 1.01¹² ≈ 1.126825; 5,000 × 1.126825 ≈ R$ 5,634.13."
+   }
+  ],
+  "regra": {
+   "pt": "A fórmula vale para qualquer período, desde que taxa e prazo estejam no mesmo período.",
+   "en": "The formula works for any period, as long as rate and term are in the same period."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "fox",
+   "pergunta": {
+    "pt": "Por que R$ 100 hoje valem mais que R$ 100 daqui a um ano?",
+    "en": "Why is R$ 100 today worth more than R$ 100 a year from now?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Porque hoje o dinheiro pode render juros até lá",
+       "en": "Because today the money can earn interest until then"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: é o valor do dinheiro no tempo (e ainda há inflação e risco).",
+       "en": "Right: that's the time value of money (and there's also inflation and risk)."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Não valem: R$ 100 são sempre R$ 100",
+       "en": "They aren't: R$ 100 is always R$ 100"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Em datas diferentes, não. Hoje ele pode render.",
+       "en": "Not on different dates. Today it can earn."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Um real hoje vale mais que um real amanhã. Juros compostos rendem sobre o saldo: VF = VP × (1 + i)ⁿ, e o caminho de volta é VP = VF ÷ (1 + i)ⁿ. Taxa e prazo no mesmo período. Regra de 72: anos para dobrar ≈ 72 ÷ taxa.",
+  "en": "A real today is worth more than a real tomorrow. Compound interest earns on the balance: FV = PV × (1 + i)ⁿ, and the way back is PV = FV ÷ (1 + i)ⁿ. Rate and term in the same period. Rule of 72: years to double ≈ 72 ÷ rate."
+ }
+}

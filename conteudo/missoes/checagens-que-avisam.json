@@ -1,0 +1,742 @@
+{
+ "id": "checagens-que-avisam",
+ "mundo": "02",
+ "quem": "fox",
+ "titulo": {
+  "pt": "Checagens que avisam",
+  "en": "Checks that warn you"
+ },
+ "seo": {
+  "slug": "checagens-em-planilhas-financeiras",
+  "titulo": {
+   "pt": "Checagens em planilhas financeiras: aula grátis",
+   "en": "Checks in financial spreadsheets: free lesson"
+  },
+  "descricao": {
+   "pt": "Aprenda a criar checagens que acendem quando algo não fecha: partes contra o total, caixa contra o extrato e erros de sinal, numa planilha interativa.",
+   "en": "Learn to build checks that light up when something doesn't add up: parts against the total, cash against the bank statement and sign errors."
+  }
+ },
+ "abertura": {
+  "pt": "Uma planilha com 60 meses e centenas de fórmulas tem erros, sempre. A Vera não pergunta “tem erro?”, pergunta “como você ficaria sabendo?”. Hoje você aprende a fazer a planilha avisar sozinha.",
+  "en": "A spreadsheet with 60 months and hundreds of formulas has errors, always. Vera doesn't ask “is there an error?”, she asks “how would you find out?”. Today you learn to make the spreadsheet warn you on its own."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Uma **checagem** é uma célula que calcula uma diferença que **deveria dar zero**: soma das partes − total, saldo calculado − saldo do extrato, ativo − passivo − patrimônio.",
+    "en": "A **check** is a cell that calculates a difference that **should be zero**: sum of parts − total, calculated balance − statement balance, assets − liabilities − equity."
+   },
+   {
+    "pt": "Zero: tudo fecha. Diferente de zero: tem erro em algum lugar, e a checagem já diz o tamanho dele. Um erro de **sinal** (custo positivo onde devia ser negativo) aparece em dobro.",
+    "en": "Zero: it all adds up. Not zero: there's an error somewhere, and the check already tells you its size. A **sign** error (a positive cost where it should be negative) shows up doubled."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Checagem",
+     "en": "Check"
+    },
+    "def": {
+     "pt": "Fórmula que deve dar zero quando o modelo está consistente. Acende um alerta se não der.",
+     "en": "A formula that should be zero when the model is consistent. It raises an alert if it isn't."
+    },
+    "dia": {
+     "pt": "Conferir o troco: o que você deu − o que custou − o troco = 0.",
+     "en": "Checking your change: what you gave − what it cost − the change = 0."
+    },
+    "reserva": {
+     "pt": "Soma dos trimestres − total do ano = 0.",
+     "en": "Sum of quarters − year total = 0."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Conciliação",
+     "en": "Reconciliation"
+    },
+    "def": {
+     "pt": "Comparar o número da planilha com um documento externo (extrato, nota, relatório) e explicar a diferença.",
+     "en": "Comparing the spreadsheet's number with an outside document (statement, invoice, report) and explaining the difference."
+    },
+    "dia": {
+     "pt": "Bater o extrato do banco com o que você anotou de gastos.",
+     "en": "Matching your bank statement with the spending you noted down."
+    },
+    "reserva": {
+     "pt": "O saldo calculado do Café Lume bate com o extrato?",
+     "en": "Does Café Lume's calculated balance match the statement?"
+    }
+   },
+   {
+    "termo": {
+     "pt": "Convenção de sinal",
+     "en": "Sign convention"
+    },
+    "def": {
+     "pt": "Uma regra única para entradas e saídas de dinheiro (por exemplo: receitas positivas, custos negativos) seguida na planilha inteira.",
+     "en": "A single rule for money in and out (for example: revenue positive, costs negative) followed across the whole spreadsheet."
+    },
+    "dia": {
+     "pt": "No extrato, débito aparece com sinal de menos.",
+     "en": "On a statement, debits show with a minus sign."
+    },
+    "reserva": {
+     "pt": "Um custo de R$ 4.000 lançado como +4.000 deixa o lucro R$ 8.000 alto demais.",
+     "en": "A R$ 4,000 cost entered as +4,000 makes profit R$ 8,000 too high."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Receita mensal de um quiosque: **jan 10.000, fev 12.000, mar 11.000**. O contador informa **33.000** no trimestre.",
+    "en": "A kiosk's monthly revenue: **Jan 10,000, Feb 12,000, Mar 11,000**. The accountant reports **33,000** for the quarter."
+   },
+   "passos": [
+    {
+     "pt": "Soma das partes: 10.000 + 12.000 + 11.000 = **33.000**.",
+     "en": "Sum of parts: 10,000 + 12,000 + 11,000 = **33,000**."
+    },
+    {
+     "pt": "Checagem: soma − total = 33.000 − 33.000 = **0** ✓.",
+     "en": "Check: sum − total = 33,000 − 33,000 = **0** ✓."
+    },
+    {
+     "pt": "Se março tivesse sido digitado 1.100, a checagem daria **−9.900**: o tamanho exato do erro.",
+     "en": "If March had been typed as 1,100, the check would show **−9,900**: the exact size of the error."
+    }
+   ],
+   "conclusao": {
+    "pt": "A checagem não diz onde está o erro, mas diz que ele existe e quanto vale. Isso já encurta a busca.",
+    "en": "The check doesn't say where the error is, but it says it exists and how big it is. That already shortens the search."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "A checagem “soma dos meses − total do ano” deu **900**. O que isso quer dizer?",
+    "en": "The “sum of months − year total” check came out as **900**. What does that mean?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Arredondamento normal, pode ignorar",
+      "en": "Normal rounding, ignore it"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Arredondamento dá centavos, não 900. Investigue.",
+      "en": "Rounding gives cents, not 900. Investigate."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Tem um erro de 900 em algum lugar (num mês ou no total): é preciso investigar",
+      "en": "There's a 900 error somewhere (in a month or in the total): you need to investigate"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: a checagem acendeu e já diz o tamanho do erro.",
+      "en": "Right: the check lit up and already tells you the size of the error."
+     }
+    },
+    {
+     "texto": {
+      "pt": "O modelo está todo errado",
+      "en": "The whole model is wrong"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Não necessariamente: pode ser um único número digitado errado.",
+      "en": "Not necessarily: it may be a single mistyped number."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "A planilha de receitas por trimestre não bate com o relatório do contador. A checagem está acesa. Conserte a entrada errada, conferindo com o documento.",
+     "en": "The quarterly revenue spreadsheet doesn't match the accountant's report. The check is lit. Fix the wrong input, checking against the document."
+    }
+   ],
+   "dados": {
+    "legenda": {
+     "pt": "Relatório do contador · receita do ano, em R$",
+     "en": "Accountant's report · revenue for the year, in R$"
+    },
+    "colunas": [
+     {
+      "pt": "período",
+      "en": "period"
+     },
+     {
+      "pt": "receita (R$)",
+      "en": "revenue (R$)"
+     }
+    ],
+    "linhas": [
+     [
+      "T1",
+      30000
+     ],
+     [
+      "T2",
+      32000
+     ],
+     [
+      "T3",
+      34000
+     ],
+     [
+      "T4",
+      36000
+     ],
+     [
+      {
+       "pt": "ano",
+       "en": "year"
+      },
+      132000
+     ]
+    ]
+   },
+   "previsao": {
+    "pergunta": {
+     "pt": "A checagem mostra **−30.600**. Qual entrada você suspeita?",
+     "en": "The check shows **−30,600**. Which input do you suspect?"
+    },
+    "opcoes": [
+     {
+      "pt": "T1 (30.000)",
+      "en": "Q1 (30,000)"
+     },
+     {
+      "pt": "T3 (3.400)",
+      "en": "Q3 (3,400)"
+     },
+     {
+      "pt": "O total do ano (132.000)",
+      "en": "The year total (132,000)"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "Faltam 30.600 na soma: exatamente 34.000 − 3.400. Um zero sumiu na digitação do T3.",
+     "en": "The sum is 30,600 short: exactly 34,000 − 3,400. A zero went missing when Q3 was typed."
+    }
+   },
+   "bancada": {
+    "tipo": "planilha",
+    "titulo": {
+     "pt": "Receita por trimestre",
+     "en": "Revenue by quarter"
+    },
+    "instrucao": {
+     "pt": "Corrija a entrada errada até a checagem fechar (dar zero).",
+     "en": "Fix the wrong input until the check closes (shows zero)."
+    },
+    "celulas": [
+     {
+      "ref": "B2",
+      "rotulo": {
+       "pt": "Receita T1",
+       "en": "Q1 revenue"
+      },
+      "fmt": "moeda",
+      "valor": 30000,
+      "entrada": true
+     },
+     {
+      "ref": "B3",
+      "rotulo": {
+       "pt": "Receita T2",
+       "en": "Q2 revenue"
+      },
+      "fmt": "moeda",
+      "valor": 32000,
+      "entrada": true
+     },
+     {
+      "ref": "B4",
+      "rotulo": {
+       "pt": "Receita T3",
+       "en": "Q3 revenue"
+      },
+      "fmt": "moeda",
+      "valor": 3400,
+      "entrada": true
+     },
+     {
+      "ref": "B5",
+      "rotulo": {
+       "pt": "Receita T4",
+       "en": "Q4 revenue"
+      },
+      "fmt": "moeda",
+      "valor": 36000,
+      "entrada": true
+     },
+     {
+      "ref": "B6",
+      "rotulo": {
+       "pt": "Soma dos trimestres",
+       "en": "Sum of quarters"
+      },
+      "fmt": "moeda",
+      "formula": "=SUM(B2:B5)"
+     },
+     {
+      "ref": "B7",
+      "rotulo": {
+       "pt": "Total do ano (contador)",
+       "en": "Year total (accountant)"
+      },
+      "fmt": "moeda",
+      "valor": 132000,
+      "entrada": true
+     },
+     {
+      "ref": "B8",
+      "rotulo": {
+       "pt": "Checagem: soma − total",
+       "en": "Check: sum − total"
+      },
+      "fmt": "moeda",
+      "formula": "=B6-B7",
+      "check": true
+     }
+    ],
+    "editaveis": [
+     "B2",
+     "B3",
+     "B4",
+     "B5"
+    ],
+    "meta": {
+     "tipo": "checks",
+     "valores": {
+      "B4": 34000
+     }
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "Compare cada trimestre da planilha com o relatório.",
+     "en": "Compare each quarter in the spreadsheet with the report."
+    },
+    {
+     "pt": "A diferença (30.600) é quanto falta. Qual trimestre está 30.600 abaixo do relatório?",
+     "en": "The difference (30,600) is what's missing. Which quarter is 30,600 below the report?"
+    },
+    {
+     "pt": "Exemplo resolvido: T3 foi digitado 3.400; o relatório diz 34.000. Corrigindo, a soma vira 132.000 e a checagem dá 0.",
+     "en": "Worked example: Q3 was typed as 3,400; the report says 34,000. Once fixed, the sum is 132,000 and the check shows 0."
+    }
+   ],
+   "regra": {
+    "pt": "Toda soma importante ganha uma checagem contra o total de um documento. Se não der zero, a diferença diz o tamanho do erro.",
+    "en": "Every important sum gets a check against a document's total. If it isn't zero, the difference tells you the size of the error."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "Na planilha do mês, custos são negativos. Eu lancei o aluguel de **R$ 4.000** como **+4.000**, por engano. Quanto o lucro do mês ficou errado?",
+     "en": "In the monthly spreadsheet, costs are negative. I entered the **R$ 4,000** rent as **+4,000** by mistake. By how much is monthly profit wrong?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 8000,
+    "tol": 0.5,
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 4000,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Pense nos dois efeitos: deixou de descontar 4.000 e ainda somou 4.000.",
+       "en": "Think of both effects: 4,000 was not subtracted and 4,000 was added on top."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "R$",
+     "en": "R$"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "O certo era −4.000. O Tino pôs +4.000. Qual a distância entre os dois?",
+     "en": "The right value was −4,000. Tino put +4,000. What's the distance between them?"
+    },
+    {
+     "pt": "De −4.000 até +4.000 são quantos reais?",
+     "en": "From −4,000 to +4,000 is how many reais?"
+    },
+    {
+     "pt": "Exemplo resolvido: +4.000 − (−4.000) = 8.000. O lucro ficou R$ 8.000 alto demais.",
+     "en": "Worked example: +4,000 − (−4,000) = 8,000. Profit came out R$ 8,000 too high."
+    }
+   ],
+   "regra": {
+    "pt": "Erro de sinal aparece em dobro. Uma convenção de sinal única evita boa parte deles.",
+    "en": "A sign error shows up doubled. A single sign convention prevents most of them."
+   }
+  },
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "Última conferência: o saldo de caixa calculado do Café Lume não bate com o **extrato do banco**. Ache a entrada que ficou diferente do extrato e corrija.",
+     "en": "Last check: Café Lume's calculated cash balance doesn't match the **bank statement**. Find the input that differs from the statement and fix it."
+    }
+   ],
+   "dados": {
+    "legenda": {
+     "pt": "Extrato do banco · mês de março, em R$",
+     "en": "Bank statement · March, in R$"
+    },
+    "colunas": [
+     {
+      "pt": "lançamento",
+      "en": "entry"
+     },
+     {
+      "pt": "valor (R$)",
+      "en": "amount (R$)"
+     }
+    ],
+    "linhas": [
+     [
+      {
+       "pt": "saldo inicial",
+       "en": "opening balance"
+      },
+      20000
+     ],
+     [
+      {
+       "pt": "recebimentos de vendas",
+       "en": "sales receipts"
+      },
+      45000
+     ],
+     [
+      {
+       "pt": "aluguel",
+       "en": "rent"
+      },
+      -4000
+     ],
+     [
+      {
+       "pt": "fornecedores",
+       "en": "suppliers"
+      },
+      -9500
+     ],
+     [
+      {
+       "pt": "salários",
+       "en": "salaries"
+      },
+      -12000
+     ],
+     [
+      {
+       "pt": "saldo final",
+       "en": "closing balance"
+      },
+      39500
+     ]
+    ]
+   },
+   "bancada": {
+    "tipo": "planilha",
+    "titulo": {
+     "pt": "Caixa de março",
+     "en": "March cash"
+    },
+    "instrucao": {
+     "pt": "Corrija a entrada que não bate com o extrato até a checagem dar zero.",
+     "en": "Fix the input that doesn't match the statement until the check shows zero."
+    },
+    "celulas": [
+     {
+      "ref": "B2",
+      "rotulo": {
+       "pt": "Saldo inicial",
+       "en": "Opening balance"
+      },
+      "fmt": "moeda",
+      "valor": 20000,
+      "entrada": true
+     },
+     {
+      "ref": "B3",
+      "rotulo": {
+       "pt": "Entradas do mês",
+       "en": "Money in"
+      },
+      "fmt": "moeda",
+      "valor": 45000,
+      "entrada": true
+     },
+     {
+      "ref": "B4",
+      "rotulo": {
+       "pt": "Saídas do mês",
+       "en": "Money out"
+      },
+      "fmt": "moeda",
+      "valor": 16000,
+      "entrada": true
+     },
+     {
+      "ref": "B5",
+      "rotulo": {
+       "pt": "Saldo final calculado",
+       "en": "Calculated closing balance"
+      },
+      "fmt": "moeda",
+      "formula": "=B2+B3-B4"
+     },
+     {
+      "ref": "B6",
+      "rotulo": {
+       "pt": "Saldo final no extrato",
+       "en": "Statement closing balance"
+      },
+      "fmt": "moeda",
+      "valor": 39500,
+      "entrada": true
+     },
+     {
+      "ref": "B7",
+      "rotulo": {
+       "pt": "Checagem: calculado − extrato",
+       "en": "Check: calculated − statement"
+      },
+      "fmt": "moeda",
+      "formula": "=B5-B6",
+      "check": true
+     }
+    ],
+    "editaveis": [
+     "B2",
+     "B3",
+     "B4"
+    ],
+    "meta": {
+     "tipo": "checks",
+     "valores": {
+      "B4": 25500
+     }
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "Some as saídas do extrato: aluguel, fornecedores e salários.",
+     "en": "Add up the statement's outflows: rent, suppliers and salaries."
+    },
+    {
+     "pt": "A checagem mostra 9.500 a mais no calculado. Que lançamento do extrato vale 9.500?",
+     "en": "The check shows 9,500 extra in the calculation. Which statement entry is worth 9,500?"
+    },
+    {
+     "pt": "Exemplo resolvido: 4.000 + 9.500 + 12.000 = 25.500 de saídas. A planilha tinha 16.000: esqueceram os fornecedores.",
+     "en": "Worked example: 4,000 + 9,500 + 12,000 = 25,500 out. The spreadsheet had 16,000: suppliers were forgotten."
+    }
+   ],
+   "regra": {
+    "pt": "Concilie com o documento: a checagem zerar não basta se o número corrigido não for o do extrato.",
+    "en": "Reconcile with the document: the check reaching zero isn't enough if the fixed number isn't the statement's."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "Caso novo: o aluguel de um depósito é dividido entre **três lojas**, e as partes precisam somar **100%**. A checagem acendeu. Corrija pelo contrato.",
+    "en": "New case: a warehouse's rent is split between **three shops**, and the shares must add up to **100%**. The check is lit. Fix it using the contract."
+   }
+  ],
+  "dados": {
+   "legenda": {
+    "pt": "Contrato de rateio do depósito",
+    "en": "Warehouse cost-sharing contract"
+   },
+   "colunas": [
+    {
+     "pt": "loja",
+     "en": "shop"
+    },
+    {
+     "pt": "parte do aluguel",
+     "en": "share of rent"
+    }
+   ],
+   "linhas": [
+    [
+     "A",
+     "40%"
+    ],
+    [
+     "B",
+     "35%"
+    ],
+    [
+     "C",
+     "25%"
+    ]
+   ]
+  },
+  "bancada": {
+   "tipo": "planilha",
+   "titulo": {
+    "pt": "Rateio do depósito",
+    "en": "Warehouse split"
+   },
+   "instrucao": {
+    "pt": "Corrija a parte errada até a checagem dar zero.",
+    "en": "Fix the wrong share until the check shows zero."
+   },
+   "celulas": [
+    {
+     "ref": "B2",
+     "rotulo": {
+      "pt": "Parte da loja A",
+      "en": "Shop A share"
+     },
+     "fmt": "pct",
+     "valor": 0.4,
+     "entrada": true
+    },
+    {
+     "ref": "B3",
+     "rotulo": {
+      "pt": "Parte da loja B",
+      "en": "Shop B share"
+     },
+     "fmt": "pct",
+     "valor": 0.35,
+     "entrada": true
+    },
+    {
+     "ref": "B4",
+     "rotulo": {
+      "pt": "Parte da loja C",
+      "en": "Shop C share"
+     },
+     "fmt": "pct",
+     "valor": 0.3,
+     "entrada": true
+    },
+    {
+     "ref": "B5",
+     "rotulo": {
+      "pt": "Soma das partes",
+      "en": "Sum of shares"
+     },
+     "fmt": "pct",
+     "formula": "=SUM(B2:B4)"
+    },
+    {
+     "ref": "B6",
+     "rotulo": {
+      "pt": "Checagem: soma − 100%",
+      "en": "Check: sum − 100%"
+     },
+     "fmt": "pct",
+     "formula": "=B5-1",
+     "check": true
+    }
+   ],
+   "editaveis": [
+    "B2",
+    "B3",
+    "B4"
+   ],
+   "meta": {
+    "tipo": "checks",
+    "valores": {
+     "B4": 0.25
+    }
+   }
+  },
+  "resposta": {
+   "tipo": "meta"
+  },
+  "pistas": [
+   {
+    "pt": "Quanto a soma passa de 100%?",
+    "en": "By how much does the sum go over 100%?"
+   },
+   {
+    "pt": "Compare cada loja com o contrato.",
+    "en": "Compare each shop with the contract."
+   },
+   {
+    "pt": "Exemplo resolvido: 40% + 35% + 30% = 105%. O contrato diz 25% para a loja C. Corrigindo, a soma dá 100% e a checagem, 0.",
+    "en": "Worked example: 40% + 35% + 30% = 105%. The contract says 25% for shop C. Once fixed, the sum is 100% and the check, 0."
+   }
+  ],
+  "regra": {
+   "pt": "Partes de um todo ganham uma checagem “soma − 100%”. Funciona para rateios, mix de vendas e cenários com pesos.",
+   "en": "Parts of a whole get a “sum − 100%” check. It works for cost splits, sales mix and weighted scenarios."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "vera",
+   "pergunta": {
+    "pt": "Num modelo de 60 meses, onde as checagens ajudam mais?",
+    "en": "In a 60-month model, where do checks help most?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Numa aba de checagens que junta todas e mostra um alerta geral no topo",
+       "en": "In a checks tab that gathers them all and shows an overall alert at the top"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: um único sinal diz se algo, em qualquer lugar, deixou de fechar.",
+       "en": "Right: a single signal tells you if anything, anywhere, stopped adding up."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Em lugar nenhum: basta revisar à mão uma vez por ano",
+       "en": "Nowhere: reviewing by hand once a year is enough"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Em centenas de fórmulas, a revisão à mão deixa passar erros.",
+       "en": "Across hundreds of formulas, manual review lets errors slip through."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Checagem é uma fórmula que deve dar zero: soma das partes − total, calculado − extrato, soma das partes − 100%. Se acender, a diferença diz o tamanho do erro. Concilie com o documento e siga uma convenção de sinal única (erro de sinal aparece em dobro).",
+  "en": "A check is a formula that should be zero: sum of parts − total, calculated − statement, sum of shares − 100%. If it lights up, the difference tells you the size of the error. Reconcile with the document and follow a single sign convention (a sign error shows up doubled)."
+ }
+}

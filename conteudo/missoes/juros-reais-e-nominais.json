@@ -1,0 +1,489 @@
+{
+ "id": "juros-reais-e-nominais",
+ "mundo": "04",
+ "quem": "fox",
+ "titulo": {
+  "pt": "Juros reais e nominais",
+  "en": "Real and nominal rates"
+ },
+ "seo": {
+  "slug": "juros-reais-e-nominais",
+  "titulo": {
+   "pt": "Juros reais e nominais, inflação: aula grátis",
+   "en": "Real and nominal interest, inflation: free lesson"
+  },
+  "descricao": {
+   "pt": "Aprenda a calcular o juro real pela fórmula certa, por que “nominal menos inflação” engana e como não misturar fluxo real com taxa nominal.",
+   "en": "Learn to compute the real rate with the right formula, why “nominal minus inflation” misleads and how not to mix real flows with a nominal rate."
+  }
+ },
+ "abertura": {
+  "pt": "O comitê recebeu dois relatórios: um diz que um investimento rendeu 10% ao ano, o outro que o ganho foi de 5,8%. Os dois estão certos. A Vera explica: “Um fala em reais do contrato; o outro, em poder de compra”.",
+  "en": "The committee received two reports: one says an investment earned 10% a year, the other that the gain was 5.8%. Both are right. Vera explains: “One speaks in the contract's reais; the other, in purchasing power”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "**Inflação** faz o mesmo real comprar menos com o tempo. A **taxa nominal** é o que o contrato paga em reais; a **taxa real** é o ganho de poder de compra.",
+    "en": "**Inflation** makes the same real buy less over time. The **nominal rate** is what the contract pays in reais; the **real rate** is the gain in purchasing power."
+   },
+   {
+    "pt": "Elas se ligam por multiplicação: **(1 + nominal) = (1 + real) × (1 + inflação)**. Por isso o real é uma divisão, não uma subtração. E a regra de ouro: fluxo nominal com taxa nominal; fluxo real com taxa real.",
+    "en": "They're linked by multiplication: **(1 + nominal) = (1 + real) × (1 + inflation)**. So the real rate is a division, not a subtraction. And the golden rule: nominal flows with a nominal rate; real flows with a real rate."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Inflação",
+     "en": "Inflation"
+    },
+    "def": {
+     "pt": "Aumento geral de preços num período. No Brasil, o índice oficial é o IPCA.",
+     "en": "A general rise in prices over a period. In Brazil, the official index is the IPCA."
+    },
+    "dia": {
+     "pt": "O mesmo carrinho de mercado custando mais a cada ano.",
+     "en": "The same shopping basket costing more each year."
+    },
+    "reserva": {
+     "pt": "Inflação de 4% ao ano: o que custava R$ 100 passa a R$ 104.",
+     "en": "4% annual inflation: what cost R$ 100 now costs R$ 104."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Taxa nominal",
+     "en": "Nominal rate"
+    },
+    "def": {
+     "pt": "A taxa que aparece no contrato, em reais correntes, sem tirar a inflação.",
+     "en": "The rate on the contract, in current reais, without removing inflation."
+    },
+    "dia": {
+     "pt": "O “rende 10% ao ano” do anúncio.",
+     "en": "The ad's “earns 10% a year”."
+    },
+    "reserva": {
+     "pt": "A taxa de 12% do comitê é nominal, em reais.",
+     "en": "The committee's 12% rate is nominal, in reais."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Taxa real",
+     "en": "Real rate"
+    },
+    "def": {
+     "pt": "O ganho de poder de compra: (1 + nominal) ÷ (1 + inflação) − 1.",
+     "en": "The gain in purchasing power: (1 + nominal) ÷ (1 + inflation) − 1."
+    },
+    "dia": {
+     "pt": "Quanto a mais você consegue comprar depois de um ano.",
+     "en": "How much more you can buy after a year."
+    },
+    "reserva": {
+     "pt": "10% nominais com 4% de inflação dão 5,77% reais.",
+     "en": "10% nominal with 4% inflation gives 5.77% real."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Preços correntes e constantes",
+     "en": "Current and constant prices"
+    },
+    "def": {
+     "pt": "**Correntes**: valores de cada ano, com inflação (nominais). **Constantes**: tudo a preços de uma data-base (reais).",
+     "en": "**Current**: each year's values, with inflation (nominal). **Constant**: everything at a base date's prices (real)."
+    },
+    "dia": {
+     "pt": "“Em dinheiro de 2026” é preço constante.",
+     "en": "“In 2026 money” means constant prices."
+    },
+    "reserva": {
+     "pt": "Fluxos a preços de hoje pedem taxa real.",
+     "en": "Flows at today's prices call for a real rate."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Uma aplicação paga **10% ao ano** e a inflação do ano foi **4%**. Qual o ganho real?",
+    "en": "An investment pays **10% a year** and inflation for the year was **4%**. What's the real gain?"
+   },
+   "passos": [
+    {
+     "pt": "R$ 100 viram R$ 110 em reais do contrato.",
+     "en": "R$ 100 becomes R$ 110 in contract reais."
+    },
+    {
+     "pt": "A cesta que custava R$ 100 agora custa R$ 104.",
+     "en": "The basket that cost R$ 100 now costs R$ 104."
+    },
+    {
+     "pt": "Poder de compra: 110 ÷ 104 = 1,0577 → **5,77% reais**, não 6%.",
+     "en": "Purchasing power: 110 ÷ 104 = 1.0577 → **5.77% real**, not 6%."
+    }
+   ],
+   "conclusao": {
+    "pt": "O atalho 10 − 4 = 6 erra pouco com taxas baixas e muito com taxas altas. Use a divisão.",
+    "en": "The 10 − 4 = 6 shortcut is slightly off with low rates and way off with high ones. Use the division."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Uma aplicação rendeu **8%** e a inflação foi **8%**. Qual o ganho real?",
+    "en": "An investment earned **8%** and inflation was **8%**. What's the real gain?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "0%",
+      "en": "0%"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: 1,08 ÷ 1,08 = 1. O dinheiro cresceu, mas compra o mesmo.",
+      "en": "Right: 1.08 ÷ 1.08 = 1. The money grew, but buys the same."
+     }
+    },
+    {
+     "texto": {
+      "pt": "8%",
+      "en": "8%"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "8% é o nominal. A inflação comeu tudo.",
+      "en": "8% is nominal. Inflation ate all of it."
+     }
+    },
+    {
+     "texto": {
+      "pt": "16%",
+      "en": "16%"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Inflação não soma ao rendimento: tira poder de compra.",
+      "en": "Inflation doesn't add to the return: it takes purchasing power away."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "Para aquecer: seu salário subiu **5%** e a inflação do ano foi **5%**. Quanto mudou seu poder de compra, em %?",
+     "en": "Warm-up: your salary rose **5%** and inflation for the year was **5%**. How much did your purchasing power change, in %?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 0,
+    "tol": 0.01,
+    "casas": 2,
+    "erros": [
+     {
+      "valor": 5,
+      "tol": 0.01,
+      "fb": {
+       "pt": "5% foi o aumento em reais. Mas os preços subiram o mesmo.",
+       "en": "5% was the rise in reais. But prices rose just as much."
+      }
+     },
+     {
+      "valor": 10,
+      "tol": 0.01,
+      "fb": {
+       "pt": "Inflação não se soma ao aumento: ela tira poder de compra.",
+       "en": "Inflation doesn't add to the raise: it takes purchasing power away."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "%",
+     "en": "%"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "O salário compra mais ou menos coisas que antes?",
+     "en": "Does the salary buy more or fewer things than before?"
+    },
+    {
+     "pt": "1,05 ÷ 1,05 = ?",
+     "en": "1.05 ÷ 1.05 = ?"
+    },
+    {
+     "pt": "Exemplo resolvido: 1,05 ÷ 1,05 − 1 = 0%. Ganhou mais reais, mas compra a mesma cesta.",
+     "en": "Worked example: 1.05 ÷ 1.05 − 1 = 0%. More reais, but it buys the same basket."
+    }
+   ],
+   "regra": {
+    "pt": "Ganho real compara o crescimento do dinheiro com o crescimento dos preços.",
+    "en": "A real gain compares money's growth with prices' growth."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "Juro real é fácil: **nominal menos inflação**. 10% − 4% = 6%. Pronto!",
+     "en": "The real rate is easy: **nominal minus inflation**. 10% − 4% = 6%. Done!"
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Com juros de **10%** e inflação de **4%**, o ganho real exato é…",
+     "en": "With **10%** interest and **4%** inflation, the exact real gain is…"
+    },
+    "opcoes": [
+     {
+      "pt": "Exatamente 6%",
+      "en": "Exactly 6%"
+     },
+     {
+      "pt": "Um pouco menos que 6%",
+      "en": "A bit less than 6%"
+     },
+     {
+      "pt": "Mais que 6%",
+      "en": "More than 6%"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "1,10 ÷ 1,04 − 1 = 5,77%. O atalho exagera um pouco, e o exagero cresce quando as taxas são altas.",
+     "en": "1.10 ÷ 1.04 − 1 = 5.77%. The shortcut overstates a little, and the overstatement grows when rates are high."
+    }
+   },
+   "bancada": {
+    "tipo": "taxas",
+    "modo": "real",
+    "titulo": {
+     "pt": "Nominal, inflação e real",
+     "en": "Nominal, inflation and real"
+    },
+    "instrucao": {
+     "pt": "Ache um cenário em que o atalho do Tino erre por **mais de 2 pontos percentuais**.",
+     "en": "Find a scenario where Tino's shortcut is off by **more than 2 percentage points**."
+    },
+    "nominal": 10,
+    "inflacao": 4,
+    "nominalMax": 40,
+    "inflacaoMax": 30,
+    "passo": 0.5,
+    "meta": {
+     "gap": 2
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "numero",
+    "valor": 5.769231,
+    "tol": 0.01,
+    "casas": 2,
+    "erros": [
+     {
+      "valor": 6,
+      "tol": 0.005,
+      "fb": {
+       "pt": "Esse é o atalho. Faça a divisão: 1,10 ÷ 1,04.",
+       "en": "That's the shortcut. Do the division: 1.10 ÷ 1.04."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "%",
+     "en": "%"
+    },
+    "pergunta": {
+     "pt": "Agora calcule o juro real exato para 10% nominais e 4% de inflação, em % (duas casas).",
+     "en": "Now calculate the exact real rate for 10% nominal and 4% inflation, in % (two decimals)."
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Suba as duas taxas ao mesmo tempo e veja a diferença crescer.",
+     "en": "Raise both rates together and watch the gap grow."
+    },
+    {
+     "pt": "Com 40% de juros e 30% de inflação, o atalho diz 10%. Quanto dá a conta certa?",
+     "en": "With 40% interest and 30% inflation, the shortcut says 10%. What does the right calculation give?"
+    },
+    {
+     "pt": "Exemplo resolvido: 1,40 ÷ 1,30 − 1 = 7,69%, longe dos 10% do atalho. E 1,10 ÷ 1,04 − 1 = 5,77%.",
+     "en": "Worked example: 1.40 ÷ 1.30 − 1 = 7.69%, far from the shortcut's 10%. And 1.10 ÷ 1.04 − 1 = 5.77%."
+    }
+   ],
+   "regra": {
+    "pt": "Juro real = (1 + nominal) ÷ (1 + inflação) − 1. O atalho da subtração só serve com taxas baixas, e mesmo assim exagera.",
+    "en": "Real rate = (1 + nominal) ÷ (1 + inflation) − 1. The subtraction shortcut only works with low rates, and even then overstates."
+   }
+  },
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "O Tino projetou os fluxos de caixa **a preços de hoje** (sem inflação) e descontou a **12% nominais**. O que acontece com o VPL?",
+     "en": "Tino projected the cash flows **at today's prices** (no inflation) and discounted at **12% nominal**. What happens to the NPV?"
+    }
+   ],
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Fica alto demais",
+       "en": "It comes out too high"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "É o contrário: a taxa tem inflação e os fluxos não, então o desconto pesa demais.",
+       "en": "It's the opposite: the rate has inflation and the flows don't, so the discount weighs too much."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Fica baixo demais: a taxa tem inflação e os fluxos não",
+       "en": "It comes out too low: the rate has inflation and the flows don't"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. Ou inflaciona os fluxos e usa a taxa nominal, ou mantém preços de hoje e usa a taxa real.",
+       "en": "Right. Either inflate the flows and use the nominal rate, or keep today's prices and use the real rate."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Não muda nada",
+       "en": "It doesn't change anything"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Misturar bases distorce o VPL.",
+       "en": "Mixing bases distorts the NPV."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "A taxa de 12% inclui uma expectativa de inflação?",
+     "en": "Does the 12% rate include an inflation expectation?"
+    },
+    {
+     "pt": "Se os fluxos não crescem com a inflação, mas o desconto cresce, o VPL vai para que lado?",
+     "en": "If the flows don't grow with inflation but the discount does, which way does NPV go?"
+    },
+    {
+     "pt": "Exemplo resolvido: fluxos reais descontados a taxa nominal são descontados duas vezes pela inflação que não receberam. O VPL sai subestimado.",
+     "en": "Worked example: real flows discounted at a nominal rate get discounted for inflation they never received. NPV comes out understated."
+    }
+   ],
+   "regra": {
+    "pt": "Fluxo nominal com taxa nominal; fluxo real (preços constantes) com taxa real. Nunca misture.",
+    "en": "Nominal flows with a nominal rate; real flows (constant prices) with a real rate. Never mix."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "Caso novo: um contrato paga **6% ao ano** nominais, e a inflação esperada é **7%**. Qual o juro real, em % (duas casas)?",
+    "en": "New case: a contract pays **6% a year** nominal, and expected inflation is **7%**. What's the real rate, in % (two decimals)?"
+   }
+  ],
+  "resposta": {
+   "tipo": "numero",
+   "valor": -0.934579,
+   "tol": 0.01,
+   "casas": 2,
+   "erros": [
+    {
+     "valor": -1,
+     "tol": 0.005,
+     "fb": {
+      "pt": "Esse é o atalho. Pela divisão, a perda é um pouco menor.",
+      "en": "That's the shortcut. With the division, the loss is a bit smaller."
+     }
+    },
+    {
+     "valor": 0.93,
+     "tol": 0.01,
+     "fb": {
+      "pt": "O sinal importa: com inflação acima do juro, o real é negativo.",
+      "en": "The sign matters: with inflation above the rate, the real rate is negative."
+     }
+    }
+   ],
+   "unidade": {
+    "pt": "%",
+    "en": "%"
+   }
+  },
+  "pistas": [
+   {
+    "pt": "Inflação maior que o juro: o resultado será negativo.",
+    "en": "Inflation above the rate: the result will be negative."
+   },
+   {
+    "pt": "1,06 ÷ 1,07 − 1.",
+    "en": "1.06 ÷ 1.07 − 1."
+   },
+   {
+    "pt": "Exemplo resolvido: 1,06 ÷ 1,07 = 0,99065 → −0,93% reais. O dinheiro cresce em reais, mas compra menos.",
+    "en": "Worked example: 1.06 ÷ 1.07 = 0.99065 → −0.93% real. The money grows in reais, but buys less."
+   }
+  ],
+  "regra": {
+   "pt": "Juro real pode ser negativo: quando a inflação passa do juro, o poder de compra encolhe.",
+   "en": "The real rate can be negative: when inflation exceeds the rate, purchasing power shrinks."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "fox",
+   "pergunta": {
+    "pt": "Um modelo traz todos os fluxos a preços de hoje. Que taxa usar para descontar?",
+    "en": "A model has all flows at today's prices. Which rate should discount them?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "A taxa real",
+       "en": "The real rate"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: preços constantes pedem taxa real.",
+       "en": "Right: constant prices call for a real rate."
+      }
+     },
+     {
+      "texto": {
+       "pt": "A taxa nominal",
+       "en": "The nominal rate"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "A nominal tem inflação embutida; os fluxos não têm.",
+       "en": "The nominal rate has inflation built in; the flows don't."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Juro real = (1 + nominal) ÷ (1 + inflação) − 1, não a subtração. Pode ser negativo. Fluxo nominal com taxa nominal; fluxo a preços constantes com taxa real.",
+  "en": "Real rate = (1 + nominal) ÷ (1 + inflation) − 1, not the subtraction. It can be negative. Nominal flows with a nominal rate; flows at constant prices with a real rate."
+ }
+}

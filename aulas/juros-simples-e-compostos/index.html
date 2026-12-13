@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Juros simples e compostos: aula grátis · Fox.fin</title>
+<meta name="description" content="Aprenda juros simples e compostos, valor presente, valor futuro e a regra de 72, comparando as duas curvas num gráfico interativo.">
+<link rel="canonical" href="https://yucavalcante.com/fox-fin/aulas/juros-simples-e-compostos/">
+<meta name="theme-color" content="#1F4D3F">
+<link rel="icon" href="../../img/favicon-48.png" type="image/png">
+<link rel="icon" href="../../img/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Juros simples e compostos: aula grátis">
+<meta property="og:description" content="Aprenda juros simples e compostos, valor presente, valor futuro e a regra de 72, comparando as duas curvas num gráfico interativo.">
+<meta property="og:url" content="https://yucavalcante.com/fox-fin/aulas/juros-simples-e-compostos/">
+<meta property="og:image" content="https://yucavalcante.com/fox-fin/img/og.png">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../css/aula.css?v=1">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Juros simples e compostos: aula grátis",
+  "description": "Aprenda juros simples e compostos, valor presente, valor futuro e a regra de 72, comparando as duas curvas num gráfico interativo.",
+  "url": "https://yucavalcante.com/fox-fin/aulas/juros-simples-e-compostos/",
+  "inLanguage": "pt-BR",
+  "isAccessibleForFree": true,
+  "learningResourceType": [
+   "Lesson",
+   "Game"
+  ],
+  "educationalLevel": "Iniciante",
+  "teaches": [
+   "Valor presente (VP)",
+   "Valor futuro (VF)",
+   "Taxa de juros",
+   "Juros compostos"
+  ],
+  "image": "https://yucavalcante.com/fox-fin/img/og.png",
+  "isPartOf": {
+   "@type": "Course",
+   "name": "Curso de modelagem financeira grátis · Fox.fin",
+   "url": "https://yucavalcante.com/fox-fin/",
+   "provider": {
+    "@type": "Organization",
+    "name": "Code Fauna",
+    "url": "https://yucavalcante.com/code-fauna/"
+   }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Code Fauna",
+    "item": "https://yucavalcante.com/code-fauna/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Fox.fin",
+    "item": "https://yucavalcante.com/fox-fin/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 3,
+    "name": "Juros simples e compostos",
+    "item": "https://yucavalcante.com/fox-fin/aulas/juros-simples-e-compostos/"
+   }
+  ]
+ }
+]
+</script>
+</head>
+<body>
+<a class="pular" href="#aula">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="topo-in">
+    <a class="voltar-cf" href="/code-fauna/" aria-label="Voltar para a Code Fauna"><span aria-hidden="true">&lt; Code Fauna</span></a>
+    <a class="marca" href="../../"><img src="../../img/icone.svg" alt="" width="32" height="32"><span>Fox<em>.fin</em></span></a>
+    <a class="b-jogar" href="../../#/licao/um-real-hoje-vale-mais">Praticar no jogo</a>
+  </div>
+</header>
+<main id="aula">
+  <article class="folha">
+    <nav class="trilha" aria-label="Você está em"><a href="../../">Fox.fin</a> › <a href="../../ementa/#ementa">Mundo 03 · <span lang="en">Time Value</span></a></nav>
+    <p class="rotulo">Aula grátis · Mundo 03 · Juros compostos, valor presente, VPL e TIR</p>
+    <h1>Juros simples e compostos: aula grátis</h1>
+    <p class="lead">Aprenda juros simples e compostos, valor presente, valor futuro e a regra de 72, comparando as duas curvas num gráfico interativo.</p>
+    <p><a class="cta" href="../../#/licao/um-real-hoje-vale-mais">Praticar esta aula jogando: “Um real hoje vale mais”</a></p>
+
+    <section aria-labelledby="t-ideia">
+      <h2 id="t-ideia">A ideia</h2>
+      <p>Um real hoje vale mais que um real daqui a um ano: hoje ele pode render. Quem empresta cobra <strong>juros</strong> pelo tempo.</p>
+      <p><strong>Juros simples</strong> incidem só sobre o valor inicial. <strong>Juros compostos</strong> incidem sobre o saldo, que já inclui os juros anteriores: juros sobre juros. Por isso o valor futuro é <strong>VF = VP × (1 + i)ⁿ</strong>.</p>
+    </section>
+
+    <section aria-labelledby="t-termos">
+      <h2 id="t-termos">Palavras desta aula</h2>
+      <dl class="termos">
+        <div class="termo"><dt>Valor presente (VP)</dt><dd><p>Quanto um valor vale hoje, na data zero.</p><p class="ex"><span>No dia a dia:</span> O dinheiro que você tem na mão agora.</p><p class="ex"><span>No Instituto Meridian:</span> Os R$ 300 mil que a Praça Aurora investe hoje.</p></dd></div>
+        <div class="termo"><dt>Valor futuro (VF)</dt><dd><p>Quanto um valor de hoje vira depois de n períodos rendendo a uma taxa.</p><p class="ex"><span>No dia a dia:</span> Quanto a poupança terá daqui a 5 anos.</p><p class="ex"><span>No Instituto Meridian:</span> R$ 1.000 a 10% ao ano viram R$ 1.210 em 2 anos.</p></dd></div>
+        <div class="termo"><dt>Taxa de juros</dt><dd><p>O rendimento por período, sempre com o período junto: 10% ao ano, 1% ao mês.</p><p class="ex"><span>No dia a dia:</span> O “x% ao mês” do cartão de crédito.</p><p class="ex"><span>No Instituto Meridian:</span> A taxa de 12% ao ano que o comitê exige.</p></dd></div>
+        <div class="termo"><dt>Juros compostos</dt><dd><p>Juros calculados sobre o saldo, que inclui os juros já ganhos. Crescem cada vez mais rápido.</p><p class="ex"><span>No dia a dia:</span> Uma bola de neve que pega mais neve quanto maior fica.</p><p class="ex"><span>No Instituto Meridian:</span> Em 20 anos a 10%, R$ 1.000 viram R$ 6.727 compostos contra R$ 3.000 simples.</p></dd></div>
+      </dl>
+    </section>
+
+    <section aria-labelledby="t-ex">
+      <h2 id="t-ex">Exemplo resolvido</h2>
+      <p><strong>R$ 1.000</strong> aplicados a <strong>10% ao ano</strong>, por 2 anos.</p>
+      <ol>
+        <li><strong>Simples:</strong> 10% de 1.000 = 100 por ano. Em 2 anos, 1.000 + 200 = <strong>R$ 1.200</strong>.</li>
+        <li><strong>Compostos, ano 1:</strong> 1.000 × 1,10 = 1.100.</li>
+        <li><strong>Compostos, ano 2:</strong> 1.100 × 1,10 = <strong>R$ 1.210</strong>. Os R$ 10 a mais são juros sobre os juros do ano 1.</li>
+      </ol>
+      <p class="conclusao">Em 2 anos a diferença é pequena. Em 20, o composto passa do dobro do simples. Modelos financeiros usam juros compostos.</p>
+    </section>
+
+    <section class="diario" aria-labelledby="t-diario">
+      <h2 id="t-diario">Para levar no caderno</h2>
+      <p class="regra">Um real hoje vale mais que um real amanhã. Juros compostos rendem sobre o saldo: VF = VP × (1 + i)ⁿ, e o caminho de volta é VP = VF ÷ (1 + i)ⁿ. Taxa e prazo no mesmo período. Regra de 72: anos para dobrar ≈ 72 ÷ taxa.</p>
+      <ul>
+        <li>Composto: VF = VP × (1 + i)ⁿ. Cada período rende sobre o saldo, juros inclusos.</li>
+        <li>No longo prazo, juros compostos se afastam muito dos simples. Regra de 72: anos para dobrar ≈ 72 ÷ taxa (% por período).</li>
+        <li>Descontar é o caminho inverso de render: VP = VF ÷ (1 + i)ⁿ.</li>
+        <li>A fórmula vale para qualquer período, desde que taxa e prazo estejam no mesmo período.</li>
+      </ul>
+    </section>
+
+    <section class="pratique" aria-labelledby="t-prat">
+      <h2 id="t-prat">Agora, na prática</h2>
+      <p>No jogo, antes de cada simulação você faz uma previsão e diz o quanto tem certeza. Depois mexe na bancada, compara com o que previu e resolve um caso novo sem ajuda. Grátis, sem instalar nada e sem precisar de conta.</p>
+      <p><a class="cta" href="../../#/licao/um-real-hoje-vale-mais">Jogar “Um real hoje vale mais”</a> <a class="cta fantasma" href="../../">Ver o mapa do jogo</a></p>
+    </section>
+
+    <details class="em-ingles" lang="en">
+      <summary>In English: Simple and compound interest: free lesson</summary>
+      <div>
+        <p>Learn simple and compound interest, present and future value and the rule of 72, comparing both curves on an interactive chart.</p>
+        <p>A real today is worth more than a real a year from now: today it can earn. Whoever lends charges <strong>interest</strong> for the time.</p>
+        <p><strong>Simple interest</strong> applies only to the starting amount. <strong>Compound interest</strong> applies to the balance, which already includes earlier interest: interest on interest. That&#x27;s why future value is <strong>FV = PV × (1 + i)ⁿ</strong>.</p>
+        <p class="regra">A real today is worth more than a real tomorrow. Compound interest earns on the balance: FV = PV × (1 + i)ⁿ, and the way back is PV = FV ÷ (1 + i)ⁿ. Rate and term in the same period. Rule of 72: years to double ≈ 72 ÷ rate.</p>
+        <p><a href="../../?lang=en#/licao/um-real-hoje-vale-mais">Practise it in the game</a></p>
+      </div>
+    </details>
+
+    <nav class="outras" aria-labelledby="t-outras">
+      <h2 id="t-outras">Outras aulas do Fox.fin</h2>
+      <ol>
+        <li><a href="../o-que-e-modelo-financeiro/">Mundo 01 · O que é modelo financeiro</a></li>
+        <li><a href="../unidades-e-periodos-em-modelos-financeiros/">Mundo 01 · Unidades e períodos em planilhas</a></li>
+        <li><a href="../formulas-e-referencias-em-planilhas/">Mundo 02 · Fórmulas e referências em planilhas</a></li>
+        <li><a href="../checagens-em-planilhas-financeiras/">Mundo 02 · Checagens em planilhas financeiras</a></li>
+        <li aria-current="page"><span>Mundo 03 · Juros simples e compostos</span></li>
+        <li><a href="../vpl-e-tir/">Mundo 03 · VPL e TIR, valor presente líquido</a></li>
+        <li><a href="../juros-reais-e-nominais/">Mundo 04 · Juros reais e nominais, inflação</a></li>
+        <li><a href="../taxa-equivalente-mensal-anual-e-cambio/">Mundo 04 · Taxa equivalente mensal e anual</a></li>
+      </ol>
+      <p><a href="../../ementa/#ementa">Ver a ementa completa (16 mundos)</a></p>
+    </nav>
+  </article>
+</main>
+<footer class="rodape">
+  <p>Fox.fin faz parte da <a href="/code-fauna/">Code Fauna</a>: jogos educacionais gratuitos e open source. Conteúdo sob CC BY-NC-SA 4.0. Os casos e números são fictícios, para ensinar, e não são recomendação de investimento.</p>
+  <p><a href="/code-fauna/privacidade/">Privacidade</a> · <a href="/code-fauna/termos/">Termos de uso</a></p>
+</footer>
+</body>
+</html>

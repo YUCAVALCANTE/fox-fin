@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<!-- Ícone do Fox.fin: cabeça da raposa Fox, de óculos, no medalhão verde profundo. CC BY-NC-SA 4.0 -->
+<circle cx="32" cy="32" r="31" fill="#1F4D3F"/>
+<circle cx="32" cy="32" r="27.5" fill="none" stroke="#F8F3E6" stroke-opacity=".35" stroke-width="1"/>
+<path d="M12 50l9-8 7 4 9-10 7 5 9-9" fill="none" stroke="#B4643A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/>
+<g transform="translate(32 33) scale(.27) translate(-160 -96)" stroke="#1E2B2A" stroke-width="4" stroke-linejoin="round">
+<path d="M114 82L102 26L150 62Z" fill="#C9652E"/><path d="M117 72L109 38L138 61Z" fill="#4A2C1F" stroke="none"/>
+<path d="M206 82L218 26L170 62Z" fill="#C9652E"/><path d="M203 72L211 38L182 61Z" fill="#4A2C1F" stroke="none"/>
+<path d="M98 102C100 76 126 58 160 58C194 58 220 76 222 102C222 122 202 138 180 146L160 162L140 146C118 138 98 122 98 102Z" fill="#C9652E"/>
+<path d="M101 108C114 124 132 136 150 146L160 160L160 126C138 128 118 122 101 108Z" fill="#F8F3E6" stroke="none"/>
+<path d="M219 108C206 124 188 136 170 146L160 160L160 126C182 128 202 122 219 108Z" fill="#F8F3E6" stroke="none"/>
+<ellipse cx="140" cy="108" rx="7" ry="8.4" fill="#1E2B2A" stroke="none"/><ellipse cx="180" cy="108" rx="7" ry="8.4" fill="#1E2B2A" stroke="none"/>
+<g fill="none" stroke-width="4.4"><circle cx="140" cy="108" r="14"/><circle cx="180" cy="108" r="14"/><path d="M154 106Q160 101 166 106"/></g>
+<ellipse cx="160" cy="141" rx="9" ry="6.4" fill="#1E2B2A"/>
+</g>
+</svg>
