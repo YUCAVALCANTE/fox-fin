@@ -4,6 +4,7 @@
 import { t, tx, L, setLang, getLang } from './i18n.js';
 import { h, s, anunciar, limpar, retrato, rico, retorno } from './ui.js';
 import { foxAnimado, retratoVivo } from './mascote.js';
+import { escritorio, predio, estadosMundos, sala, ANDARES } from './cena.js';
 import { abrirFoco, fecharFoco } from './foco.js';
 import { xpTotal, nivelAtual, sequencia, liberada, proxima, feita } from './jornada.js';
 import * as E from './estado.js';
@@ -117,38 +118,6 @@ function statusMissao(id) {
   return { classe: 'nova', texto: t('nova'), icone: '▶' };
 }
 
-// Cena viva: o Instituto Meridian visto de cima, com as quatro salas do MVP e a Fox indicando a próxima
-function mapaIlustrado() {
-  const st = E.estado();
-  const pos = [[92, 140], [262, 82], [432, 130], [600, 80]];
-  const svg = s('svg', { viewBox: '0 0 700 236', class: 'mapa-ilustrado', 'aria-hidden': 'true' });
-  svg.append(
-    s('path', { d: 'M0 206H700V236H0Z', fill: '#E7DFCB' }),
-    // skyline do Instituto Meridian
-    ...[[10, 110, 30], [150, 96, 34], [196, 130, 30], [336, 110, 32], [500, 120, 30], [662, 104, 32]].map(([x, h0, w], k) => s('rect', { class: `predio predio-${k % 3}`, x, y: 206 - h0 + 60, width: w, height: h0 - 60, fill: '#D5DCCF', stroke: 'rgba(30,43,42,.25)', 'stroke-width': 1 })),
-    // gráfico de linha ao fundo: uma série que sobe
-    s('path', { class: 'serie-fundo', d: 'M470 70l30-8 28 10 30-24 30 6 34-26 40-6', fill: 'none', stroke: 'rgba(47,93,138,.35)', 'stroke-width': 2, 'stroke-linecap': 'round' }),
-    s('path', { d: `M30 196C70 170 80 160 ${pos[0][0]} ${pos[0][1]}S200 100 ${pos[1][0]} ${pos[1][1]}S380 150 ${pos[2][0]} ${pos[2][1]}S540 96 ${pos[3][0]} ${pos[3][1]}S680 60 690 40`, fill: 'none', stroke: '#B4643A', 'stroke-width': 3, 'stroke-dasharray': '2 7', 'stroke-linecap': 'round' }));
-  C.mundos.forEach((m, k) => {
-    const feitos = m.missoes.filter(id => st.missoes[id]?.concluida).length;
-    const completo = feitos === m.missoes.length;
-    const [x, y] = pos[k];
-    const g = s('g', { transform: `translate(${x} ${y})` });
-    g.append(s('circle', { r: 30, fill: completo ? '#1F4D3F' : '#FFFCF4', stroke: '#1E2B2A', 'stroke-width': 1.6 }),
-      s('use', { href: `${GLIFOS}#g${m.numero}`, x: -15, y: -15, width: 30, height: 30, color: completo ? '#F8F3E6' : '#1E2B2A', class: completo ? 'glifo-claro' : 'glifo' }),
-      s('text', { y: 50, 'text-anchor': 'middle', class: 'mapa-rot' }, `${m.numero} · ${m.nome}`),
-      s('text', { y: 66, 'text-anchor': 'middle', class: 'mapa-sub' }, `${feitos}/${m.missoes.length}`));
-    svg.append(g);
-  });
-  // "você está aqui": anel pulsando na estação da próxima missão
-  const prox = C.mundos.findIndex(m => m.missoes.some(id => !st.missoes[id]?.concluida));
-  if (prox >= 0) {
-    const [fx, fy] = pos[prox];
-    svg.append(s('circle', { class: 'aqui', cx: fx, cy: fy, r: 36, fill: 'none', stroke: '#B4643A', 'stroke-width': 3 }));
-  }
-  return svg;
-}
-
 const minutos = def => 6 + def.etapas.length * 4 + 4; // lição curta + etapas + caso novo
 
 function telaInicio() {
@@ -195,27 +164,29 @@ function telaInicio() {
 
   const aveCena = foxAnimado({ tamanho: 'cena', chegar: true });
   if (primeiraVez) setTimeout(() => aveCena.falar(2200), 900);
-  const cena = h('figure', { class: 'cena-reserva' },
-    h('div', { class: 'cena-ave' }, h('div', { class: 'cena-mesa', 'aria-hidden': 'true' }), aveCena.el),
-    mapaIlustrado(),
-    h('figcaption', {}, h('b', {}, L('Instituto Meridian', 'Meridian Institute')), ' · ', L(`${C.mundos.filter(m => m.missoes.every(x => st.missoes[x]?.concluida)).length} de 20 mundos concluídos`, `${C.mundos.filter(m => m.missoes.every(x => st.missoes[x]?.concluida)).length} of 20 worlds completed`)));
+  const nCompletos = C.mundos.filter(m => m.missoes.every(x => st.missoes[x]?.concluida)).length;
+  const cena = h('figure', { class: 'cena-reserva cena-sala' },
+    escritorio(aveCena.el),
+    h('figcaption', {}, h('b', {}, L('Sala da Fox', 'Fox\'s office')), ' · ', L('Instituto Meridian', 'Meridian Institute')));
 
   const jogaveis = Object.fromEntries(C.mundos.map(m => [m.numero, m]));
   const futuros = Object.fromEntries((C.futuros || []).map(m => [m.numero, m]));
-  const blocoMundo = numero => {
-    const m = jogaveis[numero];
+  const est = estadosMundos(C, st);
+  const blocoSala = numero => {
+    const m = jogaveis[numero], e = est[numero];
+    const cab = (extra) => h('span', { class: 'sala-cab' },
+      h('span', { class: 'sala-porta', 'aria-hidden': 'true' }, h('span', { class: 'sala-num' }, numero)),
+      h('span', { class: 'sala-txt' },
+        h('span', { class: 'sala-nome' }, sala(numero)),
+        h('span', { class: 'sala-tema' }, h('span', { lang: 'en' }, (m || futuros[numero]).nome), ' · ', tx((m || futuros[numero]).tema))),
+      extra);
     if (!m) {
-      const f = futuros[numero];
-      return h('li', { class: 'mundo mundo-futuro' },
-        h('div', { class: 'mundo-cab' }, h('span', { class: 'mundo-num' }, numero),
-          h('div', {}, h('h3', {}, h('span', { lang: 'en' }, f.nome), h('span', { class: 'cadeado', 'aria-hidden': 'true' }, ' 🔒')),
-            h('p', { class: 'mundo-tema' }, tx(f.tema)), h('p', { class: 'em-breve' }, t('emBreve')))));
+      return h('li', { class: 'sala sala-breve', id: `sala-${numero}` },
+        h('div', { class: 'sala-fechada' }, cab(h('span', { class: 'sala-estado' }, h('span', { 'aria-hidden': 'true' }, '🔒 '), t('emBreve')))));
     }
-    const feitos = m.missoes.filter(x => st.missoes[x]?.concluida).length;
-    return h('li', { class: 'mundo' },
-      h('div', { class: 'mundo-cab' },
-        h('span', { class: `mundo-num ${feitos === m.missoes.length ? 'completo' : ''}` }, numero),
-        h('div', {}, h('h3', {}, h('span', { lang: 'en' }, m.nome)), h('p', { class: 'mundo-tema' }, `${tx(m.tema)} · ${feitos}/${m.missoes.length}`))),
+    const rotulo = { completo: L('Concluída', 'Completed'), atual: L('Você está aqui', 'You are here'), travado: L('Porta trancada', 'Door locked') }[e.estado];
+    const det = h('details', { class: `sala sala-${e.estado}`, id: `sala-${numero}`, open: e.estado === 'atual' ? '' : null },
+      h('summary', {}, cab(h('span', { class: 'sala-estado' }, rotulo, h('span', { class: 'sala-progresso' }, ` · ${e.feitos}/${e.total}`)))),
       h('ol', { class: 'trilha-missoes' }, m.missoes.map(x => {
         const sm = statusMissao(x);
         const atual = x === id;
@@ -224,17 +195,30 @@ function telaInicio() {
           ? h('span', { class: `missao-link ${sm.classe}`, 'aria-disabled': 'true' }, ...conteudo)
           : h('a', { class: `missao-link ${sm.classe}${atual ? ' atual' : ''}`, href: destinoMissao(x), 'aria-current': atual ? 'step' : null }, ...conteudo));
       })));
+    return h('li', {}, det);
   };
+  const irParaSala = n => {
+    const alvo = document.getElementById(`sala-${n}`);
+    if (!alvo) return;
+    if (alvo.tagName === 'DETAILS') alvo.open = true;
+    alvo.scrollIntoView({ behavior: document.documentElement.classList.contains('sem-movimento') ? 'auto' : 'smooth', block: 'center' });
+    (alvo.querySelector('summary') || alvo).focus?.({ preventScroll: true });
+  };
+  const nAbertas = Object.values(est).filter(e => e.estado !== 'breve').length;
 
   limpar(raiz).append(h('article', { class: 'inicio envelope' },
     h('h1', { class: 'visualmente-oculto', tabindex: '-1' }, L('Fox.fin: sua jornada no Instituto Meridian', 'Fox.fin: your journey at the Meridian Institute')),
     h('div', { class: 'inicio-topo' }, cena, painel),
     cartaoRevisao(C),
-    h('section', { class: 'jornada-mapa', 'aria-labelledby': 'mapa-t' },
-      h('h2', { id: 'mapa-t' }, L('Os 20 mundos do instituto', 'The institute\'s 20 worlds')),
-      (C.atos || []).map(a => h('section', { class: 'ato' },
-        h('h3', { class: 'ato-tit' }, h('span', { class: 'sobre' }, tx(a.no)), ' ', h('span', { lang: 'en' }, a.nome), h('span', { class: 'ato-sub' }, ` · ${tx(a.sub)}`)),
-        h('ol', { class: 'mundos' }, a.mundos.map(blocoMundo))))),
+    h('section', { class: 'instituto', 'aria-labelledby': 'mapa-t' },
+      h('div', { class: 'instituto-cab' },
+        h('p', { class: 'sobre' }, L('O mapa do jogo', 'The game map')),
+        h('h2', { id: 'mapa-t' }, L('O Instituto Meridian', 'The Meridian Institute')),
+        h('p', { class: 'instituto-sub' }, L(`Quatro andares, vinte salas. Cada sala é um mundo: entre, resolva as missões e a próxima porta se abre. ${nCompletos} de 20 salas concluídas; ${nAbertas} já construídas, as outras abrem nas próximas versões.`, `Four floors, twenty rooms. Each room is a world: go in, solve the missions and the next door opens. ${nCompletos} of 20 rooms completed; ${nAbertas} already built, the rest open in future versions.`))),
+      h('div', { class: 'predio-moldura' }, predio(C, st, irParaSala)),
+      (C.atos || []).map((a, andar) => h('section', { class: `andar andar-${andar}`, 'aria-labelledby': `andar-${andar}` },
+        h('h3', { class: 'andar-tit', id: `andar-${andar}` }, h('span', { class: 'andar-placa' }, L(...ANDARES[andar])), ' ', h('span', { lang: 'en' }, a.nome), h('span', { class: 'ato-sub' }, ` · ${tx(a.sub)}`)),
+        h('ol', { class: 'salas' }, a.mundos.map(blocoSala))))),
     secaoConquistas(C, st),
     h('details', { class: 'cartao como-funciona' }, h('summary', {}, t('antesComo')),
       h('ol', { class: 'ciclo-lista' }, ['antes1', 'antes2', 'antes3', 'antes4', 'antes5'].map(n => h('li', {}, t(n)))),

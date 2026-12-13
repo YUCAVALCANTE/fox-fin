@@ -824,3 +824,97 @@ tr.achada td { background: var(--verde-claro); }
   .jornada-fala { grid-template-columns: 1fr; }
   .jornada-fala > :first-child { width: 56px; }
 }
+
+/* ---------- O Instituto Meridian (13/12): escritório da Fox, prédio em corte e salas por andar ---------- */
+.cena-sala { padding: 0; overflow: hidden; background: linear-gradient(180deg, #F3EBDB 0 50%, #E9DFCB 50%); justify-content: center; }
+.cena-sala .cena-escritorio { flex: 1; min-height: 0; }
+.cena-escritorio { display: block; width: 100%; height: auto; }
+.cena-sala figcaption { padding: 8px 14px 10px; margin: 0; background: #FFFCF4; border-top: 1px solid var(--linha); }
+.ce-vapor path { animation: ce-vapor 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom; }
+.ce-vapor .ce-vapor-2 { animation-delay: 1.4s; }
+@keyframes ce-vapor { 0% { opacity: 0; transform: translateY(6px) scaleY(.8); } 40% { opacity: .9; } 100% { opacity: 0; transform: translateY(-10px) scaleY(1.1); } }
+.ce-folhas { transform-box: fill-box; transform-origin: bottom center; animation: ce-folhas 6s ease-in-out infinite; }
+.ce-folhas-2 { animation-duration: 7.5s; }
+@keyframes ce-folhas { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(2.5deg); } }
+.ce-nuvem { animation: ce-nuvem 40s linear infinite alternate; }
+.ce-nuvem-2 { animation-duration: 55s; }
+@keyframes ce-nuvem { from { transform: translateX(-14px); } to { transform: translateX(18px); } }
+.ce-acesa { animation: ce-acesa 7s ease-in-out infinite; }
+.ce-acesa-1 { animation-delay: 2.3s; } .ce-acesa-2 { animation-delay: 4.6s; }
+@keyframes ce-acesa { 0%, 70%, 100% { opacity: 1; } 80%, 90% { opacity: .35; } }
+
+.instituto { margin-top: 34px; }
+.instituto-cab { max-width: 760px; }
+.instituto-cab h2 { font-size: clamp(1.7rem, 3.4vw, 2.4rem); margin: 2px 0 6px; }
+.instituto-sub { color: var(--grafite-2); margin: 0 0 16px; }
+.predio-moldura { border-radius: 20px; overflow: hidden; box-shadow: 0 18px 40px -24px rgba(23, 61, 49, .7); margin-bottom: 26px; }
+.predio-meridian { display: block; width: 100%; height: auto; }
+.pm-sala { cursor: pointer; }
+.pm-sala:hover rect:first-child { filter: brightness(1.06); }
+.pm-placa { font: 600 15px var(--serifa); letter-spacing: .18em; fill: #1F4D3F; }
+.pm-andar { font: 600 10.5px var(--mono); letter-spacing: .06em; fill: #F8F3E6; }
+.pm-num { font: 600 11px var(--mono); fill: #8E4A26; }
+.pm-num-apagado { fill: #8FA29C; }
+.pm-porta-num { font: 600 9px var(--mono); fill: #C9A55C; }
+.pm-glifo { color: #1F4D3F; }
+.pm-aqui-txt { font: 700 12px var(--texto); fill: #FFFCF4; }
+.pm-contorno { fill: none; stroke: #B4643A; stroke-width: 4; animation: pm-pulso 2.2s ease-in-out infinite; }
+@keyframes pm-pulso { 0%, 100% { stroke-opacity: 1; } 50% { stroke-opacity: .35; } }
+.pm-aqui { animation: pm-boia 2.6s ease-in-out infinite; }
+@keyframes pm-boia { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+.pm-aqui { transform-box: fill-box; }
+.pm-estrela { animation: pm-brilha 4s ease-in-out infinite; }
+.pm-estrela-1 { animation-delay: 1.3s; } .pm-estrela-2 { animation-delay: 2.6s; }
+@keyframes pm-brilha { 0%, 100% { opacity: .9; } 50% { opacity: .3; } }
+.pm-bandeira { transform-box: fill-box; transform-origin: left center; animation: pm-bandeira 3s ease-in-out infinite; }
+@keyframes pm-bandeira { 0%, 100% { transform: skewY(0); } 50% { transform: skewY(-8deg) scaleX(.92); } }
+
+.andar { margin: 0 0 22px; padding-left: 18px; border-left: 4px solid var(--verde); }
+.andar-1 { border-left-color: #2F5D8A; } .andar-2 { border-left-color: #B4643A; } .andar-3 { border-left-color: #8E4A26; }
+.andar-tit { font-size: 1.3rem; margin: 0 0 10px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; }
+.andar-placa { font: 600 .74rem var(--mono); letter-spacing: .14em; text-transform: uppercase; color: #FFFCF4; background: var(--verde); padding: 4px 10px; border-radius: 999px; align-self: center; }
+.andar-1 .andar-placa { background: #2F5D8A; } .andar-2 .andar-placa { background: #8E4A26; } .andar-3 .andar-placa { background: #6E3A1E; }
+.salas { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.sala { background: #FFFCF4; border: 1px solid var(--linha); border-radius: 16px; box-shadow: var(--sombra); scroll-margin: 90px 0 120px; }
+.sala > summary, .sala-fechada { list-style: none; padding: 12px 16px; min-height: 64px; border-radius: 16px; }
+.sala > summary:focus-visible { outline: 3px solid var(--azul, #2F5D8A); outline-offset: 2px; }
+.sala-cab { display: flex; align-items: center; gap: 14px; width: 100%; }
+.sala-porta { flex: none; width: 40px; height: 52px; border-radius: 20px 20px 4px 4px; display: grid; place-items: end center; padding-bottom: 6px; background: linear-gradient(180deg, #FBE3B0, #F2C98A); border: 2px solid #1E2B2A; position: relative; }
+.sala-porta::after { content: ""; position: absolute; right: 7px; top: 28px; width: 4px; height: 4px; border-radius: 50%; background: #8E4A26; }
+.sala-num { font: 700 .82rem var(--mono); color: #5A3721; }
+.sala-txt { display: grid; gap: 2px; min-width: 0; flex: 1; }
+.sala-nome { font: 600 1.12rem var(--serifa); color: var(--grafite); }
+.sala-tema { color: var(--grafite-2); font-size: .92rem; }
+.sala-estado { flex: none; font: 600 .78rem var(--texto); color: var(--grafite-2); text-align: right; }
+.sala > summary::after { content: ""; flex: none; width: 10px; height: 10px; border-right: 2px solid var(--grafite-2); border-bottom: 2px solid var(--grafite-2); transform: rotate(45deg); margin: 0 4px 4px 4px; transition: transform .2s; }
+.sala[open] > summary::after { transform: rotate(-135deg); margin-bottom: -4px; }
+.sala .trilha-missoes { margin: 0; padding: 0 16px 14px 70px; }
+.sala-completo .sala-porta { background: linear-gradient(180deg, #2B6553, #1F4D3F); }
+.sala-completo .sala-num { color: #F8F3E6; }
+.sala-completo .sala-estado { color: var(--verde); }
+.sala-atual { border: 2px solid #B4643A; box-shadow: 0 10px 26px -16px rgba(180, 100, 58, .8); }
+.sala-atual .sala-estado { color: #8E4A26; }
+.sala-travado .sala-porta { background: linear-gradient(180deg, #8A5A3A, #6E4429); }
+.sala-travado .sala-num { color: #F8E7C2; }
+.sala-breve { background: transparent; box-shadow: none; border-style: dashed; }
+.sala-breve .sala-porta { background: #DCD4C4; border-color: #8A948F; }
+.sala-breve .sala-porta::after { background: #8A948F; }
+.sala-breve .sala-nome { color: var(--grafite-2); }
+.sala-breve .sala-num { color: #4E5A56; }
+@media (max-width: 640px) {
+  .andar { padding-left: 10px; }
+  .sala > summary, .sala-fechada { padding: 10px 12px; }
+  .sala-cab { gap: 10px; flex-wrap: wrap; }
+  .sala-estado { width: 100%; text-align: left; padding-left: 50px; }
+  .sala .trilha-missoes { padding: 0 12px 12px 12px; }
+  .sala-porta { width: 36px; height: 46px; }
+  .predio-moldura { border-radius: 14px; margin-left: -6px; margin-right: -6px; }
+}
+.ce-placa { font: 600 11px var(--serifa); letter-spacing: .2em; fill: #F8E7C2; }
+.pm-obras { font: 700 9px var(--mono); letter-spacing: .16em; fill: #FFFCF4; }
+.pm-glifo-apagado { color: #A9B8B3; }
+.pm-num-apagado { fill: #C8D3CF; }
+.pm-breve .pm-num-apagado { fill: #F8E7C2; }
+.sala-porta { place-items: start center; padding: 9px 0 0; }
+.sala-porta::after { top: auto; bottom: 12px; right: 6px; }
+.sala > summary::before { content: none; }

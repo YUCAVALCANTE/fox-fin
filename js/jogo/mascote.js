@@ -15,53 +15,98 @@ function semMovimento() {
   return document.documentElement.classList.contains('sem-movimento') || matchMedia('(prefers-reduced-motion: reduce)').matches;
 }
 
+let serie = 0; // ids únicos dos degradês de cada Fox na página
+
 function desenho() {
   const C = CORES;
+  const n = `fx${++serie}`;
+  const u = id => `url(#${n}-${id})`;
+  const grad = (id, cores, attrs = {}) => s(attrs.r ? 'radialGradient' : 'linearGradient', { id: `${n}-${id}`, ...attrs },
+    ...cores.map(([o, c, op = 1]) => s('stop', { offset: o, 'stop-color': c, 'stop-opacity': op })));
+  const defs = s('defs', {},
+    grad('pelo', [[0, '#E2803F'], [.55, '#CC6428'], [1, '#A84E1D']], { x1: 0, y1: 0, x2: 0, y2: 1 }),
+    grad('rosto', [[0, '#F0A260', .9], [1, '#F0A260', 0]], { cx: .5, cy: .38, r: .5 }),
+    grad('cauda', [[0, '#B4531F'], [.6, '#E08A4E'], [1, '#EDA066']], { x1: 0, y1: 1, x2: 1, y2: 0 }),
+    grad('terno', [[0, '#2B6553'], [1, '#173D31']], { x1: 0, y1: 0, x2: 0, y2: 1 }),
+    grad('lente', [[0, '#FFFFFF', .55], [.5, '#FFFFFF', .08], [1, '#FFFFFF', .25]], { x1: 0, y1: 0, x2: 1, y2: 1 }));
   const pupila = s('g', { class: 'm-pupila' },
-    s('ellipse', { cx: 140, cy: 108, rx: 6.2, ry: 7.4, fill: C.grafite, stroke: 'none' }),
-    s('ellipse', { cx: 180, cy: 108, rx: 6.2, ry: 7.4, fill: C.grafite, stroke: 'none' }),
-    s('circle', { cx: 142.4, cy: 105, r: 2.1, fill: '#fff', stroke: 'none' }),
-    s('circle', { cx: 182.4, cy: 105, r: 2.1, fill: '#fff', stroke: 'none' }));
-  const olho = s('g', { class: 'm-olho' }, pupila);
-  const orelhaE = s('g', { class: 'm-orelha m-orelha-e' },
-    s('path', { d: 'M114 82L102 26L150 62Z', fill: C.laranja }),
-    s('path', { d: 'M117 72L109 38L138 61Z', fill: C.escuro, stroke: 'none' }));
-  const orelhaD = s('g', { class: 'm-orelha m-orelha-d' },
-    s('path', { d: 'M206 82L218 26L170 62Z', fill: C.laranja }),
-    s('path', { d: 'M203 72L211 38L182 61Z', fill: C.escuro, stroke: 'none' }));
+    ...[140, 180].map(x => s('g', {},
+      s('circle', { cx: x, cy: 109, r: 5.6, fill: '#8A5524', stroke: 'none' }),
+      s('circle', { cx: x, cy: 109, r: 3.3, fill: C.grafite, stroke: 'none' }),
+      s('circle', { cx: x + 1.8, cy: 106.8, r: 1.7, fill: '#fff', stroke: 'none' }),
+      s('circle', { cx: x - 1.6, cy: 111.4, r: .8, fill: '#fff', stroke: 'none', opacity: .7 }))));
+  const olho = s('g', { class: 'm-olho' },
+    s('path', { d: 'M131 109Q140 99.5 149 109Q140 116.5 131 109Z', fill: '#FFFDF7', 'stroke-width': 1.2 }),
+    s('path', { d: 'M171 109Q180 99.5 189 109Q180 116.5 171 109Z', fill: '#FFFDF7', 'stroke-width': 1.2 }),
+    pupila,
+    s('path', { d: 'M130.5 108.5Q140 98.5 149.5 108.5M170.5 108.5Q180 98.5 189.5 108.5', fill: 'none', 'stroke-width': 2 }));
+  const orelha = (lado) => {
+    const m = lado === 'e' ? 1 : -1, x = v => 160 - m * (160 - v);
+    return s('g', { class: `m-orelha m-orelha-${lado}` },
+      s('path', { d: `M${x(116)} 84C${x(108)} 66 ${x(102)} 44 ${x(103)} 24C${x(122)} 32 ${x(140)} 46 ${x(152)} 64Z`, fill: u('pelo') }),
+      s('path', { d: `M${x(119)} 74C${x(113)} 62 ${x(109)} 48 ${x(109)} 36C${x(122)} 44 ${x(133)} 53 ${x(140)} 62Z`, fill: '#3B2418', stroke: 'none' }),
+      s('path', { d: `M${x(118)} 70l${m * 4} -12M${x(124)} 68l${m * 3} -10M${x(130)} 66l${m * 2} -7`, fill: 'none', stroke: '#F6E3CB', 'stroke-width': 1.5 }));
+  };
   const boca = s('g', { class: 'm-bico' },
-    s('path', { class: 'm-bico-baixo', d: 'M151 152Q160 163 169 152Q160 157 151 152Z', fill: C.escuro, stroke: C.grafite, 'stroke-width': 1.4 }),
-    s('path', { d: 'M160 146V152M150 151Q155 156 160 152Q165 156 170 151', fill: 'none', stroke: C.grafite, 'stroke-width': 1.6 }));
-  const oculos = s('g', { class: 'm-oculos', fill: 'none', stroke: C.grafite, 'stroke-width': 2.2 },
-    s('circle', { cx: 140, cy: 108, r: 13.5, fill: 'rgba(255,255,255,.18)' }),
-    s('circle', { cx: 180, cy: 108, r: 13.5, fill: 'rgba(255,255,255,.18)' }),
-    s('path', { d: 'M153.5 106Q160 101 166.5 106M126.5 106L112 101M193.5 106L208 101' }));
+    s('path', { class: 'm-bico-baixo', d: 'M152 153Q160 162 168 153Q160 157.5 152 153Z', fill: '#5A2A1E', stroke: C.grafite, 'stroke-width': 1.3 }),
+    s('path', { d: 'M160 147.5V152.5M151 151.5Q155.5 156 160 152.5Q164.5 156 169 151.5', fill: 'none', stroke: C.grafite, 'stroke-width': 1.5 }));
+  const oculos = s('g', { class: 'm-oculos', fill: 'none', stroke: '#3A2A20', 'stroke-width': 1.9 },
+    s('rect', { x: 125.5, y: 95.5, width: 29, height: 25, rx: 11, fill: u('lente') }),
+    s('rect', { x: 165.5, y: 95.5, width: 29, height: 25, rx: 11, fill: u('lente') }),
+    s('path', { d: 'M154.5 104Q160 100 165.5 104M125.5 104L111 99M194.5 104L209 99' }),
+    s('path', { d: 'M130 101q4-3 9-3M170 101q4-3 9-3', stroke: '#fff', 'stroke-width': 1.4, opacity: .8 }));
   const cabeca = s('g', { class: 'm-cabeca' },
-    orelhaE, orelhaD,
-    s('path', { d: 'M98 102C100 76 126 58 160 58C194 58 220 76 222 102C222 122 202 138 180 146L160 162L140 146C118 138 98 122 98 102Z', fill: C.laranja }),
-    s('path', { d: 'M101 108C114 124 132 136 150 146L160 160L160 126C138 128 118 122 101 108Z', fill: C.marfim, stroke: 'none' }),
-    s('path', { d: 'M219 108C206 124 188 136 170 146L160 160L160 126C182 128 202 122 219 108Z', fill: C.marfim, stroke: 'none' }),
-    s('path', { d: 'M132 84q8-6 16-2M172 82q8-4 16 2', fill: 'none', stroke: C.escuro, 'stroke-width': 2.4 }),
-    s('ellipse', { class: 'm-bochecha', cx: 124, cy: 128, rx: 9, ry: 5, fill: '#E5967A', stroke: 'none', opacity: 0 }),
-    s('ellipse', { class: 'm-bochecha', cx: 196, cy: 128, rx: 9, ry: 5, fill: '#E5967A', stroke: 'none', opacity: 0 }),
+    orelha('e'), orelha('d'),
+    // cabeça com tufos nas bochechas
+    s('path', { d: 'M160 57C195 57 217 76 220 99L231 113L222 116L228 124L214 124C204 140 184 153 160 163C136 153 116 140 106 124L92 124L98 116L89 113L100 99C103 76 125 57 160 57Z', fill: u('pelo') }),
+    s('ellipse', { cx: 160, cy: 92, rx: 46, ry: 30, fill: u('rosto'), stroke: 'none' }),
+    // máscara clara do focinho e das bochechas
+    s('path', { d: 'M95 118C111 121 128 123 143 127C151 129 156 133 160 137C164 133 169 129 177 127C192 123 209 121 225 118L216 123C205 139 185 152 160 162C135 152 115 139 104 123Z', fill: '#FBF5EA', stroke: 'none' }),
+    s('path', { d: 'M104 123C115 139 135 152 160 162C185 152 205 139 216 123', fill: 'none' }),
+    // pelos da testa
+    s('path', { d: 'M151 64l3 8M160 61v9M169 64l-3 8', fill: 'none', stroke: '#9C4719', 'stroke-width': 1.5, opacity: .7 }),
+    // sobrancelhas
+    s('path', { class: 'm-sobrancelha', d: 'M129 88q10-6 20-1M171 87q10-5 20 1', fill: 'none', stroke: '#4A2C1F', 'stroke-width': 2.6 }),
+    s('ellipse', { class: 'm-bochecha', cx: 121, cy: 130, rx: 9, ry: 5, fill: '#EE9A80', stroke: 'none', opacity: 0 }),
+    s('ellipse', { class: 'm-bochecha', cx: 199, cy: 130, rx: 9, ry: 5, fill: '#EE9A80', stroke: 'none', opacity: 0 }),
     olho, oculos,
-    s('ellipse', { cx: 160, cy: 141, rx: 8, ry: 5.6, fill: C.grafite }),
-    s('ellipse', { cx: 157.5, cy: 139.4, rx: 2.4, ry: 1.4, fill: '#fff', stroke: 'none', opacity: '.7' }),
+    // nariz
+    s('path', { d: 'M151.5 139.5Q160 134.5 168.5 139.5Q167 147.5 160 148.5Q153 147.5 151.5 139.5Z', fill: C.grafite }),
+    s('ellipse', { cx: 157, cy: 139.6, rx: 2.6, ry: 1.3, fill: '#fff', stroke: 'none', opacity: .65 }),
+    // pontinhos dos bigodes
+    ...[[146, 146], [142, 150], [174, 146], [178, 150]].map(([cx, cy]) => s('circle', { cx, cy, r: .9, fill: '#7A5A48', stroke: 'none' })),
     boca);
   const corpo = s('g', { class: 'm-corpo' },
-    s('path', { d: 'M112 272C100 222 108 172 140 150L180 150C212 172 220 222 208 272Z', fill: C.laranja }),
-    s('path', { d: 'M138 156C150 196 152 234 160 266C168 234 170 196 182 156C168 166 152 166 138 156Z', fill: C.marfim }),
-    // gravata azul de analista
-    s('path', { d: 'M154 160H166L163 168L169 200L160 211L151 200L157 168Z', fill: C.azul }),
-    s('path', { d: 'M136 232L132 274H148L150 234Z', fill: C.escuro }),
-    s('path', { d: 'M184 234L186 274H202L198 232Z', fill: C.escuro }),
+    // paletó verde do Instituto Meridian
+    s('path', { d: 'M112 272C101 224 108 176 140 151L180 151C212 176 219 224 208 272Z', fill: u('terno') }),
+    // camisa e o pelo do peito
+    s('path', { d: 'M141 153L160 216L179 153C168 160 152 160 141 153Z', fill: '#FBF7EE' }),
+    s('path', { d: 'M139 151Q150 166 160 167Q170 166 181 151Q171 160 160 160Q149 160 139 151Z', fill: '#FBF1E1', 'stroke-width': 1.2 }),
+    // gravata azul
+    s('path', { d: 'M155 163H165L162.5 171L167.5 204L160 214L152.5 204L157.5 171Z', fill: C.azul }),
+    s('path', { d: 'M155.5 182l9-5M154.5 194l11-6', fill: 'none', stroke: '#5E8AB4', 'stroke-width': 1.6 }),
+    // lapelas
+    s('path', { d: 'M141 153L157 207L146 198L135 210C130 194 128 178 132 164Z', fill: '#163A2F' }),
+    s('path', { d: 'M179 153L163 207L174 198L185 210C190 194 192 178 188 164Z', fill: '#163A2F' }),
+    // lenço de bolso cobre e botão
+    s('path', { d: 'M184 220l14-3.5-1.5 7.5-12.5 2Z', fill: C.cobre, 'stroke-width': 1.3 }),
+    s('circle', { cx: 162.5, cy: 232, r: 2.6, fill: '#C9A55C', 'stroke-width': 1 }),
+    s('path', { d: 'M160 216V270', fill: 'none', stroke: '#0F2A22', 'stroke-width': 1.3, opacity: .6 }),
+    // braços e patas
+    s('path', { d: 'M126 180C113 206 115 236 127 255L151 257C146 237 142 212 138 186Z', fill: '#1D4A3C' }),
+    s('path', { d: 'M194 180C207 206 205 236 193 255L169 257C174 237 178 212 182 186Z', fill: '#1D4A3C' }),
+    s('path', { d: 'M127 254l23 2M170 256l23 -2', fill: 'none', stroke: '#FBF7EE', 'stroke-width': 3 }),
+    s('ellipse', { cx: 141, cy: 263, rx: 12.5, ry: 7.5, fill: '#B9561F' }),
+    s('ellipse', { cx: 179, cy: 263, rx: 12.5, ry: 7.5, fill: '#B9561F' }),
+    s('path', { d: 'M137 261v4M143 261v4M177 261v4M183 261v4', fill: 'none', stroke: '#6E3415', 'stroke-width': 1.2 }),
     cabeca);
   const cauda = s('g', { class: 'm-cauda' },
-    s('path', { d: 'M192 270C246 284 300 266 306 222C310 192 292 172 272 176C284 198 274 230 236 240C220 244 206 246 194 248Z', fill: C.laranjaClaro }),
-    s('path', { d: 'M306 222C310 192 292 172 272 176C280 186 284 200 282 214C290 214 300 216 306 222Z', fill: C.marfim }));
-  const sombra = s('ellipse', { class: 'm-sombra', cx: 166, cy: 280, rx: 96, ry: 8, fill: C.grafite, opacity: '.12', stroke: 'none' });
+    s('path', { d: 'M192 270C246 286 302 268 308 222C312 190 292 170 270 175C283 198 274 230 236 240C220 244 206 246 194 248Z', fill: u('cauda') }),
+    s('path', { d: 'M308 222C312 190 292 170 270 175C278 184 283 198 282 213C292 213 302 216 308 222Z', fill: '#FBF5EA' }),
+    s('path', { d: 'M222 252q14-2 26-10M240 258q18-4 32-18M262 228q8-8 10-20', fill: 'none', stroke: '#A84E1D', 'stroke-width': 1.4, opacity: .6 }));
+  const sombra = s('ellipse', { class: 'm-sombra', cx: 166, cy: 280, rx: 98, ry: 8, fill: C.grafite, opacity: '.14', stroke: 'none' });
   const fox = s('g', { class: 'm-ave' }, s('g', { class: 'm-pulo' }, s('g', TRACO, cauda, corpo)));
-  return { nos: [sombra, fox], pupila };
+  return { nos: [defs, sombra, fox], pupila };
 }
 
 // Cria a Fox. tamanho: 'grande' (abertura), 'cena' (início), 'medio' (resultado) ou 'mini' (retorno, conversa).
