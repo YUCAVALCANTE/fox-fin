@@ -560,12 +560,12 @@ html.sem-movimento .m-pupila { transform: none !important; }
 .retrato-vivo { display: inline-grid; place-items: center; border-radius: 50%; background: var(--verde-claro); border: 2px solid var(--verde); overflow: hidden; }
 .retrato-vivo .fox-vivo { width: 100%; height: 100%; }
 @media (max-width: 520px) { .retorno-com-ave { grid-template-columns: 44px 1fr; } .retorno-com-ave .fox-mini { width: 44px; } }
-/* fim da missão: o Fox chega comemorando, com folhas da reserva voando */
+/* fim da missão: a Fox chega comemorando, com moedas e notas voando */
 .resultado-com-ave { display: grid; grid-template-columns: 170px 1fr; gap: 24px; align-items: start; }
 .resultado-ave { position: relative; padding-top: 18px; }
 .festa { position: absolute; left: 50%; top: 50%; width: 0; height: 0; }
-.folha { position: absolute; width: 12px; height: 7px; border-radius: 0 100% 0 100%; opacity: 0; animation: folha 1.6s cubic-bezier(.2, .7, .3, 1) .9s both; }
-.folha:nth-child(3n) { background: var(--verde); } .folha:nth-child(3n+1) { background: var(--ocre); } .folha:nth-child(3n+2) { background: var(--ardosia); }
+.folha { position: absolute; width: 12px; height: 12px; border-radius: 50%; box-shadow: inset 0 0 0 2px rgba(255,255,255,.35); opacity: 0; animation: folha 1.6s cubic-bezier(.2, .7, .3, 1) .9s both; }
+.folha:nth-child(3n) { background: var(--verde); width: 16px; height: 9px; border-radius: 2px; } .folha:nth-child(3n+1) { background: #D9A441; } .folha:nth-child(3n+2) { background: var(--ocre); }
 .folha-0 { --x: -90px; --y: -80px; --r: 200deg; } .folha-1 { --x: 80px; --y: -100px; --r: -160deg; } .folha-2 { --x: -110px; --y: 10px; --r: 120deg; }
 .folha-3 { --x: 100px; --y: -20px; --r: -240deg; } .folha-4 { --x: -40px; --y: -120px; --r: 300deg; } .folha-5 { --x: 40px; --y: -130px; --r: -90deg; } .folha-6 { --x: 0; --y: -90px; --r: 180deg; }
 .folha:nth-child(n+8) { animation-delay: 1.15s; --x2: 1; }
@@ -770,4 +770,39 @@ tr.achada td { background: var(--verde-claro); }
   .pl-col-a { font-size: .9rem; padding: 6px 8px !important; }
   .pl-valor, .pl-entrada { font-size: .92rem; }
   .com-formulas .pl-col-fx { width: auto; }
+}
+
+/* ---------- auditoria de UI/UX (13/12): celular com cara de app ---------- */
+/* o que acabou de aparecer (bancada, retorno) para logo abaixo do topo e acima do botão fixo */
+.bancada-bloco, .retorno-area, .resposta { scroll-margin-top: 84px; scroll-margin-bottom: 120px; }
+@media (max-width: 640px) {
+  /* topo numa linha só; a navegação vira barra fixa embaixo, como num app */
+  /* backdrop-filter no topo faria do topo o bloco de contenção da barra fixa: tirar no celular */
+  .topo { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(248, 243, 230, .98); }
+  .topo-linha { flex-wrap: nowrap; gap: 8px; min-height: 56px; }
+  .marca { font-size: 1.15rem; min-width: 0; margin-right: 4px; }
+  .controles { margin-left: auto; }
+  .marca-icone { width: 32px; height: 32px; }
+  .controles { gap: 6px; }
+  .controles .botao-icone { padding: 6px 10px; font-size: .84rem; min-height: 36px; }
+  .idioma button { padding: 8px 8px; min-height: 36px; }
+  .menu { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; margin: 0; gap: 0; display: grid; grid-template-columns: repeat(3, 1fr);
+    background: rgba(248, 243, 230, .97); backdrop-filter: blur(8px); border-top: 1px solid var(--linha-forte);
+    padding: 6px 8px calc(6px + env(safe-area-inset-bottom)); box-shadow: 0 -8px 24px -18px rgba(30, 43, 42, .5); }
+  .menu a { text-align: center; padding: 10px 4px; font-size: .86rem; border-radius: 10px; min-height: 44px; display: flex; align-items: center; justify-content: center; }
+  body:not(.em-foco) { padding-bottom: 76px; }
+  /* início: o cartão da jornada (com o botão de começar) vem antes do mapa ilustrado */
+  .inicio-topo .painel-jornada { order: -1; }
+  /* planilha mais compacta para caber a coluna de fórmulas */
+  table.planilha { font-size: .9rem; }
+  .com-formulas .pl-col-fx { padding: 6px 6px !important; }
+  .com-formulas .pl-col-fx code { font-size: .74rem; }
+  /* com fórmulas visíveis, colunas fixas: nada passa da borda no celular */
+  table.planilha.com-formulas { table-layout: fixed; min-width: 0; }
+  table.planilha.com-formulas .pl-num { width: 40px; }
+  table.planilha.com-formulas .pl-col-fx code { word-break: break-all; }
+}
+@media (max-width: 380px) {
+  .marca-icone { display: none; }
+  .controles .botao-icone { padding: 6px 8px; }
 }
