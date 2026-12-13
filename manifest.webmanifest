@@ -1,0 +1,38 @@
+{
+  "name": "Fox.fin · Code Fauna",
+  "short_name": "Fox.fin",
+  "description": "Curso de modelagem financeira grátis, do zero e jogando: 20 mundos, da planilha ao comitê de investimento. Gratuito, open source e bilíngue.",
+  "lang": "pt-BR",
+  "start_url": "/fox-fin/",
+  "scope": "/fox-fin/",
+  "display": "standalone",
+  "background_color": "#F8F3E6",
+  "theme_color": "#1F4D3F",
+  "categories": [
+    "education",
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "img/icone.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "img/icone-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "img/icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "img/icone-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

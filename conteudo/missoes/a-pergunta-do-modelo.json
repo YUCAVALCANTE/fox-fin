@@ -1,0 +1,700 @@
+{
+ "id": "a-pergunta-do-modelo",
+ "mundo": "01",
+ "quem": "fox",
+ "titulo": {
+  "pt": "A pergunta do modelo",
+  "en": "The model's question"
+ },
+ "seo": {
+  "slug": "o-que-e-modelo-financeiro",
+  "titulo": {
+   "pt": "O que é modelo financeiro: aula grátis",
+   "en": "What a financial model is: free lesson"
+  },
+  "descricao": {
+   "pt": "Aprenda do zero o que é um modelo financeiro: premissas, cálculos e saídas, horizonte e unidade, numa planilha interativa de uma cafeteria fictícia.",
+   "en": "Learn from scratch what a financial model is: assumptions, calculations and outputs, horizon and unit, in a fictional coffee shop's interactive sheet."
+  }
+ },
+ "abertura": {
+  "pt": "Primeiro dia no Instituto Meridian. Na sua mesa, um pedido do Café Lume: “Vale a pena abrir aos domingos?”. Fox, a raposa analista que vai acompanhar você, sorri: “Toda planilha boa começa assim, com uma pergunta”.",
+  "en": "First day at the Meridian Institute. On your desk, a request from Café Lume: “Is it worth opening on Sundays?”. Fox, the analyst fox who will be with you, smiles: “Every good spreadsheet starts like this, with a question”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Um **modelo financeiro** é uma planilha feita para responder a uma pergunta de decisão: abrir ou não, investir ou não, quanto cobrar.",
+    "en": "A **financial model** is a spreadsheet built to answer a decision question: open or not, invest or not, how much to charge."
+   },
+   {
+    "pt": "Ele tem três partes. As **entradas** são as premissas, números que você escolhe ou pesquisa. Os **cálculos** são fórmulas que só usam as entradas. A **saída** é o resultado que responde à pergunta.",
+    "en": "It has three parts. The **inputs** are the assumptions, numbers you choose or research. The **calculations** are formulas that only use the inputs. The **output** is the result that answers the question."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Entrada (premissa)",
+     "en": "Input (assumption)"
+    },
+    "def": {
+     "pt": "Um número que você escolhe, pesquisa ou recebe: preço, quantidade, taxa. Muda de cenário para cenário.",
+     "en": "A number you choose, research or receive: price, quantity, rate. It changes from scenario to scenario."
+    },
+    "dia": {
+     "pt": "O preço do pão na padaria da esquina.",
+     "en": "The price of bread at the corner bakery."
+    },
+    "reserva": {
+     "pt": "O Café Lume cobra R$ 6 por café.",
+     "en": "Café Lume charges R$ 6 per coffee."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Cálculo",
+     "en": "Calculation"
+    },
+    "def": {
+     "pt": "Uma fórmula que junta entradas. Ninguém digita o resultado: a planilha calcula.",
+     "en": "A formula that combines inputs. Nobody types the result: the spreadsheet calculates it."
+    },
+    "dia": {
+     "pt": "Total da compra = preço × quantidade.",
+     "en": "Purchase total = price × quantity."
+    },
+    "reserva": {
+     "pt": "Receita do mês = preço × cafés por dia × dias abertos.",
+     "en": "Monthly revenue = price × coffees per day × days open."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Saída",
+     "en": "Output"
+    },
+    "def": {
+     "pt": "O número que responde à pergunta de decisão.",
+     "en": "The number that answers the decision question."
+    },
+    "dia": {
+     "pt": "“Sobra dinheiro no fim do mês?”",
+     "en": "“Is there money left at the end of the month?”"
+    },
+    "reserva": {
+     "pt": "O lucro de um domingo responde se vale abrir aos domingos.",
+     "en": "The profit of one Sunday answers whether it's worth opening on Sundays."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Horizonte",
+     "en": "Horizon"
+    },
+    "def": {
+     "pt": "Por quanto tempo o modelo olha para a frente, e em que passo (mês, ano).",
+     "en": "How far ahead the model looks, and in what step (month, year)."
+    },
+    "dia": {
+     "pt": "Planejar as férias do ano que vem, mês a mês.",
+     "en": "Planning next year's holiday, month by month."
+    },
+    "reserva": {
+     "pt": "Um contrato de aluguel de 5 anos pede 60 meses de projeção.",
+     "en": "A 5-year lease calls for 60 months of projection."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "O Café Lume quer saber se dá lucro abrir aos domingos. Num domingo: **café a R$ 6**, **150 cafés**, **custo de R$ 2 por café** e **R$ 400** de funcionário extra.",
+    "en": "Café Lume wants to know if opening on Sundays is profitable. On a Sunday: **coffee at R$ 6**, **150 coffees**, **R$ 2 cost per coffee** and **R$ 400** for an extra employee."
+   },
+   "passos": [
+    {
+     "pt": "**Entradas:** R$ 6, 150 cafés, R$ 2 e R$ 400. São premissas: alguém pesquisou ou estimou.",
+     "en": "**Inputs:** R$ 6, 150 coffees, R$ 2 and R$ 400. They are assumptions: someone researched or estimated them."
+    },
+    {
+     "pt": "**Cálculo:** receita = 6 × 150 = R$ 900; custos = 2 × 150 + 400 = R$ 700.",
+     "en": "**Calculation:** revenue = 6 × 150 = R$ 900; costs = 2 × 150 + 400 = R$ 700."
+    },
+    {
+     "pt": "**Saída:** lucro do domingo = 900 − 700 = **R$ 200**. Responde à pergunta: sim, se as premissas valerem.",
+     "en": "**Output:** Sunday profit = 900 − 700 = **R$ 200**. It answers the question: yes, if the assumptions hold."
+    }
+   ],
+   "conclusao": {
+    "pt": "A saída só é tão boa quanto as entradas. Se vierem 100 cafés em vez de 150, o lucro vira prejuízo. Por isso as premissas ficam à vista, separadas.",
+    "en": "The output is only as good as the inputs. If 100 coffees come instead of 150, profit turns into a loss. That's why the assumptions stay in plain sight, kept apart."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Você digitou **12%** numa célula chamada “taxa de juros do empréstimo”. Essa célula é…",
+    "en": "You typed **12%** in a cell called “loan interest rate”. That cell is…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Uma entrada (premissa)",
+      "en": "An input (assumption)"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: foi digitada e pode mudar de cenário para cenário.",
+      "en": "Right: it was typed in and can change from scenario to scenario."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Um cálculo",
+      "en": "A calculation"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Cálculo é fórmula. Aqui alguém digitou o número.",
+      "en": "A calculation is a formula. Here someone typed the number."
+     }
+    },
+    {
+     "texto": {
+      "pt": "A saída do modelo",
+      "en": "The model's output"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "A saída responde à pergunta de decisão. A taxa é um ingrediente.",
+      "en": "The output answers the decision question. The rate is an ingredient."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "Vamos arrumar a planilha do Café Lume. Diga o papel de cada célula.",
+     "en": "Let's tidy up Café Lume's spreadsheet. Say the role of each cell."
+    }
+   ],
+   "bancada": {
+    "tipo": "classificar",
+    "titulo": {
+     "pt": "Planilha do Café Lume",
+     "en": "Café Lume's spreadsheet"
+    },
+    "categorias": [
+     {
+      "id": "e",
+      "texto": {
+       "pt": "Entrada (premissa)",
+       "en": "Input (assumption)"
+      }
+     },
+     {
+      "id": "c",
+      "texto": {
+       "pt": "Cálculo (fórmula)",
+       "en": "Calculation (formula)"
+      }
+     },
+     {
+      "id": "s",
+      "texto": {
+       "pt": "Saída (responde à pergunta)",
+       "en": "Output (answers the question)"
+      }
+     }
+    ],
+    "itens": [
+     {
+      "texto": {
+       "pt": "**Preço do café:** R$ 6,00 (digitado)",
+       "en": "**Coffee price:** R$ 6.00 (typed in)"
+      },
+      "certa": "e",
+      "fb": {
+       "pt": "Foi digitado e pode mudar: é premissa.",
+       "en": "It was typed in and can change: it's an assumption."
+      }
+     },
+     {
+      "texto": {
+       "pt": "**Receita do mês** = preço × cafés por dia × dias",
+       "en": "**Monthly revenue** = price × coffees per day × days"
+      },
+      "certa": "c",
+      "fb": {
+       "pt": "É uma fórmula que junta entradas.",
+       "en": "It's a formula combining inputs."
+      }
+     },
+     {
+      "texto": {
+       "pt": "**Lucro do domingo**, o número que diz se vale abrir",
+       "en": "**Sunday profit**, the number that says whether to open"
+      },
+      "certa": "s",
+      "fb": {
+       "pt": "É o número que responde à pergunta: a saída.",
+       "en": "It's the number that answers the question: the output."
+      }
+     }
+    ]
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "Pergunte para cada célula: alguém digitou, a planilha calculou ou é a resposta da pergunta?",
+     "en": "Ask of each cell: did someone type it, did the spreadsheet calculate it, or is it the answer to the question?"
+    },
+    {
+     "pt": "Só uma das três é a resposta para “vale abrir aos domingos?”.",
+     "en": "Only one of the three is the answer to “is it worth opening on Sundays?”."
+    },
+    {
+     "pt": "Exemplo resolvido: preço digitado = entrada; receita = fórmula = cálculo; lucro do domingo = saída.",
+     "en": "Worked example: typed price = input; revenue = formula = calculation; Sunday profit = output."
+    }
+   ],
+   "regra": {
+    "pt": "Entradas, cálculos e saídas ficam separados: quem lê a planilha vê na hora o que é premissa e o que é resultado.",
+    "en": "Inputs, calculations and outputs stay apart: whoever reads the spreadsheet sees at once what's an assumption and what's a result."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "Oi, sou o Tino, analista novo também. Já fechei: o modelo diz que o Café Lume lucra **R$ 8.800 por mês**. Então está garantido, né?",
+     "en": "Hi, I'm Tino, a new analyst too. I'm done: the model says Café Lume makes **R$ 8,800 a month**. So it's guaranteed, right?"
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Se os cafés por dia caírem de 200 para 150 (25% a menos), o lucro do mês cai…",
+     "en": "If coffees per day drop from 200 to 150 (25% fewer), monthly profit falls…"
+    },
+    "opcoes": [
+     {
+      "pt": "Uns 25%, igual aos cafés",
+      "en": "About 25%, same as the coffees"
+     },
+     {
+      "pt": "Mais de 25%",
+      "en": "More than 25%"
+     },
+     {
+      "pt": "Menos de 25%",
+      "en": "Less than 25%"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "O lucro cai de R$ 8.800 para R$ 3.600, quase 60%. O custo fixo de R$ 12.000 não diminui quando vendem menos, então o lucro sente mais que as vendas.",
+     "en": "Profit drops from R$ 8,800 to R$ 3,600, almost 60%. The R$ 12,000 fixed cost doesn't shrink when sales fall, so profit feels it more than sales do."
+    }
+   },
+   "bancada": {
+    "tipo": "planilha",
+    "titulo": {
+     "pt": "Modelo do mês do Café Lume",
+     "en": "Café Lume's monthly model"
+    },
+    "instrucao": {
+     "pt": "Mude **só os cafés por dia** até o lucro do mês ficar entre R$ 0 e R$ 500: é o mínimo para não ter prejuízo.",
+     "en": "Change **only the coffees per day** until monthly profit is between R$ 0 and R$ 500: that's the minimum to avoid a loss."
+    },
+    "celulas": [
+     {
+      "ref": "B2",
+      "rotulo": {
+       "pt": "Preço do café",
+       "en": "Coffee price"
+      },
+      "fmt": "moeda",
+      "valor": 6,
+      "entrada": true
+     },
+     {
+      "ref": "B3",
+      "rotulo": {
+       "pt": "Cafés por dia",
+       "en": "Coffees per day"
+      },
+      "fmt": "int",
+      "valor": 200,
+      "entrada": true
+     },
+     {
+      "ref": "B4",
+      "rotulo": {
+       "pt": "Dias abertos no mês",
+       "en": "Days open per month"
+      },
+      "fmt": "int",
+      "valor": 26,
+      "entrada": true
+     },
+     {
+      "ref": "B5",
+      "rotulo": {
+       "pt": "Custo variável por café",
+       "en": "Variable cost per coffee"
+      },
+      "fmt": "moeda",
+      "valor": 2,
+      "entrada": true
+     },
+     {
+      "ref": "B6",
+      "rotulo": {
+       "pt": "Custo fixo do mês",
+       "en": "Monthly fixed cost"
+      },
+      "fmt": "moeda",
+      "valor": 12000,
+      "entrada": true
+     },
+     {
+      "ref": "B7",
+      "rotulo": {
+       "pt": "Receita do mês",
+       "en": "Monthly revenue"
+      },
+      "fmt": "moeda",
+      "formula": "=B2*B3*B4"
+     },
+     {
+      "ref": "B8",
+      "rotulo": {
+       "pt": "Custos do mês",
+       "en": "Monthly costs"
+      },
+      "fmt": "moeda",
+      "formula": "=B5*B3*B4+B6"
+     },
+     {
+      "ref": "B9",
+      "rotulo": {
+       "pt": "Lucro do mês",
+       "en": "Monthly profit"
+      },
+      "fmt": "moeda",
+      "formula": "=B7-B8"
+     }
+    ],
+    "editaveis": [
+     "B3"
+    ],
+    "saida": "B9",
+    "meta": {
+     "tipo": "alvo",
+     "celula": "B9",
+     "min": 0,
+     "max": 500
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Com cerca de 116 cafés por dia o lucro zera. O que isso diz sobre o “está garantido” do Tino?",
+     "en": "At about 116 coffees a day profit hits zero. What does that say about Tino's “it's guaranteed”?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "O resultado só vale se as premissas valerem: falta dizer de onde vêm os 200 cafés por dia",
+       "en": "The result only holds if the assumptions hold: we still need to say where the 200 coffees a day come from"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. O modelo não garante nada: ele mostra o que acontece SE as premissas forem verdade.",
+       "en": "Right. The model guarantees nothing: it shows what happens IF the assumptions are true."
+      }
+     },
+     {
+      "texto": {
+       "pt": "O modelo está errado e deve ir para o lixo",
+       "en": "The model is wrong and should be thrown away"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "As contas estão certas. O que falta é justificar as premissas e mostrar a margem de segurança.",
+       "en": "The maths is right. What's missing is justifying the assumptions and showing the safety margin."
+      }
+     },
+     {
+      "texto": {
+       "pt": "É só pôr mais cafés por dia na planilha para lucrar mais",
+       "en": "Just put more coffees per day in the spreadsheet to earn more"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Mudar a planilha não muda o mundo: os clientes precisam aparecer de verdade.",
+       "en": "Changing the spreadsheet doesn't change the world: the customers have to actually show up."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Cada café a mais traz R$ 6 e custa R$ 2: sobram R$ 4. Por mês, são 26 dias.",
+     "en": "Each extra coffee brings R$ 6 and costs R$ 2: R$ 4 left over. Per month, that's 26 days."
+    },
+    {
+     "pt": "O lucro zera quando 4 × cafés × 26 = 12.000 de custo fixo.",
+     "en": "Profit hits zero when 4 × coffees × 26 = 12,000 of fixed cost."
+    },
+    {
+     "pt": "Exemplo resolvido: 12.000 ÷ (4 × 26) ≈ 115,4. Com 116 cafés por dia o lucro fica em R$ 64. Abaixo disso, prejuízo.",
+     "en": "Worked example: 12,000 ÷ (4 × 26) ≈ 115.4. At 116 coffees a day profit is R$ 64. Below that, a loss."
+    }
+   ],
+   "regra": {
+    "pt": "Um modelo mostra o que acontece SE as premissas valerem. Mexa nas entradas para ver quanta folga o resultado tem.",
+    "en": "A model shows what happens IF the assumptions hold. Move the inputs to see how much slack the result has."
+   }
+  },
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "Sou a Vera, mentora de campo. O Café Lume pensa numa **segunda loja**, num ponto com **contrato de aluguel de 5 anos**. Que horizonte o modelo precisa ter?",
+     "en": "I'm Vera, field mentor. Café Lume is considering a **second shop**, in a spot with a **5-year lease**. What horizon does the model need?"
+    }
+   ],
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Um mês, como o modelo de agora",
+       "en": "One month, like the current model"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Um mês não mostra o aluguel dos outros 59 nem a reforma que se paga aos poucos.",
+       "en": "One month doesn't show the rent for the other 59 or the refit that pays back slowly."
+      }
+     },
+     {
+      "texto": {
+       "pt": "12 meses, porque orçamento é anual",
+       "en": "12 months, because budgets are annual"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "O compromisso dura 5 anos: depois do primeiro ano o aluguel continua.",
+       "en": "The commitment lasts 5 years: after the first year the rent continues."
+      }
+     },
+     {
+      "texto": {
+       "pt": "60 meses, mês a mês, cobrindo o contrato inteiro",
+       "en": "60 months, month by month, covering the whole lease"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: o horizonte acompanha a decisão. O passo mensal mostra a sazonalidade e o caixa.",
+       "en": "Right: the horizon follows the decision. The monthly step shows seasonality and cash."
+      }
+     },
+     {
+      "texto": {
+       "pt": "30 anos, para garantir",
+       "en": "30 years, just in case"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Ir muito além do contrato mistura premissas que ninguém consegue justificar.",
+       "en": "Going far beyond the lease mixes in assumptions nobody can justify."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Quanto tempo dura o compromisso que a decisão cria?",
+     "en": "How long does the commitment created by the decision last?"
+    },
+    {
+     "pt": "5 anos são quantos meses?",
+     "en": "How many months are 5 years?"
+    },
+    {
+     "pt": "Exemplo resolvido: contrato de 5 anos → horizonte de 60 meses, em passo mensal.",
+     "en": "Worked example: 5-year lease → 60-month horizon, in monthly steps."
+    }
+   ],
+   "regra": {
+    "pt": "O horizonte acompanha a decisão: dure o que durar o compromisso, no passo que mostre o que importa (em geral, mês a mês).",
+    "en": "The horizon follows the decision: as long as the commitment lasts, in a step that shows what matters (usually month by month)."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "Caso novo do comitê: a **Oficina Pedal** quer saber se vale contratar mais um mecânico. Classifique as células da planilha deles.",
+    "en": "New committee case: **Oficina Pedal** wants to know if hiring another mechanic is worth it. Classify the cells in their spreadsheet."
+   }
+  ],
+  "bancada": {
+   "tipo": "classificar",
+   "titulo": {
+    "pt": "Planilha da Oficina Pedal",
+    "en": "Oficina Pedal's spreadsheet"
+   },
+   "categorias": [
+    {
+     "id": "e",
+     "texto": {
+      "pt": "Entrada (premissa)",
+      "en": "Input (assumption)"
+     }
+    },
+    {
+     "id": "c",
+     "texto": {
+      "pt": "Cálculo (fórmula)",
+      "en": "Calculation (formula)"
+     }
+    },
+    {
+     "id": "s",
+     "texto": {
+      "pt": "Saída (responde à pergunta)",
+      "en": "Output (answers the question)"
+     }
+    }
+   ],
+   "itens": [
+    {
+     "texto": {
+      "pt": "**Preço médio do conserto:** R$ 80",
+      "en": "**Average repair price:** R$ 80"
+     },
+     "certa": "e",
+     "fb": {
+      "pt": "Número digitado, premissa do negócio.",
+      "en": "Typed number, a business assumption."
+     }
+    },
+    {
+     "texto": {
+      "pt": "**Consertos por semana com o novo mecânico:** 55",
+      "en": "**Repairs per week with the new mechanic:** 55"
+     },
+     "certa": "e",
+     "fb": {
+      "pt": "É uma estimativa: entrada, mesmo sendo sobre o futuro.",
+      "en": "It's an estimate: an input, even though it's about the future."
+     }
+    },
+    {
+     "texto": {
+      "pt": "**Receita semanal** = preço × consertos",
+      "en": "**Weekly revenue** = price × repairs"
+     },
+     "certa": "c",
+     "fb": {
+      "pt": "Fórmula que junta entradas.",
+      "en": "A formula combining inputs."
+     }
+    },
+    {
+     "texto": {
+      "pt": "**Checagem:** soma dos meses − total do ano",
+      "en": "**Check:** sum of months − year total"
+     },
+     "certa": "c",
+     "fb": {
+      "pt": "É uma fórmula que confere outras: cálculo.",
+      "en": "It's a formula that checks others: a calculation."
+     }
+    },
+    {
+     "texto": {
+      "pt": "**Lucro a mais por mês com o mecânico novo**",
+      "en": "**Extra monthly profit with the new mechanic**"
+     },
+     "certa": "s",
+     "fb": {
+      "pt": "Responde à pergunta “vale contratar?”.",
+      "en": "It answers “is hiring worth it?”."
+     }
+    }
+   ]
+  },
+  "resposta": {
+   "tipo": "meta"
+  },
+  "pistas": [
+   {
+    "pt": "Estimativas sobre o futuro também são entradas.",
+    "en": "Estimates about the future are inputs too."
+   },
+   {
+    "pt": "Uma checagem é uma fórmula. Qual célula responde “vale contratar?”?",
+    "en": "A check is a formula. Which cell answers “is hiring worth it?”?"
+   },
+   {
+    "pt": "Exemplo resolvido: preço e consertos estimados = entradas; receita e checagem = cálculos; lucro a mais = saída.",
+    "en": "Worked example: price and estimated repairs = inputs; revenue and check = calculations; extra profit = output."
+   }
+  ],
+  "regra": {
+   "pt": "Estimativa é premissa, não resultado: fica nas entradas, à vista, com a fonte.",
+   "en": "An estimate is an assumption, not a result: it lives with the inputs, in plain sight, with its source."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "vera",
+   "pergunta": {
+    "pt": "Numa planilha, a célula “receita” mostra R$ 31.200, mas não tem fórmula: alguém digitou o número. Qual o problema?",
+    "en": "In a spreadsheet, the “revenue” cell shows R$ 31,200 but has no formula: someone typed the number. What's the problem?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Nenhum, o número está certo",
+       "en": "None, the number is right"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Está certo hoje. Quando o preço mudar, ela não acompanha.",
+       "en": "It's right today. When the price changes, it won't follow."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Se uma entrada mudar, a receita não se atualiza: devia ser um cálculo",
+       "en": "If an input changes, revenue won't update: it should be a calculation"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: resultado digitado à mão quebra a ligação entre premissas e saída.",
+       "en": "Right: a hand-typed result breaks the link between assumptions and output."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Um modelo responde a uma pergunta de decisão. Entradas (premissas) ficam separadas e à vista; cálculos usam só fórmulas; a saída responde à pergunta, num horizonte que acompanha a decisão. O resultado vale SE as premissas valerem.",
+  "en": "A model answers a decision question. Inputs (assumptions) stay apart and visible; calculations use formulas only; the output answers the question, over a horizon that follows the decision. The result holds IF the assumptions hold."
+ }
+}

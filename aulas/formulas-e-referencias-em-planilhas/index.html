@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Fórmulas e referências em planilhas: aula grátis · Fox.fin</title>
+<meta name="description" content="Aprenda a montar uma planilha financeira auditável: referências de célula, fórmulas sem números escondidos e cores para entradas e cálculos.">
+<link rel="canonical" href="https://yucavalcante.com/fox-fin/aulas/formulas-e-referencias-em-planilhas/">
+<meta name="theme-color" content="#1F4D3F">
+<link rel="icon" href="../../img/favicon-48.png" type="image/png">
+<link rel="icon" href="../../img/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Fórmulas e referências em planilhas: aula grátis">
+<meta property="og:description" content="Aprenda a montar uma planilha financeira auditável: referências de célula, fórmulas sem números escondidos e cores para entradas e cálculos.">
+<meta property="og:url" content="https://yucavalcante.com/fox-fin/aulas/formulas-e-referencias-em-planilhas/">
+<meta property="og:image" content="https://yucavalcante.com/fox-fin/img/og.png">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../css/aula.css?v=1">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Fórmulas e referências em planilhas: aula grátis",
+  "description": "Aprenda a montar uma planilha financeira auditável: referências de célula, fórmulas sem números escondidos e cores para entradas e cálculos.",
+  "url": "https://yucavalcante.com/fox-fin/aulas/formulas-e-referencias-em-planilhas/",
+  "inLanguage": "pt-BR",
+  "isAccessibleForFree": true,
+  "learningResourceType": [
+   "Lesson",
+   "Game"
+  ],
+  "educationalLevel": "Iniciante",
+  "teaches": [
+   "Referência de célula",
+   "Fórmula",
+   "Número fixo na fórmula",
+   "Cores de convenção"
+  ],
+  "image": "https://yucavalcante.com/fox-fin/img/og.png",
+  "isPartOf": {
+   "@type": "Course",
+   "name": "Curso de modelagem financeira grátis · Fox.fin",
+   "url": "https://yucavalcante.com/fox-fin/",
+   "provider": {
+    "@type": "Organization",
+    "name": "Code Fauna",
+    "url": "https://yucavalcante.com/code-fauna/"
+   }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Code Fauna",
+    "item": "https://yucavalcante.com/code-fauna/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Fox.fin",
+    "item": "https://yucavalcante.com/fox-fin/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 3,
+    "name": "Fórmulas e referências em planilhas",
+    "item": "https://yucavalcante.com/fox-fin/aulas/formulas-e-referencias-em-planilhas/"
+   }
+  ]
+ }
+]
+</script>
+</head>
+<body>
+<a class="pular" href="#aula">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="topo-in">
+    <a class="voltar-cf" href="/code-fauna/" aria-label="Voltar para a Code Fauna"><span aria-hidden="true">&lt; Code Fauna</span></a>
+    <a class="marca" href="../../"><img src="../../img/icone.svg" alt="" width="32" height="32"><span>Fox<em>.fin</em></span></a>
+    <a class="b-jogar" href="../../#/licao/a-planilha-que-se-explica">Praticar no jogo</a>
+  </div>
+</header>
+<main id="aula">
+  <article class="folha">
+    <nav class="trilha" aria-label="Você está em"><a href="../../">Fox.fin</a> › <a href="../../ementa/#ementa">Mundo 02 · <span lang="en">Sheets</span></a></nav>
+    <p class="rotulo">Aula grátis · Mundo 02 · Fórmulas, referências e checagens</p>
+    <h1>Fórmulas e referências em planilhas: aula grátis</h1>
+    <p class="lead">Aprenda a montar uma planilha financeira auditável: referências de célula, fórmulas sem números escondidos e cores para entradas e cálculos.</p>
+    <p><a class="cta" href="../../#/licao/a-planilha-que-se-explica">Praticar esta aula jogando: “A planilha que se explica”</a></p>
+
+    <section aria-labelledby="t-ideia">
+      <h2 id="t-ideia">A ideia</h2>
+      <p>Numa planilha auditável, toda conta usa <strong>referências de célula</strong> (=B2*B3), e as premissas ficam em células próprias. Mude uma entrada e tudo o que depende dela se atualiza.</p>
+      <p>O pecado clássico é digitar um número <strong>dentro</strong> da fórmula (=B2*0,08). Funciona hoje, mas a premissa fica escondida e não muda quando o cenário muda. Por convenção, <strong>entradas em azul</strong>, <strong>fórmulas em preto</strong>.</p>
+    </section>
+
+    <section aria-labelledby="t-termos">
+      <h2 id="t-termos">Palavras desta aula</h2>
+      <dl class="termos">
+        <div class="termo"><dt>Referência de célula</dt><dd><p>O endereço de uma célula, como B2 (coluna B, linha 2). A fórmula lê o valor que estiver lá.</p><p class="ex"><span>No dia a dia:</span> Como dizer “a gaveta 2 do armário B” em vez de descrever o que tem dentro.</p><p class="ex"><span>No Instituto Meridian:</span> =B2*B3 multiplica o preço (B2) pela quantidade (B3).</p></dd></div>
+        <div class="termo"><dt>Fórmula</dt><dd><p>Uma conta que começa com = e usa referências. O resultado se refaz sozinho quando as entradas mudam.</p><p class="ex"><span>No dia a dia:</span> A calculadora do mercado que soma de novo se você troca um item.</p><p class="ex"><span>No Instituto Meridian:</span> Receita do mês = clientes × tíquete médio.</p></dd></div>
+        <div class="termo"><dt>Número fixo na fórmula</dt><dd><p>Um valor digitado dentro de uma fórmula (=B2*0,08). Esconde uma premissa e quebra quando o cenário muda.</p><p class="ex"><span>No dia a dia:</span> Uma receita de bolo que diz “uma xícara do de sempre”: só quem escreveu sabe.</p><p class="ex"><span>No Instituto Meridian:</span> O imposto calculado com 8% escondido, enquanto a premissa diz 6%.</p></dd></div>
+        <div class="termo"><dt>Cores de convenção</dt><dd><p>Entradas em azul, fórmulas em preto: quem abre a planilha sabe na hora onde pode mexer.</p><p class="ex"><span>No dia a dia:</span> Placas de trânsito: a cor já diz o tipo de aviso.</p><p class="ex"><span>No Instituto Meridian:</span> Nas planilhas do Instituto Meridian, só as células azuis aceitam digitação.</p></dd></div>
+      </dl>
+    </section>
+
+    <section aria-labelledby="t-ex">
+      <h2 id="t-ex">Exemplo resolvido</h2>
+      <p>Quiosque da Praça Aurora: <strong>preço R$ 6</strong> em B2, <strong>200 vendas</strong> em B3. A receita em B4 é **=B2*B3**. Mude o preço para 7 e veja o que acontece.</p>
+      <ol>
+        <li>B4 não guarda 1.200: guarda a <strong>conta</strong> =B2*B3.</li>
+        <li>Com preço 7, a receita vira <strong>R$ 1.400</strong> sozinha.</li>
+        <li>Se B4 fosse =6*200, continuaria 1.200, errado e sem aviso.</li>
+      </ol>
+      <p class="conclusao">Referência mantém a planilha viva. Número digitado na fórmula a congela.</p>
+    </section>
+
+    <section class="diario" aria-labelledby="t-diario">
+      <h2 id="t-diario">Para levar no caderno</h2>
+      <p class="regra">Planilha auditável: premissas em células de entrada (azuis), fórmulas só com referências (pretas). Nada de número de negócio digitado dentro de fórmula: é premissa escondida. Mude uma entrada e tudo se atualiza.</p>
+      <ul>
+        <li>Mexa só nas entradas (azuis) e deixe as fórmulas trabalharem: a planilha responde “e se?” na hora.</li>
+        <li>Número digitado dentro de fórmula é premissa escondida. Toda premissa mora numa célula de entrada.</li>
+        <li>Fórmula boa só tem referências (e operações). Nenhum número de negócio digitado dentro.</li>
+        <li>Constante (12 meses no ano) pode aparecer; premissa (crescimento, preço, taxa) nunca fica escondida em fórmula.</li>
+      </ul>
+    </section>
+
+    <section class="pratique" aria-labelledby="t-prat">
+      <h2 id="t-prat">Agora, na prática</h2>
+      <p>No jogo, antes de cada simulação você faz uma previsão e diz o quanto tem certeza. Depois mexe na bancada, compara com o que previu e resolve um caso novo sem ajuda. Grátis, sem instalar nada e sem precisar de conta.</p>
+      <p><a class="cta" href="../../#/licao/a-planilha-que-se-explica">Jogar “A planilha que se explica”</a> <a class="cta fantasma" href="../../">Ver o mapa do jogo</a></p>
+    </section>
+
+    <details class="em-ingles" lang="en">
+      <summary>In English: Formulas and cell references: free lesson</summary>
+      <div>
+        <p>Learn to build an auditable financial spreadsheet: cell references, formulas with no hidden numbers and colours for inputs and calculations.</p>
+        <p>In an auditable spreadsheet, every calculation uses <strong>cell references</strong> (=B2*B3), and assumptions live in their own cells. Change an input and everything that depends on it updates.</p>
+        <p>The classic sin is typing a number <strong>inside</strong> the formula (=B2*0.08). It works today, but the assumption is hidden and won&#x27;t change when the scenario does. By convention, <strong>inputs in blue</strong>, <strong>formulas in black</strong>.</p>
+        <p class="regra">Auditable spreadsheet: assumptions in input cells (blue), formulas with references only (black). No business number typed inside a formula: that&#x27;s a hidden assumption. Change an input and everything updates.</p>
+        <p><a href="../../?lang=en#/licao/a-planilha-que-se-explica">Practise it in the game</a></p>
+      </div>
+    </details>
+
+    <nav class="outras" aria-labelledby="t-outras">
+      <h2 id="t-outras">Outras aulas do Fox.fin</h2>
+      <ol>
+        <li><a href="../o-que-e-modelo-financeiro/">Mundo 01 · O que é modelo financeiro</a></li>
+        <li><a href="../unidades-e-periodos-em-modelos-financeiros/">Mundo 01 · Unidades e períodos em planilhas</a></li>
+        <li aria-current="page"><span>Mundo 02 · Fórmulas e referências em planilhas</span></li>
+        <li><a href="../checagens-em-planilhas-financeiras/">Mundo 02 · Checagens em planilhas financeiras</a></li>
+        <li><a href="../juros-simples-e-compostos/">Mundo 03 · Juros simples e compostos</a></li>
+        <li><a href="../vpl-e-tir/">Mundo 03 · VPL e TIR, valor presente líquido</a></li>
+        <li><a href="../juros-reais-e-nominais/">Mundo 04 · Juros reais e nominais, inflação</a></li>
+        <li><a href="../taxa-equivalente-mensal-anual-e-cambio/">Mundo 04 · Taxa equivalente mensal e anual</a></li>
+      </ol>
+      <p><a href="../../ementa/#ementa">Ver a ementa completa (16 mundos)</a></p>
+    </nav>
+  </article>
+</main>
+<footer class="rodape">
+  <p>Fox.fin faz parte da <a href="/code-fauna/">Code Fauna</a>: jogos educacionais gratuitos e open source. Conteúdo sob CC BY-NC-SA 4.0. Os casos e números são fictícios, para ensinar, e não são recomendação de investimento.</p>
+  <p><a href="/code-fauna/privacidade/">Privacidade</a> · <a href="/code-fauna/termos/">Termos de uso</a></p>
+</footer>
+</body>
+</html>

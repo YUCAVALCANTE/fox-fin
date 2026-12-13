@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Unidades e períodos em planilhas: aula grátis · Fox.fin</title>
+<meta name="description" content="Aprenda a não misturar reais com mil reais, valores por dia, mês e ano, e saldo com fluxo: os erros mais comuns em planilhas financeiras.">
+<link rel="canonical" href="https://yucavalcante.com/fox-fin/aulas/unidades-e-periodos-em-modelos-financeiros/">
+<meta name="theme-color" content="#1F4D3F">
+<link rel="icon" href="../../img/favicon-48.png" type="image/png">
+<link rel="icon" href="../../img/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Unidades e períodos em planilhas: aula grátis">
+<meta property="og:description" content="Aprenda a não misturar reais com mil reais, valores por dia, mês e ano, e saldo com fluxo: os erros mais comuns em planilhas financeiras.">
+<meta property="og:url" content="https://yucavalcante.com/fox-fin/aulas/unidades-e-periodos-em-modelos-financeiros/">
+<meta property="og:image" content="https://yucavalcante.com/fox-fin/img/og.png">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../css/aula.css?v=1">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Unidades e períodos em planilhas: aula grátis",
+  "description": "Aprenda a não misturar reais com mil reais, valores por dia, mês e ano, e saldo com fluxo: os erros mais comuns em planilhas financeiras.",
+  "url": "https://yucavalcante.com/fox-fin/aulas/unidades-e-periodos-em-modelos-financeiros/",
+  "inLanguage": "pt-BR",
+  "isAccessibleForFree": true,
+  "learningResourceType": [
+   "Lesson",
+   "Game"
+  ],
+  "educationalLevel": "Iniciante",
+  "teaches": [
+   "Unidade",
+   "Período",
+   "Saldo e fluxo"
+  ],
+  "image": "https://yucavalcante.com/fox-fin/img/og.png",
+  "isPartOf": {
+   "@type": "Course",
+   "name": "Curso de modelagem financeira grátis · Fox.fin",
+   "url": "https://yucavalcante.com/fox-fin/",
+   "provider": {
+    "@type": "Organization",
+    "name": "Code Fauna",
+    "url": "https://yucavalcante.com/code-fauna/"
+   }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Code Fauna",
+    "item": "https://yucavalcante.com/code-fauna/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Fox.fin",
+    "item": "https://yucavalcante.com/fox-fin/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 3,
+    "name": "Unidades e períodos em planilhas",
+    "item": "https://yucavalcante.com/fox-fin/aulas/unidades-e-periodos-em-modelos-financeiros/"
+   }
+  ]
+ }
+]
+</script>
+</head>
+<body>
+<a class="pular" href="#aula">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="topo-in">
+    <a class="voltar-cf" href="/code-fauna/" aria-label="Voltar para a Code Fauna"><span aria-hidden="true">&lt; Code Fauna</span></a>
+    <a class="marca" href="../../"><img src="../../img/icone.svg" alt="" width="32" height="32"><span>Fox<em>.fin</em></span></a>
+    <a class="b-jogar" href="../../#/licao/unidades-que-nao-se-misturam">Praticar no jogo</a>
+  </div>
+</header>
+<main id="aula">
+  <article class="folha">
+    <nav class="trilha" aria-label="Você está em"><a href="../../">Fox.fin</a> › <a href="../../ementa/#ementa">Mundo 01 · <span lang="en">Foundations</span></a></nav>
+    <p class="rotulo">Aula grátis · Mundo 01 · Pergunta, premissas, horizonte e unidades</p>
+    <h1>Unidades e períodos em planilhas: aula grátis</h1>
+    <p class="lead">Aprenda a não misturar reais com mil reais, valores por dia, mês e ano, e saldo com fluxo: os erros mais comuns em planilhas financeiras.</p>
+    <p><a class="cta" href="../../#/licao/unidades-que-nao-se-misturam">Praticar esta aula jogando: “Unidades que não se misturam”</a></p>
+
+    <section aria-labelledby="t-ideia">
+      <h2 id="t-ideia">A ideia</h2>
+      <p>Todo número de um modelo tem <strong>unidade</strong> (R$, R$ mil, %, cafés) e, quando é um movimento, <strong>período</strong> (por dia, por mês, por ano).</p>
+      <p>Misturar unidades gera erros de mil vezes; misturar períodos, de 12 ou 30 vezes. A regra é simples: escreva a unidade no rótulo e converta <strong>antes</strong> de somar.</p>
+    </section>
+
+    <section aria-labelledby="t-termos">
+      <h2 id="t-termos">Palavras desta aula</h2>
+      <dl class="termos">
+        <div class="termo"><dt>Unidade</dt><dd><p>Em que o número está medido: reais, mil reais, porcentagem, unidades vendidas.</p><p class="ex"><span>No dia a dia:</span> Um bolo pede 0,5 kg ou 500 g de farinha: o mesmo, em unidades diferentes.</p><p class="ex"><span>No Instituto Meridian:</span> Receita de R$ 420 mil pode estar escrita como 420 (R$ mil) ou 420.000 (R$).</p></dd></div>
+        <div class="termo"><dt>Período</dt><dd><p>O intervalo de tempo de um movimento: por dia, por mês, por ano.</p><p class="ex"><span>No dia a dia:</span> Salário é por mês; conta de luz também.</p><p class="ex"><span>No Instituto Meridian:</span> Aluguel de R$ 4.500 por mês são R$ 54.000 por ano.</p></dd></div>
+        <div class="termo"><dt>Saldo e fluxo</dt><dd><p><strong>Saldo</strong> é uma foto numa data (o caixa em 31/12). <strong>Fluxo</strong> é um filme de um período (a receita de dezembro).</p><p class="ex"><span>No dia a dia:</span> Quanto tem na conta hoje (saldo) e quanto entrou no mês (fluxo).</p><p class="ex"><span>No Instituto Meridian:</span> Caixa do Café Lume em 31/12 é saldo; vendas de dezembro são fluxo.</p></dd></div>
+      </dl>
+    </section>
+
+    <section aria-labelledby="t-ex">
+      <h2 id="t-ex">Exemplo resolvido</h2>
+      <p>O contador mandou: <strong>receita anual de 360 (R$ mil)</strong> e <strong>aluguel de R$ 4.000 por mês</strong>. Quanto sobra no ano depois do aluguel?</p>
+      <ol>
+        <li>Mesma unidade: 360 mil reais = <strong>R$ 360.000</strong>.</li>
+        <li>Mesmo período: R$ 4.000 por mês × 12 = <strong>R$ 48.000 por ano</strong>.</li>
+        <li>Agora sim: 360.000 − 48.000 = <strong>R$ 312.000 por ano</strong>.</li>
+      </ol>
+      <p class="conclusao">Sem converter, a conta 360 − 4.000 daria −3.640: um absurdo que só aparece porque as unidades não batiam.</p>
+    </section>
+
+    <section class="diario" aria-labelledby="t-diario">
+      <h2 id="t-diario">Para levar no caderno</h2>
+      <p class="regra">Todo número tem unidade e, se for movimento, período. Escreva os dois no rótulo e converta antes de somar: R$ mil com R$ mil, mês com mês. Saldo é foto numa data; fluxo é filme de um período.</p>
+      <ul>
+        <li>De mês para ano, × 12; de ano para mês, ÷ 12. Escreva o período no rótulo.</li>
+        <li>Resultado absurdo? Antes de mexer nas fórmulas, confira as unidades das entradas.</li>
+        <li>Converta para o mesmo período, com os dias de verdade do negócio, antes de somar ou subtrair.</li>
+        <li>Saldo é foto numa data; fluxo é filme de um período. Não se somam como se fossem a mesma coisa.</li>
+      </ul>
+    </section>
+
+    <section class="pratique" aria-labelledby="t-prat">
+      <h2 id="t-prat">Agora, na prática</h2>
+      <p>No jogo, antes de cada simulação você faz uma previsão e diz o quanto tem certeza. Depois mexe na bancada, compara com o que previu e resolve um caso novo sem ajuda. Grátis, sem instalar nada e sem precisar de conta.</p>
+      <p><a class="cta" href="../../#/licao/unidades-que-nao-se-misturam">Jogar “Unidades que não se misturam”</a> <a class="cta fantasma" href="../../">Ver o mapa do jogo</a></p>
+    </section>
+
+    <details class="em-ingles" lang="en">
+      <summary>In English: Units and periods in financial models: free lesson</summary>
+      <div>
+        <p>Learn not to mix units with thousands, per-day, per-month and per-year values, and balances with flows: the most common spreadsheet mistakes.</p>
+        <p>Every number in a model has a <strong>unit</strong> (R$, R$ thousand, %, coffees) and, when it&#x27;s a movement, a <strong>period</strong> (per day, per month, per year).</p>
+        <p>Mixing units creates thousand-fold errors; mixing periods, 12- or 30-fold ones. The rule is simple: write the unit in the label and convert <strong>before</strong> adding up.</p>
+        <p class="regra">Every number has a unit and, if it&#x27;s a movement, a period. Write both in the label and convert before adding: R$ thousand with R$ thousand, month with month. A balance is a snapshot on a date; a flow is a film of a period.</p>
+        <p><a href="../../?lang=en#/licao/unidades-que-nao-se-misturam">Practise it in the game</a></p>
+      </div>
+    </details>
+
+    <nav class="outras" aria-labelledby="t-outras">
+      <h2 id="t-outras">Outras aulas do Fox.fin</h2>
+      <ol>
+        <li><a href="../o-que-e-modelo-financeiro/">Mundo 01 · O que é modelo financeiro</a></li>
+        <li aria-current="page"><span>Mundo 01 · Unidades e períodos em planilhas</span></li>
+        <li><a href="../formulas-e-referencias-em-planilhas/">Mundo 02 · Fórmulas e referências em planilhas</a></li>
+        <li><a href="../checagens-em-planilhas-financeiras/">Mundo 02 · Checagens em planilhas financeiras</a></li>
+        <li><a href="../juros-simples-e-compostos/">Mundo 03 · Juros simples e compostos</a></li>
+        <li><a href="../vpl-e-tir/">Mundo 03 · VPL e TIR, valor presente líquido</a></li>
+        <li><a href="../juros-reais-e-nominais/">Mundo 04 · Juros reais e nominais, inflação</a></li>
+        <li><a href="../taxa-equivalente-mensal-anual-e-cambio/">Mundo 04 · Taxa equivalente mensal e anual</a></li>
+      </ol>
+      <p><a href="../../ementa/#ementa">Ver a ementa completa (16 mundos)</a></p>
+    </nav>
+  </article>
+</main>
+<footer class="rodape">
+  <p>Fox.fin faz parte da <a href="/code-fauna/">Code Fauna</a>: jogos educacionais gratuitos e open source. Conteúdo sob CC BY-NC-SA 4.0. Os casos e números são fictícios, para ensinar, e não são recomendação de investimento.</p>
+  <p><a href="/code-fauna/privacidade/">Privacidade</a> · <a href="/code-fauna/termos/">Termos de uso</a></p>
+</footer>
+</body>
+</html>

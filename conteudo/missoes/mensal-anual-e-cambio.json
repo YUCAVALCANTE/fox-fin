@@ -1,0 +1,475 @@
+{
+ "id": "mensal-anual-e-cambio",
+ "mundo": "04",
+ "quem": "fox",
+ "titulo": {
+  "pt": "Mensal, anual e câmbio",
+  "en": "Monthly, annual and exchange rates"
+ },
+ "seo": {
+  "slug": "taxa-equivalente-mensal-anual-e-cambio",
+  "titulo": {
+   "pt": "Taxa equivalente mensal e anual: aula grátis",
+   "en": "Monthly and annual equivalent rates: free lesson"
+  },
+  "descricao": {
+   "pt": "Aprenda a converter taxa mensal em anual pela taxa equivalente, por que multiplicar por 12 erra e por que só converter a moeda não basta.",
+   "en": "Learn to convert a monthly rate into an annual one with the equivalent rate, why multiplying by 12 is wrong and why converting currency isn't enough."
+  }
+ },
+ "abertura": {
+  "pt": "O modelo da Praça Aurora vai virar mensal, e o financiamento está em taxa anual. Ao mesmo tempo, a empresa quer avaliar um ponto nos Estados Unidos. A Fox sorri: “Dois jeitos de misturar unidades, um só cuidado”.",
+  "en": "Praça Aurora's model is going monthly, and the loan is quoted at an annual rate. At the same time, the company wants to appraise a site in the United States. Fox smiles: “Two ways to mix units, one single care”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Taxa sempre vem com período. Para trocar o período, **componha**: anual = (1 + mensal)¹² − 1, e mensal = (1 + anual)^(1/12) − 1. Multiplicar ou dividir por 12 ignora os juros sobre juros.",
+    "en": "A rate always comes with a period. To change the period, **compound**: annual = (1 + monthly)¹² − 1, and monthly = (1 + annual)^(1/12) − 1. Multiplying or dividing by 12 ignores interest on interest."
+   },
+   {
+    "pt": "Com moedas, vale o mesmo espírito: um fluxo em dólar se desconta com uma taxa **em dólar**. Converter pelo câmbio só troca a unidade; não traz a inflação, os juros e os impostos do outro mercado.",
+    "en": "With currencies, the same spirit applies: a dollar cash flow is discounted at a **dollar** rate. Converting at the exchange rate only swaps the unit; it doesn't bring in the other market's inflation, rates and taxes."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Taxa equivalente",
+     "en": "Equivalent rate"
+    },
+    "def": {
+     "pt": "Taxas de períodos diferentes que levam ao mesmo resultado no mesmo prazo.",
+     "en": "Rates for different periods that give the same result over the same term."
+    },
+    "dia": {
+     "pt": "1% ao mês e 12,68% ao ano fazem R$ 100 virarem o mesmo em um ano.",
+     "en": "1% a month and 12.68% a year turn R$ 100 into the same amount in a year."
+    },
+    "reserva": {
+     "pt": "A taxa anual do financiamento vira taxa mensal no modelo de 60 meses.",
+     "en": "The loan's annual rate becomes a monthly rate in the 60-month model."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Capitalização",
+     "en": "Compounding period"
+    },
+    "def": {
+     "pt": "De quanto em quanto tempo os juros são somados ao saldo.",
+     "en": "How often interest is added to the balance."
+    },
+    "dia": {
+     "pt": "Juros do cartão: todo mês.",
+     "en": "Credit card interest: every month."
+    },
+    "reserva": {
+     "pt": "Modelo mensal pede taxa mensal equivalente.",
+     "en": "A monthly model needs an equivalent monthly rate."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Taxa de câmbio",
+     "en": "Exchange rate"
+    },
+    "def": {
+     "pt": "Quantas unidades de uma moeda compram uma unidade de outra, numa data.",
+     "en": "How many units of one currency buy one unit of another, on a date."
+    },
+    "dia": {
+     "pt": "R$ 5,00 por dólar, na cotação do dia.",
+     "en": "R$ 5.00 per dollar, at the day's quote."
+    },
+    "reserva": {
+     "pt": "Cada caso do Instituto declara a cotação e a data-base.",
+     "en": "Each Institute case states its quote and base date."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Moeda do fluxo",
+     "en": "Cash flow currency"
+    },
+    "def": {
+     "pt": "A moeda em que o dinheiro entra e sai. A taxa de desconto precisa estar nela.",
+     "en": "The currency the money comes in and goes out in. The discount rate must be in it too."
+    },
+    "dia": {
+     "pt": "Aluguel em dólar se compara com juros em dólar.",
+     "en": "Rent in dollars compares with interest in dollars."
+    },
+    "reserva": {
+     "pt": "Um ponto nos EUA tem fluxos em USD e taxa em USD.",
+     "en": "A US site has flows in USD and a rate in USD."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Uma conta rende **1% ao mês**. Quanto rende em **um ano**?",
+    "en": "An account earns **1% a month**. How much does it earn in **a year**?"
+   },
+   "passos": [
+    {
+     "pt": "Atalho errado: 1% × 12 = 12%.",
+     "en": "Wrong shortcut: 1% × 12 = 12%."
+    },
+    {
+     "pt": "Certo: 1,01¹² = 1,1268 → **12,68% ao ano**. Os 0,68 a mais são juros sobre juros.",
+     "en": "Right: 1.01¹² = 1.1268 → **12.68% a year**. The extra 0.68 is interest on interest."
+    },
+    {
+     "pt": "Caminho de volta: 12% ao ano → 1,12^(1/12) − 1 = **0,949% ao mês**, não 1%.",
+     "en": "The way back: 12% a year → 1.12^(1/12) − 1 = **0.949% a month**, not 1%."
+    }
+   ],
+   "conclusao": {
+    "pt": "Com taxas pequenas a diferença parece pouca; num modelo de 60 meses, ela se acumula. Com taxas altas, o ×12 erra feio.",
+    "en": "With small rates the gap looks minor; in a 60-month model, it adds up. With high rates, × 12 is badly wrong."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "**2% ao mês** dão quanto **ao ano**, juros compostos?",
+    "en": "**2% a month** gives how much **a year**, compound?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "24%",
+      "en": "24%"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Isso é 2 × 12, sem juros sobre juros.",
+      "en": "That's 2 × 12, without interest on interest."
+     }
+    },
+    {
+     "texto": {
+      "pt": "26,82%",
+      "en": "26.82%"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: 1,02¹² − 1 = 26,82%.",
+      "en": "Right: 1.02¹² − 1 = 26.82%."
+     }
+    },
+    {
+     "texto": {
+      "pt": "2%",
+      "en": "2%"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "2% é a taxa de um mês.",
+      "en": "2% is one month's rate."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "Para aquecer: **1% ao mês** equivale a quantos **% ao ano** (duas casas)?",
+     "en": "Warm-up: **1% a month** is equivalent to how many **% a year** (two decimals)?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 12.682503,
+    "tol": 0.01,
+    "casas": 2,
+    "erros": [
+     {
+      "valor": 12,
+      "tol": 0.005,
+      "fb": {
+       "pt": "Isso é 1 × 12. Componha: 1,01 elevado a 12.",
+       "en": "That's 1 × 12. Compound: 1.01 to the power of 12."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "% ao ano",
+     "en": "% a year"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Um ano tem 12 meses compostos.",
+     "en": "A year has 12 compounded months."
+    },
+    {
+     "pt": "Calcule 1,01¹² e tire 1.",
+     "en": "Calculate 1.01¹² and subtract 1."
+    },
+    {
+     "pt": "Exemplo resolvido: 1,01¹² ≈ 1,126825 → 12,68% ao ano.",
+     "en": "Worked example: 1.01¹² ≈ 1.126825 → 12.68% a year."
+    }
+   ],
+   "regra": {
+    "pt": "Anual = (1 + mensal)¹² − 1. Nunca mensal × 12.",
+    "en": "Annual = (1 + monthly)¹² − 1. Never monthly × 12."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "Um cartão cobra **10% ao mês**. Ao ano, dá 120%, certo?",
+     "en": "A credit card charges **10% a month**. That's 120% a year, right?"
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "**10% ao mês**, compostos, dão ao ano…",
+     "en": "**10% a month**, compounded, gives per year…"
+    },
+    "opcoes": [
+     {
+      "pt": "120%",
+      "en": "120%"
+     },
+     {
+      "pt": "Um pouco mais que 120%",
+      "en": "A bit more than 120%"
+     },
+     {
+      "pt": "Mais de 200%",
+      "en": "More than 200%"
+     }
+    ],
+    "certa": 2,
+    "explica": {
+     "pt": "1,10¹² − 1 = 213,8% ao ano. Com taxa alta, os juros sobre juros dominam.",
+     "en": "1.10¹² − 1 = 213.8% a year. With a high rate, interest on interest dominates."
+    }
+   },
+   "bancada": {
+    "tipo": "taxas",
+    "modo": "equivalente",
+    "titulo": {
+     "pt": "Mensal × 12 contra composto",
+     "en": "Monthly × 12 against compound"
+    },
+    "instrucao": {
+     "pt": "Ache a taxa mensal em que o atalho “× 12” erra por **mais de 20 pontos percentuais** ao ano.",
+     "en": "Find the monthly rate where the “× 12” shortcut is off by **more than 20 percentage points** a year."
+    },
+    "mensal": 1,
+    "mensalMax": 15,
+    "passo": 0.1,
+    "meta": {
+     "gap": 20
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "numero",
+    "valor": 213.842838,
+    "tol": 0.1,
+    "casas": 1,
+    "erros": [
+     {
+      "valor": 120,
+      "tol": 0.05,
+      "fb": {
+       "pt": "Esse é o atalho × 12. Componha: 1,10¹².",
+       "en": "That's the × 12 shortcut. Compound: 1.10¹²."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "% ao ano",
+     "en": "% a year"
+    },
+    "pergunta": {
+     "pt": "Qual a taxa anual equivalente a 10% ao mês, em % (uma casa)?",
+     "en": "What annual rate is equivalent to 10% a month, in % (one decimal)?"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Suba a taxa mensal e veja as duas barras se afastarem.",
+     "en": "Raise the monthly rate and watch the two bars pull apart."
+    },
+    {
+     "pt": "Por volta de 5% ao mês, a diferença passa de 20 pontos.",
+     "en": "Around 5% a month, the gap goes past 20 points."
+    },
+    {
+     "pt": "Exemplo resolvido: a 5,2% ao mês, ×12 dá 62,4% e o composto, 83,7%. E 1,10¹² − 1 = 213,8% ao ano.",
+     "en": "Worked example: at 5.2% a month, × 12 gives 62.4% and compound 83.7%. And 1.10¹² − 1 = 213.8% a year."
+    }
+   ],
+   "regra": {
+    "pt": "Quanto maior a taxa, mais o “× 12” subestima. Converta sempre por taxa equivalente.",
+    "en": "The higher the rate, the more “× 12” understates. Always convert with the equivalent rate."
+   }
+  },
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "O financiamento da Praça Aurora cobra **12% ao ano**. Para o modelo mensal de 60 meses, qual a taxa **ao mês** (três casas)?",
+     "en": "Praça Aurora's loan charges **12% a year**. For the 60-month monthly model, what's the rate **per month** (three decimals)?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 0.948879,
+    "tol": 0.001,
+    "casas": 3,
+    "erros": [
+     {
+      "valor": 1,
+      "tol": 0.0005,
+      "fb": {
+       "pt": "12 ÷ 12 = 1% ao mês daria 12,68% ao ano, mais que o contrato. Use a raiz 12.",
+       "en": "12 ÷ 12 = 1% a month would give 12.68% a year, more than the contract. Use the 12th root."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "% ao mês",
+     "en": "% a month"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "O caminho é o inverso: em vez de elevar a 12, eleve a 1/12.",
+     "en": "It's the reverse path: instead of raising to 12, raise to 1/12."
+    },
+    {
+     "pt": "1,12^(1/12) − 1.",
+     "en": "1.12^(1/12) − 1."
+    },
+    {
+     "pt": "Exemplo resolvido: 1,12^(1/12) ≈ 1,009489 → 0,949% ao mês.",
+     "en": "Worked example: 1.12^(1/12) ≈ 1.009489 → 0.949% a month."
+    }
+   ],
+   "regra": {
+    "pt": "Mensal = (1 + anual)^(1/12) − 1. Dividir por 12 exagera a taxa mensal.",
+    "en": "Monthly = (1 + annual)^(1/12) − 1. Dividing by 12 overstates the monthly rate."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "Caso novo: a Praça Aurora quer avaliar um ponto nos **EUA**: **US$ 60 mil** de investimento e **US$ 17 mil por ano**, por 4 anos. O Tino converteu tudo para reais a **R$ 5 por dólar** e descontou a **12%**, a taxa em reais do caso brasileiro.",
+    "en": "New case: Praça Aurora wants to appraise a site in the **US**: **US$ 60k** invested and **US$ 17k a year** for 4 years. Tino converted everything to reais at **R$ 5 per dollar** and discounted at **12%**, the Brazilian case's reais rate."
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "pergunta": {
+    "pt": "O que está errado?",
+    "en": "What's wrong?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Nada: com o câmbio, os números ficam comparáveis",
+      "en": "Nothing: with the exchange rate, the numbers become comparable"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Câmbio troca a unidade, mas não traz a inflação, os juros e os impostos americanos.",
+      "en": "The exchange rate swaps the unit, but doesn't bring in US inflation, rates and taxes."
+     }
+    },
+    {
+     "texto": {
+      "pt": "A taxa precisa estar na moeda do fluxo (dólar) e as premissas devem ser do mercado americano; converter para reais, só no fim, se precisar",
+      "en": "The rate must be in the cash flow's currency (dollars) and the assumptions must be the US market's; convert to reais only at the end, if needed"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso. Converter pelo câmbio de hoje não “localiza” o modelo: o mercado americano tem outra inflação, outros juros e outros impostos.",
+      "en": "Right. Converting at today's exchange rate doesn't “localise” the model: the US market has different inflation, rates and taxes."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Devia usar R$ 5,50 por dólar para ser conservador",
+      "en": "He should use R$ 5.50 per dollar to be conservative"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Mudar a cotação não resolve a mistura de taxa em reais com fluxo em dólar.",
+      "en": "Changing the quote doesn't fix mixing a reais rate with a dollar cash flow."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "A taxa de 12% foi pensada para que moeda e que mercado?",
+    "en": "Which currency and market was the 12% rate designed for?"
+   },
+   {
+    "pt": "Se a inflação nos EUA é diferente da do Brasil, a taxa nominal em dólar também é.",
+    "en": "If US inflation differs from Brazil's, the nominal dollar rate does too."
+   },
+   {
+    "pt": "Exemplo resolvido: desconte os US$ com uma taxa em US$ e premissas americanas (inflação, imposto, juros). Converta para reais no fim, se o comitê pedir, declarando a cotação e a data.",
+    "en": "Worked example: discount the US$ at a US$ rate with US assumptions (inflation, tax, rates). Convert to reais at the end, if the committee asks, stating the quote and date."
+   }
+  ],
+  "regra": {
+   "pt": "Taxa na moeda do fluxo. Converter pelo câmbio troca a unidade, mas não localiza um modelo: cada mercado tem suas premissas.",
+   "en": "The rate in the cash flow's currency. Converting at the exchange rate swaps the unit but doesn't localise a model: each market has its own assumptions."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "fox",
+   "pergunta": {
+    "pt": "Um modelo é mensal e a taxa exigida é anual. O que fazer?",
+    "en": "A model is monthly and the required rate is annual. What do you do?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Converter pela taxa equivalente: (1 + anual)^(1/12) − 1",
+       "en": "Convert with the equivalent rate: (1 + annual)^(1/12) − 1"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: taxa e fluxo no mesmo período.",
+       "en": "Right: rate and flow in the same period."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Dividir a taxa anual por 12",
+       "en": "Divide the annual rate by 12"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Isso exagera a taxa mensal.",
+       "en": "That overstates the monthly rate."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Taxa sempre com período. Anual = (1 + mensal)¹² − 1; mensal = (1 + anual)^(1/12) − 1; nunca × 12 ou ÷ 12. Taxa na moeda do fluxo: converter pelo câmbio troca a unidade, mas não localiza o modelo.",
+  "en": "A rate always with its period. Annual = (1 + monthly)¹² − 1; monthly = (1 + annual)^(1/12) − 1; never × 12 or ÷ 12. The rate in the cash flow's currency: converting at the exchange rate swaps the unit but doesn't localise the model."
+ }
+}

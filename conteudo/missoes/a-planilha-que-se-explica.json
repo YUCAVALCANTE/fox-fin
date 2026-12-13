@@ -1,0 +1,685 @@
+{
+ "id": "a-planilha-que-se-explica",
+ "mundo": "02",
+ "quem": "fox",
+ "titulo": {
+  "pt": "A planilha que se explica",
+  "en": "The spreadsheet that explains itself"
+ },
+ "seo": {
+  "slug": "formulas-e-referencias-em-planilhas",
+  "titulo": {
+   "pt": "Fórmulas e referências em planilhas: aula grátis",
+   "en": "Formulas and cell references: free lesson"
+  },
+  "descricao": {
+   "pt": "Aprenda a montar uma planilha financeira auditável: referências de célula, fórmulas sem números escondidos e cores para entradas e cálculos.",
+   "en": "Learn to build an auditable financial spreadsheet: cell references, formulas with no hidden numbers and colours for inputs and calculations."
+  }
+ },
+ "abertura": {
+  "pt": "A Praça Aurora, operadora de praças de alimentação, mandou a planilha de um quiosque. Ela funciona, mas ninguém do comitê consegue dizer de onde vem cada número. A Fox suspira: “Uma planilha precisa se explicar sozinha”.",
+  "en": "Praça Aurora, a food court operator, sent the spreadsheet for a kiosk. It works, but nobody on the committee can tell where each number comes from. Fox sighs: “A spreadsheet has to explain itself”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Numa planilha auditável, toda conta usa **referências de célula** (=B2*B3), e as premissas ficam em células próprias. Mude uma entrada e tudo o que depende dela se atualiza.",
+    "en": "In an auditable spreadsheet, every calculation uses **cell references** (=B2*B3), and assumptions live in their own cells. Change an input and everything that depends on it updates."
+   },
+   {
+    "pt": "O pecado clássico é digitar um número **dentro** da fórmula (=B2*0,08). Funciona hoje, mas a premissa fica escondida e não muda quando o cenário muda. Por convenção, **entradas em azul**, **fórmulas em preto**.",
+    "en": "The classic sin is typing a number **inside** the formula (=B2*0.08). It works today, but the assumption is hidden and won't change when the scenario does. By convention, **inputs in blue**, **formulas in black**."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Referência de célula",
+     "en": "Cell reference"
+    },
+    "def": {
+     "pt": "O endereço de uma célula, como B2 (coluna B, linha 2). A fórmula lê o valor que estiver lá.",
+     "en": "A cell's address, such as B2 (column B, row 2). The formula reads whatever value is there."
+    },
+    "dia": {
+     "pt": "Como dizer “a gaveta 2 do armário B” em vez de descrever o que tem dentro.",
+     "en": "Like saying “drawer 2 of cabinet B” instead of describing what's inside."
+    },
+    "reserva": {
+     "pt": "=B2*B3 multiplica o preço (B2) pela quantidade (B3).",
+     "en": "=B2*B3 multiplies the price (B2) by the quantity (B3)."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Fórmula",
+     "en": "Formula"
+    },
+    "def": {
+     "pt": "Uma conta que começa com = e usa referências. O resultado se refaz sozinho quando as entradas mudam.",
+     "en": "A calculation starting with = that uses references. The result redoes itself when the inputs change."
+    },
+    "dia": {
+     "pt": "A calculadora do mercado que soma de novo se você troca um item.",
+     "en": "A supermarket till that adds up again when you swap an item."
+    },
+    "reserva": {
+     "pt": "Receita do mês = clientes × tíquete médio.",
+     "en": "Monthly revenue = customers × average ticket."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Número fixo na fórmula",
+     "en": "Hard-coded number"
+    },
+    "def": {
+     "pt": "Um valor digitado dentro de uma fórmula (=B2*0,08). Esconde uma premissa e quebra quando o cenário muda.",
+     "en": "A value typed inside a formula (=B2*0.08). It hides an assumption and breaks when the scenario changes."
+    },
+    "dia": {
+     "pt": "Uma receita de bolo que diz “uma xícara do de sempre”: só quem escreveu sabe.",
+     "en": "A cake recipe that says “one cup of the usual”: only the author knows."
+    },
+    "reserva": {
+     "pt": "O imposto calculado com 8% escondido, enquanto a premissa diz 6%.",
+     "en": "Tax calculated with a hidden 8%, while the assumption says 6%."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Cores de convenção",
+     "en": "Colour convention"
+    },
+    "def": {
+     "pt": "Entradas em azul, fórmulas em preto: quem abre a planilha sabe na hora onde pode mexer.",
+     "en": "Inputs in blue, formulas in black: whoever opens the spreadsheet knows at once where they can change things."
+    },
+    "dia": {
+     "pt": "Placas de trânsito: a cor já diz o tipo de aviso.",
+     "en": "Road signs: the colour already tells you the kind of warning."
+    },
+    "reserva": {
+     "pt": "Nas planilhas do Instituto Meridian, só as células azuis aceitam digitação.",
+     "en": "In Meridian Institute spreadsheets, only blue cells accept typing."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Quiosque da Praça Aurora: **preço R$ 6** em B2, **200 vendas** em B3. A receita em B4 é **=B2*B3**. Mude o preço para 7 e veja o que acontece.",
+    "en": "Praça Aurora kiosk: **price R$ 6** in B2, **200 sales** in B3. Revenue in B4 is **=B2*B3**. Change the price to 7 and see what happens."
+   },
+   "bancada": {
+    "tipo": "planilha",
+    "titulo": {
+     "pt": "Teste de referência",
+     "en": "Reference test"
+    },
+    "celulas": [
+     {
+      "ref": "B2",
+      "rotulo": {
+       "pt": "Preço",
+       "en": "Price"
+      },
+      "fmt": "moeda",
+      "valor": 6,
+      "entrada": true
+     },
+     {
+      "ref": "B3",
+      "rotulo": {
+       "pt": "Vendas",
+       "en": "Sales"
+      },
+      "fmt": "int",
+      "valor": 200,
+      "entrada": true
+     },
+     {
+      "ref": "B4",
+      "rotulo": {
+       "pt": "Receita",
+       "en": "Revenue"
+      },
+      "fmt": "moeda",
+      "formula": "=B2*B3"
+     }
+    ],
+    "mostrarFormulas": true
+   },
+   "passos": [
+    {
+     "pt": "B4 não guarda 1.200: guarda a **conta** =B2*B3.",
+     "en": "B4 doesn't store 1,200: it stores the **calculation** =B2*B3."
+    },
+    {
+     "pt": "Com preço 7, a receita vira **R$ 1.400** sozinha.",
+     "en": "With price 7, revenue becomes **R$ 1,400** on its own."
+    },
+    {
+     "pt": "Se B4 fosse =6*200, continuaria 1.200, errado e sem aviso.",
+     "en": "If B4 were =6*200, it would stay at 1,200, wrong and silent."
+    }
+   ],
+   "conclusao": {
+    "pt": "Referência mantém a planilha viva. Número digitado na fórmula a congela.",
+    "en": "References keep the spreadsheet alive. A number typed into the formula freezes it."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "A célula do imposto está **=B4*0,06**. Qual o risco?",
+    "en": "The tax cell is **=B4*0.06**. What's the risk?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Nenhum, 6% é a alíquota certa",
+      "en": "None, 6% is the right rate"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Hoje. Quando a alíquota mudar, ninguém vai achar o 6% escondido.",
+      "en": "Today. When the rate changes, nobody will find the hidden 6%."
+     }
+    },
+    {
+     "texto": {
+      "pt": "A alíquota fica escondida: se mudar, a fórmula não acompanha",
+      "en": "The rate is hidden: if it changes, the formula won't follow"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: o certo é pôr 6% numa célula de entrada e referenciar.",
+      "en": "Right: the proper way is to put 6% in an input cell and reference it."
+     }
+    },
+    {
+     "texto": {
+      "pt": "A planilha fica mais lenta",
+      "en": "The spreadsheet gets slower"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Não é questão de velocidade, e sim de premissa escondida.",
+      "en": "It isn't about speed, it's about a hidden assumption."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "O comitê quer saber: **que tíquete médio** leva a receita do quiosque a **R$ 90.000** por mês? A planilha responde, se você mexer na entrada certa.",
+     "en": "The committee wants to know: **what average ticket** takes the kiosk's revenue to **R$ 90,000** a month? The spreadsheet answers, if you change the right input."
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Para a receita subir de R$ 75.000 para R$ 90.000 (20% a mais), o tíquete precisa subir…",
+     "en": "For revenue to rise from R$ 75,000 to R$ 90,000 (20% more), the ticket needs to rise…"
+    },
+    "opcoes": [
+     {
+      "pt": "Exatamente 20%",
+      "en": "Exactly 20%"
+     },
+     {
+      "pt": "Mais que 20%",
+      "en": "More than 20%"
+     },
+     {
+      "pt": "Menos que 20%",
+      "en": "Less than 20%"
+     }
+    ],
+    "certa": 0,
+    "explica": {
+     "pt": "A receita é uma multiplicação: se só o tíquete muda, 20% a mais nele dá 20% a mais na receita (R$ 25 → R$ 30).",
+     "en": "Revenue is a multiplication: if only the ticket changes, 20% more on it gives 20% more revenue (R$ 25 → R$ 30)."
+    }
+   },
+   "bancada": {
+    "tipo": "planilha",
+    "titulo": {
+     "pt": "Quiosque da Praça Aurora",
+     "en": "Praça Aurora kiosk"
+    },
+    "instrucao": {
+     "pt": "Mude o **tíquete médio** até a receita do mês chegar a R$ 90.000.",
+     "en": "Change the **average ticket** until monthly revenue reaches R$ 90,000."
+    },
+    "celulas": [
+     {
+      "ref": "B2",
+      "rotulo": {
+       "pt": "Visitantes por dia",
+       "en": "Visitors per day"
+      },
+      "fmt": "int",
+      "valor": 2000,
+      "entrada": true
+     },
+     {
+      "ref": "B3",
+      "rotulo": {
+       "pt": "Conversão (compram)",
+       "en": "Conversion (buy)"
+      },
+      "fmt": "pct",
+      "valor": 0.05,
+      "entrada": true
+     },
+     {
+      "ref": "B4",
+      "rotulo": {
+       "pt": "Tíquete médio",
+       "en": "Average ticket"
+      },
+      "fmt": "moeda",
+      "valor": 25,
+      "entrada": true
+     },
+     {
+      "ref": "B5",
+      "rotulo": {
+       "pt": "Dias no mês",
+       "en": "Days in the month"
+      },
+      "fmt": "int",
+      "valor": 30,
+      "entrada": true
+     },
+     {
+      "ref": "B6",
+      "rotulo": {
+       "pt": "Clientes no mês",
+       "en": "Customers per month"
+      },
+      "fmt": "int",
+      "formula": "=B2*B3*B5"
+     },
+     {
+      "ref": "B7",
+      "rotulo": {
+       "pt": "Receita do mês",
+       "en": "Monthly revenue"
+      },
+      "fmt": "moeda",
+      "formula": "=B6*B4"
+     }
+    ],
+    "editaveis": [
+     "B4"
+    ],
+    "saida": "B7",
+    "mostrarFormulas": true,
+    "meta": {
+     "tipo": "alvo",
+     "celula": "B7",
+     "min": 89999.5,
+     "max": 90000.5
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "Clientes no mês ficam iguais: 2.000 × 5% × 30 = 3.000.",
+     "en": "Customers per month stay the same: 2,000 × 5% × 30 = 3,000."
+    },
+    {
+     "pt": "Receita = 3.000 × tíquete. Que tíquete dá 90.000?",
+     "en": "Revenue = 3,000 × ticket. Which ticket gives 90,000?"
+    },
+    {
+     "pt": "Exemplo resolvido: 90.000 ÷ 3.000 = R$ 30 de tíquete médio.",
+     "en": "Worked example: 90,000 ÷ 3,000 = R$ 30 average ticket."
+    }
+   ],
+   "regra": {
+    "pt": "Mexa só nas entradas (azuis) e deixe as fórmulas trabalharem: a planilha responde “e se?” na hora.",
+    "en": "Change only the inputs (blue) and let the formulas work: the spreadsheet answers “what if?” instantly."
+   }
+  },
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "Agora a parte de impostos. A premissa diz **6%**, mas o imposto deu **R$ 6.000** sobre R$ 75.000, o que é 8%. Alguma célula esconde um número. Qual?",
+     "en": "Now the tax part. The assumption says **6%**, but tax came to **R$ 6,000** on R$ 75,000, which is 8%. Some cell is hiding a number. Which one?"
+    }
+   ],
+   "bancada": {
+    "tipo": "planilha",
+    "titulo": {
+     "pt": "Impostos do quiosque",
+     "en": "Kiosk taxes"
+    },
+    "instrucao": {
+     "pt": "Selecione uma célula para ver a fórmula dela na barra de cima. Quando achar a culpada, confirme.",
+     "en": "Select a cell to see its formula in the bar above. When you find the culprit, confirm."
+    },
+    "celulas": [
+     {
+      "ref": "B2",
+      "rotulo": {
+       "pt": "Receita do mês",
+       "en": "Monthly revenue"
+      },
+      "fmt": "moeda",
+      "valor": 75000,
+      "entrada": true
+     },
+     {
+      "ref": "B3",
+      "rotulo": {
+       "pt": "Alíquota do imposto",
+       "en": "Tax rate"
+      },
+      "fmt": "pct",
+      "valor": 0.06,
+      "entrada": true
+     },
+     {
+      "ref": "B4",
+      "rotulo": {
+       "pt": "Imposto do mês",
+       "en": "Monthly tax"
+      },
+      "fmt": "moeda",
+      "formula": "=B2*0.08"
+     },
+     {
+      "ref": "B5",
+      "rotulo": {
+       "pt": "Receita líquida",
+       "en": "Net revenue"
+      },
+      "fmt": "moeda",
+      "formula": "=B2-B4"
+     }
+    ],
+    "meta": {
+     "tipo": "clicar",
+     "certa": "B4",
+     "fbs": {
+      "B2": {
+       "pt": "É uma entrada digitada, em azul: está no lugar certo.",
+       "en": "It's a typed input, in blue: it's in the right place."
+      },
+      "B3": {
+       "pt": "É a premissa de 6%, em azul. O problema é que alguém não está usando ela.",
+       "en": "It's the 6% assumption, in blue. The problem is someone isn't using it."
+      },
+      "B5": {
+       "pt": "=B2-B4 só usa referências. Está certa; o erro vem de antes.",
+       "en": "=B2-B4 only uses references. It's right; the error comes from earlier."
+      }
+     }
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "Olhe as fórmulas: alguma tem um número digitado no meio?",
+     "en": "Look at the formulas: does any have a number typed in the middle?"
+    },
+    {
+     "pt": "Ligue “Mostrar fórmulas” e procure algo que não seja uma referência.",
+     "en": "Turn on “Show formulas” and look for something that isn't a reference."
+    },
+    {
+     "pt": "Exemplo resolvido: B4 é =B2*0,08. O 8% está escondido na fórmula e ignora a premissa de 6% em B3.",
+     "en": "Worked example: B4 is =B2*0.08. The 8% is hidden in the formula and ignores the 6% assumption in B3."
+    }
+   ],
+   "regra": {
+    "pt": "Número digitado dentro de fórmula é premissa escondida. Toda premissa mora numa célula de entrada.",
+    "en": "A number typed inside a formula is a hidden assumption. Every assumption lives in an input cell."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "Achei! Vou consertar o B4. Qual destas fórmulas eu ponho?",
+     "en": "Found it! I'll fix B4. Which of these formulas should I put in?"
+    }
+   ],
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "=B2*6%",
+       "en": "=B2*6%"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Continua com a alíquota escondida, só que agora certa. Na próxima mudança, o erro volta.",
+       "en": "The rate is still hidden, just correct now. At the next change, the error comes back."
+      }
+     },
+     {
+      "texto": {
+       "pt": "=B2*B3",
+       "en": "=B2*B3"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: receita × alíquota, as duas por referência. Se a alíquota mudar em B3, o imposto acompanha.",
+       "en": "Right: revenue × rate, both by reference. If the rate changes in B3, the tax follows."
+      }
+     },
+     {
+      "texto": {
+       "pt": "=75000*B3",
+       "en": "=75000*B3"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Agora a receita ficou escondida. Quando o mês mudar, o imposto não acompanha.",
+       "en": "Now revenue is hidden. When the month changes, tax won't follow."
+      }
+     },
+     {
+      "texto": {
+       "pt": "=4500",
+       "en": "=4500"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Resultado digitado: não acompanha nada.",
+       "en": "A typed result: it follows nothing."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "A fórmula certa não tem nenhum número digitado.",
+     "en": "The right formula has no typed numbers."
+    },
+    {
+     "pt": "Quais células guardam a receita e a alíquota?",
+     "en": "Which cells hold revenue and the rate?"
+    },
+    {
+     "pt": "Exemplo resolvido: imposto = receita (B2) × alíquota (B3) → =B2*B3 = R$ 4.500.",
+     "en": "Worked example: tax = revenue (B2) × rate (B3) → =B2*B3 = R$ 4,500."
+    }
+   ],
+   "concluir": {
+    "pt": "Com =B2*B3, o imposto fica em R$ 4.500 e a receita líquida em R$ 70.500.",
+    "en": "With =B2*B3, tax is R$ 4,500 and net revenue R$ 70,500."
+   },
+   "regra": {
+    "pt": "Fórmula boa só tem referências (e operações). Nenhum número de negócio digitado dentro.",
+    "en": "A good formula has only references (and operations). No business number typed inside."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "Caso novo: a planilha de uma **escola de idiomas** projeta dois anos. Uma célula esconde uma premissa de negócio. Qual?",
+    "en": "New case: a **language school**'s spreadsheet projects two years. One cell hides a business assumption. Which?"
+   }
+  ],
+  "bancada": {
+   "tipo": "planilha",
+   "titulo": {
+    "pt": "Escola de idiomas",
+    "en": "Language school"
+   },
+   "instrucao": {
+    "pt": "Selecione a célula que esconde uma premissa e confirme.",
+    "en": "Select the cell that hides an assumption and confirm."
+   },
+   "celulas": [
+    {
+     "ref": "B2",
+     "rotulo": {
+      "pt": "Mensalidade",
+      "en": "Monthly fee"
+     },
+     "fmt": "moeda",
+     "valor": 400,
+     "entrada": true
+    },
+    {
+     "ref": "B3",
+     "rotulo": {
+      "pt": "Alunos",
+      "en": "Students"
+     },
+     "fmt": "int",
+     "valor": 120,
+     "entrada": true
+    },
+    {
+     "ref": "B4",
+     "rotulo": {
+      "pt": "Receita do mês",
+      "en": "Monthly revenue"
+     },
+     "fmt": "moeda",
+     "formula": "=B2*B3"
+    },
+    {
+     "ref": "B5",
+     "rotulo": {
+      "pt": "Receita do ano 1",
+      "en": "Year 1 revenue"
+     },
+     "fmt": "moeda",
+     "formula": "=B4*12"
+    },
+    {
+     "ref": "B6",
+     "rotulo": {
+      "pt": "Receita do ano 2",
+      "en": "Year 2 revenue"
+     },
+     "fmt": "moeda",
+     "formula": "=B5*1.1"
+    }
+   ],
+   "mostrarFormulas": true,
+   "meta": {
+    "tipo": "clicar",
+    "certa": "B6",
+    "fbs": {
+     "B5": {
+      "pt": "12 meses por ano é uma constante, não uma premissa: não muda de cenário para cenário. Há quem prefira uma célula “meses por ano”, mas não é aqui que mora o risco.",
+      "en": "12 months a year is a constant, not an assumption: it doesn't change between scenarios. Some prefer a “months per year” cell, but that's not where the risk lies."
+     },
+     "B4": {
+      "pt": "=B2*B3 só usa referências.",
+      "en": "=B2*B3 only uses references."
+     },
+     "B2": {
+      "pt": "Entrada em azul: está no lugar certo.",
+      "en": "An input in blue: it's in the right place."
+     },
+     "B3": {
+      "pt": "Entrada em azul: está no lugar certo.",
+      "en": "An input in blue: it's in the right place."
+     }
+    }
+   }
+  },
+  "resposta": {
+   "tipo": "meta"
+  },
+  "pistas": [
+   {
+    "pt": "Uma constante (que nunca muda) é diferente de uma premissa (que muda de cenário para cenário).",
+    "en": "A constant (that never changes) is different from an assumption (that changes between scenarios)."
+   },
+   {
+    "pt": "Qual número digitado é uma aposta sobre o futuro?",
+    "en": "Which typed number is a bet about the future?"
+   },
+   {
+    "pt": "Exemplo resolvido: B6 = B5 × 1,1 esconde um crescimento de 10% no ano 2. Isso é premissa: devia estar numa célula “crescimento”.",
+    "en": "Worked example: B6 = B5 × 1.1 hides 10% growth in year 2. That's an assumption: it should be in a “growth” cell."
+   }
+  ],
+  "regra": {
+   "pt": "Constante (12 meses no ano) pode aparecer; premissa (crescimento, preço, taxa) nunca fica escondida em fórmula.",
+   "en": "A constant (12 months a year) may appear; an assumption (growth, price, rate) is never hidden in a formula."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "fox",
+   "pergunta": {
+    "pt": "Por que as entradas ficam em azul e as fórmulas em preto?",
+    "en": "Why are inputs blue and formulas black?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Para quem abre a planilha saber na hora onde pode mexer e o que é calculado",
+       "en": "So whoever opens the spreadsheet knows at once where they can change things and what's calculated"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: a cor separa premissa de cálculo.",
+       "en": "Right: colour separates assumption from calculation."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Só por estética",
+       "en": "Just for looks"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "É uma convenção de auditoria: evita digitar por cima de fórmulas.",
+       "en": "It's an auditing convention: it stops people typing over formulas."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Planilha auditável: premissas em células de entrada (azuis), fórmulas só com referências (pretas). Nada de número de negócio digitado dentro de fórmula: é premissa escondida. Mude uma entrada e tudo se atualiza.",
+  "en": "Auditable spreadsheet: assumptions in input cells (blue), formulas with references only (black). No business number typed inside a formula: that's a hidden assumption. Change an input and everything updates."
+ }
+}

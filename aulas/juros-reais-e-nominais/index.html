@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Juros reais e nominais, inflação: aula grátis · Fox.fin</title>
+<meta name="description" content="Aprenda a calcular o juro real pela fórmula certa, por que “nominal menos inflação” engana e como não misturar fluxo real com taxa nominal.">
+<link rel="canonical" href="https://yucavalcante.com/fox-fin/aulas/juros-reais-e-nominais/">
+<meta name="theme-color" content="#1F4D3F">
+<link rel="icon" href="../../img/favicon-48.png" type="image/png">
+<link rel="icon" href="../../img/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Juros reais e nominais, inflação: aula grátis">
+<meta property="og:description" content="Aprenda a calcular o juro real pela fórmula certa, por que “nominal menos inflação” engana e como não misturar fluxo real com taxa nominal.">
+<meta property="og:url" content="https://yucavalcante.com/fox-fin/aulas/juros-reais-e-nominais/">
+<meta property="og:image" content="https://yucavalcante.com/fox-fin/img/og.png">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../css/aula.css?v=1">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Juros reais e nominais, inflação: aula grátis",
+  "description": "Aprenda a calcular o juro real pela fórmula certa, por que “nominal menos inflação” engana e como não misturar fluxo real com taxa nominal.",
+  "url": "https://yucavalcante.com/fox-fin/aulas/juros-reais-e-nominais/",
+  "inLanguage": "pt-BR",
+  "isAccessibleForFree": true,
+  "learningResourceType": [
+   "Lesson",
+   "Game"
+  ],
+  "educationalLevel": "Iniciante",
+  "teaches": [
+   "Inflação",
+   "Taxa nominal",
+   "Taxa real",
+   "Preços correntes e constantes"
+  ],
+  "image": "https://yucavalcante.com/fox-fin/img/og.png",
+  "isPartOf": {
+   "@type": "Course",
+   "name": "Curso de modelagem financeira grátis · Fox.fin",
+   "url": "https://yucavalcante.com/fox-fin/",
+   "provider": {
+    "@type": "Organization",
+    "name": "Code Fauna",
+    "url": "https://yucavalcante.com/code-fauna/"
+   }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Code Fauna",
+    "item": "https://yucavalcante.com/code-fauna/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Fox.fin",
+    "item": "https://yucavalcante.com/fox-fin/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 3,
+    "name": "Juros reais e nominais, inflação",
+    "item": "https://yucavalcante.com/fox-fin/aulas/juros-reais-e-nominais/"
+   }
+  ]
+ }
+]
+</script>
+</head>
+<body>
+<a class="pular" href="#aula">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="topo-in">
+    <a class="voltar-cf" href="/code-fauna/" aria-label="Voltar para a Code Fauna"><span aria-hidden="true">&lt; Code Fauna</span></a>
+    <a class="marca" href="../../"><img src="../../img/icone.svg" alt="" width="32" height="32"><span>Fox<em>.fin</em></span></a>
+    <a class="b-jogar" href="../../#/licao/juros-reais-e-nominais">Praticar no jogo</a>
+  </div>
+</header>
+<main id="aula">
+  <article class="folha">
+    <nav class="trilha" aria-label="Você está em"><a href="../../">Fox.fin</a> › <a href="../../ementa/#ementa">Mundo 04 · <span lang="en">Economy</span></a></nav>
+    <p class="rotulo">Aula grátis · Mundo 04 · Inflação, juros reais, taxas equivalentes e câmbio</p>
+    <h1>Juros reais e nominais, inflação: aula grátis</h1>
+    <p class="lead">Aprenda a calcular o juro real pela fórmula certa, por que “nominal menos inflação” engana e como não misturar fluxo real com taxa nominal.</p>
+    <p><a class="cta" href="../../#/licao/juros-reais-e-nominais">Praticar esta aula jogando: “Juros reais e nominais”</a></p>
+
+    <section aria-labelledby="t-ideia">
+      <h2 id="t-ideia">A ideia</h2>
+      <p><strong>Inflação</strong> faz o mesmo real comprar menos com o tempo. A <strong>taxa nominal</strong> é o que o contrato paga em reais; a <strong>taxa real</strong> é o ganho de poder de compra.</p>
+      <p>Elas se ligam por multiplicação: <strong>(1 + nominal) = (1 + real) × (1 + inflação)</strong>. Por isso o real é uma divisão, não uma subtração. E a regra de ouro: fluxo nominal com taxa nominal; fluxo real com taxa real.</p>
+    </section>
+
+    <section aria-labelledby="t-termos">
+      <h2 id="t-termos">Palavras desta aula</h2>
+      <dl class="termos">
+        <div class="termo"><dt>Inflação</dt><dd><p>Aumento geral de preços num período. No Brasil, o índice oficial é o IPCA.</p><p class="ex"><span>No dia a dia:</span> O mesmo carrinho de mercado custando mais a cada ano.</p><p class="ex"><span>No Instituto Meridian:</span> Inflação de 4% ao ano: o que custava R$ 100 passa a R$ 104.</p></dd></div>
+        <div class="termo"><dt>Taxa nominal</dt><dd><p>A taxa que aparece no contrato, em reais correntes, sem tirar a inflação.</p><p class="ex"><span>No dia a dia:</span> O “rende 10% ao ano” do anúncio.</p><p class="ex"><span>No Instituto Meridian:</span> A taxa de 12% do comitê é nominal, em reais.</p></dd></div>
+        <div class="termo"><dt>Taxa real</dt><dd><p>O ganho de poder de compra: (1 + nominal) ÷ (1 + inflação) − 1.</p><p class="ex"><span>No dia a dia:</span> Quanto a mais você consegue comprar depois de um ano.</p><p class="ex"><span>No Instituto Meridian:</span> 10% nominais com 4% de inflação dão 5,77% reais.</p></dd></div>
+        <div class="termo"><dt>Preços correntes e constantes</dt><dd><p><strong>Correntes</strong>: valores de cada ano, com inflação (nominais). <strong>Constantes</strong>: tudo a preços de uma data-base (reais).</p><p class="ex"><span>No dia a dia:</span> “Em dinheiro de 2026” é preço constante.</p><p class="ex"><span>No Instituto Meridian:</span> Fluxos a preços de hoje pedem taxa real.</p></dd></div>
+      </dl>
+    </section>
+
+    <section aria-labelledby="t-ex">
+      <h2 id="t-ex">Exemplo resolvido</h2>
+      <p>Uma aplicação paga <strong>10% ao ano</strong> e a inflação do ano foi <strong>4%</strong>. Qual o ganho real?</p>
+      <ol>
+        <li>R$ 100 viram R$ 110 em reais do contrato.</li>
+        <li>A cesta que custava R$ 100 agora custa R$ 104.</li>
+        <li>Poder de compra: 110 ÷ 104 = 1,0577 → <strong>5,77% reais</strong>, não 6%.</li>
+      </ol>
+      <p class="conclusao">O atalho 10 − 4 = 6 erra pouco com taxas baixas e muito com taxas altas. Use a divisão.</p>
+    </section>
+
+    <section class="diario" aria-labelledby="t-diario">
+      <h2 id="t-diario">Para levar no caderno</h2>
+      <p class="regra">Juro real = (1 + nominal) ÷ (1 + inflação) − 1, não a subtração. Pode ser negativo. Fluxo nominal com taxa nominal; fluxo a preços constantes com taxa real.</p>
+      <ul>
+        <li>Ganho real compara o crescimento do dinheiro com o crescimento dos preços.</li>
+        <li>Juro real = (1 + nominal) ÷ (1 + inflação) − 1. O atalho da subtração só serve com taxas baixas, e mesmo assim exagera.</li>
+        <li>Fluxo nominal com taxa nominal; fluxo real (preços constantes) com taxa real. Nunca misture.</li>
+        <li>Juro real pode ser negativo: quando a inflação passa do juro, o poder de compra encolhe.</li>
+      </ul>
+    </section>
+
+    <section class="pratique" aria-labelledby="t-prat">
+      <h2 id="t-prat">Agora, na prática</h2>
+      <p>No jogo, antes de cada simulação você faz uma previsão e diz o quanto tem certeza. Depois mexe na bancada, compara com o que previu e resolve um caso novo sem ajuda. Grátis, sem instalar nada e sem precisar de conta.</p>
+      <p><a class="cta" href="../../#/licao/juros-reais-e-nominais">Jogar “Juros reais e nominais”</a> <a class="cta fantasma" href="../../">Ver o mapa do jogo</a></p>
+    </section>
+
+    <details class="em-ingles" lang="en">
+      <summary>In English: Real and nominal interest, inflation: free lesson</summary>
+      <div>
+        <p>Learn to compute the real rate with the right formula, why “nominal minus inflation” misleads and how not to mix real flows with a nominal rate.</p>
+        <p><strong>Inflation</strong> makes the same real buy less over time. The <strong>nominal rate</strong> is what the contract pays in reais; the <strong>real rate</strong> is the gain in purchasing power.</p>
+        <p>They&#x27;re linked by multiplication: <strong>(1 + nominal) = (1 + real) × (1 + inflation)</strong>. So the real rate is a division, not a subtraction. And the golden rule: nominal flows with a nominal rate; real flows with a real rate.</p>
+        <p class="regra">Real rate = (1 + nominal) ÷ (1 + inflation) − 1, not the subtraction. It can be negative. Nominal flows with a nominal rate; flows at constant prices with a real rate.</p>
+        <p><a href="../../?lang=en#/licao/juros-reais-e-nominais">Practise it in the game</a></p>
+      </div>
+    </details>
+
+    <nav class="outras" aria-labelledby="t-outras">
+      <h2 id="t-outras">Outras aulas do Fox.fin</h2>
+      <ol>
+        <li><a href="../o-que-e-modelo-financeiro/">Mundo 01 · O que é modelo financeiro</a></li>
+        <li><a href="../unidades-e-periodos-em-modelos-financeiros/">Mundo 01 · Unidades e períodos em planilhas</a></li>
+        <li><a href="../formulas-e-referencias-em-planilhas/">Mundo 02 · Fórmulas e referências em planilhas</a></li>
+        <li><a href="../checagens-em-planilhas-financeiras/">Mundo 02 · Checagens em planilhas financeiras</a></li>
+        <li><a href="../juros-simples-e-compostos/">Mundo 03 · Juros simples e compostos</a></li>
+        <li><a href="../vpl-e-tir/">Mundo 03 · VPL e TIR, valor presente líquido</a></li>
+        <li aria-current="page"><span>Mundo 04 · Juros reais e nominais, inflação</span></li>
+        <li><a href="../taxa-equivalente-mensal-anual-e-cambio/">Mundo 04 · Taxa equivalente mensal e anual</a></li>
+      </ol>
+      <p><a href="../../ementa/#ementa">Ver a ementa completa (16 mundos)</a></p>
+    </nav>
+  </article>
+</main>
+<footer class="rodape">
+  <p>Fox.fin faz parte da <a href="/code-fauna/">Code Fauna</a>: jogos educacionais gratuitos e open source. Conteúdo sob CC BY-NC-SA 4.0. Os casos e números são fictícios, para ensinar, e não são recomendação de investimento.</p>
+  <p><a href="/code-fauna/privacidade/">Privacidade</a> · <a href="/code-fauna/termos/">Termos de uso</a></p>
+</footer>
+</body>
+</html>

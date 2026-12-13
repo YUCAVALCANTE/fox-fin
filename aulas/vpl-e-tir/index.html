@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>VPL e TIR, valor presente líquido: aula grátis · Fox.fin</title>
+<meta name="description" content="Aprenda VPL e TIR do zero: desenhe a linha do tempo dos fluxos de caixa e mexa na taxa de desconto de um projeto fictício até o VPL zerar.">
+<link rel="canonical" href="https://yucavalcante.com/fox-fin/aulas/vpl-e-tir/">
+<meta name="theme-color" content="#1F4D3F">
+<link rel="icon" href="../../img/favicon-48.png" type="image/png">
+<link rel="icon" href="../../img/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="VPL e TIR, valor presente líquido: aula grátis">
+<meta property="og:description" content="Aprenda VPL e TIR do zero: desenhe a linha do tempo dos fluxos de caixa e mexa na taxa de desconto de um projeto fictício até o VPL zerar.">
+<meta property="og:url" content="https://yucavalcante.com/fox-fin/aulas/vpl-e-tir/">
+<meta property="og:image" content="https://yucavalcante.com/fox-fin/img/og.png">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../css/aula.css?v=1">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "VPL e TIR, valor presente líquido: aula grátis",
+  "description": "Aprenda VPL e TIR do zero: desenhe a linha do tempo dos fluxos de caixa e mexa na taxa de desconto de um projeto fictício até o VPL zerar.",
+  "url": "https://yucavalcante.com/fox-fin/aulas/vpl-e-tir/",
+  "inLanguage": "pt-BR",
+  "isAccessibleForFree": true,
+  "learningResourceType": [
+   "Lesson",
+   "Game"
+  ],
+  "educationalLevel": "Iniciante",
+  "teaches": [
+   "Linha do tempo",
+   "Taxa de desconto",
+   "VPL",
+   "TIR"
+  ],
+  "image": "https://yucavalcante.com/fox-fin/img/og.png",
+  "isPartOf": {
+   "@type": "Course",
+   "name": "Curso de modelagem financeira grátis · Fox.fin",
+   "url": "https://yucavalcante.com/fox-fin/",
+   "provider": {
+    "@type": "Organization",
+    "name": "Code Fauna",
+    "url": "https://yucavalcante.com/code-fauna/"
+   }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Code Fauna",
+    "item": "https://yucavalcante.com/code-fauna/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Fox.fin",
+    "item": "https://yucavalcante.com/fox-fin/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 3,
+    "name": "VPL e TIR, valor presente líquido",
+    "item": "https://yucavalcante.com/fox-fin/aulas/vpl-e-tir/"
+   }
+  ]
+ }
+]
+</script>
+</head>
+<body>
+<a class="pular" href="#aula">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="topo-in">
+    <a class="voltar-cf" href="/code-fauna/" aria-label="Voltar para a Code Fauna"><span aria-hidden="true">&lt; Code Fauna</span></a>
+    <a class="marca" href="../../"><img src="../../img/icone.svg" alt="" width="32" height="32"><span>Fox<em>.fin</em></span></a>
+    <a class="b-jogar" href="../../#/licao/trazendo-o-futuro-para-hoje">Praticar no jogo</a>
+  </div>
+</header>
+<main id="aula">
+  <article class="folha">
+    <nav class="trilha" aria-label="Você está em"><a href="../../">Fox.fin</a> › <a href="../../ementa/#ementa">Mundo 03 · <span lang="en">Time Value</span></a></nav>
+    <p class="rotulo">Aula grátis · Mundo 03 · Juros compostos, valor presente, VPL e TIR</p>
+    <h1>VPL e TIR, valor presente líquido: aula grátis</h1>
+    <p class="lead">Aprenda VPL e TIR do zero: desenhe a linha do tempo dos fluxos de caixa e mexa na taxa de desconto de um projeto fictício até o VPL zerar.</p>
+    <p><a class="cta" href="../../#/licao/trazendo-o-futuro-para-hoje">Praticar esta aula jogando: “Trazendo o futuro para hoje”</a></p>
+
+    <section aria-labelledby="t-ideia">
+      <h2 id="t-ideia">A ideia</h2>
+      <p>Para comparar dinheiro de datas diferentes, traga tudo para a <strong>mesma data</strong>, hoje, descontando cada fluxo: VP = fluxo ÷ (1 + i)ᵗ.</p>
+      <p>O <strong>VPL</strong> soma esses valores presentes, com o investimento negativo na data zero. VPL positivo: o projeto rende mais que a taxa exigida. A <strong>TIR</strong> é a taxa que faz o VPL dar zero. E sempre: desenhe a <strong>linha do tempo</strong> antes de calcular.</p>
+    </section>
+
+    <section aria-labelledby="t-termos">
+      <h2 id="t-termos">Palavras desta aula</h2>
+      <dl class="termos">
+        <div class="termo"><dt>Linha do tempo</dt><dd><p>O desenho dos fluxos em suas datas: saídas para baixo, entradas para cima. Evita errar quando cada fluxo acontece.</p><p class="ex"><span>No dia a dia:</span> Um calendário com as parcelas de uma compra.</p><p class="ex"><span>No Instituto Meridian:</span> Ano 0: −300 mil; anos 1 a 4: +100 mil, no fim de cada ano.</p></dd></div>
+        <div class="termo"><dt>Taxa de desconto</dt><dd><p>O retorno mínimo exigido para aceitar o projeto, usado para trazer os fluxos a valor presente.</p><p class="ex"><span>No dia a dia:</span> O quanto você ganharia deixando o dinheiro aplicado.</p><p class="ex"><span>No Instituto Meridian:</span> O comitê exige 12% ao ano (taxa hipotética do caso).</p></dd></div>
+        <div class="termo"><dt>VPL</dt><dd><p>Valor presente líquido: soma dos valores presentes de todos os fluxos, investimento incluído.</p><p class="ex"><span>No dia a dia:</span> Se trocar tudo por dinheiro de hoje, sobra ou falta?</p><p class="ex"><span>No Instituto Meridian:</span> VPL da Praça Aurora a 12%: cerca de R$ 3.735.</p></dd></div>
+        <div class="termo"><dt>TIR</dt><dd><p>Taxa interna de retorno: a taxa que zera o VPL. Se for maior que a taxa exigida, o VPL é positivo.</p><p class="ex"><span>No dia a dia:</span> O rendimento “embutido” no projeto.</p><p class="ex"><span>No Instituto Meridian:</span> TIR da Praça Aurora: cerca de 12,59% ao ano.</p></dd></div>
+      </dl>
+    </section>
+
+    <section aria-labelledby="t-ex">
+      <h2 id="t-ex">Exemplo resolvido</h2>
+      <p>Praça Aurora: <strong>−R$ 300.000</strong> hoje e <strong>+R$ 100.000</strong> no fim de cada ano, por 4 anos, sem valor residual. Taxa: <strong>12% ao ano</strong>.</p>
+      <ol>
+        <li>Ano 1: 100.000 ÷ 1,12 = 89.286. Ano 2: 100.000 ÷ 1,12² = 79.719.</li>
+        <li>Ano 3: 71.178. Ano 4: 63.552. Somando: <strong>303.735</strong>.</li>
+        <li>VPL = 303.735 − 300.000 = <strong>R$ 3.735</strong>. Positivo, mas por pouco.</li>
+      </ol>
+      <p class="conclusao">Os R$ 400 mil recebidos valem só R$ 303,7 mil hoje. O projeto passa nos 12%, com uma folga pequena. Premissas fictícias, não recomendação de investimento.</p>
+    </section>
+
+    <section class="diario" aria-labelledby="t-diario">
+      <h2 id="t-diario">Para levar no caderno</h2>
+      <p class="regra">Desenhe a linha do tempo. Traga cada fluxo a hoje: VP = fluxo ÷ (1 + i)ᵗ. VPL = soma dos VPs com o investimento; positivo, rende acima da taxa. TIR é a taxa que zera o VPL. VPL pequeno é frágil: teste a sensibilidade.</p>
+      <ul>
+        <li>Cada fluxo é descontado pela sua data: ÷ (1 + i) elevado ao número de períodos até ele.</li>
+        <li>A TIR é a taxa que zera o VPL. TIR acima da taxa exigida ⇔ VPL positivo (para um investimento seguido de entradas).</li>
+        <li>VPL positivo e pequeno é frágil: teste o que acontece se a premissa principal (demanda) piorar.</li>
+        <li>Recebe R$ 60 mil por R$ 50 mil e mesmo assim o VPL é negativo: o tempo custa. Sempre desconte antes de comparar.</li>
+      </ul>
+    </section>
+
+    <section class="pratique" aria-labelledby="t-prat">
+      <h2 id="t-prat">Agora, na prática</h2>
+      <p>No jogo, antes de cada simulação você faz uma previsão e diz o quanto tem certeza. Depois mexe na bancada, compara com o que previu e resolve um caso novo sem ajuda. Grátis, sem instalar nada e sem precisar de conta.</p>
+      <p><a class="cta" href="../../#/licao/trazendo-o-futuro-para-hoje">Jogar “Trazendo o futuro para hoje”</a> <a class="cta fantasma" href="../../">Ver o mapa do jogo</a></p>
+    </section>
+
+    <details class="em-ingles" lang="en">
+      <summary>In English: NPV and IRR, net present value: free lesson</summary>
+      <div>
+        <p>Learn NPV and IRR from scratch: draw the cash flow timeline and move a fictional project&#x27;s discount rate until NPV hits zero.</p>
+        <p>To compare money from different dates, bring it all to the <strong>same date</strong>, today, discounting each flow: PV = flow ÷ (1 + i)ᵗ.</p>
+        <p><strong>NPV</strong> adds up those present values, with the investment negative at date zero. Positive NPV: the project earns more than the required rate. <strong>IRR</strong> is the rate that makes NPV zero. And always: draw the <strong>timeline</strong> before calculating.</p>
+        <p class="regra">Draw the timeline. Bring each flow to today: PV = flow ÷ (1 + i)ᵗ. NPV = sum of PVs including the investment; positive means it earns above the rate. IRR is the rate that zeros NPV. A small NPV is fragile: test the sensitivity.</p>
+        <p><a href="../../?lang=en#/licao/trazendo-o-futuro-para-hoje">Practise it in the game</a></p>
+      </div>
+    </details>
+
+    <nav class="outras" aria-labelledby="t-outras">
+      <h2 id="t-outras">Outras aulas do Fox.fin</h2>
+      <ol>
+        <li><a href="../o-que-e-modelo-financeiro/">Mundo 01 · O que é modelo financeiro</a></li>
+        <li><a href="../unidades-e-periodos-em-modelos-financeiros/">Mundo 01 · Unidades e períodos em planilhas</a></li>
+        <li><a href="../formulas-e-referencias-em-planilhas/">Mundo 02 · Fórmulas e referências em planilhas</a></li>
+        <li><a href="../checagens-em-planilhas-financeiras/">Mundo 02 · Checagens em planilhas financeiras</a></li>
+        <li><a href="../juros-simples-e-compostos/">Mundo 03 · Juros simples e compostos</a></li>
+        <li aria-current="page"><span>Mundo 03 · VPL e TIR, valor presente líquido</span></li>
+        <li><a href="../juros-reais-e-nominais/">Mundo 04 · Juros reais e nominais, inflação</a></li>
+        <li><a href="../taxa-equivalente-mensal-anual-e-cambio/">Mundo 04 · Taxa equivalente mensal e anual</a></li>
+      </ol>
+      <p><a href="../../ementa/#ementa">Ver a ementa completa (16 mundos)</a></p>
+    </nav>
+  </article>
+</main>
+<footer class="rodape">
+  <p>Fox.fin faz parte da <a href="/code-fauna/">Code Fauna</a>: jogos educacionais gratuitos e open source. Conteúdo sob CC BY-NC-SA 4.0. Os casos e números são fictícios, para ensinar, e não são recomendação de investimento.</p>
+  <p><a href="/code-fauna/privacidade/">Privacidade</a> · <a href="/code-fauna/termos/">Termos de uso</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,538 @@
+{
+ "id": "unidades-que-nao-se-misturam",
+ "mundo": "01",
+ "quem": "fox",
+ "titulo": {
+  "pt": "Unidades que não se misturam",
+  "en": "Units that don't mix"
+ },
+ "seo": {
+  "slug": "unidades-e-periodos-em-modelos-financeiros",
+  "titulo": {
+   "pt": "Unidades e períodos em planilhas: aula grátis",
+   "en": "Units and periods in financial models: free lesson"
+  },
+  "descricao": {
+   "pt": "Aprenda a não misturar reais com mil reais, valores por dia, mês e ano, e saldo com fluxo: os erros mais comuns em planilhas financeiras.",
+   "en": "Learn not to mix units with thousands, per-day, per-month and per-year values, and balances with flows: the most common spreadsheet mistakes."
+  }
+ },
+ "abertura": {
+  "pt": "O Tino passou a manhã num modelo e chegou animado com um resultado estranho: o café que vende bem daria um prejuízo enorme. A Fox pega a caneta: “Antes de olhar as contas, olhe as unidades”.",
+  "en": "Tino spent the morning on a model and came back excited about an odd result: the coffee shop that sells well would make a huge loss. Fox picks up a pen: “Before looking at the maths, look at the units”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Todo número de um modelo tem **unidade** (R$, R$ mil, %, cafés) e, quando é um movimento, **período** (por dia, por mês, por ano).",
+    "en": "Every number in a model has a **unit** (R$, R$ thousand, %, coffees) and, when it's a movement, a **period** (per day, per month, per year)."
+   },
+   {
+    "pt": "Misturar unidades gera erros de mil vezes; misturar períodos, de 12 ou 30 vezes. A regra é simples: escreva a unidade no rótulo e converta **antes** de somar.",
+    "en": "Mixing units creates thousand-fold errors; mixing periods, 12- or 30-fold ones. The rule is simple: write the unit in the label and convert **before** adding up."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Unidade",
+     "en": "Unit"
+    },
+    "def": {
+     "pt": "Em que o número está medido: reais, mil reais, porcentagem, unidades vendidas.",
+     "en": "What the number is measured in: reais, thousands of reais, percent, units sold."
+    },
+    "dia": {
+     "pt": "Um bolo pede 0,5 kg ou 500 g de farinha: o mesmo, em unidades diferentes.",
+     "en": "A cake needs 0.5 kg or 500 g of flour: the same, in different units."
+    },
+    "reserva": {
+     "pt": "Receita de R$ 420 mil pode estar escrita como 420 (R$ mil) ou 420.000 (R$).",
+     "en": "Revenue of R$ 420k can be written as 420 (R$ thousand) or 420,000 (R$)."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Período",
+     "en": "Period"
+    },
+    "def": {
+     "pt": "O intervalo de tempo de um movimento: por dia, por mês, por ano.",
+     "en": "The time span of a movement: per day, per month, per year."
+    },
+    "dia": {
+     "pt": "Salário é por mês; conta de luz também.",
+     "en": "Salary is per month; so is the electricity bill."
+    },
+    "reserva": {
+     "pt": "Aluguel de R$ 4.500 por mês são R$ 54.000 por ano.",
+     "en": "Rent of R$ 4,500 a month is R$ 54,000 a year."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Saldo e fluxo",
+     "en": "Balance and flow"
+    },
+    "def": {
+     "pt": "**Saldo** é uma foto numa data (o caixa em 31/12). **Fluxo** é um filme de um período (a receita de dezembro).",
+     "en": "A **balance** is a snapshot on a date (cash on 31 Dec). A **flow** is a film of a period (December's revenue)."
+    },
+    "dia": {
+     "pt": "Quanto tem na conta hoje (saldo) e quanto entrou no mês (fluxo).",
+     "en": "How much is in the account today (balance) and how much came in this month (flow)."
+    },
+    "reserva": {
+     "pt": "Caixa do Café Lume em 31/12 é saldo; vendas de dezembro são fluxo.",
+     "en": "Café Lume's cash on 31 Dec is a balance; December sales are a flow."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "O contador mandou: **receita anual de 360 (R$ mil)** e **aluguel de R$ 4.000 por mês**. Quanto sobra no ano depois do aluguel?",
+    "en": "The accountant sent: **annual revenue of 360 (R$ thousand)** and **rent of R$ 4,000 a month**. How much is left in the year after rent?"
+   },
+   "passos": [
+    {
+     "pt": "Mesma unidade: 360 mil reais = **R$ 360.000**.",
+     "en": "Same unit: 360 thousand reais = **R$ 360,000**."
+    },
+    {
+     "pt": "Mesmo período: R$ 4.000 por mês × 12 = **R$ 48.000 por ano**.",
+     "en": "Same period: R$ 4,000 a month × 12 = **R$ 48,000 a year**."
+    },
+    {
+     "pt": "Agora sim: 360.000 − 48.000 = **R$ 312.000 por ano**.",
+     "en": "Now we can: 360,000 − 48,000 = **R$ 312,000 a year**."
+    }
+   ],
+   "conclusao": {
+    "pt": "Sem converter, a conta 360 − 4.000 daria −3.640: um absurdo que só aparece porque as unidades não batiam.",
+    "en": "Without converting, 360 − 4,000 would give −3,640: nonsense that only shows up because the units didn't match."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "A receita é de **R$ 30 mil por mês**. Qual a receita do ano?",
+    "en": "Revenue is **R$ 30k a month**. What is the annual revenue?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "R$ 30 mil",
+      "en": "R$ 30k"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Isso é um mês. O ano tem 12.",
+      "en": "That's one month. The year has 12."
+     }
+    },
+    {
+     "texto": {
+      "pt": "R$ 360 mil",
+      "en": "R$ 360k"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: 30 × 12 = 360.",
+      "en": "Right: 30 × 12 = 360."
+     }
+    },
+    {
+     "texto": {
+      "pt": "R$ 2,5 mil",
+      "en": "R$ 2.5k"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Você dividiu por 12. Para ir de mês para ano, multiplica.",
+      "en": "You divided by 12. To go from month to year, multiply."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "Para aquecer: o aluguel do Café Lume é **R$ 4.500 por mês**. Quanto isso dá **por ano**?",
+     "en": "Warm-up: Café Lume's rent is **R$ 4,500 a month**. How much is that **per year**?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 54000,
+    "tol": 0.5,
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 4500,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Esse é o valor de um mês. Um ano tem 12 meses.",
+       "en": "That's one month's amount. A year has 12 months."
+      }
+     },
+     {
+      "valor": 375,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Você dividiu por 12. De mês para ano, multiplica.",
+       "en": "You divided by 12. From month to year, multiply."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "R$ por ano",
+     "en": "R$ per year"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Quantos meses tem um ano?",
+     "en": "How many months are in a year?"
+    },
+    {
+     "pt": "Multiplique o valor mensal por 12.",
+     "en": "Multiply the monthly amount by 12."
+    },
+    {
+     "pt": "Exemplo resolvido: 4.500 × 12 = 54.000 reais por ano.",
+     "en": "Worked example: 4,500 × 12 = 54,000 reais a year."
+    }
+   ],
+   "regra": {
+    "pt": "De mês para ano, × 12; de ano para mês, ÷ 12. Escreva o período no rótulo.",
+    "en": "From month to year, × 12; from year to month, ÷ 12. Write the period in the label."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "Olha que estranho: o café vende bem, mas meu modelo deu **prejuízo de R$ 299.580** no ano!",
+     "en": "Look how weird: the coffee shop sells well, but my model shows a **loss of R$ 299,580** for the year!"
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Onde você acha que está o problema?",
+     "en": "Where do you think the problem is?"
+    },
+    "opcoes": [
+     {
+      "pt": "Na fórmula do lucro",
+      "en": "In the profit formula"
+     },
+     {
+      "pt": "Numa entrada com unidade diferente das outras",
+      "en": "In an input with a different unit from the others"
+     },
+     {
+      "pt": "Os custos estão altos mesmo",
+      "en": "Costs really are high"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "A fórmula receita − custos está certa. O problema é que a receita foi digitada em mil reais e os custos em reais.",
+     "en": "The revenue − costs formula is right. The problem is that revenue was typed in thousands of reais and costs in reais."
+    }
+   },
+   "bancada": {
+    "tipo": "planilha",
+    "titulo": {
+     "pt": "Modelo anual do Tino",
+     "en": "Tino's annual model"
+    },
+    "instrucao": {
+     "pt": "Selecione a célula que causa o erro e confirme.",
+     "en": "Select the cell causing the error and confirm."
+    },
+    "celulas": [
+     {
+      "ref": "B2",
+      "rotulo": {
+       "pt": "Receita anual",
+       "en": "Annual revenue"
+      },
+      "fmt": "num",
+      "valor": 420,
+      "entrada": true,
+      "unidade": {
+       "pt": "R$ mil",
+       "en": "R$ thousand"
+      }
+     },
+     {
+      "ref": "B3",
+      "rotulo": {
+       "pt": "Custos anuais",
+       "en": "Annual costs"
+      },
+      "fmt": "moeda",
+      "valor": 300000,
+      "entrada": true
+     },
+     {
+      "ref": "B4",
+      "rotulo": {
+       "pt": "Lucro anual",
+       "en": "Annual profit"
+      },
+      "fmt": "moeda",
+      "formula": "=B2-B3"
+     }
+    ],
+    "meta": {
+     "tipo": "clicar",
+     "certa": "B2",
+     "fbs": {
+      "B3": {
+       "pt": "Os custos estão em reais, como o resto do modelo. Olhe a unidade de cada rótulo.",
+       "en": "Costs are in reais, like the rest of the model. Check each label's unit."
+      },
+      "B4": {
+       "pt": "A fórmula B2 − B3 está certa. O erro vem de uma das entradas.",
+       "en": "The B2 − B3 formula is right. The error comes from one of the inputs."
+      }
+     }
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "Leia a unidade escrita ao lado de cada número.",
+     "en": "Read the unit written next to each number."
+    },
+    {
+     "pt": "420 o quê? 300.000 o quê?",
+     "en": "420 what? 300,000 what?"
+    },
+    {
+     "pt": "Exemplo resolvido: B2 está em mil reais (420 = R$ 420.000) e B3 em reais. A conta certa é 420.000 − 300.000 = R$ 120.000 de lucro.",
+     "en": "Worked example: B2 is in thousands of reais (420 = R$ 420,000) and B3 in reais. The right calculation is 420,000 − 300,000 = R$ 120,000 profit."
+    }
+   ],
+   "concluir": {
+    "pt": "Com a receita em reais, o lucro anual é R$ 120.000, não um prejuízo.",
+    "en": "With revenue in reais, annual profit is R$ 120,000, not a loss."
+   },
+   "regra": {
+    "pt": "Resultado absurdo? Antes de mexer nas fórmulas, confira as unidades das entradas.",
+    "en": "Absurd result? Before touching the formulas, check the inputs' units."
+   }
+  },
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "O café fatura **R$ 2.000 por dia** e abre **26 dias por mês**. Os custos fixos são **R$ 40.000 por mês**. Quanto sobra **por mês** antes dos custos variáveis?",
+     "en": "The coffee shop takes **R$ 2,000 a day** and opens **26 days a month**. Fixed costs are **R$ 40,000 a month**. How much is left **per month** before variable costs?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 12000,
+    "tol": 0.5,
+    "casas": 0,
+    "erros": [
+     {
+      "valor": -38000,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Você subtraiu um valor mensal de um diário. Leve a receita para o mês primeiro.",
+       "en": "You subtracted a monthly amount from a daily one. Bring revenue to the month first."
+      }
+     },
+     {
+      "valor": 20000,
+      "tol": 0.5,
+      "fb": {
+       "pt": "O café abre 26 dias, não 30.",
+       "en": "The shop opens 26 days, not 30."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "R$ por mês",
+     "en": "R$ per month"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Os dois números precisam estar no mesmo período.",
+     "en": "Both numbers need to be in the same period."
+    },
+    {
+     "pt": "Receita do mês = 2.000 × 26.",
+     "en": "Monthly revenue = 2,000 × 26."
+    },
+    {
+     "pt": "Exemplo resolvido: 2.000 × 26 = 52.000 por mês; 52.000 − 40.000 = R$ 12.000.",
+     "en": "Worked example: 2,000 × 26 = 52,000 a month; 52,000 − 40,000 = R$ 12,000."
+    }
+   ],
+   "regra": {
+    "pt": "Converta para o mesmo período, com os dias de verdade do negócio, antes de somar ou subtrair.",
+    "en": "Convert to the same period, using the business's real days, before adding or subtracting."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "Caso novo: o comitê recebeu números soltos de uma empresa de entregas. Para cada um, diga se é **saldo** (foto numa data) ou **fluxo** (movimento de um período).",
+    "en": "New case: the committee received loose numbers from a delivery company. For each, say whether it's a **balance** (snapshot on a date) or a **flow** (movement over a period)."
+   }
+  ],
+  "bancada": {
+   "tipo": "classificar",
+   "titulo": {
+    "pt": "Números da empresa de entregas",
+    "en": "The delivery company's numbers"
+   },
+   "categorias": [
+    {
+     "id": "sal",
+     "texto": {
+      "pt": "Saldo (numa data)",
+      "en": "Balance (on a date)"
+     }
+    },
+    {
+     "id": "flu",
+     "texto": {
+      "pt": "Fluxo (num período)",
+      "en": "Flow (over a period)"
+     }
+    }
+   ],
+   "itens": [
+    {
+     "texto": {
+      "pt": "**Caixa em 31/12:** R$ 80 mil",
+      "en": "**Cash on 31 Dec:** R$ 80k"
+     },
+     "certa": "sal",
+     "fb": {
+      "pt": "Uma data só: é foto, saldo.",
+      "en": "A single date: a snapshot, a balance."
+     }
+    },
+    {
+     "texto": {
+      "pt": "**Receita de dezembro:** R$ 50 mil",
+      "en": "**December revenue:** R$ 50k"
+     },
+     "certa": "flu",
+     "fb": {
+      "pt": "Acumula ao longo do mês: fluxo.",
+      "en": "It builds up over the month: a flow."
+     }
+    },
+    {
+     "texto": {
+      "pt": "**Dívida com o banco em 30/06:** R$ 120 mil",
+      "en": "**Bank debt on 30 Jun:** R$ 120k"
+     },
+     "certa": "sal",
+     "fb": {
+      "pt": "Quanto se deve naquela data: saldo.",
+      "en": "What's owed on that date: a balance."
+     }
+    },
+    {
+     "texto": {
+      "pt": "**Juros pagos no ano:** R$ 14 mil",
+      "en": "**Interest paid during the year:** R$ 14k"
+     },
+     "certa": "flu",
+     "fb": {
+      "pt": "Movimento de um período: fluxo.",
+      "en": "Movement over a period: a flow."
+     }
+    },
+    {
+     "texto": {
+      "pt": "**Motos na garagem no fim do mês:** 12",
+      "en": "**Motorbikes in the garage at month end:** 12"
+     },
+     "certa": "sal",
+     "fb": {
+      "pt": "Contagem numa data: saldo (não precisa ser dinheiro).",
+      "en": "A count on a date: a balance (it needn't be money)."
+     }
+    }
+   ]
+  },
+  "resposta": {
+   "tipo": "meta"
+  },
+  "pistas": [
+   {
+    "pt": "Tem uma data só (“em 31/12”) ou um período (“no ano”, “de dezembro”)?",
+    "en": "Is there a single date (“on 31 Dec”) or a period (“during the year”, “in December”)?"
+   },
+   {
+    "pt": "Saldo responde “quanto tem?”; fluxo responde “quanto passou?”.",
+    "en": "A balance answers “how much is there?”; a flow answers “how much went through?”."
+   },
+   {
+    "pt": "Exemplo resolvido: caixa, dívida e motos numa data = saldos; receita e juros de um período = fluxos.",
+    "en": "Worked example: cash, debt and motorbikes on a date = balances; revenue and interest over a period = flows."
+   }
+  ],
+  "regra": {
+   "pt": "Saldo é foto numa data; fluxo é filme de um período. Não se somam como se fossem a mesma coisa.",
+   "en": "A balance is a snapshot on a date; a flow is a film of a period. They don't add up as if they were the same thing."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "fox",
+   "pergunta": {
+    "pt": "Um custo é de R$ 1.500 por **semana**. Para somar com custos **mensais**, o que fazer?",
+    "en": "A cost is R$ 1,500 per **week**. To add it to **monthly** costs, what do you do?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Somar direto, R$ 1.500",
+       "en": "Add it directly, R$ 1,500"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Semana e mês são períodos diferentes.",
+       "en": "Week and month are different periods."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Converter para o mês (cerca de 1.500 × 52 ÷ 12 ≈ R$ 6.500) e depois somar",
+       "en": "Convert to the month (about 1,500 × 52 ÷ 12 ≈ R$ 6,500) and then add"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: o ano tem 52 semanas, então o mês tem cerca de 4,33.",
+       "en": "Right: a year has 52 weeks, so a month has about 4.33."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Todo número tem unidade e, se for movimento, período. Escreva os dois no rótulo e converta antes de somar: R$ mil com R$ mil, mês com mês. Saldo é foto numa data; fluxo é filme de um período.",
+  "en": "Every number has a unit and, if it's a movement, a period. Write both in the label and convert before adding: R$ thousand with R$ thousand, month with month. A balance is a snapshot on a date; a flow is a film of a period."
+ }
+}

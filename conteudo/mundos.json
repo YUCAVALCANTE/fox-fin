@@ -1,0 +1,273 @@
+{
+ "versao": 1,
+ "mundos": [
+  {
+   "numero": "01",
+   "nome": "Foundations",
+   "tema": {
+    "pt": "Pergunta, premissas, horizonte e unidades",
+    "en": "Question, assumptions, horizon and units"
+   },
+   "resumo": {
+    "pt": "Separar entradas, cálculos e saídas, e não misturar unidades nem períodos.",
+    "en": "Separate inputs, calculations and outputs, and don't mix units or periods."
+   },
+   "missoes": [
+    "a-pergunta-do-modelo",
+    "unidades-que-nao-se-misturam"
+   ]
+  },
+  {
+   "numero": "02",
+   "nome": "Sheets",
+   "tema": {
+    "pt": "Fórmulas, referências e checagens",
+    "en": "Formulas, references and checks"
+   },
+   "resumo": {
+    "pt": "Construir uma planilha auditável, que se explica e avisa quando algo não fecha.",
+    "en": "Build an auditable spreadsheet that explains itself and warns you when something doesn't add up."
+   },
+   "missoes": [
+    "a-planilha-que-se-explica",
+    "checagens-que-avisam"
+   ]
+  },
+  {
+   "numero": "03",
+   "nome": "Time Value",
+   "tema": {
+    "pt": "Juros compostos, valor presente, VPL e TIR",
+    "en": "Compound interest, present value, NPV and IRR"
+   },
+   "resumo": {
+    "pt": "Comparar fluxos em datas diferentes trazendo tudo para hoje.",
+    "en": "Compare cash flows on different dates by bringing them all to today."
+   },
+   "missoes": [
+    "um-real-hoje-vale-mais",
+    "trazendo-o-futuro-para-hoje"
+   ]
+  },
+  {
+   "numero": "04",
+   "nome": "Economy",
+   "tema": {
+    "pt": "Inflação, juros reais, taxas equivalentes e câmbio",
+    "en": "Inflation, real rates, equivalent rates and exchange rates"
+   },
+   "resumo": {
+    "pt": "Converter premissas sem misturar nominal com real, mês com ano ou real com dólar.",
+    "en": "Convert assumptions without mixing nominal with real, month with year or reais with dollars."
+   },
+   "missoes": [
+    "juros-reais-e-nominais",
+    "mensal-anual-e-cambio"
+   ]
+  }
+ ],
+ "atos": [
+  {
+   "no": {
+    "pt": "Ato I",
+    "en": "Act I"
+   },
+   "nome": "Foundations",
+   "sub": {
+    "pt": "Reconhecer e interpretar",
+    "en": "Recognise and interpret"
+   },
+   "mundos": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05"
+   ]
+  },
+  {
+   "no": {
+    "pt": "Ato II",
+    "en": "Act II"
+   },
+   "nome": "Build",
+   "sub": {
+    "pt": "Aplicar e construir",
+    "en": "Apply and build"
+   },
+   "mundos": [
+    "06",
+    "07",
+    "08",
+    "09",
+    "10"
+   ]
+  },
+  {
+   "no": {
+    "pt": "Ato III",
+    "en": "Act III"
+   },
+   "nome": "Diagnose",
+   "sub": {
+    "pt": "Comparar e diagnosticar",
+    "en": "Compare and diagnose"
+   },
+   "mundos": [
+    "11",
+    "12",
+    "13",
+    "14",
+    "15"
+   ]
+  },
+  {
+   "no": {
+    "pt": "Ato IV",
+    "en": "Act IV"
+   },
+   "nome": "Defend",
+   "sub": {
+    "pt": "Integrar e defender",
+    "en": "Integrate and defend"
+   },
+   "mundos": [
+    "16",
+    "17",
+    "18",
+    "19",
+    "20"
+   ]
+  }
+ ],
+ "futuros": [
+  {
+   "numero": "05",
+   "nome": "Accounting",
+   "tema": {
+    "pt": "DRE, balanço, DFC e competência versus caixa.",
+    "en": "Income statement, balance sheet, cash flow statement and accrual versus cash."
+   }
+  },
+  {
+   "numero": "06",
+   "nome": "Revenue",
+   "tema": {
+    "pt": "Volume, preço, mix, sazonalidade e churn.",
+    "en": "Volume, price, mix, seasonality and churn."
+   }
+  },
+  {
+   "numero": "07",
+   "nome": "Costs",
+   "tema": {
+    "pt": "Custos fixos e variáveis, margem e ponto de equilíbrio.",
+    "en": "Fixed and variable costs, margin and break-even."
+   }
+  },
+  {
+   "numero": "08",
+   "nome": "Working Capital",
+   "tema": {
+    "pt": "Estoque, recebíveis, fornecedores e ciclo de caixa.",
+    "en": "Inventory, receivables, payables and the cash cycle."
+   }
+  },
+  {
+   "numero": "09",
+   "nome": "Assets",
+   "tema": {
+    "pt": "CAPEX, depreciação, amortização e manutenção.",
+    "en": "CAPEX, depreciation, amortisation and maintenance."
+   }
+  },
+  {
+   "numero": "10",
+   "nome": "Funding",
+   "tema": {
+    "pt": "Dívida, amortização, juros, equity e covenants.",
+    "en": "Debt, repayment, interest, equity and covenants."
+   }
+  },
+  {
+   "numero": "11",
+   "nome": "Three Statements",
+   "tema": {
+    "pt": "Integração de DRE, balanço e DFC.",
+    "en": "Linking the income statement, balance sheet and cash flow statement."
+   }
+  },
+  {
+   "numero": "12",
+   "nome": "Planning",
+   "tema": {
+    "pt": "Orçamento, forecast, rolling forecast e variações.",
+    "en": "Budget, forecast, rolling forecast and variances."
+   }
+  },
+  {
+   "numero": "13",
+   "nome": "Project Finance",
+   "tema": {
+    "pt": "VPL, TIR, payback e restrições de caixa.",
+    "en": "NPV, IRR, payback and cash constraints."
+   }
+  },
+  {
+   "numero": "14",
+   "nome": "Cost of Capital",
+   "tema": {
+    "pt": "CAPM, risco país, custo da dívida e WACC.",
+    "en": "CAPM, country risk, cost of debt and WACC."
+   }
+  },
+  {
+   "numero": "15",
+   "nome": "Valuation",
+   "tema": {
+    "pt": "DCF, valor terminal, múltiplos e ponte EV/equity.",
+    "en": "DCF, terminal value, multiples and the EV-to-equity bridge."
+   }
+  },
+  {
+   "numero": "16",
+   "nome": "Scenarios",
+   "tema": {
+    "pt": "Base, otimista, adverso e sensibilidade.",
+    "en": "Base, upside, downside and sensitivity."
+   }
+  },
+  {
+   "numero": "17",
+   "nome": "Risk",
+   "tema": {
+    "pt": "Probabilidade, Monte Carlo e stress tests.",
+    "en": "Probability, Monte Carlo and stress tests."
+   }
+  },
+  {
+   "numero": "18",
+   "nome": "Global",
+   "tema": {
+    "pt": "BRL, USD e EUR; IFRS, CPC e US GAAP.",
+    "en": "BRL, USD and EUR; IFRS, CPC and US GAAP."
+   }
+  },
+  {
+   "numero": "19",
+   "nome": "Audit",
+   "tema": {
+    "pt": "Checagens, documentação, fontes e integridade.",
+    "en": "Checks, documentation, sources and integrity."
+   }
+  },
+  {
+   "numero": "20",
+   "nome": "Committee",
+   "tema": {
+    "pt": "Projeto final e recomendação empresarial.",
+    "en": "Final project and business recommendation."
+   }
+  }
+ ]
+}

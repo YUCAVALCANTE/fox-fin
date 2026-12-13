@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Checagens em planilhas financeiras: aula grátis · Fox.fin</title>
+<meta name="description" content="Aprenda a criar checagens que acendem quando algo não fecha: partes contra o total, caixa contra o extrato e erros de sinal, numa planilha interativa.">
+<link rel="canonical" href="https://yucavalcante.com/fox-fin/aulas/checagens-em-planilhas-financeiras/">
+<meta name="theme-color" content="#1F4D3F">
+<link rel="icon" href="../../img/favicon-48.png" type="image/png">
+<link rel="icon" href="../../img/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Checagens em planilhas financeiras: aula grátis">
+<meta property="og:description" content="Aprenda a criar checagens que acendem quando algo não fecha: partes contra o total, caixa contra o extrato e erros de sinal, numa planilha interativa.">
+<meta property="og:url" content="https://yucavalcante.com/fox-fin/aulas/checagens-em-planilhas-financeiras/">
+<meta property="og:image" content="https://yucavalcante.com/fox-fin/img/og.png">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../css/aula.css?v=1">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Checagens em planilhas financeiras: aula grátis",
+  "description": "Aprenda a criar checagens que acendem quando algo não fecha: partes contra o total, caixa contra o extrato e erros de sinal, numa planilha interativa.",
+  "url": "https://yucavalcante.com/fox-fin/aulas/checagens-em-planilhas-financeiras/",
+  "inLanguage": "pt-BR",
+  "isAccessibleForFree": true,
+  "learningResourceType": [
+   "Lesson",
+   "Game"
+  ],
+  "educationalLevel": "Iniciante",
+  "teaches": [
+   "Checagem",
+   "Conciliação",
+   "Convenção de sinal"
+  ],
+  "image": "https://yucavalcante.com/fox-fin/img/og.png",
+  "isPartOf": {
+   "@type": "Course",
+   "name": "Curso de modelagem financeira grátis · Fox.fin",
+   "url": "https://yucavalcante.com/fox-fin/",
+   "provider": {
+    "@type": "Organization",
+    "name": "Code Fauna",
+    "url": "https://yucavalcante.com/code-fauna/"
+   }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Code Fauna",
+    "item": "https://yucavalcante.com/code-fauna/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Fox.fin",
+    "item": "https://yucavalcante.com/fox-fin/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 3,
+    "name": "Checagens em planilhas financeiras",
+    "item": "https://yucavalcante.com/fox-fin/aulas/checagens-em-planilhas-financeiras/"
+   }
+  ]
+ }
+]
+</script>
+</head>
+<body>
+<a class="pular" href="#aula">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="topo-in">
+    <a class="voltar-cf" href="/code-fauna/" aria-label="Voltar para a Code Fauna"><span aria-hidden="true">&lt; Code Fauna</span></a>
+    <a class="marca" href="../../"><img src="../../img/icone.svg" alt="" width="32" height="32"><span>Fox<em>.fin</em></span></a>
+    <a class="b-jogar" href="../../#/licao/checagens-que-avisam">Praticar no jogo</a>
+  </div>
+</header>
+<main id="aula">
+  <article class="folha">
+    <nav class="trilha" aria-label="Você está em"><a href="../../">Fox.fin</a> › <a href="../../ementa/#ementa">Mundo 02 · <span lang="en">Sheets</span></a></nav>
+    <p class="rotulo">Aula grátis · Mundo 02 · Fórmulas, referências e checagens</p>
+    <h1>Checagens em planilhas financeiras: aula grátis</h1>
+    <p class="lead">Aprenda a criar checagens que acendem quando algo não fecha: partes contra o total, caixa contra o extrato e erros de sinal, numa planilha interativa.</p>
+    <p><a class="cta" href="../../#/licao/checagens-que-avisam">Praticar esta aula jogando: “Checagens que avisam”</a></p>
+
+    <section aria-labelledby="t-ideia">
+      <h2 id="t-ideia">A ideia</h2>
+      <p>Uma <strong>checagem</strong> é uma célula que calcula uma diferença que <strong>deveria dar zero</strong>: soma das partes − total, saldo calculado − saldo do extrato, ativo − passivo − patrimônio.</p>
+      <p>Zero: tudo fecha. Diferente de zero: tem erro em algum lugar, e a checagem já diz o tamanho dele. Um erro de <strong>sinal</strong> (custo positivo onde devia ser negativo) aparece em dobro.</p>
+    </section>
+
+    <section aria-labelledby="t-termos">
+      <h2 id="t-termos">Palavras desta aula</h2>
+      <dl class="termos">
+        <div class="termo"><dt>Checagem</dt><dd><p>Fórmula que deve dar zero quando o modelo está consistente. Acende um alerta se não der.</p><p class="ex"><span>No dia a dia:</span> Conferir o troco: o que você deu − o que custou − o troco = 0.</p><p class="ex"><span>No Instituto Meridian:</span> Soma dos trimestres − total do ano = 0.</p></dd></div>
+        <div class="termo"><dt>Conciliação</dt><dd><p>Comparar o número da planilha com um documento externo (extrato, nota, relatório) e explicar a diferença.</p><p class="ex"><span>No dia a dia:</span> Bater o extrato do banco com o que você anotou de gastos.</p><p class="ex"><span>No Instituto Meridian:</span> O saldo calculado do Café Lume bate com o extrato?</p></dd></div>
+        <div class="termo"><dt>Convenção de sinal</dt><dd><p>Uma regra única para entradas e saídas de dinheiro (por exemplo: receitas positivas, custos negativos) seguida na planilha inteira.</p><p class="ex"><span>No dia a dia:</span> No extrato, débito aparece com sinal de menos.</p><p class="ex"><span>No Instituto Meridian:</span> Um custo de R$ 4.000 lançado como +4.000 deixa o lucro R$ 8.000 alto demais.</p></dd></div>
+      </dl>
+    </section>
+
+    <section aria-labelledby="t-ex">
+      <h2 id="t-ex">Exemplo resolvido</h2>
+      <p>Receita mensal de um quiosque: <strong>jan 10.000, fev 12.000, mar 11.000</strong>. O contador informa <strong>33.000</strong> no trimestre.</p>
+      <ol>
+        <li>Soma das partes: 10.000 + 12.000 + 11.000 = <strong>33.000</strong>.</li>
+        <li>Checagem: soma − total = 33.000 − 33.000 = <strong>0</strong> ✓.</li>
+        <li>Se março tivesse sido digitado 1.100, a checagem daria <strong>−9.900</strong>: o tamanho exato do erro.</li>
+      </ol>
+      <p class="conclusao">A checagem não diz onde está o erro, mas diz que ele existe e quanto vale. Isso já encurta a busca.</p>
+    </section>
+
+    <section class="diario" aria-labelledby="t-diario">
+      <h2 id="t-diario">Para levar no caderno</h2>
+      <p class="regra">Checagem é uma fórmula que deve dar zero: soma das partes − total, calculado − extrato, soma das partes − 100%. Se acender, a diferença diz o tamanho do erro. Concilie com o documento e siga uma convenção de sinal única (erro de sinal aparece em dobro).</p>
+      <ul>
+        <li>Toda soma importante ganha uma checagem contra o total de um documento. Se não der zero, a diferença diz o tamanho do erro.</li>
+        <li>Erro de sinal aparece em dobro. Uma convenção de sinal única evita boa parte deles.</li>
+        <li>Concilie com o documento: a checagem zerar não basta se o número corrigido não for o do extrato.</li>
+        <li>Partes de um todo ganham uma checagem “soma − 100%”. Funciona para rateios, mix de vendas e cenários com pesos.</li>
+      </ul>
+    </section>
+
+    <section class="pratique" aria-labelledby="t-prat">
+      <h2 id="t-prat">Agora, na prática</h2>
+      <p>No jogo, antes de cada simulação você faz uma previsão e diz o quanto tem certeza. Depois mexe na bancada, compara com o que previu e resolve um caso novo sem ajuda. Grátis, sem instalar nada e sem precisar de conta.</p>
+      <p><a class="cta" href="../../#/licao/checagens-que-avisam">Jogar “Checagens que avisam”</a> <a class="cta fantasma" href="../../">Ver o mapa do jogo</a></p>
+    </section>
+
+    <details class="em-ingles" lang="en">
+      <summary>In English: Checks in financial spreadsheets: free lesson</summary>
+      <div>
+        <p>Learn to build checks that light up when something doesn&#x27;t add up: parts against the total, cash against the bank statement and sign errors.</p>
+        <p>A <strong>check</strong> is a cell that calculates a difference that <strong>should be zero</strong>: sum of parts − total, calculated balance − statement balance, assets − liabilities − equity.</p>
+        <p>Zero: it all adds up. Not zero: there&#x27;s an error somewhere, and the check already tells you its size. A <strong>sign</strong> error (a positive cost where it should be negative) shows up doubled.</p>
+        <p class="regra">A check is a formula that should be zero: sum of parts − total, calculated − statement, sum of shares − 100%. If it lights up, the difference tells you the size of the error. Reconcile with the document and follow a single sign convention (a sign error shows up doubled).</p>
+        <p><a href="../../?lang=en#/licao/checagens-que-avisam">Practise it in the game</a></p>
+      </div>
+    </details>
+
+    <nav class="outras" aria-labelledby="t-outras">
+      <h2 id="t-outras">Outras aulas do Fox.fin</h2>
+      <ol>
+        <li><a href="../o-que-e-modelo-financeiro/">Mundo 01 · O que é modelo financeiro</a></li>
+        <li><a href="../unidades-e-periodos-em-modelos-financeiros/">Mundo 01 · Unidades e períodos em planilhas</a></li>
+        <li><a href="../formulas-e-referencias-em-planilhas/">Mundo 02 · Fórmulas e referências em planilhas</a></li>
+        <li aria-current="page"><span>Mundo 02 · Checagens em planilhas financeiras</span></li>
+        <li><a href="../juros-simples-e-compostos/">Mundo 03 · Juros simples e compostos</a></li>
+        <li><a href="../vpl-e-tir/">Mundo 03 · VPL e TIR, valor presente líquido</a></li>
+        <li><a href="../juros-reais-e-nominais/">Mundo 04 · Juros reais e nominais, inflação</a></li>
+        <li><a href="../taxa-equivalente-mensal-anual-e-cambio/">Mundo 04 · Taxa equivalente mensal e anual</a></li>
+      </ol>
+      <p><a href="../../ementa/#ementa">Ver a ementa completa (16 mundos)</a></p>
+    </nav>
+  </article>
+</main>
+<footer class="rodape">
+  <p>Fox.fin faz parte da <a href="/code-fauna/">Code Fauna</a>: jogos educacionais gratuitos e open source. Conteúdo sob CC BY-NC-SA 4.0. Os casos e números são fictícios, para ensinar, e não são recomendação de investimento.</p>
+  <p><a href="/code-fauna/privacidade/">Privacidade</a> · <a href="/code-fauna/termos/">Termos de uso</a></p>
+</footer>
+</body>
+</html>

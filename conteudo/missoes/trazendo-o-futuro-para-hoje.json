@@ -1,0 +1,522 @@
+{
+ "id": "trazendo-o-futuro-para-hoje",
+ "mundo": "03",
+ "quem": "fox",
+ "titulo": {
+  "pt": "Trazendo o futuro para hoje",
+  "en": "Bringing the future to today"
+ },
+ "seo": {
+  "slug": "vpl-e-tir",
+  "titulo": {
+   "pt": "VPL e TIR, valor presente líquido: aula grátis",
+   "en": "NPV and IRR, net present value: free lesson"
+  },
+  "descricao": {
+   "pt": "Aprenda VPL e TIR do zero: desenhe a linha do tempo dos fluxos de caixa e mexa na taxa de desconto de um projeto fictício até o VPL zerar.",
+   "en": "Learn NPV and IRR from scratch: draw the cash flow timeline and move a fictional project's discount rate until NPV hits zero."
+  }
+ },
+ "abertura": {
+  "pt": "Chegou o primeiro caso de verdade do comitê: a Praça Aurora quer abrir um novo espaço numa concessão comercial. Investe R$ 300 mil hoje e espera R$ 100 mil por ano, por quatro anos. A Fox pega o giz: “Primeiro, a linha do tempo”.",
+  "en": "The committee's first real case has arrived: Praça Aurora wants to open a new space in a retail concession. It invests R$ 300k today and expects R$ 100k a year for four years. Fox picks up the chalk: “First, the timeline”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Para comparar dinheiro de datas diferentes, traga tudo para a **mesma data**, hoje, descontando cada fluxo: VP = fluxo ÷ (1 + i)ᵗ.",
+    "en": "To compare money from different dates, bring it all to the **same date**, today, discounting each flow: PV = flow ÷ (1 + i)ᵗ."
+   },
+   {
+    "pt": "O **VPL** soma esses valores presentes, com o investimento negativo na data zero. VPL positivo: o projeto rende mais que a taxa exigida. A **TIR** é a taxa que faz o VPL dar zero. E sempre: desenhe a **linha do tempo** antes de calcular.",
+    "en": "**NPV** adds up those present values, with the investment negative at date zero. Positive NPV: the project earns more than the required rate. **IRR** is the rate that makes NPV zero. And always: draw the **timeline** before calculating."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Linha do tempo",
+     "en": "Timeline"
+    },
+    "def": {
+     "pt": "O desenho dos fluxos em suas datas: saídas para baixo, entradas para cima. Evita errar quando cada fluxo acontece.",
+     "en": "A drawing of the flows on their dates: outflows down, inflows up. It stops you getting wrong when each flow happens."
+    },
+    "dia": {
+     "pt": "Um calendário com as parcelas de uma compra.",
+     "en": "A calendar with the instalments of a purchase."
+    },
+    "reserva": {
+     "pt": "Ano 0: −300 mil; anos 1 a 4: +100 mil, no fim de cada ano.",
+     "en": "Year 0: −300k; years 1 to 4: +100k, at the end of each year."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Taxa de desconto",
+     "en": "Discount rate"
+    },
+    "def": {
+     "pt": "O retorno mínimo exigido para aceitar o projeto, usado para trazer os fluxos a valor presente.",
+     "en": "The minimum return required to accept the project, used to bring flows to present value."
+    },
+    "dia": {
+     "pt": "O quanto você ganharia deixando o dinheiro aplicado.",
+     "en": "What you'd earn by leaving the money invested."
+    },
+    "reserva": {
+     "pt": "O comitê exige 12% ao ano (taxa hipotética do caso).",
+     "en": "The committee requires 12% a year (the case's hypothetical rate)."
+    }
+   },
+   {
+    "termo": {
+     "pt": "VPL",
+     "en": "NPV"
+    },
+    "def": {
+     "pt": "Valor presente líquido: soma dos valores presentes de todos os fluxos, investimento incluído.",
+     "en": "Net present value: the sum of the present values of all flows, investment included."
+    },
+    "dia": {
+     "pt": "Se trocar tudo por dinheiro de hoje, sobra ou falta?",
+     "en": "If you swap everything for today's money, is there a surplus or a shortfall?"
+    },
+    "reserva": {
+     "pt": "VPL da Praça Aurora a 12%: cerca de R$ 3.735.",
+     "en": "Praça Aurora's NPV at 12%: about R$ 3,735."
+    }
+   },
+   {
+    "termo": {
+     "pt": "TIR",
+     "en": "IRR"
+    },
+    "def": {
+     "pt": "Taxa interna de retorno: a taxa que zera o VPL. Se for maior que a taxa exigida, o VPL é positivo.",
+     "en": "Internal rate of return: the rate that brings NPV to zero. If it's above the required rate, NPV is positive."
+    },
+    "dia": {
+     "pt": "O rendimento “embutido” no projeto.",
+     "en": "The return “built into” the project."
+    },
+    "reserva": {
+     "pt": "TIR da Praça Aurora: cerca de 12,59% ao ano.",
+     "en": "Praça Aurora's IRR: about 12.59% a year."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Praça Aurora: **−R$ 300.000** hoje e **+R$ 100.000** no fim de cada ano, por 4 anos, sem valor residual. Taxa: **12% ao ano**.",
+    "en": "Praça Aurora: **−R$ 300,000** today and **+R$ 100,000** at the end of each year, for 4 years, no residual value. Rate: **12% a year**."
+   },
+   "bancada": {
+    "tipo": "fluxo",
+    "fluxos": [
+     -300000,
+     100000,
+     100000,
+     100000,
+     100000
+    ],
+    "taxa": 12,
+    "taxaMax": 30,
+    "passo": 0.05,
+    "periodo": {
+     "pt": "ano",
+     "en": "year"
+    },
+    "titulo": {
+     "pt": "Linha do tempo da Praça Aurora",
+     "en": "Praça Aurora timeline"
+    },
+    "editavel": false
+   },
+   "passos": [
+    {
+     "pt": "Ano 1: 100.000 ÷ 1,12 = 89.286. Ano 2: 100.000 ÷ 1,12² = 79.719.",
+     "en": "Year 1: 100,000 ÷ 1.12 = 89,286. Year 2: 100,000 ÷ 1.12² = 79,719."
+    },
+    {
+     "pt": "Ano 3: 71.178. Ano 4: 63.552. Somando: **303.735**.",
+     "en": "Year 3: 71,178. Year 4: 63,552. Adding up: **303,735**."
+    },
+    {
+     "pt": "VPL = 303.735 − 300.000 = **R$ 3.735**. Positivo, mas por pouco.",
+     "en": "NPV = 303,735 − 300,000 = **R$ 3,735**. Positive, but barely."
+    }
+   ],
+   "conclusao": {
+    "pt": "Os R$ 400 mil recebidos valem só R$ 303,7 mil hoje. O projeto passa nos 12%, com uma folga pequena. Premissas fictícias, não recomendação de investimento.",
+    "en": "The R$ 400k received is worth only R$ 303.7k today. The project clears 12%, with a small margin. Fictional assumptions, not investment advice."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "O VPL da Praça Aurora a 12% deu **R$ 3.735**. Isso quer dizer…",
+    "en": "Praça Aurora's NPV at 12% came to **R$ 3,735**. That means…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "O projeto lucra R$ 3.735 por ano",
+      "en": "The project makes R$ 3,735 a year"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "VPL não é lucro anual: é o que sobra, em dinheiro de hoje, depois de pagar o investimento e os 12%.",
+      "en": "NPV isn't annual profit: it's what's left, in today's money, after paying back the investment and the 12%."
+     }
+    },
+    {
+     "texto": {
+      "pt": "O projeto rende um pouco mais que os 12% exigidos",
+      "en": "The project earns a little more than the required 12%"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: VPL positivo = rende acima da taxa. A TIR é 12,59%, logo acima.",
+      "en": "Right: positive NPV = earns above the rate. IRR is 12.59%, just above."
+     }
+    },
+    {
+     "texto": {
+      "pt": "O projeto rende exatamente 12%",
+      "en": "The project earns exactly 12%"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Exatamente 12% daria VPL zero.",
+      "en": "Exactly 12% would give zero NPV."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "Um fluxo de cada vez. Quanto valem **hoje** os **R$ 100.000** que chegam **daqui a 1 ano**, a **12% ao ano**?",
+     "en": "One flow at a time. What are the **R$ 100,000** arriving **in 1 year** worth **today**, at **12% a year**?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 89285.714286,
+    "tol": 1,
+    "casas": 2,
+    "erros": [
+     {
+      "valor": 88000,
+      "tol": 1,
+      "fb": {
+       "pt": "Tirar 12% não é descontar. Divida por 1,12.",
+       "en": "Taking off 12% isn't discounting. Divide by 1.12."
+      }
+     },
+     {
+      "valor": 112000,
+      "tol": 1,
+      "fb": {
+       "pt": "Você levou para o futuro. Para trazer a hoje, divida.",
+       "en": "You moved it to the future. To bring it to today, divide."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "R$",
+     "en": "R$"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "VP = fluxo ÷ (1 + i)ᵗ, com t = 1.",
+     "en": "PV = flow ÷ (1 + i)ᵗ, with t = 1."
+    },
+    {
+     "pt": "100.000 ÷ 1,12.",
+     "en": "100,000 ÷ 1.12."
+    },
+    {
+     "pt": "Exemplo resolvido: 100.000 ÷ 1,12 ≈ R$ 89.285,71.",
+     "en": "Worked example: 100,000 ÷ 1.12 ≈ R$ 89,285.71."
+    }
+   ],
+   "regra": {
+    "pt": "Cada fluxo é descontado pela sua data: ÷ (1 + i) elevado ao número de períodos até ele.",
+    "en": "Each flow is discounted by its date: ÷ (1 + i) raised to the number of periods until it."
+   }
+  },
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "VPL positivo a 12%, ótimo. Mas eu quero saber **até que taxa** esse projeto aguenta. Ache a taxa em que o VPL zera.",
+     "en": "Positive NPV at 12%, great. But I want to know **up to what rate** this project holds. Find the rate where NPV is zero."
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Se a taxa exigida subir de 12% para 15%, o VPL…",
+     "en": "If the required rate rises from 12% to 15%, NPV…"
+    },
+    "opcoes": [
+     {
+      "pt": "Sobe",
+      "en": "Rises"
+     },
+     {
+      "pt": "Cai e fica negativo",
+      "en": "Falls and turns negative"
+     },
+     {
+      "pt": "Não muda: os fluxos são os mesmos",
+      "en": "Doesn't change: the flows are the same"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "Taxa maior desconta mais os fluxos futuros. A 15% o VPL vai a cerca de −R$ 14.502.",
+     "en": "A higher rate discounts future flows more. At 15% NPV goes to about −R$ 14,502."
+    }
+   },
+   "bancada": {
+    "tipo": "fluxo",
+    "fluxos": [
+     -300000,
+     100000,
+     100000,
+     100000,
+     100000
+    ],
+    "taxa": 12,
+    "taxaMax": 30,
+    "passo": 0.05,
+    "periodo": {
+     "pt": "ano",
+     "en": "year"
+    },
+    "titulo": {
+     "pt": "Linha do tempo da Praça Aurora",
+     "en": "Praça Aurora timeline"
+    },
+    "instrucao": {
+     "pt": "Mexa na taxa até o VPL ficar perto de zero (entre −R$ 400 e +R$ 400).",
+     "en": "Move the rate until NPV is close to zero (between −R$ 400 and +R$ 400)."
+    },
+    "meta": {
+     "tipo": "zero",
+     "tol": 400
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "numero",
+    "valor": 12.589832,
+    "tol": 0.05,
+    "casas": 2,
+    "erros": [
+     {
+      "valor": 12,
+      "tol": 0.04,
+      "fb": {
+       "pt": "12% é a taxa exigida, onde o VPL ainda é positivo. A TIR é onde ele zera.",
+       "en": "12% is the required rate, where NPV is still positive. IRR is where it hits zero."
+      }
+     },
+     {
+      "valor": 33.333333,
+      "tol": 0.5,
+      "fb": {
+       "pt": "100 ÷ 300 ignora o tempo. A TIR é a taxa que zera o VPL na linha do tempo.",
+       "en": "100 ÷ 300 ignores time. IRR is the rate that zeros NPV on the timeline."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "% ao ano",
+     "en": "% a year"
+    },
+    "pergunta": {
+     "pt": "Então, qual é a TIR do projeto, em % ao ano (duas casas)?",
+     "en": "So what is the project's IRR, in % a year (two decimals)?"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Comece em 12% e suba aos poucos: o VPL vai diminuindo.",
+     "en": "Start at 12% and go up gradually: NPV keeps falling."
+    },
+    {
+     "pt": "Entre 12,5% e 12,7% o VPL troca de sinal.",
+     "en": "Between 12.5% and 12.7% NPV changes sign."
+    },
+    {
+     "pt": "Exemplo resolvido: a 12,60% o VPL dá cerca de −R$ 64. A TIR é ≈ 12,59% ao ano.",
+     "en": "Worked example: at 12.60% NPV is about −R$ 64. IRR ≈ 12.59% a year."
+    }
+   ],
+   "regra": {
+    "pt": "A TIR é a taxa que zera o VPL. TIR acima da taxa exigida ⇔ VPL positivo (para um investimento seguido de entradas).",
+    "en": "IRR is the rate that zeros NPV. IRR above the required rate ⇔ positive NPV (for an investment followed by inflows)."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "E se a demanda vier mais fraca e o fluxo cair para **R$ 85.000 por ano**, nos mesmos 4 anos, a 12%? Qual fica o VPL?",
+     "en": "What if demand comes in weaker and the flow drops to **R$ 85,000 a year**, over the same 4 years, at 12%? What's the NPV then?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": -41825.305537,
+    "tol": 2,
+    "casas": 2,
+    "erros": [
+     {
+      "valor": 40000,
+      "tol": 2,
+      "fb": {
+       "pt": "Assim você somou sem descontar. Cada R$ 85 mil precisa ser trazido a hoje.",
+       "en": "That adds without discounting. Each R$ 85k has to be brought to today."
+      }
+     },
+     {
+      "valor": 3174.694463,
+      "tol": 2,
+      "fb": {
+       "pt": "O VPL não cai na mesma proporção dos fluxos: o investimento de R$ 300 mil continua inteiro.",
+       "en": "NPV doesn't fall in proportion to the flows: the R$ 300k investment stays whole."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "R$",
+     "en": "R$"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Os 4 fatores de desconto a 12% somam 3,0373 (o fator de anuidade).",
+     "en": "The 4 discount factors at 12% add up to 3.0373 (the annuity factor)."
+    },
+    {
+     "pt": "VPL = 85.000 × 3,0373 − 300.000.",
+     "en": "NPV = 85,000 × 3.0373 − 300,000."
+    },
+    {
+     "pt": "Exemplo resolvido: 85.000 × 3,037349 = 258.174,69; menos 300.000 = −R$ 41.825,31.",
+     "en": "Worked example: 85,000 × 3.037349 = 258,174.69; minus 300,000 = −R$ 41,825.31."
+    }
+   ],
+   "concluir": {
+    "pt": "Uma queda de 15% na demanda tira o VPL de +R$ 3.735 para −R$ 41.825. A margem pequena pede teste de sensibilidade antes de qualquer recomendação.",
+    "en": "A 15% drop in demand takes NPV from +R$ 3,735 to −R$ 41,825. The small margin calls for a sensitivity test before any recommendation."
+   },
+   "regra": {
+    "pt": "VPL positivo e pequeno é frágil: teste o que acontece se a premissa principal (demanda) piorar.",
+    "en": "A small positive NPV is fragile: test what happens if the main assumption (demand) gets worse."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "Caso novo: uma **lavanderia** investe **R$ 50.000** hoje e recebe **R$ 20.000** no fim de cada um dos próximos **3 anos**. Taxa de **10% ao ano**. Qual o VPL?",
+    "en": "New case: a **laundry** invests **R$ 50,000** today and receives **R$ 20,000** at the end of each of the next **3 years**. Rate: **10% a year**. What's the NPV?"
+   }
+  ],
+  "resposta": {
+   "tipo": "numero",
+   "valor": -262.96018,
+   "tol": 2,
+   "casas": 2,
+   "erros": [
+    {
+     "valor": 10000,
+     "tol": 2,
+     "fb": {
+      "pt": "Isso é 3 × 20.000 − 50.000, sem descontar. Traga cada fluxo a hoje.",
+      "en": "That's 3 × 20,000 − 50,000, without discounting. Bring each flow to today."
+     }
+    },
+    {
+     "valor": 16200.0,
+     "tol": 2,
+     "fb": {
+      "pt": "Você multiplicou em vez de dividir. Valor presente divide por (1 + i)ᵗ.",
+      "en": "You multiplied instead of dividing. Present value divides by (1 + i)ᵗ."
+     }
+    }
+   ],
+   "unidade": {
+    "pt": "R$",
+    "en": "R$"
+   }
+  },
+  "pistas": [
+   {
+    "pt": "Desenhe: ano 0 = −50.000; anos 1, 2 e 3 = +20.000.",
+    "en": "Draw it: year 0 = −50,000; years 1, 2 and 3 = +20,000."
+   },
+   {
+    "pt": "20.000 ÷ 1,1 + 20.000 ÷ 1,21 + 20.000 ÷ 1,331.",
+    "en": "20,000 ÷ 1.1 + 20,000 ÷ 1.21 + 20,000 ÷ 1.331."
+   },
+   {
+    "pt": "Exemplo resolvido: 18.181,82 + 16.528,93 + 15.026,30 = 49.737,04; menos 50.000 = −R$ 262,96. Por pouco, o projeto não paga os 10%.",
+    "en": "Worked example: 18,181.82 + 16,528.93 + 15,026.30 = 49,737.04; minus 50,000 = −R$ 262.96. By a hair, the project doesn't pay the 10%."
+   }
+  ],
+  "regra": {
+   "pt": "Recebe R$ 60 mil por R$ 50 mil e mesmo assim o VPL é negativo: o tempo custa. Sempre desconte antes de comparar.",
+   "en": "It gets R$ 60k back for R$ 50k and NPV is still negative: time costs. Always discount before comparing."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "vera",
+   "pergunta": {
+    "pt": "Um projeto tem TIR de 9% e o comitê exige 12%. O VPL a 12% é…",
+    "en": "A project has a 9% IRR and the committee requires 12%. NPV at 12% is…"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Negativo",
+       "en": "Negative"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: a TIR abaixo da taxa exigida dá VPL negativo.",
+       "en": "Right: IRR below the required rate gives negative NPV."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Positivo",
+       "en": "Positive"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Só seria positivo se a TIR passasse dos 12%.",
+       "en": "It would only be positive if IRR were above 12%."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Desenhe a linha do tempo. Traga cada fluxo a hoje: VP = fluxo ÷ (1 + i)ᵗ. VPL = soma dos VPs com o investimento; positivo, rende acima da taxa. TIR é a taxa que zera o VPL. VPL pequeno é frágil: teste a sensibilidade.",
+  "en": "Draw the timeline. Bring each flow to today: PV = flow ÷ (1 + i)ᵗ. NPV = sum of PVs including the investment; positive means it earns above the rate. IRR is the rate that zeros NPV. A small NPV is fragile: test the sensitivity."
+ }
+}
