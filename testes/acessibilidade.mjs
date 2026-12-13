@@ -82,7 +82,7 @@ for (const [modo, opts] of [
   await p.goto(BASE); await p.waitForSelector('.painel-jornada'); await auditar(p, 'início, primeira visita');
   if (modo === 'computador') await focoVisivel(p, 'início');
   await p.evaluate(s => localStorage.setItem('fox-fin:v1', JSON.stringify(s)), S);
-  await p.reload(); await p.waitForSelector('.missao-link.concluida'); await auditar(p, 'início com progresso (20 mundos)');
+  await p.reload(); await p.waitForSelector('.missao-link.concluida', { state: 'attached' }); await auditar(p, 'início com progresso (20 mundos)');
 
   // lição em tela focada, passo a passo
   const id0 = IDS[6], d0 = DEF[id0];

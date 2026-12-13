@@ -46,3 +46,21 @@ Em `docs/capturas/uiux/`: início no celular (PT e EN), lição, bancada, acerto
 
 - O início no celular rola bastante por causa do mapa dos 20 mundos. É o mesmo padrão do Coral e do Silk (mapa da jornada inteira), então ficou assim.
 - Teste de teclado virtual cobrindo campo de digitação: conferido só no emulador; vale olhar num celular real.
+
+## Redesenho visual (13/12/2026, segunda rodada)
+
+Pedido: a tela inicial parecia genérica ("um quadradão"); o jogo fala de instituto, então tinha que parecer um instituto. Régua: o Silk.web.
+
+| # | Gravidade | Problema | Correção |
+|---|---|---|---|
+| 13 | Alta | Mapa dos mundos em cartões quadrados, igual a outros jogos, sem cara de lugar | O mapa virou o prédio do Instituto Meridian em corte: 4 andares (atos) de 5 salas (mundos). A sala atual fica acesa com a Fox e a placa "Você está aqui"; as do MVP ainda trancadas ficam com a luz apagada e a porta fechada; as que vêm nas próximas versões ficam com as cortinas fechadas. Clicar numa sala abre a sala na lista |
+| 14 | Alta | Lista dos 20 mundos em grade de cartões | Cada ato é um andar (Térreo, 1º, 2º, 3º) e cada mundo uma sala com nome próprio (Sala das Perguntas, Cofre do Tempo, Auditório do Comitê...), porta desenhada e estado (concluída, você está aqui, porta trancada, em breve). A sala atual já vem aberta |
+| 15 | Alta | Raposa com traço simples e chapado | Raposa redesenhada: cabeça com tufos nas bochechas, degradê no pelo, olhos com íris e brilho, óculos com reflexo, terno verde do instituto com lapelas, camisa, gravata azul e lenço cobre. Continua piscando, respirando, abanando a cauda, olhando o ponteiro e reagindo |
+| 16 | Média | Cena de abertura era a raposa sobre uma barra marrom com dois ícones | Escritório da Fox: janela com a cidade ao amanhecer e a torre do instituto, luz entrando, estante, planta, luminária, planilha e café com vapor. A Fox fica atrás da mesa |
+| 17 | Média | Tino, Vera e o Comitê eram só ícones num círculo | Retratos de verdade no mesmo estilo: Tino é uma lebre analista aprendiz (crachá e camisa azul), Vera uma texuga mentora (óculos de meia-lua com cordão e lenço cobre) e o Comitê é presidido por um cervo de terno e gravata-borboleta |
+
+As espécies de Tino, Vera e do presidente do Comitê não estão no GDD (que só define a Fox); foram escolhidas para não repetir mascotes de outros jogos da coleção.
+
+Conferido depois: axe 0 problemas (computador, celular, 320 px), 320 px sem rolagem lateral, alvos de 44 px no celular, animações novas (vapor, folhas, nuvens, janelas, estrelas, bandeira, sala atual) paradas com "reduzir movimento". As cópias estáticas da Fox (ementa, certificado, imagem de compartilhamento) saem do mesmo desenho por `ferramentas/extrair_raposa.mjs`.
+
+Capturas em `docs/capturas/redesenho/`.
