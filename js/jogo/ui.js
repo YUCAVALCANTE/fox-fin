@@ -1,6 +1,6 @@
 // Fox.fin: peças de tela.
 import { t, tx, L, getLang } from './i18n.js';
-import { foxAnimado, retratoVivo } from './mascote.js';
+import { foxAnimado, retratoVivo, reagirTodos } from './mascote.js';
 import { milhar } from './logica.js';
 import { tocar } from './sons.js';
 
@@ -74,7 +74,7 @@ export function retorno(tipo, titulo, ...texto) {
   // A Fox reage junto: comemora no acerto e inclina a cabeça, pensando, no erro.
   const ave = foxAnimado({ tamanho: 'mini' });
   tocar(tipo === 'ok' ? 'acerto' : 'erro');
-  requestAnimationFrame(() => requestAnimationFrame(() => ave.reagir(tipo === 'ok' ? 'feliz' : 'pensa')));
+  requestAnimationFrame(() => requestAnimationFrame(() => reagirTodos(tipo === 'ok' ? 'feliz' : 'pensa')));
   return h('div', { class: `retorno retorno-${tipo} retorno-com-ave`, role: tipo === 'nao' ? 'alert' : 'status' }, ave.el, h('div', { class: 'retorno-corpo' }, ...corpo));
 }
 

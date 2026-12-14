@@ -159,9 +159,10 @@ async function jogarMissao(p, id) {
   ok(/Começar a jornada/.test(await p.locator('.btn-jornada').innerText()), 'botão "Começar a jornada"');
   ok((await p.locator('.btn-jornada').getAttribute('href')) === '#/licao/a-pergunta-do-modelo', 'a jornada começa pela primeira lição');
   ok(/Nível 1/.test(await p.locator('.nivel-linha').innerText()) && /XP/.test(await p.locator('.placar').innerText()) && /dias? seguidos?/.test(await p.locator('.placar').innerText()), 'placar com nível, XP e sequência');
-  ok(await p.locator('.instituto .sala').count() === 20, 'instituto com as 20 salas (mundos)');
+  ok(await p.locator('.instituto .porta').count() === 20, 'instituto com as 20 portas (salas = mundos)');
+  ok(await p.locator('.foco-mesa-fox').count() === 0, 'tela inicial sem a mesa das telas focadas');
   ok(await p.locator('.predio-meridian .pm-sala').count() === 20, 'prédio do instituto desenhado com 20 salas');
-  ok(await p.locator('.instituto .sala-breve').count() === 16, 'salas 05 a 20 em breve');
+  ok(await p.locator('.instituto .porta-breve').count() === 16, 'salas 05 a 20 em breve');
   ok(await p.locator('.missao-link.travada').count() === IDS.length - 1, 'missões em ordem: só a primeira liberada');
   await p.goto(`${BASE}#/missao/checagens-que-avisam`);
   await p.waitForSelector('.painel-jornada');
@@ -199,7 +200,7 @@ async function jogarMissao(p, id) {
 
   // inglês
   await p.goto(`${BASE}?lang=en#/`);
-  await p.waitForSelector('.salas');
+  await p.waitForSelector('.portas');
   ok(/Meridian Institute/.test(await p.locator('.instituto h2').first().innerText()), 'tela em inglês');
 
   // celular sem rolagem lateral, numa missão com mapa

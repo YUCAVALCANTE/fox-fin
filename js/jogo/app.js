@@ -4,7 +4,7 @@
 import { t, tx, L, setLang, getLang } from './i18n.js';
 import { h, s, anunciar, limpar, retrato, rico, retorno } from './ui.js';
 import { foxAnimado, retratoVivo } from './mascote.js';
-import { escritorio, predio, estadosMundos, sala, ANDARES } from './cena.js';
+import { escritorio, predio, estadosMundos, sala, ANDARES, faixaSala } from './cena.js';
 import { abrirFoco, fecharFoco } from './foco.js';
 import { xpTotal, nivelAtual, sequencia, liberada, proxima, feita } from './jornada.js';
 import * as E from './estado.js';
@@ -172,21 +172,20 @@ function telaInicio() {
   const jogaveis = Object.fromEntries(C.mundos.map(m => [m.numero, m]));
   const futuros = Object.fromEntries((C.futuros || []).map(m => [m.numero, m]));
   const est = estadosMundos(C, st);
-  const blocoSala = numero => {
+  // Cada andar é um corredor com 5 portas; a porta de uma sala jogável abre o painel com as missões dela
+  const portaSala = numero => {
     const m = jogaveis[numero], e = est[numero];
-    const cab = (extra) => h('span', { class: 'sala-cab' },
-      h('span', { class: 'sala-porta', 'aria-hidden': 'true' }, h('span', { class: 'sala-num' }, numero)),
-      h('span', { class: 'sala-txt' },
-        h('span', { class: 'sala-nome' }, sala(numero)),
-        h('span', { class: 'sala-tema' }, h('span', { lang: 'en' }, (m || futuros[numero]).nome), ' · ', tx((m || futuros[numero]).tema))),
-      extra);
-    if (!m) {
-      return h('li', { class: 'sala sala-breve', id: `sala-${numero}` },
-        h('div', { class: 'sala-fechada' }, cab(h('span', { class: 'sala-estado' }, h('span', { 'aria-hidden': 'true' }, '🔒 '), t('emBreve')))));
-    }
-    const rotulo = { completo: L('Concluída', 'Completed'), atual: L('Você está aqui', 'You are here'), travado: L('Porta trancada', 'Door locked') }[e.estado];
-    const det = h('details', { class: `sala sala-${e.estado}`, id: `sala-${numero}`, open: e.estado === 'atual' ? '' : null },
-      h('summary', {}, cab(h('span', { class: 'sala-estado' }, rotulo, h('span', { class: 'sala-progresso' }, ` · ${e.feitos}/${e.total}`)))),
+    const folha = h('span', { class: 'porta-folha', 'aria-hidden': 'true' }, h('span', { class: 'porta-num' }, numero));
+    const placa = h('span', { class: 'porta-placa' }, h('span', { class: 'porta-nome' }, sala(numero)),
+      h('span', { class: 'porta-estado' }, !m ? t('emBreve') : { completo: L('Concluída', 'Completed'), atual: L('Você está aqui', 'You are here'), travado: L('Trancada', 'Locked') }[e.estado] + (m ? ` · ${e.feitos}/${e.total}` : '')));
+    if (!m) return h('li', { class: 'porta porta-breve', id: `sala-${numero}` }, h('span', { class: 'porta-moldura' }, folha, placa));
+    return h('li', { class: `porta porta-${e.estado}`, id: `sala-${numero}` },
+      h('button', { type: 'button', class: 'porta-moldura', 'aria-expanded': String(e.estado === 'atual'), 'aria-controls': `painel-sala-${numero}`, onclick: ev => abrirSala(numero, ev.currentTarget) }, folha, placa));
+  };
+  const painelSala = numero => {
+    const m = jogaveis[numero], e = est[numero];
+    return h('div', { class: `sala-painel sala-painel-${e.estado}`, id: `painel-sala-${numero}`, role: 'region', 'aria-label': `${L('Sala', 'Room')} ${numero}: ${sala(numero)}`, hidden: e.estado === 'atual' ? null : '' },
+      h('p', { class: 'sala-painel-tit' }, h('span', { class: 'foco-placa' }, `${L('Sala', 'Room')} ${numero}`), ' ', h('b', {}, sala(numero)), ' · ', h('span', { lang: 'en' }, m.nome), ` · ${tx(m.tema)}`),
       h('ol', { class: 'trilha-missoes' }, m.missoes.map(x => {
         const sm = statusMissao(x);
         const atual = x === id;
@@ -195,14 +194,22 @@ function telaInicio() {
           ? h('span', { class: `missao-link ${sm.classe}`, 'aria-disabled': 'true' }, ...conteudo)
           : h('a', { class: `missao-link ${sm.classe}${atual ? ' atual' : ''}`, href: destinoMissao(x), 'aria-current': atual ? 'step' : null }, ...conteudo));
       })));
-    return h('li', {}, det);
   };
+  function abrirSala(numero, botao) {
+    const andar = botao.closest('.andar');
+    andar.querySelectorAll('.porta-moldura[aria-expanded]').forEach(b => {
+      const meu = b === botao, abrir = meu && b.getAttribute('aria-expanded') !== 'true';
+      b.setAttribute('aria-expanded', String(abrir));
+      document.getElementById(b.getAttribute('aria-controls')).hidden = !abrir;
+    });
+  }
   const irParaSala = n => {
     const alvo = document.getElementById(`sala-${n}`);
     if (!alvo) return;
-    if (alvo.tagName === 'DETAILS') alvo.open = true;
+    const b = alvo.querySelector('button');
+    if (b && b.getAttribute('aria-expanded') !== 'true') abrirSala(n, b);
     alvo.scrollIntoView({ behavior: document.documentElement.classList.contains('sem-movimento') ? 'auto' : 'smooth', block: 'center' });
-    (alvo.querySelector('summary') || alvo).focus?.({ preventScroll: true });
+    (b || alvo).focus?.({ preventScroll: true });
   };
   const nAbertas = Object.values(est).filter(e => e.estado !== 'breve').length;
 
@@ -218,7 +225,8 @@ function telaInicio() {
       h('div', { class: 'predio-moldura' }, predio(C, st, irParaSala)),
       (C.atos || []).map((a, andar) => h('section', { class: `andar andar-${andar}`, 'aria-labelledby': `andar-${andar}` },
         h('h3', { class: 'andar-tit', id: `andar-${andar}` }, h('span', { class: 'andar-placa' }, L(...ANDARES[andar])), ' ', h('span', { lang: 'en' }, a.nome), h('span', { class: 'ato-sub' }, ` · ${tx(a.sub)}`)),
-        h('ol', { class: 'salas' }, a.mundos.map(blocoSala))))),
+        h('div', { class: 'corredor' }, h('ol', { class: 'portas' }, a.mundos.map(portaSala))),
+        a.mundos.filter(n => jogaveis[n]).map(painelSala)))),
     secaoConquistas(C, st),
     h('details', { class: 'cartao como-funciona' }, h('summary', {}, t('antesComo')),
       h('ol', { class: 'ciclo-lista' }, ['antes1', 'antes2', 'antes3', 'antes4', 'antes5'].map(n => h('li', {}, t(n)))),
@@ -327,6 +335,7 @@ function telaDiario() {
         regras.length ? h('ul', { class: 'diario-notas' }, regras.map(rg => rico(rg, 'li'))) : null);
     })));
   limpar(raiz).append(h('article', { class: 'diario envelope' },
+    faixaSala('caderno'),
     h('a', { class: 'voltar', href: '#/' }, '← ', t('voltarMapa')),
     h('p', { class: 'sobre' }, 'Fox.fin'),
     h('h1', { tabindex: '-1' }, t('diario')),
