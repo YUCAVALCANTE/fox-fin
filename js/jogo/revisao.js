@@ -2,6 +2,7 @@
 // As perguntas saem das missões já concluídas: o "Confira" da lição, as perguntas de revisão de cada missão
 // (o mesmo conceito num contexto novo, como pede o GDD) e as etapas que não dependem da bancada.
 // Caixas de Leitner: acertar empurra a pergunta para mais longe (1, 3, 7, 16 e 35 dias); errar a traz de volta.
+import { faixaSala } from './cena.js';
 import { t, tx, L } from './i18n.js';
 import { h, anunciar, limpar, fala, retorno, escolha, rico } from './ui.js';
 import * as E from './estado.js';
@@ -102,6 +103,7 @@ export function telaRevisao(C, raiz) {
   let i = 0, deprimeira = 0;
   const palco = h('div', { class: 'rev-palco' });
   limpar(raiz).append(h('article', { class: 'revisao envelope' },
+    faixaSala('revisao'),
     h('a', { class: 'voltar', href: '#/' }, '← ', t('voltarMapa')),
     h('p', { class: 'sobre' }, !total ? 'Fox.fin' : treino ? L('Treino livre', 'Free practice') : L('Revisão espaçada', 'Spaced review')),
     h('h1', { tabindex: '-1' }, !total ? L('Revisão espaçada', 'Spaced review') : treino ? L('Treinar o que já foi visto', 'Practise what you have seen') : L('Revisão do dia', 'Daily review')),

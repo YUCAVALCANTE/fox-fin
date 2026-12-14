@@ -918,3 +918,110 @@ tr.achada td { background: var(--verde-claro); }
 .sala-porta { place-items: start center; padding: 9px 0 0; }
 .sala-porta::after { top: auto; bottom: 12px; right: 6px; }
 .sala > summary::before { content: none; }
+
+/* ---------- O instituto em todas as telas (14/12) ---------- */
+/* telas focadas: a lição e a missão acontecem dentro de uma sala */
+body.em-foco { background: linear-gradient(180deg, #F5EEDF 0, #EFE4CE 68%, #E3D3B4 68%, #E3D3B4 100%) fixed; }
+body.em-foco::before { content: ""; position: fixed; left: 0; right: 0; top: 68%; height: 4px; background: #C9B48E; z-index: 0; pointer-events: none; }
+.foco { position: relative; }
+.foco-cenario { position: fixed; inset: 0; pointer-events: none; z-index: 0; display: none; }
+.foco-cenario .parede { position: absolute; bottom: 92px; height: min(64vh, 520px); width: auto; }
+.parede-e { left: max(8px, calc(50% - 430px - 270px)); }
+.parede-d { right: max(8px, calc(50% - 430px - 270px)); }
+@media (min-width: 1200px) { .foco-cenario { display: block; } }
+.foco-conteudo { position: relative; z-index: 1; }
+.foco-placa { display: inline-block; font: 700 .72rem var(--mono); letter-spacing: .12em; text-transform: uppercase; color: #1E2B2A; background: linear-gradient(180deg, #E9CF8F, #C9A55C); border: 1px solid #8A6A2E; border-radius: 4px; padding: 2px 7px; vertical-align: middle; }
+.foco-trilha .foco-placa { margin-right: 4px; }
+/* a mesa: o rodapé fixo vira o tampo de madeira, com a Fox sentada à esquerda */
+.foco-rodape { background: linear-gradient(180deg, #A06D45 0, #8A5A3A 10px, #7A4C2E 100%); border-top: 3px solid #5A3721; box-shadow: 0 -12px 28px -16px rgba(30, 43, 42, .55), inset 0 3px 0 rgba(255, 230, 190, .35); }
+.foco-mesa { max-width: 860px; margin: 0 auto; display: flex; align-items: center; gap: 14px; }
+.foco-mesa .foco-rodape-int { flex: 1; min-width: 0; max-width: none; margin: 0; }
+.foco-mesa-fox { flex: none; width: 76px; margin-top: -46px; align-self: flex-start; }
+.fox-mesa { width: 76px; height: auto; }
+.foco-rodape .rodape-dica { color: #FBF3E2; border-color: rgba(251, 243, 226, .6); }
+.foco-rodape .btn-texto { color: #FBF3E2; }
+.foco-rodape .btn.primario { box-shadow: 0 4px 0 #0F2A22; }
+/* palavra nova = quadro-verde na parede, com moldura de madeira */
+.licao-termo .termo { background: #1F4D3F; color: #F8F3E6; border: 10px solid #8A5A3A; border-radius: 6px; box-shadow: inset 0 0 0 2px #5A3721, 0 14px 28px -18px rgba(30, 43, 42, .7); }
+.licao-termo .termo * { color: #F8F3E6; }
+.licao-termo .termo .termo-ex b, .licao-termo .termo [class*="rotulo"], .licao-termo .termo .sobre { color: #F2C98A; }
+/* missão = dossiê sobre a mesa */
+.foco .missao { padding: 18px 20px 20px; background: #FBF1DC; border: 1px solid #D9C39A; border-radius: 4px 14px 14px 14px; box-shadow: 0 16px 32px -22px rgba(90, 55, 33, .6); position: relative; margin-top: 30px; }
+.foco .missao::before { content: ""; position: absolute; left: -1px; top: -24px; width: 160px; height: 25px; background: #F3E3C3; border: 1px solid #D9C39A; border-bottom: 0; border-radius: 10px 10px 0 0; }
+@media (max-width: 640px) {
+  .foco-mesa-fox, .fox-mesa { width: 54px; }
+  .foco-mesa-fox { margin-top: -30px; }
+  .foco-mesa { gap: 8px; }
+  .licao-termo .termo { border-width: 7px; }
+  body.em-foco { background: linear-gradient(180deg, #F5EEDF 0, #EFE4CE 100%) fixed; }
+  body.em-foco::before { display: none; }
+}
+
+/* início: o cartão da jornada vira uma prancheta sobre a mesa */
+.painel-jornada { position: relative; background: #FFFCF4; border: 10px solid #A07048; border-radius: 16px; box-shadow: inset 0 0 0 1px #5A3721, 0 18px 34px -22px rgba(90, 55, 33, .7); padding-top: 30px; }
+.painel-jornada::before { content: ""; position: absolute; top: -18px; left: 50%; width: 92px; height: 30px; transform: translateX(-50%); border-radius: 8px 8px 12px 12px; background: linear-gradient(180deg, #E6EAE8, #A9B3AF); border: 2px solid #1E2B2A; box-shadow: inset 0 -6px 0 rgba(30, 43, 42, .18); }
+.nivel-pilula { background: linear-gradient(180deg, #E9CF8F, #C9A55C); color: #1E2B2A; border: 1px solid #8A6A2E; border-radius: 4px; font-family: var(--mono); letter-spacing: .06em; }
+.barra-nivel { background: repeating-linear-gradient(90deg, #EFE4CD 0 9px, #E2D3B5 9px 10px); border: 1px solid #C9B48E; }
+@media (max-width: 640px) {
+  /* no celular a cena (o escritório da Fox) vem primeiro, e o botão de começar sobe dentro da prancheta */
+  .inicio-topo .painel-jornada { order: 0; }
+  .painel-jornada { display: flex; flex-direction: column; border-width: 7px; }
+  .painel-jornada > .btn-jornada { order: -1; margin: 0 0 12px; }
+  .cena-sala .cena-escritorio { max-height: 220px; }
+}
+
+/* corredores do instituto: cada andar é um corredor com portas */
+.corredor { position: relative; border-radius: 14px; padding: 22px 18px 0; background:
+  radial-gradient(ellipse 60px 40px at 10% 0, rgba(255, 230, 168, .6), transparent 70%),
+  radial-gradient(ellipse 60px 40px at 30% 0, rgba(255, 230, 168, .6), transparent 70%),
+  radial-gradient(ellipse 60px 40px at 50% 0, rgba(255, 230, 168, .6), transparent 70%),
+  radial-gradient(ellipse 60px 40px at 70% 0, rgba(255, 230, 168, .6), transparent 70%),
+  radial-gradient(ellipse 60px 40px at 90% 0, rgba(255, 230, 168, .6), transparent 70%),
+  linear-gradient(180deg, #F4ECDB 0, #EFE3CB 62%, #E1CFAD 62%, #E1CFAD 100%);
+  border: 1px solid #D4C29E; box-shadow: inset 0 -16px 0 #B98B5E, 0 14px 30px -24px rgba(90, 55, 33, .7); margin-bottom: 12px; }
+.portas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.porta { display: flex; justify-content: center; scroll-margin: 100px 0 140px; }
+.porta-moldura { appearance: none; background: none; border: 0; padding: 0 0 18px; margin: 0; font: inherit; color: inherit; display: flex; flex-direction: column; align-items: center; gap: 8px; width: 100%; cursor: pointer; text-align: center; border-radius: 12px; }
+.porta-breve .porta-moldura { cursor: default; }
+.porta-moldura:focus-visible { outline: 3px solid #2F5D8A; outline-offset: 3px; }
+.porta-folha { position: relative; display: grid; place-items: start center; width: 70px; height: 104px; border-radius: 35px 35px 3px 3px; border: 3px solid #1E2B2A; background: linear-gradient(180deg, #8A5A3A, #6E4429); box-shadow: 0 0 0 5px #E9DCC0, 0 0 0 7px #B98B5E; padding-top: 12px; transition: transform .18s ease; }
+.porta-folha::before { content: ""; position: absolute; left: 12px; right: 12px; top: 40px; bottom: 14px; border: 2px solid rgba(30, 43, 42, .35); border-radius: 3px; }
+.porta-folha::after { content: ""; position: absolute; right: 9px; top: 58px; width: 7px; height: 7px; border-radius: 50%; background: #E9CF8F; border: 1.5px solid #1E2B2A; }
+.porta-num { position: relative; z-index: 1; font: 700 .78rem var(--mono); background: linear-gradient(180deg, #E9CF8F, #C9A55C); color: #1E2B2A; border: 1px solid #5A3721; border-radius: 3px; padding: 1px 6px; }
+.porta-moldura:hover .porta-folha { transform: translateY(-2px); }
+.porta-placa { display: grid; gap: 2px; }
+.porta-nome { font: 600 .95rem/1.2 var(--serifa); color: var(--grafite); }
+.porta-estado { font: 600 .74rem var(--texto); color: #5A4A3A; }
+.porta-atual .porta-folha { background: linear-gradient(180deg, #FFF3D2, #FBE3B0); box-shadow: 0 0 0 5px #E9DCC0, 0 0 0 7px #B4643A, 0 0 28px 8px rgba(255, 214, 140, .8); }
+.porta-atual .porta-folha::before { border-color: rgba(180, 100, 58, .4); }
+.porta-atual .porta-estado { color: #8E4A26; }
+.porta-completo .porta-folha { background: linear-gradient(180deg, #2B6553, #1F4D3F); }
+.porta-completo .porta-estado { color: var(--verde); }
+.porta-travado .porta-folha { background: linear-gradient(180deg, #6E4429, #4E2F1C); }
+.porta-breve .porta-folha { background: repeating-linear-gradient(-35deg, #E6DCC8 0 10px, #DCD0B8 10px 20px); border-style: dashed; border-color: #8A7A62; box-shadow: 0 0 0 5px #EFE6D3; }
+.porta-breve .porta-folha::after, .porta-breve .porta-folha::before { display: none; }
+.porta-breve .porta-num { background: #EFE6D3; color: #5A4A3A; border-color: #8A7A62; }
+.porta-breve .porta-nome { color: #5A4A3A; }
+.porta[aria-expanded="true"], .porta-moldura[aria-expanded="true"] .porta-folha { transform: translateY(-3px); }
+.sala-painel { background: #FBF1DC; border: 1px solid #D9C39A; border-radius: 4px 14px 14px 14px; padding: 14px 16px 6px; margin: 0 0 12px; box-shadow: 0 14px 28px -22px rgba(90, 55, 33, .6); }
+.sala-painel-tit { margin: 0 0 10px; color: var(--grafite-2); }
+.sala-painel-tit b { font: 600 1.15rem var(--serifa); color: var(--grafite); }
+.sala-painel .trilha-missoes { margin: 0; padding: 0 0 8px; }
+.andar .salas { display: none; }
+@media (max-width: 640px) {
+  .corredor { padding: 16px 8px 0; }
+  .portas { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px 4px; }
+  .porta-folha { width: 56px; height: 84px; border-radius: 28px 28px 3px 3px; }
+  .porta-folha::before { top: 34px; left: 9px; right: 9px; }
+  .porta-folha::after { top: 48px; right: 7px; }
+  .porta-nome { font-size: .86rem; }
+}
+
+/* faixa ilustrada no topo do Caderno e da Revisão */
+.faixa-sala { display: block; width: 100%; height: 130px; border-radius: 14px; margin: 14px 0 10px; border: 1px solid var(--linha); }
+.faixa-placa { font: 600 11px var(--mono); letter-spacing: .18em; fill: #F8E7C2; }
+@media (max-width: 640px) { .faixa-sala { height: 96px; } }
+@media (max-width: 640px) {
+  .foco-trilha > b, .foco-trilha > [aria-hidden="true"] { display: none; }
+}
+@media (max-width: 640px) { .foco .missao { padding: 14px 12px 16px; } .foco .missao::before { width: 120px; } }

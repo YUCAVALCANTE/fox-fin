@@ -288,3 +288,92 @@ export function predio(C, st, aoEscolher) {
   }
   return svg;
 }
+
+// Paredes da sala nas telas de lição e missão (decorativas; aparecem dos lados em telas largas)
+export function paredeEsquerda() {
+  const svg = s('svg', { viewBox: '0 0 260 520', class: 'parede parede-e', focusable: 'false' });
+  svg.append(s('defs', {},
+    degrade('pe-ceu', [[0, '#D7E6E3'], [.6, '#F3E2C6'], [1, '#F6CFA4']], { x1: 0, y1: 0, x2: 0, y2: 1 }),
+    s('clipPath', { id: 'pe-jan' }, s('rect', { x: 40, y: 50, width: 180, height: 250, rx: 90 }))));
+  svg.append(
+    s('g', { 'clip-path': 'url(#pe-jan)' },
+      s('rect', { x: 40, y: 50, width: 180, height: 250, fill: 'url(#pe-ceu)' }),
+      s('circle', { cx: 170, cy: 210, r: 20, fill: '#F2B46E', opacity: .85 }),
+      ...[[40, 200, 30], [70, 170, 26], [96, 120, 24], [120, 190, 30], [150, 160, 26], [176, 205, 44]].map(([x, y, w]) => s('rect', { x, y, width: w, height: 300 - y, fill: '#9DB5AD' })),
+      s('rect', { x: 100, y: 110, width: 18, height: 190, fill: '#5E7E74' }), s('path', { d: 'M98 112Q109 94 120 112Z', fill: '#1F4D3F' }),
+      ...[[46, 214], [56, 238], [76, 186], [128, 206], [158, 176], [184, 222], [200, 246], [134, 250]].map(([x, y]) => s('rect', { x, y, width: 5, height: 6, fill: '#F8DFA4' }))),
+    s('rect', { x: 40, y: 50, width: 180, height: 250, rx: 90, fill: 'none', stroke: '#1F4D3F', 'stroke-width': 7 }),
+    s('path', { d: 'M130 50V300M40 180H220', stroke: '#1F4D3F', 'stroke-width': 4 }),
+    s('rect', { x: 30, y: 298, width: 200, height: 10, rx: 2, fill: '#F7F0E2', ...TR }),
+    // cortinas presas
+    s('path', { d: 'M22 34C40 120 40 220 28 320L52 318C58 240 54 140 40 34Z', fill: '#B4643A', ...TR }),
+    s('path', { d: 'M238 34C220 120 220 220 232 320L208 318C202 240 206 140 220 34Z', fill: '#B4643A', ...TR }),
+    s('rect', { x: 12, y: 28, width: 236, height: 7, rx: 3, fill: '#8A6A44', ...TR, 'stroke-width': 1.2 }),
+    // planta
+    s('g', { class: 'ce-folhas' },
+      s('path', { d: 'M120 440C90 410 86 368 100 346C114 372 122 404 122 440Z', fill: '#4E7E5C', ...TR }),
+      s('path', { d: 'M128 440C130 402 148 374 176 366C168 398 152 424 128 440Z', fill: '#6B9A74', ...TR }),
+      s('path', { d: 'M124 440C116 404 122 378 136 360C144 386 136 418 124 440Z', fill: '#5E8C6A', ...TR })),
+    s('path', { d: 'M98 436h54l-8 70h-38Z', fill: '#F7F0E2', ...TR }),
+    s('path', { d: 'M100 452h50', stroke: '#B4643A', 'stroke-width': 3 }));
+  return svg;
+}
+
+export function paredeDireita() {
+  const svg = s('svg', { viewBox: '0 0 260 520', class: 'parede parede-d', focusable: 'false' });
+  const livros = [];
+  [[150, '#1F4D3F', '#2F5D8A', '#B4643A', '#E8D9B8', '#1F4D3F', '#8E4A26', '#2F5D8A', '#C9A55C'], [250, '#2F5D8A', '#E8D9B8', '#B4643A', '#1F4D3F', '#C9A55C', '#8E4A26', '#1F4D3F'], [350, '#8E4A26', '#1F4D3F', '#E8D9B8', '#2F5D8A', '#B4643A', '#1F4D3F', '#E8D9B8', '#2F5D8A'], [450, '#B4643A', '#1F4D3F', '#2F5D8A', '#E8D9B8', '#8E4A26']].forEach(([base, ...cores]) => {
+    let x = 46;
+    cores.forEach((c, k) => {
+      const w = 14 + ((k * 5) % 8), hh = 60 + ((k * 11) % 22);
+      livros.push(s('rect', { x, y: base - hh, width: w, height: hh, rx: 2, fill: c, ...TR, 'stroke-width': 1.2 }), s('path', { d: `M${x + 3} ${base - hh + 12}h${w - 6}`, stroke: '#FFFCF4', 'stroke-width': 1.2, opacity: .6 }));
+      x += w + 2;
+    });
+  });
+  svg.append(
+    // quadro com gráfico
+    s('rect', { x: 50, y: 0, width: 160, height: 26, rx: 2, fill: 'none' }),
+    s('rect', { x: 34, y: 56, width: 196, height: 400, fill: '#EADBC0', ...TR }),
+    ...[150, 250, 350, 450].map(y => s('rect', { x: 34, y, width: 196, height: 8, fill: '#B98B5E', ...TR, 'stroke-width': 1.2 })),
+    ...livros,
+    // globo em cima da estante
+    s('path', { d: 'M120 56l-8-6h32l-8 6Z', fill: '#8A6A44', ...TR, 'stroke-width': 1.2 }),
+    s('circle', { cx: 128, cy: 28, r: 20, fill: '#7FA7C4', ...TR }),
+    s('path', { d: 'M114 20q8 4 6 12q-6 4-2 10M134 12q-4 10 6 12q6 6 2 14', fill: 'none', stroke: '#5E8C6A', 'stroke-width': 3 }),
+    s('path', { d: 'M104 22Q128 -4 152 34', fill: 'none', stroke: '#C9A55C', 'stroke-width': 2 }),
+    s('rect', { x: 26, y: 456, width: 212, height: 64, fill: '#8A5A3A', ...TR }),
+    s('path', { d: 'M132 466v44', stroke: '#5A3721', 'stroke-width': 1.4 }),
+    s('circle', { cx: 122, cy: 488, r: 3, fill: '#C9A55C' }), s('circle', { cx: 142, cy: 488, r: 3, fill: '#C9A55C' }));
+  return svg;
+}
+
+// Faixa ilustrada no topo de telas como Caderno e Revisão: a sala do instituto onde aquilo acontece
+export function faixaSala(tipo) {
+  const svg = s('svg', { viewBox: '0 0 1300 150', class: 'faixa-sala', 'aria-hidden': 'true', focusable: 'false', preserveAspectRatio: 'xMidYMax slice' });
+  svg.append(
+    s('rect', { width: 1300, height: 150, fill: '#F1E7D3' }),
+    s('rect', { y: 112, width: 1300, height: 38, fill: '#E3D3B4' }), s('path', { d: 'M0 112H1300', stroke: '#C9B48E', 'stroke-width': 3 }));
+  // estantes ao longo da parede
+  for (let k = 0; k < 13; k++) {
+    const x = 20 + k * 100;
+    if (k === 7 || (tipo === 'revisao' && k === 6)) continue;
+    svg.append(s('rect', { x, y: 18, width: 82, height: 94, fill: '#EADBC0', ...TR, 'stroke-width': 1.2 }),
+      ...[50, 82].map(y => s('rect', { x, y, width: 82, height: 5, fill: '#B98B5E', ...TR, 'stroke-width': 1 })));
+    ['#1F4D3F', '#2F5D8A', '#B4643A', '#E8D9B8', '#8E4A26', '#C9A55C'].forEach((c, i) => {
+      const bx = x + 4 + i * 12.5, alto = 22 + ((i + k) % 3) * 4;
+      svg.append(s('rect', { x: bx, y: 50 - alto, width: 10, height: alto, fill: c, stroke: '#1E2B2A', 'stroke-width': .8 }),
+        s('rect', { x: bx, y: 82 - (alto - 2), width: 10, height: alto - 2, fill: ['#8E4A26', '#E8D9B8', '#1F4D3F', '#B4643A', '#2F5D8A', '#C9A55C'][i], stroke: '#1E2B2A', 'stroke-width': .8 }));
+    });
+  }
+  if (tipo === 'revisao') {
+    // relógio grande e um quadro de cartões no meio
+    svg.append(s('rect', { x: 614, y: 22, width: 92, height: 86, rx: 4, fill: '#1F4D3F', ...TR }),
+      ...[[624, 32], [662, 32], [624, 68], [662, 68]].map(([x, y], i) => s('rect', { x, y, width: 32, height: 28, rx: 2, fill: i === 1 ? '#F2C98A' : '#FFFCF4', transform: `rotate(${[-3, 2, 3, -2][i]} ${x + 16} ${y + 14})` })));
+  }
+  // placa
+  const nome = tipo === 'revisao' ? L('SALA DE REVISÃO', 'REVIEW ROOM') : tipo === 'certificado' ? L('SALA DO CONSELHO', 'BOARD ROOM') : L('BIBLIOTECA DO INSTITUTO', 'INSTITUTE LIBRARY');
+  svg.append(s('use', { href: '#raposa-fox', x: 718, y: 26, width: 84, height: 100 }),
+    s('rect', { x: 530, y: 124, width: 240, height: 22, rx: 3, fill: '#1F4D3F', ...TR }),
+    s('text', { x: 650, y: 139, 'text-anchor': 'middle', class: 'faixa-placa' }, nome));
+  return svg;
+}

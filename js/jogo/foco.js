@@ -1,7 +1,10 @@
 // Fox.fin: tela focada das lições, missões e do diagnóstico (o mesmo jeito do Coral.py e do Silk.web):
 // topo com "fechar", trilha e contador; barra de progresso; conteúdo no centro; botão principal fixo embaixo.
+// Tudo acontece dentro de uma sala do Instituto Meridian: parede com janela e estante, e o botão fica na mesa, ao lado da Fox.
 import { L } from './i18n.js';
 import { h, limpar } from './ui.js';
+import { foxAnimado } from './mascote.js';
+import { paredeEsquerda, paredeDireita } from './cena.js';
 
 export function abrirFoco(raiz, { trilha, contador, fechar = '#/' }) {
   document.body.classList.add('em-foco');
@@ -16,8 +19,11 @@ export function abrirFoco(raiz, { trilha, contador, fechar = '#/' }) {
       h('p', { class: 'foco-trilha' }, h('b', {}, 'Fox.fin'), h('span', { 'aria-hidden': 'true' }, ' / '), h('span', { class: 'visualmente-oculto' }, ' · '), trilha || ''),
       cont),
     h('div', { class: 'foco-barra', role: 'progressbar', 'aria-label': L('Progresso', 'Progress'), 'aria-valuemin': '0', 'aria-valuemax': '100', 'aria-valuenow': '0' }, barra),
+    // a sala do instituto em volta: parede, janela, estante e a mesa embaixo com a Fox
+    h('div', { class: 'foco-cenario', 'aria-hidden': 'true' }, paredeEsquerda(), paredeDireita()),
     h('div', { class: 'foco-conteudo' }, corpo),
-    h('footer', { class: 'foco-rodape' }, rodape)));
+    h('footer', { class: 'foco-rodape' }, h('div', { class: 'foco-mesa' },
+      h('div', { class: 'foco-mesa-fox' }, foxAnimado({ tamanho: 'mesa' }).el), rodape))));
   const caixaBarra = barra.parentElement;
   return {
     corpo, rodape,

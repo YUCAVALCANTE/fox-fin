@@ -3,6 +3,7 @@
 import { t, tx, L, getLang } from './i18n.js';
 import { h, anunciar, limpar, fala, retorno, escolha, rico } from './ui.js';
 import { foxAnimado } from './mascote.js';
+import { sala } from './cena.js';
 import { abrirFoco } from './foco.js';
 import * as E from './estado.js';
 import { criarBancada } from './bancadas.js';
@@ -98,7 +99,7 @@ function cabecalhoFoco(C, id) {
   const def = C.missoes[id];
   const mundo = C.mundos.find(m => m.missoes.includes(id));
   return {
-    trilha: h('span', {}, `${t('mundo', { n: mundo.numero })} · `, h('span', { lang: 'en' }, mundo.nome)),
+    trilha: h('span', {}, h('span', { class: 'foco-placa' }, `${L('Sala', 'Room')} ${mundo.numero}`), ' ', sala(mundo.numero)),
     contador: L(`Missão ${C.ordem.indexOf(id) + 1}/${C.ordem.length}`, `Mission ${C.ordem.indexOf(id) + 1}/${C.ordem.length}`),
     mundo, def,
   };

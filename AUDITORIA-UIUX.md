@@ -64,3 +64,18 @@ As espécies de Tino, Vera e do presidente do Comitê não estão no GDD (que s�
 Conferido depois: axe 0 problemas (computador, celular, 320 px), 320 px sem rolagem lateral, alvos de 44 px no celular, animações novas (vapor, folhas, nuvens, janelas, estrelas, bandeira, sala atual) paradas com "reduzir movimento". As cópias estáticas da Fox (ementa, certificado, imagem de compartilhamento) saem do mesmo desenho por `ferramentas/extrair_raposa.mjs`.
 
 Capturas em `docs/capturas/redesenho/`.
+
+## O instituto em todas as telas (14/12/2026)
+
+A auditoria visual da coleção deixou o Fox.fin como parcial: a fachada do prédio estava boa, mas a lista das salas era de faixas retangulares, a lição e a missão eram um cartão branco genérico e, no celular, a cena só aparecia depois do texto. Régua usada tela por tela: "parece um lugar ou um formulário?".
+
+| # | Gravidade | Problema | Correção |
+|---|---|---|---|
+| 18 | Alta | Lista das 20 salas em faixas retangulares | Cada andar é um corredor com 5 portas (luz das arandelas, rodapé de madeira). A porta da sala atual fica acesa; as concluídas ficam verdes; as trancadas, de madeira escura; as próximas versões, tracejadas. A porta abre o painel da sala com as missões (botão com `aria-expanded`) |
+| 19 | Alta | Lição e missão num cartão branco sem nada do instituto | A tela focada é uma sala: parede com rodapé, janela com a cidade e estante dos lados (telas largas), placa de latão "Sala 01" no topo, a palavra nova num quadro-verde com moldura de madeira, a missão num dossiê, e o botão sobre o tampo da mesa com a Fox sentada ao lado |
+| 20 | Alta | A Fox não aparecia durante a lição e a missão | A Fox fica na mesa em todas as telas focadas e reage a cada acerto e erro, junto com a do retorno |
+| 21 | Média | No celular a cena só aparecia depois do texto | O escritório da Fox vem primeiro; o botão "Começar a jornada" sobe para o topo da prancheta, ainda acima da dobra |
+| 22 | Média | Painel de progresso genérico | Prancheta com prendedor, nível numa placa de latão e barra de progresso como régua |
+| 23 | Média | Caderno e Revisão sem identidade | Faixa ilustrada no topo: Biblioteca do Instituto e Sala de Revisão, com a Fox |
+
+Conferido depois: axe 0 problemas (computador, celular, 320 px), 320 px sem rolagem lateral, alvos de 44 px no celular, animações paradas com "reduzir movimento". Capturas em `docs/capturas/instituto/`.
