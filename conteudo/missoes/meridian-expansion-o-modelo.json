@@ -1,0 +1,596 @@
+{
+ "id": "meridian-expansion-o-modelo",
+ "mundo": "20",
+ "quem": "fox",
+ "rubrica": {
+  "minimo": 80,
+  "dimensoes": [
+   {
+    "id": "compreensao",
+    "nome": {
+     "pt": "Compreensão",
+     "en": "Understanding"
+    },
+    "peso": 20
+   },
+   {
+    "id": "aplicacao",
+    "nome": {
+     "pt": "Aplicação",
+     "en": "Application"
+    },
+    "peso": 30
+   },
+   {
+    "id": "transferencia",
+    "nome": {
+     "pt": "Transferência",
+     "en": "Transfer"
+    },
+    "peso": 30
+   },
+   {
+    "id": "justificativa",
+    "nome": {
+     "pt": "Justificativa",
+     "en": "Justification"
+    },
+    "peso": 20
+   }
+  ]
+ },
+ "titulo": {
+  "pt": "Meridian Expansion: o modelo",
+  "en": "Meridian Expansion: the model"
+ },
+ "seo": {
+  "slug": "projeto-final-modelagem-financeira",
+  "titulo": {
+   "pt": "Projeto final de modelagem financeira",
+   "en": "Financial modelling final project"
+  },
+  "descricao": {
+   "pt": "Projeto final: compare uma concessão de 60 meses no Brasil e nos EUA, com premissas datadas, TIR, VPL em duas moedas e avaliação por rubrica.",
+   "en": "Final project: compare a 60-month concession in Brazil and the US, with dated assumptions, IRR, NPV in two currencies and a rubric assessment."
+  }
+ },
+ "abertura": {
+  "pt": "O Auditório do Comitê fica no último andar do Instituto Meridian, com janelas para a cidade inteira. Na mesa comprida, uma pasta grossa: “Meridian Expansion”. A Fox ajeita o terno: “Uma concessão de 60 meses para abrir quiosques: uma em São Paulo, outra em Miami. O comitê quer saber qual faz sentido, com que riscos e com que limites. Tudo o que aprendemos vem para esta mesa”.",
+  "en": "The Committee Auditorium is on the Meridian Institute's top floor, with windows over the whole city. On the long table, a thick folder: “Meridian Expansion”. Fox straightens the suit: “A 60-month concession to open kiosks: one in São Paulo, another in Miami. The committee wants to know which one makes sense, with what risks and what limits. Everything we've learned comes to this table”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "O projeto final junta tudo: **premissas com fonte e data**, um modelo com **entradas, cálculos e saídas**, **VPL e TIR** na moeda certa, **cenários e risco**, e uma **recomendação** justificada.",
+    "en": "The final project brings it all together: **assumptions with source and date**, a model with **inputs, calculations and outputs**, **NPV and IRR** in the right currency, **scenarios and risk**, and a justified **recommendation**."
+   },
+   {
+    "pt": "O comitê avalia com uma **rubrica**: compreensão (20%), aplicação (30%), transferência (30%) e justificativa (20%). Etapa resolvida de primeira vale inteira; com erro ou com a segunda pista, metade; com o exemplo resolvido, nada. Para passar: **80% ou mais**, sem resolver as etapas essenciais só com o exemplo.",
+    "en": "The committee assesses with a **rubric**: understanding (20%), application (30%), transfer (30%) and justification (20%). A step solved first time counts in full; with a mistake or the second hint, half; with the worked example, nothing. To pass: **80% or more**, without solving the essential steps only with the example."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Concessão",
+     "en": "Concession"
+    },
+    "def": {
+     "pt": "Direito de explorar um espaço ou serviço por um prazo, pagando ao dono.",
+     "en": "The right to operate a space or service for a period, paying the owner."
+    },
+    "dia": {
+     "pt": "Alugar o ponto do quiosque no parque por cinco anos.",
+     "en": "Renting the kiosk spot in the park for five years."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Rubrica",
+     "en": "Rubric"
+    },
+    "def": {
+     "pt": "Tabela com os critérios e os pesos da avaliação.",
+     "en": "A table with the assessment's criteria and weights."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Data-base",
+     "en": "Base date"
+    },
+    "def": {
+     "pt": "A data em que as premissas (câmbio, impostos, regras) foram consultadas.",
+     "en": "The date on which the assumptions (FX, taxes, rules) were consulted."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Na concessão de Miami, a Fox espera **30 mil visitantes por mês**, **30%** comprando, com tíquete de **US$ 14**.",
+    "en": "At the Miami concession, Fox expects **30,000 visitors a month**, **30%** buying, with a **US$ 14** ticket."
+   },
+   "passos": [
+    {
+     "pt": "Pedidos = 30.000 × 30% = 9.000 por mês.",
+     "en": "Orders = 30,000 × 30% = 9,000 a month."
+    },
+    {
+     "pt": "Receita = 9.000 × US$ 14 = **US$ 126.000 por mês**.",
+     "en": "Revenue = 9,000 × US$ 14 = **US$ 126,000 a month**."
+    },
+    {
+     "pt": "Em dólares, com fonte e data para cada premissa. A conversão para reais vem depois, com o câmbio datado.",
+     "en": "In dollars, with a source and date for each assumption. Conversion to reais comes later, at a dated FX rate."
+    }
+   ],
+   "conclusao": {
+    "pt": "Volume × conversão × preço, na moeda da operação: a receita de qualquer mercado nasce assim.",
+    "en": "Volume × conversion × price, in the operation's currency: any market's revenue starts like this."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Para passar no projeto final, é preciso…",
+    "en": "To pass the final project, you need…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "80% ou mais na rubrica, sem resolver etapas essenciais só com o exemplo",
+      "en": "80% or more on the rubric, without solving essential steps only with the example"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: domínio, não sorte.",
+      "en": "Right: mastery, not luck."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Acertar só a última pergunta",
+      "en": "Get just the last question right"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "A rubrica olha o projeto inteiro.",
+      "en": "The rubric looks at the whole project."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Terminar, de qualquer jeito",
+      "en": "Finish, any way at all"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Terminar conta para o certificado; a rubrica mostra o domínio.",
+      "en": "Finishing counts for the certificate; the rubric shows mastery."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "fox",
+   "dimensao": "compreensao",
+   "pergunta": [
+    {
+     "pt": "Antes de qualquer conta, a Fox separa a pasta do Meridian Expansion. O que precisa de **fonte e data** e o que é **lógica do modelo**?",
+     "en": "Before any calculation, Fox sorts the Meridian Expansion folder. What needs a **source and date** and what is **model logic**?"
+    }
+   ],
+   "bancada": {
+    "tipo": "classificar",
+    "titulo": {
+     "pt": "A pasta do Meridian Expansion",
+     "en": "The Meridian Expansion folder"
+    },
+    "categorias": [
+     {
+      "id": "d",
+      "texto": {
+       "pt": "Premissa com fonte e data",
+       "en": "Assumption with source and date"
+      }
+     },
+     {
+      "id": "l",
+      "texto": {
+       "pt": "Lógica do modelo",
+       "en": "Model logic"
+      }
+     }
+    ],
+    "itens": [
+     {
+      "texto": {
+       "pt": "**Câmbio** de R$ 5,00 por dólar",
+       "en": "**FX rate** of R$ 5.00 per dollar"
+      },
+      "certa": "d",
+      "fb": {
+       "pt": "Câmbio muda todo dia: fonte e data-base.",
+       "en": "FX changes daily: source and base date."
+      }
+     },
+     {
+      "texto": {
+       "pt": "**Imposto** sobre o lucro nos EUA",
+       "en": "**Tax** on profit in the US"
+      },
+      "certa": "d",
+      "fb": {
+       "pt": "Regra de jurisdição: muda com a lei e com o tempo.",
+       "en": "A jurisdiction rule: it changes with law and time."
+      }
+     },
+     {
+      "texto": {
+       "pt": "**Taxa de 15%** exigida pelo comitê para o Brasil",
+       "en": "The committee's **15% rate** for Brazil"
+      },
+      "certa": "d",
+      "fb": {
+       "pt": "Depende dos juros e do risco de hoje: data e método.",
+       "en": "It depends on today's interest and risk: date and method."
+      }
+     },
+     {
+      "texto": {
+       "pt": "**VPL** = soma dos fluxos descontados − investimento",
+       "en": "**NPV** = sum of discounted flows − investment"
+      },
+      "certa": "l",
+      "fb": {
+       "pt": "Matemática: vale em qualquer data.",
+       "en": "Maths: it holds on any date."
+      }
+     },
+     {
+      "texto": {
+       "pt": "**Checagem**: caixa do balanço = caixa da DFC",
+       "en": "**Check**: balance sheet cash = cash flow cash"
+      },
+      "certa": "l",
+      "fb": {
+       "pt": "Estrutura do modelo: vale sempre.",
+       "en": "Model structure: it always holds."
+      }
+     }
+    ]
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "O que pode estar diferente daqui a um ano?",
+     "en": "What might be different a year from now?"
+    },
+    {
+     "pt": "Câmbio, impostos e taxas mudam; fórmulas e checagens não.",
+     "en": "FX, taxes and rates change; formulas and checks don't."
+    },
+    {
+     "pt": "Exemplo resolvido: câmbio, imposto e taxa = premissa com fonte e data; VPL e checagem = lógica.",
+     "en": "Worked example: FX, tax and rate = assumption with source and date; NPV and check = logic."
+    }
+   ],
+   "regra": {
+    "pt": "No projeto final, cada premissa de mercado tem fonte e data-base; a lógica fica separada e auditável.",
+    "en": "In the final project, every market assumption has a source and base date; the logic stays separate and auditable."
+   }
+  },
+  {
+   "quem": "tino",
+   "dimensao": "aplicacao",
+   "essencial": true,
+   "pergunta": [
+    {
+     "pt": "A concessão de São Paulo pede **R$ 1,5 milhão** e gera **R$ 420, 480, 520, 540 e 560 mil** em cinco anos. O comitê exige **15%**. Qual a **TIR**?",
+     "en": "The São Paulo concession needs **R$ 1.5 million** and generates **R$ 420, 480, 520, 540 and 560k** over five years. The committee requires **15%**. What is the **IRR**?"
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "A TIR fica…",
+     "en": "The IRR is…"
+    },
+    "opcoes": [
+     {
+      "pt": "Abaixo de 15%",
+      "en": "Below 15%"
+     },
+     {
+      "pt": "Entre 15% e 25%",
+      "en": "Between 15% and 25%"
+     },
+     {
+      "pt": "Acima de 25%",
+      "en": "Above 25%"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "A 15% o VPL é de uns R$ 157 mil, positivo; a TIR passa um pouco de 19%.",
+     "en": "At 15% NPV is about R$ 157k, positive; the IRR is a little over 19%."
+    }
+   },
+   "bancada": {
+    "tipo": "fluxo",
+    "fluxos": [
+     -1500000,
+     420000,
+     480000,
+     520000,
+     540000,
+     560000
+    ],
+    "taxa": 15,
+    "taxaMax": 30,
+    "passo": 0.1,
+    "periodo": {
+     "pt": "ano",
+     "en": "year"
+    },
+    "titulo": {
+     "pt": "Concessão de São Paulo, 60 meses",
+     "en": "São Paulo concession, 60 months"
+    },
+    "instrucao": {
+     "pt": "Mova a taxa até o VPL ficar perto de zero: essa é a TIR.",
+     "en": "Move the rate until NPV is close to zero: that's the IRR."
+    },
+    "meta": {
+     "tipo": "zero",
+     "tol": 3000
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "numero",
+    "valor": 19.125469,
+    "tol": 0.15,
+    "casas": 1,
+    "erros": [
+     {
+      "valor": 15,
+      "tol": 0.05,
+      "fb": {
+       "pt": "15% é a taxa do comitê. A 15% o VPL ainda é positivo: a TIR é maior.",
+       "en": "15% is the committee's rate. At 15% NPV is still positive: the IRR is higher."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "%",
+     "en": "%"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Comece em 15% e suba: o VPL vai caindo.",
+     "en": "Start at 15% and go up: NPV keeps falling."
+    },
+    {
+     "pt": "O VPL troca de sinal entre 19% e 19,5%.",
+     "en": "NPV changes sign between 19% and 19.5%."
+    },
+    {
+     "pt": "Exemplo resolvido: a 19,1% o VPL é de uns R$ 900; a TIR é cerca de 19,1%.",
+     "en": "Worked example: at 19.1% NPV is about R$ 900; the IRR is about 19.1%."
+    }
+   ],
+   "regra": {
+    "pt": "A TIR acima da taxa exigida mostra folga. A folga (aqui, uns 4 pontos) é o que o comitê vai testar com cenários.",
+    "en": "An IRR above the required rate shows slack. The slack (here, about 4 points) is what the committee will test with scenarios."
+   }
+  },
+  {
+   "quem": "vera",
+   "dimensao": "justificativa",
+   "pergunta": [
+    {
+     "pt": "Com VPL de **R$ 157 mil a 15%** e TIR de **19,1%**, como a Fox deve escrever o resultado de São Paulo no memorando?",
+     "en": "With NPV of **R$ 157k at 15%** and IRR of **19.1%**, how should Fox write São Paulo's result in the memo?"
+    }
+   ],
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "“Pelas premissas de dez/2026, São Paulo cria valor (VPL de R$ 157 mil a 15%, TIR de 19,1%); a folga de uns 4 pontos ainda precisa passar pelos cenários e pelo estresse.”",
+       "en": "“Under Dec/2026 assumptions, São Paulo creates value (NPV R$ 157k at 15%, IRR 19.1%); the roughly 4-point slack still has to pass scenarios and stress.”"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: número, data-base e limite na mesma frase.",
+       "en": "Right: number, base date and limit in the same sentence."
+      }
+     },
+     {
+      "texto": {
+       "pt": "“São Paulo é um ótimo investimento: invista já.”",
+       "en": "“São Paulo is a great investment: invest now.”"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "O memorando não dá conselho de investimento; mostra o que o modelo diz e seus limites.",
+       "en": "The memo doesn't give investment advice; it shows what the model says and its limits."
+      }
+     },
+     {
+      "texto": {
+       "pt": "“A TIR de 19,1% garante 19,1% de retorno.”",
+       "en": "“The 19.1% IRR guarantees a 19.1% return.”"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "A TIR depende das premissas; nada está garantido.",
+       "en": "IRR depends on the assumptions; nothing is guaranteed."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Uma boa frase de memorando tem número, data-base e limite.",
+     "en": "A good memo sentence has a number, a base date and a limit."
+    },
+    {
+     "pt": "Evite promessas e conselhos de investimento.",
+     "en": "Avoid promises and investment advice."
+    },
+    {
+     "pt": "Exemplo resolvido: “Pelas premissas de dez/2026, cria valor; a folga ainda precisa passar pelos cenários.”",
+     "en": "Worked example: “Under Dec/2026 assumptions, it creates value; the slack still has to pass scenarios.”"
+    }
+   ],
+   "regra": {
+    "pt": "Resultado no memorando: número, data-base, premissa principal e limite. Nunca promessa nem recomendação de investimento.",
+    "en": "Result in the memo: number, base date, main assumption and limit. Never a promise or investment advice."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "dimensao": "transferencia",
+  "pergunta": [
+   {
+    "pt": "Agora Miami: **US$ 300 mil** de investimento e fluxos de **US$ 80, 90, 95, 100 e 100 mil**, a **9% em dólares**. O VPL dá uns **US$ 58.339**. Quanto é esse VPL **em reais**, pelo câmbio de hoje de **R$ 5,00**?",
+    "en": "Now Miami: **US$ 300k** of investment and flows of **US$ 80, 90, 95, 100 and 100k**, at **9% in dollars**. NPV comes to about **US$ 58,339**. What is that NPV **in reais**, at today's rate of **R$ 5.00**?"
+   }
+  ],
+  "dados": {
+   "legenda": {
+    "pt": "Concessão de Miami · fluxos em US$, desconto a 9% em dólares (data-base dez/2026)",
+    "en": "Miami concession · flows in US$, discounted at 9% in dollars (base date Dec/2026)"
+   },
+   "colunas": [
+    {
+     "pt": "ano",
+     "en": "year"
+    },
+    {
+     "pt": "fluxo (US$)",
+     "en": "flow (US$)"
+    }
+   ],
+   "linhas": [
+    [
+     "0",
+     -300000
+    ],
+    [
+     "1",
+     80000
+    ],
+    [
+     "2",
+     90000
+    ],
+    [
+     "3",
+     95000
+    ],
+    [
+     "4",
+     100000
+    ],
+    [
+     "5",
+     100000
+    ]
+   ]
+  },
+  "resposta": {
+   "tipo": "numero",
+   "valor": 291693.925745,
+   "tol": 50,
+   "casas": 0,
+   "erros": [
+    {
+     "valor": 34875.938091,
+     "tol": 0.3,
+     "fb": {
+      "pt": "Você descontou dólares com a taxa em reais. Use o VPL a 9% e só converta no fim.",
+      "en": "You discounted dollars at the reais rate. Use the 9% NPV and only convert at the end."
+     }
+    },
+    {
+     "valor": 58338.79,
+     "tol": 5,
+     "fb": {
+      "pt": "Esse é o VPL em dólares. Converta pelo câmbio de hoje.",
+      "en": "That's the NPV in dollars. Convert at today's rate."
+     }
+    }
+   ],
+   "unidade": {
+    "pt": "R$",
+    "en": "R$"
+   }
+  },
+  "pistas": [
+   {
+    "pt": "O VPL já está em valor de hoje: converta pelo câmbio de hoje.",
+    "en": "NPV is already in today's value: convert at today's rate."
+   },
+   {
+    "pt": "58.339 × 5,00.",
+    "en": "58,339 × 5.00."
+   },
+   {
+    "pt": "Exemplo resolvido: ≈ R$ 291.694. Em reais, Miami cria mais valor que São Paulo, mas com outra moeda, outra norma e outros riscos.",
+    "en": "Worked example: ≈ R$ 291,694. In reais, Miami creates more value than São Paulo, but with another currency, standard and risks."
+   }
+  ],
+  "regra": {
+   "pt": "Desconte cada fluxo na própria moeda e converta o VPL pelo câmbio de hoje, com data-base. Só então compare os mercados.",
+   "en": "Discount each flow in its own currency and convert the NPV at today's rate, with a base date. Only then compare the markets."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "fox",
+   "pergunta": {
+    "pt": "Para comparar VPLs de dois países, você…",
+    "en": "To compare NPVs from two countries, you…"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Desconta cada um na própria moeda e converte o VPL pelo câmbio de hoje",
+       "en": "Discount each in its own currency and convert the NPV at today's rate"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso.",
+       "en": "Right."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Desconta os dois com a mesma taxa",
+       "en": "Discount both at the same rate"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Moeda do fluxo e da taxa precisam casar.",
+       "en": "Flow and rate currencies must match."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Projeto final, parte 1: premissas de mercado com fonte e data-base; TIR e VPL de São Paulo em reais; VPL de Miami em dólares a 9%, convertido pelo câmbio de hoje. Memorando: número, data-base, limite, sem promessa.",
+  "en": "Final project, part 1: market assumptions with source and base date; São Paulo IRR and NPV in reais; Miami NPV in dollars at 9%, converted at today's rate. Memo: number, base date, limit, no promises."
+ }
+}

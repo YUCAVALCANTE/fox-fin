@@ -168,6 +168,7 @@ export function abrirMissao(C, id, raiz, { aoTerminar, aoProxima }) {
   let passo = reg.passo > 0 && reg.passo < etapas.length ? reg.passo : 0;
   const retomou = passo > 0;
   const conquistasAntes = idsGanhas(C, E.estado());
+  const notas = {}; // projeto final: nota de cada etapa nesta jogada (1 de primeira, 0,5 com erro ou pista forte, 0 com o exemplo resolvido)
   const exercicio = i => `${id.slice(0, 16)}.${i < total ? i + 1 : 'T'}`;
   ev('licao_inicio', { licao: id, detalhe: retomou ? 'retomou' : '' });
 
@@ -191,15 +192,16 @@ export function abrirMissao(C, id, raiz, { aoTerminar, aoProxima }) {
     E.salvarPasso(id, i);
     atualizarPassos();
     const et = etapas[i];
-    let pistaMax = 0, demo = false, resolvida = false;
+    let pistaMax = 0, demo = false, resolvida = false, errou = false;
     const ret = h('div', { class: 'retorno-area', 'aria-live': 'polite' });
     const seguir = h('button', { class: 'btn primario btn-largo', type: 'button', hidden: true, onclick: () => (i + 1 < etapas.length ? mostrar(i + 1) : terminar()) }, i + 1 < etapas.length ? t('seguir') : L('Ver o resultado', 'See the result'));
-    const falhou = detalhe => ev('resposta', { licao: id, exercicio: exercicio(i), acertou: false, detalhe });
+    const falhou = detalhe => { errou = true; ev('resposta', { licao: id, exercicio: exercicio(i), acertou: false, detalhe }); };
     let previsto = reg.previsoes?.[i] || null;
     const resolver = (extra = []) => {
       if (resolvida) return;
       resolvida = true;
       E.registrarEtapa(id, i, { pista: pistaMax, demo, transf: !!et.transferencia });
+      notas[i] = demo ? 0 : (errou || pistaMax >= 2 ? 0.5 : 1);
       ev('resposta', { licao: id, exercicio: exercicio(i), acertou: true, detalhe: demo ? 'exemplo' : `pistas:${pistaMax}` });
       limpar(ret).append(retorno('ok', t('ok'), ...extra, et.concluir),
         et.previsao ? retornoPrevisao(et.previsao, previsto) : null,
@@ -294,6 +296,35 @@ export function abrirMissao(C, id, raiz, { aoTerminar, aoProxima }) {
     if (i > 0 || retomou) foco?.focus?.();
   }
 
+  // Rubrica do projeto final (GDD: compreensão 20, aplicação 30, transferência 30, justificativa 20; domínio com 80% ou mais
+  // e sem erro crítico, que não se compensa com outros acertos)
+  function blocoRubrica() {
+    const regs = E.estado().missoes[id];
+    const nota = k => k in notas ? notas[k] : (() => { const r = etapas[k].transferencia ? regs.transf : regs.etapas?.[k]; return !r || r.demo ? 0 : (r.pista >= 2 ? 0.5 : 1); })();
+    const dims = def.rubrica.dimensoes.map(d => {
+      const ks = etapas.map((et, k) => (et.dimensao === d.id ? k : -1)).filter(k => k >= 0);
+      const pct = ks.length ? ks.reduce((a, k) => a + nota(k), 0) / ks.length : 1;
+      return { ...d, pct };
+    });
+    const total = Math.round(dims.reduce((a, d) => a + d.peso * d.pct, 0));
+    const critico = etapas.some((et, k) => et.essencial && nota(k) === 0);
+    const aprovado = total >= def.rubrica.minimo && !critico;
+    const melhor = E.registrarRubrica(id, { total, aprovado, critico });
+    return h('div', { class: `rubrica ${aprovado ? 'aprovada' : 'refazer'}` },
+      h('h3', {}, L('Avaliação do comitê', 'Committee assessment')),
+      h('table', { class: 'tab-dados rubrica-tab' },
+        h('caption', { class: 'visualmente-oculto' }, L('Rubrica do projeto final', 'Final project rubric')),
+        h('thead', {}, h('tr', {}, [L('Dimensão', 'Dimension'), L('Peso', 'Weight'), L('Nesta jogada', 'This attempt')].map(c => h('th', { scope: 'col' }, c)))),
+        h('tbody', {}, dims.map(d => h('tr', {}, h('th', { scope: 'row' }, tx(d.nome)), h('td', { class: 'num' }, `${d.peso}%`), h('td', { class: 'num' }, `${Math.round(d.pct * 100)}%`)))),
+        h('tfoot', {}, h('tr', {}, h('th', { scope: 'row' }, L('Nota', 'Score')), h('td', {}), h('td', { class: 'num' }, `${total}%`)))),
+      h('p', { class: 'rubrica-veredito' }, h('span', { 'aria-hidden': 'true' }, aprovado ? '✓ ' : '↻ '),
+        aprovado ? L(`Aprovado pelo comitê: ${total}% (mínimo de ${def.rubrica.minimo}%).`, `Approved by the committee: ${total}% (minimum ${def.rubrica.minimo}%).`)
+          : critico ? L('Ainda não: uma etapa essencial foi resolvida só com o exemplo. Jogue de novo para mostrar o domínio; a melhor nota fica guardada.', 'Not yet: an essential step was only solved with the worked example. Play again to show mastery; the best score is kept.')
+            : L(`Ainda não: ${total}%, o comitê pede ${def.rubrica.minimo}%. Jogue de novo; a melhor nota fica guardada.`, `Not yet: ${total}%, the committee asks for ${def.rubrica.minimo}%. Play again; the best score is kept.`)),
+      melhor.total > total ? h('p', { class: 'small' }, L(`Sua melhor nota até agora: ${melhor.total}%.`, `Your best score so far: ${melhor.total}%.`)) : null,
+      h('p', { class: 'small' }, L('Etapa de primeira vale inteira; com erro ou com a segunda pista, metade; com o exemplo resolvido, nada.', 'A step solved first time counts in full; with a mistake or the second hint, half; with the worked example, nothing.')));
+  }
+
   function terminar() {
     E.concluirMissao(id);
     tocar('conclusao');
@@ -314,6 +345,7 @@ export function abrirMissao(C, id, raiz, { aoTerminar, aoProxima }) {
       h('p', {}, t(`nivelExp${nv}`)),
       h('p', { class: 'xp' }, t('xp', { n: xp(r) })),
       prevs.length ? h('p', {}, t('previsoesAcertos', { a: prevs.filter(p => p.certa).length, b: prevs.length })) : null,
+      def.rubrica ? blocoRubrica() : null,
       def.diario ? h('div', { class: 'regra grande' }, h('p', { class: 'regra-tit' }, `${t('diario')} · ${tx(def.titulo)}`), rico(def.diario)) : null,
       avisoNovas(novas),
       h('div', { class: 'acoes' },

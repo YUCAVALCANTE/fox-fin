@@ -1,0 +1,548 @@
+{
+ "id": "base-otimista-e-adverso",
+ "mundo": "16",
+ "quem": "fox",
+ "titulo": {
+  "pt": "Base, otimista e adverso",
+  "en": "Base, upside and downside"
+ },
+ "seo": {
+  "slug": "cenarios-base-otimista-e-pessimista",
+  "titulo": {
+   "pt": "Cenários: base, otimista e adverso",
+   "en": "Scenarios: base, upside and downside"
+  },
+  "descricao": {
+   "pt": "Aprenda a montar cenários coerentes num modelo financeiro, achar o ponto de virada de uma premissa e ponderar cenários sem esconder o risco.",
+   "en": "Learn to build coherent scenarios in a financial model, find an assumption's tipping point and weight scenarios without hiding the risk."
+  }
+ },
+ "abertura": {
+  "pt": "O último andar do Instituto Meridian é o da defesa. Na Sala de Cenários, três maquetes da Praça Aurora estão lado a lado: uma cheia de gente, uma normal e uma quase vazia. A Fox gira as três: “O comitê nunca pergunta só quanto dá. Pergunta quanto dá se der errado”.",
+  "en": "The Meridian Institute's top floor is the defence floor. In the Scenarios Room, three models of Praça Aurora stand side by side: one packed, one normal and one almost empty. Fox turns all three: “The committee never only asks how much it makes. It asks how much it makes if things go wrong”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Um **cenário** é um conjunto coerente de premissas que contam a mesma história: num cenário **adverso**, por exemplo, há menos visitantes, tíquete menor e talvez prazos de recebimento maiores, tudo junto. O trio clássico é **base, otimista e adverso**.",
+    "en": "A **scenario** is a coherent set of assumptions telling the same story: in a **downside** scenario, for example, there are fewer visitors, a smaller ticket and maybe longer receivable terms, all together. The classic trio is **base, upside and downside**."
+   },
+   {
+    "pt": "Além dos cenários, vale achar o **ponto de virada**: quanto uma premissa pode piorar antes de o VPL zerar. Quando o ponto de virada está perto do caso base, a decisão é frágil.",
+    "en": "Beyond scenarios, it pays to find the **tipping point**: how far an assumption can worsen before NPV hits zero. When the tipping point is close to the base case, the decision is fragile."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Cenário",
+     "en": "Scenario"
+    },
+    "def": {
+     "pt": "Conjunto de premissas coerentes entre si, com uma história por trás.",
+     "en": "A set of mutually consistent assumptions, with a story behind them."
+    },
+    "dia": {
+     "pt": "Planejar a viagem para sol, chuva e greve no aeroporto.",
+     "en": "Planning the trip for sun, rain and an airport strike."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Ponto de virada",
+     "en": "Tipping point (break-even)"
+    },
+    "def": {
+     "pt": "Valor de uma premissa em que o resultado muda de sinal (o VPL zera).",
+     "en": "The value of an assumption at which the result changes sign (NPV hits zero)."
+    },
+    "dia": {
+     "pt": "Quantos alunos a mais a escola de natação precisa para não ter prejuízo.",
+     "en": "How many more students the swimming school needs to avoid a loss."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Valor esperado",
+     "en": "Expected value"
+    },
+    "def": {
+     "pt": "Média dos resultados dos cenários, pesada pela probabilidade de cada um.",
+     "en": "The average of the scenarios' results, weighted by each one's probability."
+    },
+    "dia": {
+     "pt": "A nota média esperada pensando nas chances de cada prova ir bem ou mal.",
+     "en": "The expected average grade considering each exam's chance of going well or badly."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Um quiosque tem VPL de **R$ 20 mil** no base, **R$ 60 mil** no otimista e **−R$ 50 mil** no adverso, com chances de **50%, 20% e 30%**.",
+    "en": "A kiosk has NPV of **R$ 20k** in the base, **R$ 60k** in the upside and **−R$ 50k** in the downside, with chances of **50%, 20% and 30%**."
+   },
+   "passos": [
+    {
+     "pt": "Valor esperado = 0,5 × 20 + 0,2 × 60 + 0,3 × (−50) = 10 + 12 − 15 = **R$ 7 mil**.",
+     "en": "Expected value = 0.5 × 20 + 0.2 × 60 + 0.3 × (−50) = 10 + 12 − 15 = **R$ 7k**."
+    },
+    {
+     "pt": "Mas há **30% de chance** de perder R$ 50 mil.",
+     "en": "But there's a **30% chance** of losing R$ 50k."
+    },
+    {
+     "pt": "O comitê precisa ver as duas coisas: a média e a perda possível.",
+     "en": "The committee needs to see both: the average and the possible loss."
+    }
+   ],
+   "conclusao": {
+    "pt": "Um número só esconde a forma do risco. Mostre os cenários, não só a média.",
+    "en": "A single number hides the shape of the risk. Show the scenarios, not just the average."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Qual destes é um cenário adverso coerente para uma praça de alimentação?",
+    "en": "Which of these is a coherent downside scenario for a food court?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Menos visitantes e tíquete menor, numa recessão",
+      "en": "Fewer visitors and a smaller ticket, in a recession"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: as premissas contam a mesma história.",
+      "en": "Right: the assumptions tell the same story."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Menos visitantes e tíquete bem maior",
+      "en": "Fewer visitors and a much bigger ticket"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Numa crise, o tíquete raramente sobe junto com a queda de visitantes.",
+      "en": "In a downturn, the ticket rarely rises alongside falling visitors."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Tudo 10% pior, sem história",
+      "en": "Everything 10% worse, with no story"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Isso é um choque mecânico, não um cenário. Pode até ser útil, mas não explica nada.",
+      "en": "That's a mechanical shock, not a scenario. It can be useful, but it explains nothing."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "A Praça Aurora investe **R$ 300 mil** e, no base, gera **R$ 100 mil por ano** por 4 anos, a 12% (VPL de R$ 3.735). No **adverso**, o fluxo cai para **R$ 85 mil por ano**. Qual o **VPL adverso**? (O fator de anuidade de 4 anos a 12% é 3,0373.)",
+     "en": "Praça Aurora invests **R$ 300k** and, in the base, generates **R$ 100k a year** for 4 years, at 12% (NPV R$ 3,735). In the **downside**, the flow falls to **R$ 85k a year**. What is the **downside NPV**? (The 4-year annuity factor at 12% is 3.0373.)"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": -41825.305537,
+    "tol": 5,
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 40000,
+      "tol": 5,
+      "fb": {
+       "pt": "Assim você somou sem descontar. Use o fator de anuidade.",
+       "en": "That adds without discounting. Use the annuity factor."
+      }
+     },
+     {
+      "valor": 3174.694463,
+      "tol": 5,
+      "fb": {
+       "pt": "O VPL não cai 15%: o investimento não diminui.",
+       "en": "NPV doesn't fall 15%: the investment doesn't shrink."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "R$",
+     "en": "R$"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "VPL = fluxo × fator de anuidade − investimento.",
+     "en": "NPV = flow × annuity factor − investment."
+    },
+    {
+     "pt": "85.000 × 3,0373 − 300.000.",
+     "en": "85,000 × 3.0373 − 300,000."
+    },
+    {
+     "pt": "Exemplo resolvido: 85.000 × 3,0373 ≈ 258.175; − 300.000 ≈ −R$ 41.825.",
+     "en": "Worked example: 85,000 × 3.0373 ≈ 258,175; − 300,000 ≈ −R$ 41,825."
+    }
+   ],
+   "regra": {
+    "pt": "Um fluxo 15% menor derruba o VPL muito mais que 15%, porque o investimento continua inteiro.",
+    "en": "A 15% smaller flow knocks NPV down much more than 15%, because the investment stays whole."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "O VPL base é positivo, então está aprovado. Por que perder tempo com o resto?",
+     "en": "Base NPV is positive, so it's approved. Why waste time on the rest?"
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Quanto os pedidos por ano podem cair antes de o VPL zerar?",
+     "en": "How far can orders per year fall before NPV hits zero?"
+    },
+    "opcoes": [
+     {
+      "pt": "Uns 15%",
+      "en": "About 15%"
+     },
+     {
+      "pt": "Uns 5%",
+      "en": "About 5%"
+     },
+     {
+      "pt": "Pouco mais de 1%",
+      "en": "Just over 1%"
+     }
+    ],
+    "certa": 2,
+    "explica": {
+     "pt": "O VPL base de R$ 3.735 é só 1,2% do valor presente dos fluxos: uma queda de 1,2% no volume já zera.",
+     "en": "The R$ 3,735 base NPV is only 1.2% of the flows' present value: a 1.2% drop in volume already wipes it out."
+    }
+   },
+   "bancada": {
+    "tipo": "planilha",
+    "titulo": {
+     "pt": "Ponto de virada da Praça Aurora",
+     "en": "Praça Aurora's tipping point"
+    },
+    "instrucao": {
+     "pt": "Mude **só os pedidos por ano** até o VPL ficar entre −R$ 2.000 e R$ 0: o ponto de virada.",
+     "en": "Change **only orders per year** until NPV is between −R$ 2,000 and R$ 0: the tipping point."
+    },
+    "celulas": [
+     {
+      "ref": "B2",
+      "rotulo": {
+       "pt": "Pedidos por ano",
+       "en": "Orders per year"
+      },
+      "fmt": "int",
+      "valor": 62500,
+      "entrada": true
+     },
+     {
+      "ref": "B3",
+      "rotulo": {
+       "pt": "Tíquete médio",
+       "en": "Average ticket"
+      },
+      "fmt": "moeda",
+      "valor": 32,
+      "entrada": true
+     },
+     {
+      "ref": "B4",
+      "rotulo": {
+       "pt": "Margem de caixa sobre a receita",
+       "en": "Cash margin on revenue"
+      },
+      "fmt": "pct",
+      "valor": 0.05,
+      "entrada": true
+     },
+     {
+      "ref": "B5",
+      "rotulo": {
+       "pt": "Fluxo anual",
+       "en": "Annual flow"
+      },
+      "fmt": "moeda",
+      "formula": "=B2*B3*B4"
+     },
+     {
+      "ref": "B6",
+      "rotulo": {
+       "pt": "Fator de anuidade (4 anos, 12%)",
+       "en": "Annuity factor (4 years, 12%)"
+      },
+      "fmt": "num",
+      "valor": 3.037349,
+      "entrada": false
+     },
+     {
+      "ref": "B7",
+      "rotulo": {
+       "pt": "Investimento",
+       "en": "Investment"
+      },
+      "fmt": "moeda",
+      "valor": 300000,
+      "entrada": true
+     },
+     {
+      "ref": "B8",
+      "rotulo": {
+       "pt": "VPL",
+       "en": "NPV"
+      },
+      "fmt": "moeda",
+      "formula": "=B5*B6-B7"
+     }
+    ],
+    "editaveis": [
+     "B2"
+    ],
+    "saida": "B8",
+    "meta": {
+     "tipo": "alvo",
+     "celula": "B8",
+     "min": -2000,
+     "max": 0
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "O VPL zera com uns 61.700 pedidos, só 1,2% abaixo do base. O que levar ao comitê?",
+     "en": "NPV hits zero at about 61,700 orders, only 1.2% below the base. What do you take to the committee?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Que a decisão é frágil: o projeto quase não tem folga, e a recomendação depende de reduzir o investimento ou de provar a demanda",
+       "en": "That the decision is fragile: the project has almost no slack, and the recommendation depends on cutting the investment or proving demand"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. Um VPL positivo com folga de 1% é quase um empate; o comitê precisa saber.",
+       "en": "Right. A positive NPV with 1% slack is almost a tie; the committee needs to know."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Que está aprovado, porque o VPL base é positivo",
+       "en": "That it's approved, because base NPV is positive"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Esconder o ponto de virada tira do comitê a informação mais importante.",
+       "en": "Hiding the tipping point takes away the committee's most important information."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Que é só aumentar os pedidos na planilha",
+       "en": "That orders can just be raised in the spreadsheet"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "A planilha não cria clientes.",
+       "en": "The spreadsheet doesn't create customers."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Cada pedido deixa 32 × 5% = R$ 1,60 por ano.",
+     "en": "Each order leaves 32 × 5% = R$ 1.60 a year."
+    },
+    {
+     "pt": "O VPL zera quando o fluxo anual × 3,0373 = 300.000.",
+     "en": "NPV hits zero when annual flow × 3.0373 = 300,000."
+    },
+    {
+     "pt": "Exemplo resolvido: 300.000 ÷ 3,0373 ÷ 1,60 ≈ 61.733. Com 61.500 pedidos, VPL ≈ −R$ 1.125. Digite 61500.",
+     "en": "Worked example: 300,000 ÷ 3.0373 ÷ 1.60 ≈ 61,733. With 61,500 orders, NPV ≈ −R$ 1,125. Type 61500."
+    }
+   ],
+   "regra": {
+    "pt": "Ache o ponto de virada das premissas principais. Se ele está perto do base, a recomendação precisa de condições.",
+    "en": "Find the tipping point of the main assumptions. If it's close to the base, the recommendation needs conditions."
+   }
+  },
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "O Tino montou o adverso assim: **visitantes −15%** e **tíquete +10%**, “para compensar”. O que você diz?",
+     "en": "Tino built the downside like this: **visitors −15%** and **ticket +10%**, “to compensate”. What do you say?"
+    }
+   ],
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Não é coerente: num cenário ruim, as premissas pioram juntas; o tíquete subindo precisa de uma história que o justifique",
+       "en": "It's not coherent: in a bad scenario, assumptions worsen together; a rising ticket needs a story to justify it"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. Cenário é uma história; misturar premissas otimistas no adverso esconde o risco.",
+       "en": "Right. A scenario is a story; mixing upside assumptions into the downside hides the risk."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Está ótimo: um compensa o outro",
+       "en": "It's great: one offsets the other"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Compensar dentro do adverso deixa ele parecido com o base, e o comitê não vê o risco.",
+       "en": "Offsetting within the downside makes it look like the base, and the committee doesn't see the risk."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Tanto faz: cenário é chute",
+       "en": "It doesn't matter: scenarios are guesses"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Cenários bons são justificados com fontes e histórias.",
+       "en": "Good scenarios are justified with sources and stories."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "O que acontece com o tíquete numa recessão?",
+     "en": "What happens to the ticket in a recession?"
+    },
+    {
+     "pt": "As premissas de um cenário precisam contar a mesma história.",
+     "en": "A scenario's assumptions have to tell the same story."
+    },
+    {
+     "pt": "Exemplo resolvido: adverso = visitantes −15%, tíquete −5%, prazo do cartão igual ou maior. Tudo vem da mesma causa.",
+     "en": "Worked example: downside = visitors −15%, ticket −5%, card terms equal or longer. Everything comes from the same cause."
+    }
+   ],
+   "regra": {
+    "pt": "Um cenário é uma história com premissas que andam juntas. Não compense dentro do cenário ruim.",
+    "en": "A scenario is a story with assumptions that move together. Don't offset within the bad scenario."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "O comitê dá chances à Praça Aurora: **base 50%** (VPL R$ 3.735), **otimista 25%** com fluxo de R$ 110 mil (VPL R$ 34.108) e **adverso 25%** (VPL −R$ 41.825). Qual o **VPL esperado**?",
+    "en": "The committee assigns chances to Praça Aurora: **base 50%** (NPV R$ 3,735), **upside 25%** with a R$ 110k flow (NPV R$ 34,108) and **downside 25%** (NPV −R$ 41,825). What is the **expected NPV**?"
+   }
+  ],
+  "resposta": {
+   "tipo": "numero",
+   "valor": -61.752021,
+   "tol": 5,
+   "casas": 0,
+   "erros": [
+    {
+     "valor": 3734.934663,
+     "tol": 5,
+     "fb": {
+      "pt": "Esse é só o base. Pese os três pelas chances.",
+      "en": "That's just the base. Weight all three by their chances."
+     }
+    },
+    {
+     "valor": -1327.314248,
+     "tol": 5,
+     "fb": {
+      "pt": "Média simples ignora as chances: o base pesa 50%.",
+      "en": "A simple average ignores the chances: the base weighs 50%."
+     }
+    }
+   ],
+   "unidade": {
+    "pt": "R$",
+    "en": "R$"
+   }
+  },
+  "pistas": [
+   {
+    "pt": "Multiplique cada VPL pela sua chance e some.",
+    "en": "Multiply each NPV by its chance and add."
+   },
+   {
+    "pt": "0,5 × 3.735 + 0,25 × 34.108 + 0,25 × (−41.825).",
+    "en": "0.5 × 3,735 + 0.25 × 34,108 + 0.25 × (−41,825)."
+   },
+   {
+    "pt": "Exemplo resolvido: 1.867 + 8.527 − 10.456 ≈ −R$ 62. Na média, o projeto empata ou perde um pouco.",
+    "en": "Worked example: 1,867 + 8,527 − 10,456 ≈ −R$ 62. On average, the project breaks even or loses a little."
+   }
+  ],
+  "regra": {
+   "pt": "Quando o adverso perde mais do que o otimista ganha, o valor esperado fica abaixo do base. Mostre a assimetria.",
+   "en": "When the downside loses more than the upside gains, the expected value falls below the base. Show the asymmetry."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "fox",
+   "pergunta": {
+    "pt": "O que é um cenário adverso bem feito?",
+    "en": "What is a well-built downside scenario?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Premissas que pioram juntas, com uma história e uma fonte",
+       "en": "Assumptions that worsen together, with a story and a source"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso.",
+       "en": "Right."
+      }
+     },
+     {
+      "texto": {
+       "pt": "O base com tudo 50% pior",
+       "en": "The base with everything 50% worse"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Isso é um choque extremo sem história.",
+       "en": "That's an extreme shock with no story."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Cenários são histórias coerentes (base, otimista, adverso). O ponto de virada diz quanto uma premissa aguenta antes de o VPL zerar; perto do base = decisão frágil. Valor esperado = Σ chance × VPL; mostre também a perda possível.",
+  "en": "Scenarios are coherent stories (base, upside, downside). The tipping point says how much an assumption can take before NPV hits zero; close to the base = a fragile decision. Expected value = Σ chance × NPV; also show the possible loss."
+ }
+}

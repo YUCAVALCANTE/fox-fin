@@ -1,6 +1,6 @@
 // Fox.fin: a cena da tela inicial. O escritório da Fox no Instituto Meridian (janela com a cidade,
 // luz entrando, estante, quadro com gráfico, mesa com luminária, planilha e café) e, embaixo,
-// o mapa da jornada com os mundos do MVP: concluído, atual ("você está aqui") e travado.
+// o mapa da jornada com os mundos jogáveis: concluído, atual ("você está aqui") e travado.
 // Tudo é decorativo (aria-hidden): a legenda da figura e a lista de mundos dão o mesmo conteúdo em texto.
 // As animações (vapor do café, janelas acendendo, folhas, anel do "você está aqui") param com "reduzir movimento".
 import { s } from './ui.js';
@@ -167,7 +167,7 @@ export const SALAS = {
 export const ANDARES = [['Térreo', 'Ground floor'], ['1º andar', '1st floor'], ['2º andar', '2nd floor'], ['3º andar', '3rd floor']];
 export const sala = n => L(...SALAS[n]);
 
-// Estado de cada um dos 20 mundos: completo, atual, aberto (jogável), travado (próxima do MVP) ou breve (ainda não existe)
+// Estado de cada um dos 20 mundos: completo, atual, aberto (jogável), travado (ainda não liberado) ou breve (ainda não existe)
 export function estadosMundos(C, st) {
   const jog = Object.fromEntries(C.mundos.map(m => [m.numero, m]));
   let achouAtual = false;

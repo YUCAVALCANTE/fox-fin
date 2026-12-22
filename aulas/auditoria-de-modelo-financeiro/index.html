@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https://*.goatcounter.com; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; connect-src 'self' https://*.goatcounter.com">
+<title>Auditoria de modelo financeiro · Fox.fin</title>
+<meta name="description" content="Aprenda a auditar um modelo financeiro: números digitados no meio de fórmulas, checagens, rastreio de fontes e o truque da diferença divisível por 9.">
+<link rel="canonical" href="https://yucavalcante.com/fox-fin/aulas/auditoria-de-modelo-financeiro/">
+<meta name="theme-color" content="#1F4D3F">
+<link rel="icon" href="../../img/favicon-48.png" type="image/png">
+<link rel="icon" href="../../img/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Auditoria de modelo financeiro">
+<meta property="og:description" content="Aprenda a auditar um modelo financeiro: números digitados no meio de fórmulas, checagens, rastreio de fontes e o truque da diferença divisível por 9.">
+<meta property="og:url" content="https://yucavalcante.com/fox-fin/aulas/auditoria-de-modelo-financeiro/">
+<meta property="og:image" content="https://yucavalcante.com/fox-fin/img/og.png">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../css/aula.css?v=1">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Auditoria de modelo financeiro",
+  "description": "Aprenda a auditar um modelo financeiro: números digitados no meio de fórmulas, checagens, rastreio de fontes e o truque da diferença divisível por 9.",
+  "url": "https://yucavalcante.com/fox-fin/aulas/auditoria-de-modelo-financeiro/",
+  "inLanguage": "pt-BR",
+  "isAccessibleForFree": true,
+  "learningResourceType": [
+   "Lesson",
+   "Game"
+  ],
+  "educationalLevel": "Iniciante",
+  "teaches": [
+   "Hardcode",
+   "Rastrear precedentes",
+   "Transposição"
+  ],
+  "image": "https://yucavalcante.com/fox-fin/img/og.png",
+  "isPartOf": {
+   "@type": "Course",
+   "name": "Curso de modelagem financeira grátis · Fox.fin",
+   "url": "https://yucavalcante.com/fox-fin/",
+   "provider": {
+    "@type": "Organization",
+    "name": "Code Fauna",
+    "url": "https://yucavalcante.com/code-fauna/"
+   }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Code Fauna",
+    "item": "https://yucavalcante.com/code-fauna/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Fox.fin",
+    "item": "https://yucavalcante.com/fox-fin/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 3,
+    "name": "Auditoria de modelo financeiro",
+    "item": "https://yucavalcante.com/fox-fin/aulas/auditoria-de-modelo-financeiro/"
+   }
+  ]
+ }
+]
+</script>
+<script src="/code-fauna/js/medicao.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#aula">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="topo-in">
+    <a class="voltar-cf" href="/code-fauna/" aria-label="Voltar para a Code Fauna"><span aria-hidden="true">&lt; Code Fauna</span></a>
+    <a class="marca" href="../../"><img src="../../img/icone.svg" alt="" width="32" height="32"><span>Fox<em>.fin</em></span></a>
+    <a class="b-jogar" href="../../#/licao/o-auditor-de-modelos">Praticar no jogo</a>
+  </div>
+</header>
+<main id="aula">
+  <article class="folha">
+    <nav class="trilha" aria-label="Você está em"><a href="../../">Fox.fin</a> › <a href="../../ementa/#ementa">Mundo 19 · <span lang="en">Audit</span></a></nav>
+    <p class="rotulo">Aula grátis · Mundo 19 · Auditoria, checagens e referências circulares</p>
+    <h1>Auditoria de modelo financeiro</h1>
+    <p class="lead">Aprenda a auditar um modelo financeiro: números digitados no meio de fórmulas, checagens, rastreio de fontes e o truque da diferença divisível por 9.</p>
+    <p><a class="cta" href="../../#/licao/o-auditor-de-modelos">Praticar esta aula jogando: “O auditor de modelos”</a></p>
+
+    <section aria-labelledby="t-ideia">
+      <h2 id="t-ideia">A ideia</h2>
+      <p>Auditar um modelo é procurar o que <strong>não deveria estar ali</strong>: números digitados no meio de fórmulas, fórmulas que mudam no meio de uma linha, links para arquivos esquecidos, checagens desligadas, premissas sem fonte.</p>
+      <p>Um truque antigo: quando dois totais diferem por um valor <strong>divisível por 9</strong>, é comum que dois dígitos tenham sido <strong>trocados de lugar</strong> na digitação (por exemplo, 52.000 digitado como 25.000).</p>
+    </section>
+
+    <section aria-labelledby="t-termos">
+      <h2 id="t-termos">Palavras desta aula</h2>
+      <dl class="termos">
+        <div class="termo"><dt>Hardcode</dt><dd><p>Número digitado direto dentro de uma fórmula, em vez de vir de uma célula de entrada.</p><p class="ex"><span>No dia a dia:</span> Escrever o preço na etiqueta à mão em vez de puxar do sistema: quando o preço muda, a etiqueta fica velha.</p></dd></div>
+        <div class="termo"><dt>Rastrear precedentes</dt><dd><p>Seguir de onde vêm os números que uma fórmula usa.</p></dd></div>
+        <div class="termo"><dt>Transposição</dt><dd><p>Troca de dois dígitos na digitação; a diferença resultante é divisível por 9.</p></dd></div>
+      </dl>
+    </section>
+
+    <section aria-labelledby="t-ex">
+      <h2 id="t-ex">Exemplo resolvido</h2>
+      <p>O total da DRE dá <strong>R$ 27.000</strong> a mais que o do relatório do banco.</p>
+      <ol>
+        <li>27.000 ÷ 9 = 3.000: a diferença é divisível por 9.</li>
+        <li>Suspeita: dígitos trocados. Procure, por exemplo, 52.000 digitado como 25.000 ou 41.000 como 14.000.</li>
+        <li>Achou? Corrija na fonte e veja a checagem zerar.</li>
+      </ol>
+      <p class="conclusao">Auditoria é método: checagens, rastreio e hipóteses, não sorte.</p>
+    </section>
+
+    <section class="diario" aria-labelledby="t-diario">
+      <h2 id="t-diario">Para levar no caderno</h2>
+      <p class="regra">Auditar: premissas com fonte e data, fórmulas iguais ao longo da linha, nada de número digitado dentro de fórmula, nada de link externo, checagens vivas. Diferença divisível por 9 → dígitos trocados.</p>
+      <ul>
+        <li>Primeira passada da auditoria: premissas com fonte, fórmulas consistentes nas linhas, nenhum link externo, checagens vivas e zeradas.</li>
+        <li>Número de premissa nunca vai digitado dentro de fórmula. Ele mora numa célula de entrada, e a fórmula aponta para ela.</li>
+        <li>Depois de corrigir, confira: a checagem zerou e o número mudou na direção esperada?</li>
+        <li>Diferença divisível por 9 sugere transposição de dígitos. Diferença igual a um lançamento sugere item duplicado ou esquecido.</li>
+      </ul>
+    </section>
+
+    <section class="pratique" aria-labelledby="t-prat">
+      <h2 id="t-prat">Agora, na prática</h2>
+      <p>No jogo, antes de cada simulação você faz uma previsão e diz o quanto tem certeza. Depois mexe na bancada, compara com o que previu e resolve um caso novo sem ajuda. Grátis, sem instalar nada e sem precisar de conta.</p>
+      <p><a class="cta" href="../../#/licao/o-auditor-de-modelos">Jogar “O auditor de modelos”</a> <a class="cta fantasma" href="../../">Ver o mapa do jogo</a></p>
+    </section>
+
+    <details class="em-ingles" lang="en">
+      <summary>In English: Financial model audit</summary>
+      <div>
+        <p>Learn to audit a financial model: numbers typed inside formulas, checks, source tracing and the trick of a difference divisible by 9.</p>
+        <p>Auditing a model is looking for what <strong>shouldn&#x27;t be there</strong>: numbers typed inside formulas, formulas that change halfway along a row, links to forgotten files, switched-off checks, assumptions without a source.</p>
+        <p>An old trick: when two totals differ by an amount <strong>divisible by 9</strong>, it&#x27;s common that two digits were <strong>swapped</strong> when typing (for example, 52,000 typed as 25,000).</p>
+        <p class="regra">Auditing: sourced, dated assumptions, consistent formulas along the row, no numbers typed inside formulas, no external links, live checks. Difference divisible by 9 → swapped digits.</p>
+        <p><a href="../../?lang=en#/licao/o-auditor-de-modelos">Practise it in the game</a></p>
+      </div>
+    </details>
+
+    <nav class="outras" aria-labelledby="t-outras">
+      <h2 id="t-outras">Outras aulas do Fox.fin</h2>
+      <ol>
+        <li><a href="../o-que-e-modelo-financeiro/">Mundo 01 · O que é modelo financeiro</a></li>
+        <li><a href="../unidades-e-periodos-em-modelos-financeiros/">Mundo 01 · Unidades e períodos em planilhas</a></li>
+        <li><a href="../formulas-e-referencias-em-planilhas/">Mundo 02 · Fórmulas e referências em planilhas</a></li>
+        <li><a href="../checagens-em-planilhas-financeiras/">Mundo 02 · Checagens em planilhas financeiras</a></li>
+        <li><a href="../juros-simples-e-compostos/">Mundo 03 · Juros simples e compostos</a></li>
+        <li><a href="../vpl-e-tir/">Mundo 03 · VPL e TIR, valor presente líquido</a></li>
+        <li><a href="../juros-reais-e-nominais/">Mundo 04 · Juros reais e nominais, inflação</a></li>
+        <li><a href="../taxa-equivalente-mensal-anual-e-cambio/">Mundo 04 · Taxa equivalente mensal e anual</a></li>
+        <li><a href="../regime-de-competencia-e-caixa/">Mundo 05 · Competência e caixa</a></li>
+        <li><a href="../balanco-patrimonial-ativo-passivo/">Mundo 05 · Balanço patrimonial</a></li>
+        <li><a href="../como-projetar-receita/">Mundo 06 · Como projetar receita</a></li>
+        <li><a href="../churn-e-receita-recorrente/">Mundo 06 · Churn e receita recorrente</a></li>
+        <li><a href="../custo-fixo-variavel-margem-de-contribuicao/">Mundo 07 · Custo fixo, variável e margem</a></li>
+        <li><a href="../ponto-de-equilibrio-como-calcular/">Mundo 07 · Ponto de equilíbrio</a></li>
+        <li><a href="../ciclo-de-caixa-pmr-pme-pmp/">Mundo 08 · Ciclo de caixa</a></li>
+        <li><a href="../capital-de-giro-no-fluxo-de-caixa/">Mundo 08 · Capital de giro no fluxo de caixa</a></li>
+        <li><a href="../capex-e-depreciacao-linear/">Mundo 09 · CAPEX e depreciação linear</a></li>
+        <li><a href="../calendario-de-ativos-capex-manutencao/">Mundo 09 · Calendário de ativos e CAPEX de manutenção</a></li>
+        <li><a href="../tabela-sac-e-price-amortizacao/">Mundo 10 · Tabela SAC e Price</a></li>
+        <li><a href="../covenants-divida-liquida-ebitda/">Mundo 10 · Covenants</a></li>
+        <li><a href="../como-ligar-dre-balanco-e-fluxo-de-caixa/">Mundo 11 · Como ligar DRE, balanço e caixa</a></li>
+        <li><a href="../fluxo-de-caixa-metodo-indireto/">Mundo 11 · Fluxo de caixa pelo método indireto</a></li>
+        <li><a href="../orcado-x-realizado-analise-de-variacoes/">Mundo 12 · Orçado x realizado</a></li>
+        <li><a href="../forecast-e-rolling-forecast/">Mundo 12 · Forecast e rolling forecast</a></li>
+        <li><a href="../payback-simples-e-descontado/">Mundo 13 · Payback simples e descontado</a></li>
+        <li><a href="../vpl-com-restricao-de-caixa/">Mundo 13 · Projetos com caixa limitado</a></li>
+        <li><a href="../capm-custo-de-capital-proprio/">Mundo 14 · CAPM e custo do capital próprio</a></li>
+        <li><a href="../wacc-custo-medio-ponderado-de-capital/">Mundo 14 · WACC</a></li>
+        <li><a href="../dcf-fluxo-de-caixa-descontado-valuation/">Mundo 15 · DCF e valor terminal</a></li>
+        <li><a href="../ev-ebitda-multiplos-e-equity-value/">Mundo 15 · Múltiplos e ponte EV para equity</a></li>
+        <li><a href="../cenarios-base-otimista-e-pessimista/">Mundo 16 · Cenários</a></li>
+        <li><a href="../analise-de-sensibilidade-tornado/">Mundo 16 · Análise de sensibilidade</a></li>
+        <li><a href="../simulacao-de-monte-carlo-em-financas/">Mundo 17 · Simulação de Monte Carlo em finanças</a></li>
+        <li><a href="../teste-de-estresse-de-caixa/">Mundo 17 · Teste de estresse de caixa</a></li>
+        <li><a href="../modelo-financeiro-em-moedas-diferentes/">Mundo 18 · Modelo financeiro em duas moedas</a></li>
+        <li><a href="../ifrs-cpc-e-us-gaap-diferencas/">Mundo 18 · IFRS, CPC e US GAAP</a></li>
+        <li aria-current="page"><span>Mundo 19 · Auditoria de modelo financeiro</span></li>
+        <li><a href="../referencia-circular-em-planilhas-juros/">Mundo 19 · Referência circular em planilhas</a></li>
+        <li><a href="../projeto-final-modelagem-financeira/">Mundo 20 · Projeto final de modelagem financeira</a></li>
+        <li><a href="../como-apresentar-recomendacao-ao-comite/">Mundo 20 · Recomendação financeira ao comitê</a></li>
+      </ol>
+      <p><a href="../../ementa/#ementa">Ver a ementa completa (16 mundos)</a></p>
+    </nav>
+  </article>
+</main>
+<footer class="rodape">
+  <p>Fox.fin faz parte da <a href="/code-fauna/">Code Fauna</a>: jogos educacionais gratuitos e open source. Conteúdo sob CC BY-NC-SA 4.0. Os casos e números são fictícios, para ensinar, e não são recomendação de investimento.</p>
+  <p><a href="/code-fauna/privacidade/">Privacidade</a> · <a href="/code-fauna/termos/">Termos de uso</a></p>
+</footer>
+</body>
+</html>

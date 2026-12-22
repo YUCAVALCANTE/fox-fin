@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https://*.goatcounter.com; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; connect-src 'self' https://*.goatcounter.com">
+<title>Projeto final de modelagem financeira · Fox.fin</title>
+<meta name="description" content="Projeto final: compare uma concessão de 60 meses no Brasil e nos EUA, com premissas datadas, TIR, VPL em duas moedas e avaliação por rubrica.">
+<link rel="canonical" href="https://yucavalcante.com/fox-fin/aulas/projeto-final-modelagem-financeira/">
+<meta name="theme-color" content="#1F4D3F">
+<link rel="icon" href="../../img/favicon-48.png" type="image/png">
+<link rel="icon" href="../../img/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Projeto final de modelagem financeira">
+<meta property="og:description" content="Projeto final: compare uma concessão de 60 meses no Brasil e nos EUA, com premissas datadas, TIR, VPL em duas moedas e avaliação por rubrica.">
+<meta property="og:url" content="https://yucavalcante.com/fox-fin/aulas/projeto-final-modelagem-financeira/">
+<meta property="og:image" content="https://yucavalcante.com/fox-fin/img/og.png">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../css/aula.css?v=1">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Projeto final de modelagem financeira",
+  "description": "Projeto final: compare uma concessão de 60 meses no Brasil e nos EUA, com premissas datadas, TIR, VPL em duas moedas e avaliação por rubrica.",
+  "url": "https://yucavalcante.com/fox-fin/aulas/projeto-final-modelagem-financeira/",
+  "inLanguage": "pt-BR",
+  "isAccessibleForFree": true,
+  "learningResourceType": [
+   "Lesson",
+   "Game"
+  ],
+  "educationalLevel": "Iniciante",
+  "teaches": [
+   "Concessão",
+   "Rubrica",
+   "Data-base"
+  ],
+  "image": "https://yucavalcante.com/fox-fin/img/og.png",
+  "isPartOf": {
+   "@type": "Course",
+   "name": "Curso de modelagem financeira grátis · Fox.fin",
+   "url": "https://yucavalcante.com/fox-fin/",
+   "provider": {
+    "@type": "Organization",
+    "name": "Code Fauna",
+    "url": "https://yucavalcante.com/code-fauna/"
+   }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Code Fauna",
+    "item": "https://yucavalcante.com/code-fauna/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Fox.fin",
+    "item": "https://yucavalcante.com/fox-fin/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 3,
+    "name": "Projeto final de modelagem financeira",
+    "item": "https://yucavalcante.com/fox-fin/aulas/projeto-final-modelagem-financeira/"
+   }
+  ]
+ }
+]
+</script>
+<script src="/code-fauna/js/medicao.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#aula">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="topo-in">
+    <a class="voltar-cf" href="/code-fauna/" aria-label="Voltar para a Code Fauna"><span aria-hidden="true">&lt; Code Fauna</span></a>
+    <a class="marca" href="../../"><img src="../../img/icone.svg" alt="" width="32" height="32"><span>Fox<em>.fin</em></span></a>
+    <a class="b-jogar" href="../../#/licao/meridian-expansion-o-modelo">Praticar no jogo</a>
+  </div>
+</header>
+<main id="aula">
+  <article class="folha">
+    <nav class="trilha" aria-label="Você está em"><a href="../../">Fox.fin</a> › <a href="../../ementa/#ementa">Mundo 20 · <span lang="en">Committee</span></a></nav>
+    <p class="rotulo">Aula grátis · Mundo 20 · Projeto final Meridian Expansion</p>
+    <h1>Projeto final de modelagem financeira</h1>
+    <p class="lead">Projeto final: compare uma concessão de 60 meses no Brasil e nos EUA, com premissas datadas, TIR, VPL em duas moedas e avaliação por rubrica.</p>
+    <p><a class="cta" href="../../#/licao/meridian-expansion-o-modelo">Praticar esta aula jogando: “Meridian Expansion: o modelo”</a></p>
+
+    <section aria-labelledby="t-ideia">
+      <h2 id="t-ideia">A ideia</h2>
+      <p>O projeto final junta tudo: <strong>premissas com fonte e data</strong>, um modelo com <strong>entradas, cálculos e saídas</strong>, <strong>VPL e TIR</strong> na moeda certa, <strong>cenários e risco</strong>, e uma <strong>recomendação</strong> justificada.</p>
+      <p>O comitê avalia com uma <strong>rubrica</strong>: compreensão (20%), aplicação (30%), transferência (30%) e justificativa (20%). Etapa resolvida de primeira vale inteira; com erro ou com a segunda pista, metade; com o exemplo resolvido, nada. Para passar: <strong>80% ou mais</strong>, sem resolver as etapas essenciais só com o exemplo.</p>
+    </section>
+
+    <section aria-labelledby="t-termos">
+      <h2 id="t-termos">Palavras desta aula</h2>
+      <dl class="termos">
+        <div class="termo"><dt>Concessão</dt><dd><p>Direito de explorar um espaço ou serviço por um prazo, pagando ao dono.</p><p class="ex"><span>No dia a dia:</span> Alugar o ponto do quiosque no parque por cinco anos.</p></dd></div>
+        <div class="termo"><dt>Rubrica</dt><dd><p>Tabela com os critérios e os pesos da avaliação.</p></dd></div>
+        <div class="termo"><dt>Data-base</dt><dd><p>A data em que as premissas (câmbio, impostos, regras) foram consultadas.</p></dd></div>
+      </dl>
+    </section>
+
+    <section aria-labelledby="t-ex">
+      <h2 id="t-ex">Exemplo resolvido</h2>
+      <p>Na concessão de Miami, a Fox espera <strong>30 mil visitantes por mês</strong>, <strong>30%</strong> comprando, com tíquete de <strong>US$ 14</strong>.</p>
+      <ol>
+        <li>Pedidos = 30.000 × 30% = 9.000 por mês.</li>
+        <li>Receita = 9.000 × US$ 14 = <strong>US$ 126.000 por mês</strong>.</li>
+        <li>Em dólares, com fonte e data para cada premissa. A conversão para reais vem depois, com o câmbio datado.</li>
+      </ol>
+      <p class="conclusao">Volume × conversão × preço, na moeda da operação: a receita de qualquer mercado nasce assim.</p>
+    </section>
+
+    <section class="diario" aria-labelledby="t-diario">
+      <h2 id="t-diario">Para levar no caderno</h2>
+      <p class="regra">Projeto final, parte 1: premissas de mercado com fonte e data-base; TIR e VPL de São Paulo em reais; VPL de Miami em dólares a 9%, convertido pelo câmbio de hoje. Memorando: número, data-base, limite, sem promessa.</p>
+      <ul>
+        <li>No projeto final, cada premissa de mercado tem fonte e data-base; a lógica fica separada e auditável.</li>
+        <li>A TIR acima da taxa exigida mostra folga. A folga (aqui, uns 4 pontos) é o que o comitê vai testar com cenários.</li>
+        <li>Resultado no memorando: número, data-base, premissa principal e limite. Nunca promessa nem recomendação de investimento.</li>
+        <li>Desconte cada fluxo na própria moeda e converta o VPL pelo câmbio de hoje, com data-base. Só então compare os mercados.</li>
+      </ul>
+    </section>
+
+    <section class="pratique" aria-labelledby="t-prat">
+      <h2 id="t-prat">Agora, na prática</h2>
+      <p>No jogo, antes de cada simulação você faz uma previsão e diz o quanto tem certeza. Depois mexe na bancada, compara com o que previu e resolve um caso novo sem ajuda. Grátis, sem instalar nada e sem precisar de conta.</p>
+      <p><a class="cta" href="../../#/licao/meridian-expansion-o-modelo">Jogar “Meridian Expansion: o modelo”</a> <a class="cta fantasma" href="../../">Ver o mapa do jogo</a></p>
+    </section>
+
+    <details class="em-ingles" lang="en">
+      <summary>In English: Financial modelling final project</summary>
+      <div>
+        <p>Final project: compare a 60-month concession in Brazil and the US, with dated assumptions, IRR, NPV in two currencies and a rubric assessment.</p>
+        <p>The final project brings it all together: <strong>assumptions with source and date</strong>, a model with <strong>inputs, calculations and outputs</strong>, <strong>NPV and IRR</strong> in the right currency, <strong>scenarios and risk</strong>, and a justified <strong>recommendation</strong>.</p>
+        <p>The committee assesses with a <strong>rubric</strong>: understanding (20%), application (30%), transfer (30%) and justification (20%). A step solved first time counts in full; with a mistake or the second hint, half; with the worked example, nothing. To pass: <strong>80% or more</strong>, without solving the essential steps only with the example.</p>
+        <p class="regra">Final project, part 1: market assumptions with source and base date; São Paulo IRR and NPV in reais; Miami NPV in dollars at 9%, converted at today&#x27;s rate. Memo: number, base date, limit, no promises.</p>
+        <p><a href="../../?lang=en#/licao/meridian-expansion-o-modelo">Practise it in the game</a></p>
+      </div>
+    </details>
+
+    <nav class="outras" aria-labelledby="t-outras">
+      <h2 id="t-outras">Outras aulas do Fox.fin</h2>
+      <ol>
+        <li><a href="../o-que-e-modelo-financeiro/">Mundo 01 · O que é modelo financeiro</a></li>
+        <li><a href="../unidades-e-periodos-em-modelos-financeiros/">Mundo 01 · Unidades e períodos em planilhas</a></li>
+        <li><a href="../formulas-e-referencias-em-planilhas/">Mundo 02 · Fórmulas e referências em planilhas</a></li>
+        <li><a href="../checagens-em-planilhas-financeiras/">Mundo 02 · Checagens em planilhas financeiras</a></li>
+        <li><a href="../juros-simples-e-compostos/">Mundo 03 · Juros simples e compostos</a></li>
+        <li><a href="../vpl-e-tir/">Mundo 03 · VPL e TIR, valor presente líquido</a></li>
+        <li><a href="../juros-reais-e-nominais/">Mundo 04 · Juros reais e nominais, inflação</a></li>
+        <li><a href="../taxa-equivalente-mensal-anual-e-cambio/">Mundo 04 · Taxa equivalente mensal e anual</a></li>
+        <li><a href="../regime-de-competencia-e-caixa/">Mundo 05 · Competência e caixa</a></li>
+        <li><a href="../balanco-patrimonial-ativo-passivo/">Mundo 05 · Balanço patrimonial</a></li>
+        <li><a href="../como-projetar-receita/">Mundo 06 · Como projetar receita</a></li>
+        <li><a href="../churn-e-receita-recorrente/">Mundo 06 · Churn e receita recorrente</a></li>
+        <li><a href="../custo-fixo-variavel-margem-de-contribuicao/">Mundo 07 · Custo fixo, variável e margem</a></li>
+        <li><a href="../ponto-de-equilibrio-como-calcular/">Mundo 07 · Ponto de equilíbrio</a></li>
+        <li><a href="../ciclo-de-caixa-pmr-pme-pmp/">Mundo 08 · Ciclo de caixa</a></li>
+        <li><a href="../capital-de-giro-no-fluxo-de-caixa/">Mundo 08 · Capital de giro no fluxo de caixa</a></li>
+        <li><a href="../capex-e-depreciacao-linear/">Mundo 09 · CAPEX e depreciação linear</a></li>
+        <li><a href="../calendario-de-ativos-capex-manutencao/">Mundo 09 · Calendário de ativos e CAPEX de manutenção</a></li>
+        <li><a href="../tabela-sac-e-price-amortizacao/">Mundo 10 · Tabela SAC e Price</a></li>
+        <li><a href="../covenants-divida-liquida-ebitda/">Mundo 10 · Covenants</a></li>
+        <li><a href="../como-ligar-dre-balanco-e-fluxo-de-caixa/">Mundo 11 · Como ligar DRE, balanço e caixa</a></li>
+        <li><a href="../fluxo-de-caixa-metodo-indireto/">Mundo 11 · Fluxo de caixa pelo método indireto</a></li>
+        <li><a href="../orcado-x-realizado-analise-de-variacoes/">Mundo 12 · Orçado x realizado</a></li>
+        <li><a href="../forecast-e-rolling-forecast/">Mundo 12 · Forecast e rolling forecast</a></li>
+        <li><a href="../payback-simples-e-descontado/">Mundo 13 · Payback simples e descontado</a></li>
+        <li><a href="../vpl-com-restricao-de-caixa/">Mundo 13 · Projetos com caixa limitado</a></li>
+        <li><a href="../capm-custo-de-capital-proprio/">Mundo 14 · CAPM e custo do capital próprio</a></li>
+        <li><a href="../wacc-custo-medio-ponderado-de-capital/">Mundo 14 · WACC</a></li>
+        <li><a href="../dcf-fluxo-de-caixa-descontado-valuation/">Mundo 15 · DCF e valor terminal</a></li>
+        <li><a href="../ev-ebitda-multiplos-e-equity-value/">Mundo 15 · Múltiplos e ponte EV para equity</a></li>
+        <li><a href="../cenarios-base-otimista-e-pessimista/">Mundo 16 · Cenários</a></li>
+        <li><a href="../analise-de-sensibilidade-tornado/">Mundo 16 · Análise de sensibilidade</a></li>
+        <li><a href="../simulacao-de-monte-carlo-em-financas/">Mundo 17 · Simulação de Monte Carlo em finanças</a></li>
+        <li><a href="../teste-de-estresse-de-caixa/">Mundo 17 · Teste de estresse de caixa</a></li>
+        <li><a href="../modelo-financeiro-em-moedas-diferentes/">Mundo 18 · Modelo financeiro em duas moedas</a></li>
+        <li><a href="../ifrs-cpc-e-us-gaap-diferencas/">Mundo 18 · IFRS, CPC e US GAAP</a></li>
+        <li><a href="../auditoria-de-modelo-financeiro/">Mundo 19 · Auditoria de modelo financeiro</a></li>
+        <li><a href="../referencia-circular-em-planilhas-juros/">Mundo 19 · Referência circular em planilhas</a></li>
+        <li aria-current="page"><span>Mundo 20 · Projeto final de modelagem financeira</span></li>
+        <li><a href="../como-apresentar-recomendacao-ao-comite/">Mundo 20 · Recomendação financeira ao comitê</a></li>
+      </ol>
+      <p><a href="../../ementa/#ementa">Ver a ementa completa (16 mundos)</a></p>
+    </nav>
+  </article>
+</main>
+<footer class="rodape">
+  <p>Fox.fin faz parte da <a href="/code-fauna/">Code Fauna</a>: jogos educacionais gratuitos e open source. Conteúdo sob CC BY-NC-SA 4.0. Os casos e números são fictícios, para ensinar, e não são recomendação de investimento.</p>
+  <p><a href="/code-fauna/privacidade/">Privacidade</a> · <a href="/code-fauna/termos/">Termos de uso</a></p>
+</footer>
+</body>
+</html>

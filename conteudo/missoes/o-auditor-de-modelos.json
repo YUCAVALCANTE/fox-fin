@@ -1,0 +1,527 @@
+{
+ "id": "o-auditor-de-modelos",
+ "mundo": "19",
+ "quem": "vera",
+ "titulo": {
+  "pt": "O auditor de modelos",
+  "en": "The model auditor"
+ },
+ "seo": {
+  "slug": "auditoria-de-modelo-financeiro",
+  "titulo": {
+   "pt": "Auditoria de modelo financeiro",
+   "en": "Financial model audit"
+  },
+  "descricao": {
+   "pt": "Aprenda a auditar um modelo financeiro: números digitados no meio de fórmulas, checagens, rastreio de fontes e o truque da diferença divisível por 9.",
+   "en": "Learn to audit a financial model: numbers typed inside formulas, checks, source tracing and the trick of a difference divisible by 9."
+  }
+ },
+ "abertura": {
+  "pt": "A Sala de Auditoria tem lupas penduradas, lâmpadas fortes e uma placa: “Confie, mas confira”. A Vera põe na mesa um modelo de outro analista: “Antes do comitê, alguém que não fez o modelo precisa tentar quebrá-lo. Hoje esse alguém é você”.",
+  "en": "The Audit Room has magnifiers hanging, bright lamps and a sign: “Trust, but verify”. Vera puts another analyst's model on the table: “Before the committee, someone who didn't build the model has to try to break it. Today that someone is you”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Auditar um modelo é procurar o que **não deveria estar ali**: números digitados no meio de fórmulas, fórmulas que mudam no meio de uma linha, links para arquivos esquecidos, checagens desligadas, premissas sem fonte.",
+    "en": "Auditing a model is looking for what **shouldn't be there**: numbers typed inside formulas, formulas that change halfway along a row, links to forgotten files, switched-off checks, assumptions without a source."
+   },
+   {
+    "pt": "Um truque antigo: quando dois totais diferem por um valor **divisível por 9**, é comum que dois dígitos tenham sido **trocados de lugar** na digitação (por exemplo, 52.000 digitado como 25.000).",
+    "en": "An old trick: when two totals differ by an amount **divisible by 9**, it's common that two digits were **swapped** when typing (for example, 52,000 typed as 25,000)."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Hardcode",
+     "en": "Hardcode"
+    },
+    "def": {
+     "pt": "Número digitado direto dentro de uma fórmula, em vez de vir de uma célula de entrada.",
+     "en": "A number typed straight into a formula, instead of coming from an input cell."
+    },
+    "dia": {
+     "pt": "Escrever o preço na etiqueta à mão em vez de puxar do sistema: quando o preço muda, a etiqueta fica velha.",
+     "en": "Writing the price on the label by hand instead of pulling it from the system: when the price changes, the label goes stale."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Rastrear precedentes",
+     "en": "Trace precedents"
+    },
+    "def": {
+     "pt": "Seguir de onde vêm os números que uma fórmula usa.",
+     "en": "Following where the numbers a formula uses come from."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Transposição",
+     "en": "Transposition"
+    },
+    "def": {
+     "pt": "Troca de dois dígitos na digitação; a diferença resultante é divisível por 9.",
+     "en": "Swapping two digits when typing; the resulting difference is divisible by 9."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "O total da DRE dá **R$ 27.000** a mais que o do relatório do banco.",
+    "en": "The income statement total comes out **R$ 27,000** above the bank report's."
+   },
+   "passos": [
+    {
+     "pt": "27.000 ÷ 9 = 3.000: a diferença é divisível por 9.",
+     "en": "27,000 ÷ 9 = 3,000: the difference is divisible by 9."
+    },
+    {
+     "pt": "Suspeita: dígitos trocados. Procure, por exemplo, 52.000 digitado como 25.000 ou 41.000 como 14.000.",
+     "en": "Suspicion: swapped digits. Look, for example, for 52,000 typed as 25,000 or 41,000 as 14,000."
+    },
+    {
+     "pt": "Achou? Corrija na fonte e veja a checagem zerar.",
+     "en": "Found it? Fix it at the source and watch the check go to zero."
+    }
+   ],
+   "conclusao": {
+    "pt": "Auditoria é método: checagens, rastreio e hipóteses, não sorte.",
+    "en": "Auditing is method: checks, tracing and hypotheses, not luck."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Qual destes é um alerta numa auditoria?",
+    "en": "Which of these is a warning in an audit?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "=B3/(1+0,18), com a taxa digitada dentro",
+      "en": "=B3/(1+0.18), with the rate typed inside"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: se a taxa de entrada mudar, essa fórmula não acompanha.",
+      "en": "Right: if the input rate changes, this formula won't follow."
+     }
+    },
+    {
+     "texto": {
+      "pt": "=B3/(1+B2), puxando a taxa da entrada",
+      "en": "=B3/(1+B2), pulling the rate from the input"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Essa é a forma certa.",
+      "en": "That's the right way."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Uma aba de checagens com tudo zerado",
+      "en": "A checks tab with everything at zero"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Isso é bom sinal.",
+      "en": "That's a good sign."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "Primeira passada no modelo de outro analista. O que é **bom sinal** e o que é **alerta**?",
+     "en": "First pass over another analyst's model. What is a **good sign** and what is a **warning**?"
+    }
+   ],
+   "bancada": {
+    "tipo": "classificar",
+    "titulo": {
+     "pt": "Primeira passada da auditoria",
+     "en": "Audit first pass"
+    },
+    "categorias": [
+     {
+      "id": "b",
+      "texto": {
+       "pt": "Bom sinal",
+       "en": "Good sign"
+      }
+     },
+     {
+      "id": "a",
+      "texto": {
+       "pt": "Alerta",
+       "en": "Warning"
+      }
+     }
+    ],
+    "itens": [
+     {
+      "texto": {
+       "pt": "Aba de **premissas** com fonte e data em cada linha",
+       "en": "An **assumptions** tab with source and date on every row"
+      },
+      "certa": "b",
+      "fb": {
+       "pt": "Rastreável: dá para conferir cada número.",
+       "en": "Traceable: every number can be checked."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Fórmula da coluna do ano 3 **diferente** das colunas vizinhas",
+       "en": "The year-3 column formula **differs** from its neighbours"
+      },
+      "certa": "a",
+      "fb": {
+       "pt": "Fórmula que muda no meio da linha costuma ser ajuste manual esquecido.",
+       "en": "A formula that changes mid-row is often a forgotten manual tweak."
+      }
+     },
+     {
+      "texto": {
+       "pt": "**Link** para um arquivo “modelo_v3_FINAL2.xlsx” de outra pasta",
+       "en": "A **link** to a “model_v3_FINAL2.xlsx” file in another folder"
+      },
+      "certa": "a",
+      "fb": {
+       "pt": "Link externo quebra ou traz número velho sem avisar.",
+       "en": "An external link breaks or brings stale numbers without warning."
+      }
+     },
+     {
+      "texto": {
+       "pt": "**Checagens** de balanço e de caixa todas em zero",
+       "en": "Balance sheet and cash **checks** all at zero"
+      },
+      "certa": "b",
+      "fb": {
+       "pt": "O modelo se confere sozinho.",
+       "en": "The model checks itself."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Checagem do balanço **apagada** “porque ficava vermelha”",
+       "en": "Balance sheet check **deleted** “because it kept going red”"
+      },
+      "certa": "a",
+      "fb": {
+       "pt": "Apagar o alarme não apaga o incêndio.",
+       "en": "Deleting the alarm doesn't put out the fire."
+      }
+     }
+    ]
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "O que ajuda alguém de fora a conferir o modelo?",
+     "en": "What helps an outsider check the model?"
+    },
+    {
+     "pt": "O que pode esconder um erro ou trazer número velho?",
+     "en": "What can hide an error or bring stale numbers?"
+    },
+    {
+     "pt": "Exemplo resolvido: premissas com fonte e checagens zeradas = bom; fórmula diferente na linha, link externo e checagem apagada = alerta.",
+     "en": "Worked example: sourced assumptions and zeroed checks = good; odd formula in the row, external link and deleted check = warning."
+    }
+   ],
+   "regra": {
+    "pt": "Primeira passada da auditoria: premissas com fonte, fórmulas consistentes nas linhas, nenhum link externo, checagens vivas e zeradas.",
+    "en": "Audit first pass: sourced assumptions, consistent formulas along rows, no external links, live checks at zero."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "Mudei a taxa do comitê de 18% para **15%** e o valor presente **não mexeu**. A planilha travou?",
+     "en": "I changed the committee's rate from 18% to **15%** and the present value **didn't move**. Has the spreadsheet frozen?"
+    }
+   ],
+   "bancada": {
+    "tipo": "planilha",
+    "titulo": {
+     "pt": "Valor presente do primeiro ano, Praça Aurora",
+     "en": "Praça Aurora first-year present value"
+    },
+    "instrucao": {
+     "pt": "Selecione a célula com o número digitado dentro da fórmula e confirme.",
+     "en": "Select the cell with the number typed inside the formula and confirm."
+    },
+    "mostrarFormulas": true,
+    "celulas": [
+     {
+      "ref": "B2",
+      "rotulo": {
+       "pt": "Taxa do comitê",
+       "en": "Committee rate"
+      },
+      "fmt": "pct",
+      "valor": 0.15,
+      "entrada": true
+     },
+     {
+      "ref": "B3",
+      "rotulo": {
+       "pt": "Fluxo do ano 1",
+       "en": "Year-1 flow"
+      },
+      "fmt": "moeda",
+      "valor": 100000,
+      "entrada": true
+     },
+     {
+      "ref": "B4",
+      "rotulo": {
+       "pt": "Valor presente do ano 1",
+       "en": "Year-1 present value"
+      },
+      "fmt": "moeda",
+      "formula": "=B3/(1+0.18)"
+     },
+     {
+      "ref": "B5",
+      "rotulo": {
+       "pt": "Fator de desconto usado",
+       "en": "Discount factor used"
+      },
+      "fmt": "num",
+      "formula": "=B3/B4"
+     },
+     {
+      "ref": "B6",
+      "rotulo": {
+       "pt": "Checagem: fator − (1 + taxa)",
+       "en": "Check: factor − (1 + rate)"
+      },
+      "fmt": "num",
+      "formula": "=B5-(1+B2)",
+      "check": true
+     }
+    ],
+    "meta": {
+     "tipo": "clicar",
+     "certa": "B4",
+     "fbs": {
+      "B5": {
+       "pt": "Essa só divide fluxo por valor presente; ela mostra o problema, não causa.",
+       "en": "This only divides flow by present value; it shows the problem, it doesn't cause it."
+      },
+      "B6": {
+       "pt": "A checagem está certa: é ela que acende.",
+       "en": "The check is right: it's what lights up."
+      },
+      "B2": {
+       "pt": "A entrada está certa: 15%.",
+       "en": "The input is right: 15%."
+      },
+      "B3": {
+       "pt": "O fluxo é uma entrada: está certo.",
+       "en": "The flow is an input: it's right."
+      }
+     }
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "Ligue “Mostrar fórmulas” e procure um número dentro de uma fórmula.",
+     "en": "Turn on “Show formulas” and look for a number inside a formula."
+    },
+    {
+     "pt": "Qual fórmula deveria usar B2 e não usa?",
+     "en": "Which formula should use B2 and doesn't?"
+    },
+    {
+     "pt": "Exemplo resolvido: B4 usa 0,18 digitado. O certo é =B3/(1+B2).",
+     "en": "Worked example: B4 uses a typed 0.18. It should be =B3/(1+B2)."
+    }
+   ],
+   "concluir": {
+    "pt": "Com =B3/(1+B2), o valor presente passa a R$ 86.957 e a checagem zera.",
+    "en": "With =B3/(1+B2), the present value becomes R$ 86,957 and the check goes to zero."
+   },
+   "regra": {
+    "pt": "Número de premissa nunca vai digitado dentro de fórmula. Ele mora numa célula de entrada, e a fórmula aponta para ela.",
+    "en": "An assumption's number is never typed inside a formula. It lives in an input cell, and the formula points to it."
+   }
+  },
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "Com a fórmula corrigida, =B3/(1+B2), qual o **valor presente** do fluxo de R$ 100 mil a 15%?",
+     "en": "With the formula fixed, =B3/(1+B2), what is the **present value** of the R$ 100k flow at 15%?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 86956.521739,
+    "tol": 1,
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 84745.762712,
+      "tol": 1,
+      "fb": {
+       "pt": "Esse ainda usa os 18% digitados.",
+       "en": "That still uses the typed 18%."
+      }
+     },
+     {
+      "valor": 85000,
+      "tol": 1,
+      "fb": {
+       "pt": "Descontar não é tirar 15%: é dividir por 1,15.",
+       "en": "Discounting isn't taking 15% off: it's dividing by 1.15."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "R$",
+     "en": "R$"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Valor presente = fluxo ÷ (1 + taxa).",
+     "en": "Present value = flow ÷ (1 + rate)."
+    },
+    {
+     "pt": "100.000 ÷ 1,15.",
+     "en": "100,000 ÷ 1.15."
+    },
+    {
+     "pt": "Exemplo resolvido: ≈ R$ 86.957.",
+     "en": "Worked example: ≈ R$ 86,957."
+    }
+   ],
+   "regra": {
+    "pt": "Depois de corrigir, confira: a checagem zerou e o número mudou na direção esperada?",
+    "en": "After fixing, verify: did the check go to zero and did the number move in the expected direction?"
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "Na revisão final, o total de receita do modelo dá **R$ 27.000** a mais que o relatório do banco. Qual a hipótese mais provável para começar?",
+    "en": "In the final review, the model's revenue total comes out **R$ 27,000** above the bank report. What's the most likely hypothesis to start with?"
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Dígitos trocados na digitação: a diferença é divisível por 9",
+      "en": "Swapped digits when typing: the difference is divisible by 9"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso. 27.000 ÷ 9 = 3.000. Procure números como 52.000 e 25.000, ou 41.000 e 14.000.",
+      "en": "Right. 27,000 ÷ 9 = 3,000. Look for numbers like 52,000 and 25,000, or 41,000 and 14,000."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Fraude",
+      "en": "Fraud"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Comece pela hipótese mais simples e comum; o método diz onde olhar.",
+      "en": "Start with the simplest, most common hypothesis; the method says where to look."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Arredondamento",
+      "en": "Rounding"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Arredondamento não dá R$ 27 mil.",
+      "en": "Rounding doesn't make R$ 27k."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "27.000 é divisível por algum número especial?",
+    "en": "Is 27,000 divisible by any special number?"
+   },
+   {
+    "pt": "Trocar dois dígitos sempre gera uma diferença múltipla de 9.",
+    "en": "Swapping two digits always creates a difference that's a multiple of 9."
+   },
+   {
+    "pt": "Exemplo resolvido: 52.000 − 25.000 = 27.000 = 9 × 3.000.",
+    "en": "Worked example: 52,000 − 25,000 = 27,000 = 9 × 3,000."
+   }
+  ],
+  "regra": {
+   "pt": "Diferença divisível por 9 sugere transposição de dígitos. Diferença igual a um lançamento sugere item duplicado ou esquecido.",
+   "en": "A difference divisible by 9 suggests digit transposition. A difference equal to one entry suggests a duplicated or missing item."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "vera",
+   "pergunta": {
+    "pt": "Taxa digitada dentro de uma fórmula é…",
+    "en": "A rate typed inside a formula is…"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Um alerta: a fórmula não acompanha a entrada",
+       "en": "A warning: the formula doesn't follow the input"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso.",
+       "en": "Right."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Uma forma de deixar o modelo mais rápido",
+       "en": "A way to make the model faster"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Rápido para errar.",
+       "en": "Fast at being wrong."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Auditar: premissas com fonte e data, fórmulas iguais ao longo da linha, nada de número digitado dentro de fórmula, nada de link externo, checagens vivas. Diferença divisível por 9 → dígitos trocados.",
+  "en": "Auditing: sourced, dated assumptions, consistent formulas along the row, no numbers typed inside formulas, no external links, live checks. Difference divisible by 9 → swapped digits."
+ }
+}

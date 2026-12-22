@@ -116,6 +116,22 @@ export function calcularPlanilha(celulas, valores = {}) {
 }
 export const checkFecha = v => Math.abs(v) < 1e-6;
 
+// ---------- risco: sorteios reprodutíveis para a simulação de Monte Carlo ----------
+// Gerador com semente (mulberry32) e normal padrão por Box-Muller: a mesma semente dá sempre os mesmos sorteios,
+// então a simulação é igual para todo mundo e o teste consegue conferir.
+export function sorteador(semente = 1) {
+  let a = semente >>> 0;
+  const u = () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  return () => { const u1 = Math.max(u(), 1e-12), u2 = u(); return Math.sqrt(-2 * Math.log(u1)) * Math.cos(2 * Math.PI * u2); };
+}
+// VPL de cada cenário: o fluxo anual varia com a demanda (1 + desvio × z), o mesmo z em todos os anos do cenário
+export function simularVPL({ investimento, fluxo, anos, taxa, desvio, n = 1000, semente = 7 }) {
+  const z = sorteador(semente);
+  let anuidade = 0;
+  for (let t = 1; t <= anos; t++) anuidade += 1 / (1 + taxa) ** t;
+  return Array.from({ length: n }, () => -investimento + fluxo * Math.max(0, 1 + desvio * z()) * anuidade);
+}
+
 // ---------- formatos ----------
 // Arredonda para exibir (vírgula em PT); casas fixas quando fixo = true
 export function fmt(x, casas = 1, lang = 'pt') {

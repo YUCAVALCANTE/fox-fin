@@ -102,6 +102,12 @@ export function concluirMissao(id) {
   m.passo = 0;
   salvar();
 }
+// Projeto final: guarda a melhor nota da rubrica (dimensões do GDD, mínimo de 80%), para mostrar no certificado
+export function registrarRubrica(id, r) {
+  const m = missao(id);
+  if (!m.rubrica || r.total > m.rubrica.total || (r.aprovado && !m.rubrica.aprovado)) { m.rubrica = { ...r, em: Date.now() }; salvar(); }
+  return m.rubrica;
+}
 export function marcarLicao(id) { E.licoes[id] = true; salvar(); }
 export function marcarAntes() { E.antesVisto = true; salvar(); }
 // Diagnóstico "Já sei um pouco": a missão que a pessoa já domina fica liberada (não conta como concluída para o certificado)

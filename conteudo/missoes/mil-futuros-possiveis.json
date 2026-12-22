@@ -1,0 +1,477 @@
+{
+ "id": "mil-futuros-possiveis",
+ "mundo": "17",
+ "quem": "fox",
+ "titulo": {
+  "pt": "Mil futuros possíveis",
+  "en": "A thousand possible futures"
+ },
+ "seo": {
+  "slug": "simulacao-de-monte-carlo-em-financas",
+  "titulo": {
+   "pt": "Simulação de Monte Carlo em finanças",
+   "en": "Monte Carlo simulation in finance"
+  },
+  "descricao": {
+   "pt": "Entenda a simulação de Monte Carlo num projeto: sortear mil cenários de demanda, ver a distribuição do VPL e a chance de prejuízo, de forma interativa.",
+   "en": "Understand Monte Carlo simulation on a project: draw a thousand demand scenarios, see the NPV distribution and the chance of loss, interactively."
+  }
+ },
+ "abertura": {
+  "pt": "O Laboratório de Risco tem uma máquina antiga cheia de bolinhas numeradas, como num sorteio. A Fox gira a manivela: “Três cenários são três fotos. Mil sorteios são um filme do que pode acontecer. É isso que o comitê quer ver quando pergunta qual a chance de dar errado”.",
+  "en": "The Risk Lab has an old machine full of numbered balls, like a lottery. Fox turns the crank: “Three scenarios are three photos. A thousand draws are a film of what might happen. That's what the committee wants to see when it asks what the chance of failure is”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Uma premissa incerta não é um número: é uma **distribuição**, com valores mais e menos prováveis. O **valor esperado** é a média pesada pelas probabilidades.",
+    "en": "An uncertain assumption isn't a number: it's a **distribution**, with more and less likely values. The **expected value** is the probability-weighted average."
+   },
+   {
+    "pt": "Na **simulação de Monte Carlo**, o modelo sorteia a premissa muitas vezes, calcula o VPL de cada sorteio e mostra a **distribuição dos resultados**: a média, a chance de VPL negativo e os piores casos.",
+    "en": "In **Monte Carlo simulation**, the model draws the assumption many times, calculates each draw's NPV and shows the **distribution of outcomes**: the mean, the chance of negative NPV and the worst cases."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Distribuição",
+     "en": "Distribution"
+    },
+    "def": {
+     "pt": "Os valores possíveis de uma premissa e a chance de cada um.",
+     "en": "An assumption's possible values and each one's chance."
+    },
+    "dia": {
+     "pt": "O tempo de viagem até o trabalho: em geral 30 minutos, às vezes 50.",
+     "en": "Travel time to work: usually 30 minutes, sometimes 50."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Monte Carlo",
+     "en": "Monte Carlo"
+    },
+    "def": {
+     "pt": "Sortear muitos cenários e calcular o resultado de cada um para ver a distribuição.",
+     "en": "Drawing many scenarios and calculating each one's result to see the distribution."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Percentil 5",
+     "en": "5th percentile"
+    },
+    "def": {
+     "pt": "O valor abaixo do qual estão os 5% piores resultados.",
+     "en": "The value below which the worst 5% of outcomes lie."
+    },
+    "dia": {
+     "pt": "O dia mais lento em 20 idas ao trabalho.",
+     "en": "The slowest day in 20 trips to work."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Um quiosque tem **30% de chance** de VPL de **−R$ 50 mil** e **70%** de VPL de **+R$ 40 mil**.",
+    "en": "A kiosk has a **30% chance** of NPV **−R$ 50k** and **70%** of NPV **+R$ 40k**."
+   },
+   "passos": [
+    {
+     "pt": "Valor esperado = 0,3 × (−50) + 0,7 × 40 = −15 + 28 = **R$ 13 mil**.",
+     "en": "Expected value = 0.3 × (−50) + 0.7 × 40 = −15 + 28 = **R$ 13k**."
+    },
+    {
+     "pt": "Chance de VPL negativo = **30%**.",
+     "en": "Chance of negative NPV = **30%**."
+    },
+    {
+     "pt": "Média positiva e uma chance em três de perder: são duas informações diferentes.",
+     "en": "A positive mean and a one-in-three chance of losing: two different pieces of information."
+    }
+   ],
+   "conclusao": {
+    "pt": "O Monte Carlo faz a mesma conta com mil cenários em vez de dois.",
+    "en": "Monte Carlo does the same calculation with a thousand scenarios instead of two."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Se a média dos mil VPLs sorteados é positiva, o projeto…",
+    "en": "If the mean of a thousand drawn NPVs is positive, the project…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Ainda pode ter grande chance de VPL negativo",
+      "en": "Can still have a high chance of negative NPV"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: média e chance de perda são coisas diferentes.",
+      "en": "Right: the mean and the chance of loss are different things."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Com certeza dá lucro",
+      "en": "Will certainly make a profit"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Média positiva não garante nada em cada caso.",
+      "en": "A positive mean guarantees nothing in each case."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Tem risco zero",
+      "en": "Has zero risk"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "O risco está na dispersão, não na média.",
+      "en": "Risk lives in the spread, not the mean."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "Um projeto tem **30%** de chance de VPL de **−R$ 50 mil** e **70%** de VPL de **+R$ 40 mil**. Qual o **VPL esperado**?",
+     "en": "A project has a **30%** chance of NPV **−R$ 50k** and **70%** of NPV **+R$ 40k**. What is the **expected NPV**?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 13000.0,
+    "tol": 0.5,
+    "casas": 0,
+    "erros": [
+     {
+      "valor": -5000,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Média simples ignora as chances.",
+       "en": "A simple average ignores the chances."
+      }
+     },
+     {
+      "valor": 28000,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Faltou a parte negativa: −50 mil × 30%.",
+       "en": "The negative part is missing: −50k × 30%."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "R$",
+     "en": "R$"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Multiplique cada resultado pela chance.",
+     "en": "Multiply each outcome by its chance."
+    },
+    {
+     "pt": "0,3 × (−50.000) + 0,7 × 40.000.",
+     "en": "0.3 × (−50,000) + 0.7 × 40,000."
+    },
+    {
+     "pt": "Exemplo resolvido: −15.000 + 28.000 = R$ 13.000.",
+     "en": "Worked example: −15,000 + 28,000 = R$ 13,000."
+    }
+   ],
+   "regra": {
+    "pt": "Valor esperado = Σ probabilidade × resultado. Mostre também a chance de perda.",
+    "en": "Expected value = Σ probability × outcome. Also show the chance of loss."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "A Praça Aurora tem VPL de R$ 3.735 no base. A demanda é incerta, mas o VPL é positivo: a chance de dar prejuízo deve ser pequena, né?",
+     "en": "Praça Aurora has a R$ 3,735 base NPV. Demand is uncertain, but NPV is positive: the chance of a loss must be small, right?"
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Com a demanda variando uns 10% para cima ou para baixo, a chance de VPL negativo fica perto de…",
+     "en": "With demand varying about 10% up or down, the chance of negative NPV is close to…"
+    },
+    "opcoes": [
+     {
+      "pt": "5%",
+      "en": "5%"
+     },
+     {
+      "pt": "20%",
+      "en": "20%"
+     },
+     {
+      "pt": "45%",
+      "en": "45%"
+     }
+    ],
+    "certa": 2,
+    "explica": {
+     "pt": "O VPL base é só 1,2% do valor dos fluxos. Qualquer variação de demanda para baixo maior que 1,2% já deixa o VPL negativo: é quase cara ou coroa.",
+     "en": "Base NPV is only 1.2% of the flows' value. Any downward demand swing above 1.2% already makes NPV negative: it's almost a coin toss."
+    }
+   },
+   "bancada": {
+    "tipo": "simulacao",
+    "investimento": 300000,
+    "fluxo": 100000,
+    "anos": 4,
+    "taxa": 12,
+    "desvio": 0,
+    "desvioMax": 40,
+    "n": 1000,
+    "semente": 7,
+    "escala": 200000,
+    "titulo": {
+     "pt": "Mil futuros da Praça Aurora",
+     "en": "A thousand futures for Praça Aurora"
+    },
+    "instrucao": {
+     "pt": "Aumente a **incerteza da demanda** e veja a chance de VPL negativo crescer até pelo menos 40%.",
+     "en": "Raise the **demand uncertainty** and watch the chance of negative NPV grow to at least 40%."
+    },
+    "meta": {
+     "tipo": "probNeg",
+     "min": 0.4
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Com só 5% de desvio, a chance de VPL negativo já passa de 40%, e o VPL médio continua positivo. O que você diz ao comitê?",
+     "en": "With only 5% deviation, the chance of negative NPV already exceeds 40%, and mean NPV stays positive. What do you tell the committee?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Que o projeto é quase um empate: com a margem atual, a chance de perder é perto de metade, e só melhora se o investimento cair ou a demanda for comprovada",
+       "en": "That the project is almost a tie: with the current margin, the chance of losing is close to half, and it only improves if the investment falls or demand is proven"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. Monte Carlo transforma “VPL positivo” em “chance de perda de 45%”, uma frase que o comitê entende.",
+       "en": "Right. Monte Carlo turns “positive NPV” into “a 45% chance of loss”, a sentence the committee understands."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Que está aprovado, porque a média é positiva",
+       "en": "That it's approved, because the mean is positive"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "A média esconde que quase metade dos futuros perde dinheiro.",
+       "en": "The mean hides that almost half the futures lose money."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Que é preciso rodar mais simulações até a chance cair",
+       "en": "That more simulations are needed until the chance falls"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Mais sorteios só deixam a estimativa mais precisa; não mudam o risco.",
+       "en": "More draws only make the estimate more precise; they don't change the risk."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Comece em 0% e suba aos poucos.",
+     "en": "Start at 0% and raise it gradually."
+    },
+    {
+     "pt": "Repare que a chance de prejuízo sobe muito rápido: o VPL base está colado no zero.",
+     "en": "Notice the chance of loss rises very fast: base NPV is glued to zero."
+    },
+    {
+     "pt": "Exemplo resolvido: com 5% de desvio, a chance de VPL negativo fica perto de 41%; com 10%, uns 46%.",
+     "en": "Worked example: with 5% deviation, the chance of negative NPV is about 41%; with 10%, about 46%."
+    }
+   ],
+   "regra": {
+    "pt": "Monte Carlo mostra a distribuição do resultado. VPL médio positivo com folga pequena pode esconder quase 50% de chance de perda.",
+    "en": "Monte Carlo shows the distribution of outcomes. A positive mean NPV with small slack can hide almost a 50% chance of loss."
+   }
+  },
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "O que de fato reduz a chance de VPL negativo da Praça Aurora?",
+     "en": "What actually reduces Praça Aurora's chance of negative NPV?"
+    }
+   ],
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Aumentar a folga: negociar um investimento menor, um contrato mais longo ou comprovar a demanda antes de investir",
+       "en": "Increase the slack: negotiate a smaller investment, a longer contract or prove demand before investing"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. Risco se reduz mudando o projeto ou o que se sabe sobre ele, não a planilha.",
+       "en": "Right. Risk is reduced by changing the project or what's known about it, not the spreadsheet."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Diminuir o desvio na bancada",
+       "en": "Lower the deviation on the workbench"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Diminuir o desvio sem novas informações é fingir que a incerteza sumiu.",
+       "en": "Lowering the deviation without new information is pretending the uncertainty vanished."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Usar uma taxa de desconto menor",
+       "en": "Use a lower discount rate"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "A taxa vem do custo de capital, não do desejo de aprovar.",
+       "en": "The rate comes from the cost of capital, not the wish to approve."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "O que faz o VPL base ficar mais longe do zero?",
+     "en": "What moves base NPV further from zero?"
+    },
+    {
+     "pt": "E o que diminui a incerteza de verdade, e não só na planilha?",
+     "en": "And what reduces uncertainty for real, not just in the spreadsheet?"
+    },
+    {
+     "pt": "Exemplo resolvido: um investimento de R$ 270 mil daria VPL base de uns R$ 34 mil, e a chance de perda cairia muito.",
+     "en": "Worked example: a R$ 270k investment would give a base NPV of about R$ 34k, and the chance of loss would fall a lot."
+    }
+   ],
+   "regra": {
+    "pt": "Risco se reduz com folga e informação: investimento menor, contrato melhor, demanda comprovada. Não com premissas mais otimistas.",
+    "en": "Risk is reduced with slack and information: smaller investment, better contract, proven demand. Not with more optimistic assumptions."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "Caso do comitê: uma cozinha central tem estes cenários de VPL: **muito adverso 10%** (−R$ 80 mil), **adverso 25%** (−R$ 20 mil), **base 45%** (+R$ 30 mil), **otimista 20%** (+R$ 70 mil). Qual a **chance de VPL negativo**, em %?",
+    "en": "Committee case: a central kitchen has these NPV scenarios: **severe downside 10%** (−R$ 80k), **downside 25%** (−R$ 20k), **base 45%** (+R$ 30k), **upside 20%** (+R$ 70k). What is the **chance of negative NPV**, in %?"
+   }
+  ],
+  "resposta": {
+   "tipo": "numero",
+   "valor": 35,
+   "tol": 0.05,
+   "casas": 0,
+   "erros": [
+    {
+     "valor": 25,
+     "tol": 0.05,
+     "fb": {
+      "pt": "Faltou o muito adverso, que também é negativo.",
+      "en": "The severe downside is missing; it's negative too."
+     }
+    },
+    {
+     "valor": 10,
+     "tol": 0.05,
+     "fb": {
+      "pt": "O adverso também tem VPL negativo.",
+      "en": "The downside also has negative NPV."
+     }
+    }
+   ],
+   "unidade": {
+    "pt": "%",
+    "en": "%"
+   }
+  },
+  "pistas": [
+   {
+    "pt": "Quais cenários têm VPL abaixo de zero?",
+    "en": "Which scenarios have NPV below zero?"
+   },
+   {
+    "pt": "Some as chances deles.",
+    "en": "Add their chances."
+   },
+   {
+    "pt": "Exemplo resolvido: 10% + 25% = 35%.",
+    "en": "Worked example: 10% + 25% = 35%."
+   }
+  ],
+  "regra": {
+   "pt": "Chance de perda = soma das probabilidades dos resultados negativos. Vai junto com o valor esperado no memorando.",
+   "en": "Chance of loss = sum of the probabilities of negative outcomes. It goes alongside the expected value in the memo."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "fox",
+   "pergunta": {
+    "pt": "Rodar mais simulações de Monte Carlo reduz o risco do projeto?",
+    "en": "Does running more Monte Carlo simulations reduce the project's risk?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Não: só deixa a estimativa da distribuição mais precisa",
+       "en": "No: it only makes the distribution estimate more precise"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso.",
+       "en": "Right."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Sim",
+       "en": "Yes"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "O risco é do projeto, não da simulação.",
+       "en": "The risk belongs to the project, not the simulation."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Premissa incerta é uma distribuição. Valor esperado = Σ probabilidade × resultado; chance de perda = soma das probabilidades negativas. Monte Carlo sorteia muitos cenários e mostra a média, a chance de VPL negativo e os piores casos. Risco cai com folga e informação, não com otimismo.",
+  "en": "An uncertain assumption is a distribution. Expected value = Σ probability × outcome; chance of loss = sum of negative probabilities. Monte Carlo draws many scenarios and shows the mean, the chance of negative NPV and the worst cases. Risk falls with slack and information, not optimism."
+ }
+}

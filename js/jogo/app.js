@@ -221,7 +221,7 @@ function telaInicio() {
       h('div', { class: 'instituto-cab' },
         h('p', { class: 'sobre' }, L('O mapa do jogo', 'The game map')),
         h('h2', { id: 'mapa-t' }, L('O Instituto Meridian', 'The Meridian Institute')),
-        h('p', { class: 'instituto-sub' }, L(`Quatro andares, vinte salas. Cada sala é um mundo: entre, resolva as missões e a próxima porta se abre. ${nCompletos} de 20 salas concluídas; ${nAbertas} já construídas, as outras abrem nas próximas versões.`, `Four floors, twenty rooms. Each room is a world: go in, solve the missions and the next door opens. ${nCompletos} of 20 rooms completed; ${nAbertas} already built, the rest open in future versions.`))),
+        h('p', { class: 'instituto-sub' }, L(`Quatro andares, vinte salas. Cada sala é um mundo: entre, resolva as missões e a próxima porta se abre. ${nCompletos} de 20 salas concluídas; ${nAbertas === 20 ? 'as vinte já construídas, da primeira pergunta ao comitê.' : `${nAbertas} já construídas, as outras abrem nas próximas versões.`}`, `Four floors, twenty rooms. Each room is a world: go in, solve the missions and the next door opens. ${nCompletos} of 20 rooms completed; ${nAbertas === 20 ? 'all twenty built, from the first question to the committee.' : `${nAbertas} already built, the rest open in future versions.`}`))),
       h('div', { class: 'predio-moldura' }, predio(C, st, irParaSala)),
       (C.atos || []).map((a, andar) => h('section', { class: `andar andar-${andar}`, 'aria-labelledby': `andar-${andar}` },
         h('h3', { class: 'andar-tit', id: `andar-${andar}` }, h('span', { class: 'andar-placa' }, L(...ANDARES[andar])), ' ', h('span', { lang: 'en' }, a.nome), h('span', { class: 'ato-sub' }, ` · ${tx(a.sub)}`)),

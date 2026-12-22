@@ -1,4 +1,4 @@
-// Fox.fin: certificado do MVP (mundos 01 a 04), com código de validação e QR pela base comum do hub
+// Fox.fin: certificado do curso completo (mundos 01 a 20 e projeto final), com código de validação e QR pela base comum do hub
 // (docs/certificados.md da Code Fauna: sigla FFN, emissão só para quem entrou e concluiu, conferida no banco).
 // Sem conta, o certificado aparece sem código, com o aviso de que só o emitido pela conta é validável.
 import { t, tx, L, getLang } from './i18n.js';
@@ -7,6 +7,13 @@ import * as E from './estado.js';
 import { usuario, nomeUsuario, abrirConta, emitirCertificado, carregarAjudanteCert } from './conta.js';
 import { calcularConquistas, seloSVG } from './conquistas.js';
 
+// Melhor nota da rubrica do projeto final (as missões com rubrica), quando houver
+function notaFinal(st) {
+  const notas = Object.values(st.missoes || {}).map(m => m?.rubrica).filter(Boolean);
+  if (!notas.length) return null;
+  const media = Math.round(notas.reduce((a, r) => a + r.total, 0) / notas.length);
+  return h('p', { class: 'cert-nota' }, L(`Projeto final Meridian Expansion, avaliado por rubrica: ${media}%.`, `Meridian Expansion final project, rubric-assessed: ${media}%.`));
+}
 export const cursoCompleto = C => C.ordem.every(id => E.estado().missoes[id]?.concluida);
 const dataLonga = ms => new Intl.DateTimeFormat(getLang() === 'en' ? 'en-GB' : 'pt-BR', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(ms));
 
@@ -96,7 +103,8 @@ export function telaCertificado(C, raiz) {
     h('p', { class: 'cert-marca' }, 'Code Fauna · Fox.fin'),
     h('h2', { id: 'cert-h' }, L('Certificado de conclusão', 'Certificate of completion')),
     h('p', { class: 'cert-texto' }, L('Certificamos que', 'This certifies that'), ' ', nomeTxt, ' ',
-      L(`concluiu as ${total} missões dos quatro primeiros mundos de Fox.fin · Modelagem financeira, montando planilhas auditáveis, trazendo fluxos de caixa a valor presente, calculando VPL e TIR, separando juros reais e nominais e resolvendo cada caso novo.`, `completed all ${total} missions in the first four worlds of Fox.fin · Financial modelling, building auditable spreadsheets, bringing cash flows to present value, calculating NPV and IRR, separating real and nominal rates and solving each new case.`)),
+      L(`concluiu as ${total} missões dos ${C.mundos.length} mundos de Fox.fin · Modelagem financeira: planilhas auditáveis, valor do dinheiro no tempo, contabilidade e as três demonstrações ligadas, orçamento e forecast, VPL e TIR, custo de capital e valuation, cenários e risco, mercados e normas diferentes, auditoria de modelos e a defesa de uma recomendação diante do comitê no projeto final Meridian Expansion.`, `completed all ${total} missions across the ${C.mundos.length} worlds of Fox.fin · Financial modelling: auditable spreadsheets, the time value of money, accounting and the three linked statements, budgeting and forecasting, NPV and IRR, cost of capital and valuation, scenarios and risk, different markets and standards, model auditing and defending a recommendation before the committee in the Meridian Expansion final project.`)),
+    notaFinal(st),
     h('ul', { class: 'cert-labs' }, C.mundos.map(m => h('li', {}, h('b', {}, L(`Mundo ${m.numero}`, `World ${m.numero}`)), ' · ', h('span', { lang: 'en' }, m.nome), ` · ${tx(m.tema)}`))),
     carga,
     conquistas.length ? h('div', { class: 'cert-selos' }, conquistas.map(c => h('span', { class: 'selo' }, seloSVG(c, true), h('small', {}, L(c.nome.pt, c.nome.en))))) : null,
