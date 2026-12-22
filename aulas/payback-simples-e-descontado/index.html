@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https://*.goatcounter.com; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; connect-src 'self' https://*.goatcounter.com">
+<title>Payback simples e descontado · Fox.fin</title>
+<meta name="description" content="Aprenda a avaliar um projeto com VPL, TIR e payback simples e descontado, e a escolher entre projetos excludentes sem cair na armadilha da TIR.">
+<link rel="canonical" href="https://yucavalcante.com/fox-fin/aulas/payback-simples-e-descontado/">
+<meta name="theme-color" content="#1F4D3F">
+<link rel="icon" href="../../img/favicon-48.png" type="image/png">
+<link rel="icon" href="../../img/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Payback simples e descontado">
+<meta property="og:description" content="Aprenda a avaliar um projeto com VPL, TIR e payback simples e descontado, e a escolher entre projetos excludentes sem cair na armadilha da TIR.">
+<meta property="og:url" content="https://yucavalcante.com/fox-fin/aulas/payback-simples-e-descontado/">
+<meta property="og:image" content="https://yucavalcante.com/fox-fin/img/og.png">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../css/aula.css?v=1">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Payback simples e descontado",
+  "description": "Aprenda a avaliar um projeto com VPL, TIR e payback simples e descontado, e a escolher entre projetos excludentes sem cair na armadilha da TIR.",
+  "url": "https://yucavalcante.com/fox-fin/aulas/payback-simples-e-descontado/",
+  "inLanguage": "pt-BR",
+  "isAccessibleForFree": true,
+  "learningResourceType": [
+   "Lesson",
+   "Game"
+  ],
+  "educationalLevel": "Iniciante",
+  "teaches": [
+   "Payback simples",
+   "Payback descontado",
+   "Projetos excludentes"
+  ],
+  "image": "https://yucavalcante.com/fox-fin/img/og.png",
+  "isPartOf": {
+   "@type": "Course",
+   "name": "Curso de modelagem financeira grátis · Fox.fin",
+   "url": "https://yucavalcante.com/fox-fin/",
+   "provider": {
+    "@type": "Organization",
+    "name": "Code Fauna",
+    "url": "https://yucavalcante.com/code-fauna/"
+   }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Code Fauna",
+    "item": "https://yucavalcante.com/code-fauna/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Fox.fin",
+    "item": "https://yucavalcante.com/fox-fin/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 3,
+    "name": "Payback simples e descontado",
+    "item": "https://yucavalcante.com/fox-fin/aulas/payback-simples-e-descontado/"
+   }
+  ]
+ }
+]
+</script>
+<script src="/code-fauna/js/medicao.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#aula">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="topo-in">
+    <a class="voltar-cf" href="/code-fauna/" aria-label="Voltar para a Code Fauna"><span aria-hidden="true">&lt; Code Fauna</span></a>
+    <a class="marca" href="../../"><img src="../../img/icone.svg" alt="" width="32" height="32"><span>Fox<em>.fin</em></span></a>
+    <a class="b-jogar" href="../../#/licao/vpl-tir-e-payback">Praticar no jogo</a>
+  </div>
+</header>
+<main id="aula">
+  <article class="folha">
+    <nav class="trilha" aria-label="Você está em"><a href="../../">Fox.fin</a> › <a href="../../ementa/#ementa">Mundo 13 · <span lang="en">Project Finance</span></a></nav>
+    <p class="rotulo">Aula grátis · Mundo 13 · VPL, TIR, payback e restrições de caixa</p>
+    <h1>Payback simples e descontado</h1>
+    <p class="lead">Aprenda a avaliar um projeto com VPL, TIR e payback simples e descontado, e a escolher entre projetos excludentes sem cair na armadilha da TIR.</p>
+    <p><a class="cta" href="../../#/licao/vpl-tir-e-payback">Praticar esta aula jogando: “VPL, TIR e payback”</a></p>
+
+    <section aria-labelledby="t-ideia">
+      <h2 id="t-ideia">A ideia</h2>
+      <p>Três medidas avaliam um projeto. O <strong>VPL</strong> diz quanto valor ele cria a uma taxa exigida. A <strong>TIR</strong> é a taxa em que o VPL zera. O <strong>payback</strong> diz em quanto tempo o investimento volta: o <strong>simples</strong> soma os fluxos como estão; o <strong>descontado</strong> soma os fluxos trazidos a valor presente.</p>
+      <p>Quando os projetos são <strong>excludentes</strong> (só dá para fazer um), vale o <strong>maior VPL</strong>, não a maior TIR. A TIR ignora o tamanho do projeto e pode enganar.</p>
+    </section>
+
+    <section aria-labelledby="t-termos">
+      <h2 id="t-termos">Palavras desta aula</h2>
+      <dl class="termos">
+        <div class="termo"><dt>Payback simples</dt><dd><p>Tempo até a soma dos fluxos pagar o investimento, sem descontar.</p><p class="ex"><span>No dia a dia:</span> Em quantos meses a economia de luz paga o painel solar.</p><p class="ex"><span>No Instituto Meridian:</span> 300 mil pagos com 100 mil por ano: 3 anos.</p></dd></div>
+        <div class="termo"><dt>Payback descontado</dt><dd><p>Mesma ideia, somando os fluxos já trazidos a valor presente. Sempre mais longo.</p><p class="ex"><span>No dia a dia:</span> Contar a economia de luz em dinheiro de hoje.</p></dd></div>
+        <div class="termo"><dt>Projetos excludentes</dt><dd><p>Opções em que escolher uma elimina as outras.</p><p class="ex"><span>No dia a dia:</span> Só tem um ponto na praça: ou abre lanchonete, ou sorveteria.</p></dd></div>
+      </dl>
+    </section>
+
+    <section aria-labelledby="t-ex">
+      <h2 id="t-ex">Exemplo resolvido</h2>
+      <p>Um forno de <strong>R$ 30 mil</strong> economiza <strong>R$ 12 mil por ano</strong>, por 4 anos. Taxa exigida de <strong>10% ao ano</strong>.</p>
+      <ol>
+        <li>Payback simples: 12 + 12 = 24 em 2 anos; faltam 6 de 12 → <strong>2,5 anos</strong>.</li>
+        <li>Valores presentes: 10,91; 9,92; 9,02; 8,20 (mil). Acumulado: 10,91 → 20,83 → 29,85 → 38,05.</li>
+        <li>Payback descontado: passa dos 30 no 4º ano → <strong>3 + 0,15 ÷ 8,20 ≈ 3,02 anos</strong>. VPL = 38,05 − 30 = <strong>R$ 8,05 mil</strong>.</li>
+      </ol>
+      <p class="conclusao">O payback simples parece mais rápido porque trata um real de daqui a 3 anos como um real de hoje.</p>
+    </section>
+
+    <section class="diario" aria-labelledby="t-diario">
+      <h2 id="t-diario">Para levar no caderno</h2>
+      <p class="regra">VPL diz o valor criado; TIR, a taxa que zera o VPL; payback, em quanto tempo o dinheiro volta (o descontado é sempre mais longo). Entre projetos excludentes, vale o maior VPL. TIR colada na taxa exigida = pouca margem para erro.</p>
+      <ul>
+        <li>Payback simples = tempo até a soma dos fluxos igualar o investimento. Fácil de explicar e cego para o valor do dinheiro no tempo.</li>
+        <li>TIR é a taxa que zera o VPL. Quando ela mal passa a taxa exigida, qualquer premissa um pouco pior derruba o projeto.</li>
+        <li>O payback descontado é sempre mais longo que o simples. Se ele encosta no fim do projeto, o VPL é pequeno e a margem de erro também.</li>
+        <li>Entre projetos excludentes, vale o maior VPL. A TIR ajuda a ver a folga, mas não decide sozinha.</li>
+      </ul>
+    </section>
+
+    <section class="pratique" aria-labelledby="t-prat">
+      <h2 id="t-prat">Agora, na prática</h2>
+      <p>No jogo, antes de cada simulação você faz uma previsão e diz o quanto tem certeza. Depois mexe na bancada, compara com o que previu e resolve um caso novo sem ajuda. Grátis, sem instalar nada e sem precisar de conta.</p>
+      <p><a class="cta" href="../../#/licao/vpl-tir-e-payback">Jogar “VPL, TIR e payback”</a> <a class="cta fantasma" href="../../">Ver o mapa do jogo</a></p>
+    </section>
+
+    <details class="em-ingles" lang="en">
+      <summary>In English: Simple and discounted payback</summary>
+      <div>
+        <p>Learn to appraise a project with NPV, IRR and simple and discounted payback, and to choose between exclusive projects without falling into the IRR trap.</p>
+        <p>Three measures appraise a project. <strong>NPV</strong> says how much value it creates at a required rate. <strong>IRR</strong> is the rate at which NPV is zero. <strong>Payback</strong> says how long until the investment returns: <strong>simple</strong> adds flows as they are; <strong>discounted</strong> adds flows brought to present value.</p>
+        <p>When projects are <strong>mutually exclusive</strong> (only one can be done), the <strong>highest NPV</strong> wins, not the highest IRR. IRR ignores the project&#x27;s size and can mislead.</p>
+        <p class="regra">NPV says the value created; IRR, the rate that zeroes NPV; payback, how long until the money returns (discounted is always longer). Between exclusive projects, the highest NPV wins. IRR close to the required rate = little margin for error.</p>
+        <p><a href="../../?lang=en#/licao/vpl-tir-e-payback">Practise it in the game</a></p>
+      </div>
+    </details>
+
+    <nav class="outras" aria-labelledby="t-outras">
+      <h2 id="t-outras">Outras aulas do Fox.fin</h2>
+      <ol>
+        <li><a href="../o-que-e-modelo-financeiro/">Mundo 01 · O que é modelo financeiro</a></li>
+        <li><a href="../unidades-e-periodos-em-modelos-financeiros/">Mundo 01 · Unidades e períodos em planilhas</a></li>
+        <li><a href="../formulas-e-referencias-em-planilhas/">Mundo 02 · Fórmulas e referências em planilhas</a></li>
+        <li><a href="../checagens-em-planilhas-financeiras/">Mundo 02 · Checagens em planilhas financeiras</a></li>
+        <li><a href="../juros-simples-e-compostos/">Mundo 03 · Juros simples e compostos</a></li>
+        <li><a href="../vpl-e-tir/">Mundo 03 · VPL e TIR, valor presente líquido</a></li>
+        <li><a href="../juros-reais-e-nominais/">Mundo 04 · Juros reais e nominais, inflação</a></li>
+        <li><a href="../taxa-equivalente-mensal-anual-e-cambio/">Mundo 04 · Taxa equivalente mensal e anual</a></li>
+        <li><a href="../regime-de-competencia-e-caixa/">Mundo 05 · Competência e caixa</a></li>
+        <li><a href="../balanco-patrimonial-ativo-passivo/">Mundo 05 · Balanço patrimonial</a></li>
+        <li><a href="../como-projetar-receita/">Mundo 06 · Como projetar receita</a></li>
+        <li><a href="../churn-e-receita-recorrente/">Mundo 06 · Churn e receita recorrente</a></li>
+        <li><a href="../custo-fixo-variavel-margem-de-contribuicao/">Mundo 07 · Custo fixo, variável e margem</a></li>
+        <li><a href="../ponto-de-equilibrio-como-calcular/">Mundo 07 · Ponto de equilíbrio</a></li>
+        <li><a href="../ciclo-de-caixa-pmr-pme-pmp/">Mundo 08 · Ciclo de caixa</a></li>
+        <li><a href="../capital-de-giro-no-fluxo-de-caixa/">Mundo 08 · Capital de giro no fluxo de caixa</a></li>
+        <li><a href="../capex-e-depreciacao-linear/">Mundo 09 · CAPEX e depreciação linear</a></li>
+        <li><a href="../calendario-de-ativos-capex-manutencao/">Mundo 09 · Calendário de ativos e CAPEX de manutenção</a></li>
+        <li><a href="../tabela-sac-e-price-amortizacao/">Mundo 10 · Tabela SAC e Price</a></li>
+        <li><a href="../covenants-divida-liquida-ebitda/">Mundo 10 · Covenants</a></li>
+        <li><a href="../como-ligar-dre-balanco-e-fluxo-de-caixa/">Mundo 11 · Como ligar DRE, balanço e caixa</a></li>
+        <li><a href="../fluxo-de-caixa-metodo-indireto/">Mundo 11 · Fluxo de caixa pelo método indireto</a></li>
+        <li><a href="../orcado-x-realizado-analise-de-variacoes/">Mundo 12 · Orçado x realizado</a></li>
+        <li><a href="../forecast-e-rolling-forecast/">Mundo 12 · Forecast e rolling forecast</a></li>
+        <li aria-current="page"><span>Mundo 13 · Payback simples e descontado</span></li>
+        <li><a href="../vpl-com-restricao-de-caixa/">Mundo 13 · Projetos com caixa limitado</a></li>
+        <li><a href="../capm-custo-de-capital-proprio/">Mundo 14 · CAPM e custo do capital próprio</a></li>
+        <li><a href="../wacc-custo-medio-ponderado-de-capital/">Mundo 14 · WACC</a></li>
+        <li><a href="../dcf-fluxo-de-caixa-descontado-valuation/">Mundo 15 · DCF e valor terminal</a></li>
+        <li><a href="../ev-ebitda-multiplos-e-equity-value/">Mundo 15 · Múltiplos e ponte EV para equity</a></li>
+      </ol>
+      <p><a href="../../ementa/#ementa">Ver a ementa completa (16 mundos)</a></p>
+    </nav>
+  </article>
+</main>
+<footer class="rodape">
+  <p>Fox.fin faz parte da <a href="/code-fauna/">Code Fauna</a>: jogos educacionais gratuitos e open source. Conteúdo sob CC BY-NC-SA 4.0. Os casos e números são fictícios, para ensinar, e não são recomendação de investimento.</p>
+  <p><a href="/code-fauna/privacidade/">Privacidade</a> · <a href="/code-fauna/termos/">Termos de uso</a></p>
+</footer>
+</body>
+</html>

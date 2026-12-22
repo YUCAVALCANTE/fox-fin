@@ -1,0 +1,472 @@
+{
+ "id": "vpl-tir-e-payback",
+ "mundo": "13",
+ "quem": "fox",
+ "titulo": {
+  "pt": "VPL, TIR e payback",
+  "en": "NPV, IRR and payback"
+ },
+ "seo": {
+  "slug": "payback-simples-e-descontado",
+  "titulo": {
+   "pt": "Payback simples e descontado",
+   "en": "Simple and discounted payback"
+  },
+  "descricao": {
+   "pt": "Aprenda a avaliar um projeto com VPL, TIR e payback simples e descontado, e a escolher entre projetos excludentes sem cair na armadilha da TIR.",
+   "en": "Learn to appraise a project with NPV, IRR and simple and discounted payback, and to choose between exclusive projects without falling into the IRR trap."
+  }
+ },
+ "abertura": {
+  "pt": "O Canteiro de Projetos é a sala mais bagunçada do instituto: maquetes de quiosques, lavanderias e cozinhas, cada uma com uma etiqueta de preço. A Fox limpa uma mesa: “No 1º andar você aprendeu VPL e TIR. Aqui elas viram ferramentas de decisão, junto com a pergunta que todo sócio faz: em quanto tempo o dinheiro volta?”.",
+  "en": "The Projects Yard is the institute's messiest room: models of kiosks, laundries and kitchens, each with a price tag. Fox clears a table: “On the 1st floor you learned NPV and IRR. Here they become decision tools, along with the question every owner asks: how long until the money comes back?”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Três medidas avaliam um projeto. O **VPL** diz quanto valor ele cria a uma taxa exigida. A **TIR** é a taxa em que o VPL zera. O **payback** diz em quanto tempo o investimento volta: o **simples** soma os fluxos como estão; o **descontado** soma os fluxos trazidos a valor presente.",
+    "en": "Three measures appraise a project. **NPV** says how much value it creates at a required rate. **IRR** is the rate at which NPV is zero. **Payback** says how long until the investment returns: **simple** adds flows as they are; **discounted** adds flows brought to present value."
+   },
+   {
+    "pt": "Quando os projetos são **excludentes** (só dá para fazer um), vale o **maior VPL**, não a maior TIR. A TIR ignora o tamanho do projeto e pode enganar.",
+    "en": "When projects are **mutually exclusive** (only one can be done), the **highest NPV** wins, not the highest IRR. IRR ignores the project's size and can mislead."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Payback simples",
+     "en": "Simple payback"
+    },
+    "def": {
+     "pt": "Tempo até a soma dos fluxos pagar o investimento, sem descontar.",
+     "en": "Time until the sum of flows pays back the investment, undiscounted."
+    },
+    "dia": {
+     "pt": "Em quantos meses a economia de luz paga o painel solar.",
+     "en": "How many months the electricity savings take to pay for the solar panel."
+    },
+    "reserva": {
+     "pt": "300 mil pagos com 100 mil por ano: 3 anos.",
+     "en": "300k paid with 100k a year: 3 years."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Payback descontado",
+     "en": "Discounted payback"
+    },
+    "def": {
+     "pt": "Mesma ideia, somando os fluxos já trazidos a valor presente. Sempre mais longo.",
+     "en": "The same idea, adding flows already brought to present value. Always longer."
+    },
+    "dia": {
+     "pt": "Contar a economia de luz em dinheiro de hoje.",
+     "en": "Counting the electricity savings in today's money."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Projetos excludentes",
+     "en": "Mutually exclusive projects"
+    },
+    "def": {
+     "pt": "Opções em que escolher uma elimina as outras.",
+     "en": "Options where choosing one rules out the others."
+    },
+    "dia": {
+     "pt": "Só tem um ponto na praça: ou abre lanchonete, ou sorveteria.",
+     "en": "There's only one spot at the food court: either a diner or an ice-cream shop."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Um forno de **R$ 30 mil** economiza **R$ 12 mil por ano**, por 4 anos. Taxa exigida de **10% ao ano**.",
+    "en": "A **R$ 30k** oven saves **R$ 12k a year**, for 4 years. Required rate **10% a year**."
+   },
+   "passos": [
+    {
+     "pt": "Payback simples: 12 + 12 = 24 em 2 anos; faltam 6 de 12 → **2,5 anos**.",
+     "en": "Simple payback: 12 + 12 = 24 in 2 years; 6 of 12 left → **2.5 years**."
+    },
+    {
+     "pt": "Valores presentes: 10,91; 9,92; 9,02; 8,20 (mil). Acumulado: 10,91 → 20,83 → 29,85 → 38,05.",
+     "en": "Present values: 10.91; 9.92; 9.02; 8.20 (k). Cumulative: 10.91 → 20.83 → 29.85 → 38.05."
+    },
+    {
+     "pt": "Payback descontado: passa dos 30 no 4º ano → **3 + 0,15 ÷ 8,20 ≈ 3,02 anos**. VPL = 38,05 − 30 = **R$ 8,05 mil**.",
+     "en": "Discounted payback: crosses 30 in year 4 → **3 + 0.15 ÷ 8.20 ≈ 3.02 years**. NPV = 38.05 − 30 = **R$ 8.05k**."
+    }
+   ],
+   "conclusao": {
+    "pt": "O payback simples parece mais rápido porque trata um real de daqui a 3 anos como um real de hoje.",
+    "en": "Simple payback looks faster because it treats a real three years out like a real today."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Investimento de R$ 90 mil, fluxos de R$ 30 mil por ano. O payback simples é…",
+    "en": "Investment R$ 90k, flows of R$ 30k a year. Simple payback is…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "3 anos",
+      "en": "3 years"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: 90 ÷ 30.",
+      "en": "Right: 90 ÷ 30."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Mais de 3 anos",
+      "en": "More than 3 years"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Esse seria o descontado.",
+      "en": "That would be the discounted one."
+     }
+    },
+    {
+     "texto": {
+      "pt": "1/3 de ano",
+      "en": "1/3 of a year"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Inverteu: investimento ÷ fluxo anual.",
+      "en": "Flipped: investment ÷ annual flow."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "A expansão da Praça Aurora investe **R$ 300 mil** e gera **R$ 100 mil por ano** por 4 anos. Qual o **payback simples**, em anos?",
+     "en": "The Praça Aurora expansion invests **R$ 300k** and generates **R$ 100k a year** for 4 years. What is the **simple payback**, in years?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 3,
+    "tol": 0.01,
+    "casas": 1,
+    "erros": [
+     {
+      "valor": 4,
+      "tol": 0.01,
+      "fb": {
+       "pt": "Em 4 anos o projeto já pagou tudo e sobrou 100 mil. Quando os fluxos somam 300 mil?",
+       "en": "By year 4 the project has paid everything with 100k to spare. When do flows add to 300k?"
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "anos",
+     "en": "years"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Quantos anos de 100 mil pagam 300 mil?",
+     "en": "How many years of 100k pay 300k?"
+    },
+    {
+     "pt": "Investimento ÷ fluxo anual.",
+     "en": "Investment ÷ annual flow."
+    },
+    {
+     "pt": "Exemplo resolvido: 300.000 ÷ 100.000 = 3 anos.",
+     "en": "Worked example: 300,000 ÷ 100,000 = 3 years."
+    }
+   ],
+   "regra": {
+    "pt": "Payback simples = tempo até a soma dos fluxos igualar o investimento. Fácil de explicar e cego para o valor do dinheiro no tempo.",
+    "en": "Simple payback = time until cumulative flows equal the investment. Easy to explain and blind to the time value of money."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "A Lavanderia Bolha quer uma segunda loja: **R$ 200 mil** hoje e fluxos crescentes de **R$ 50, 70, 80 e 90 mil**. O banco cobra 15%. Achei a TIR no chute: 20%!",
+     "en": "Lavanderia Bolha wants a second shop: **R$ 200k** today and growing flows of **R$ 50, 70, 80 and 90k**. The bank charges 15%. I guessed the IRR: 20%!"
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "A TIR fica acima ou abaixo de 20%?",
+     "en": "Is the IRR above or below 20%?"
+    },
+    "opcoes": [
+     {
+      "pt": "Acima",
+      "en": "Above"
+     },
+     {
+      "pt": "Perto de 15%",
+      "en": "Close to 15%"
+     },
+     {
+      "pt": "Abaixo de 10%",
+      "en": "Below 10%"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "A 15% o VPL quase zera (uns R$ 470): a TIR é cerca de 15,1%. Ela mal passa a taxa do banco.",
+     "en": "At 15% NPV is almost zero (about R$ 470): the IRR is about 15.1%. It barely clears the bank's rate."
+    }
+   },
+   "bancada": {
+    "tipo": "fluxo",
+    "fluxos": [
+     -200000,
+     50000,
+     70000,
+     80000,
+     90000
+    ],
+    "taxa": 10,
+    "taxaMax": 30,
+    "passo": 0.05,
+    "periodo": {
+     "pt": "ano",
+     "en": "year"
+    },
+    "titulo": {
+     "pt": "Linha do tempo da segunda Lavanderia Bolha",
+     "en": "Second Lavanderia Bolha timeline"
+    },
+    "instrucao": {
+     "pt": "Mova a taxa até o VPL ficar perto de zero: essa é a TIR.",
+     "en": "Move the rate until NPV is close to zero: that's the IRR."
+    },
+    "meta": {
+     "tipo": "zero",
+     "tol": 300
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "numero",
+    "valor": 15.104978,
+    "tol": 0.06,
+    "casas": 2,
+    "erros": [
+     {
+      "valor": 20,
+      "tol": 0.05,
+      "fb": {
+       "pt": "Esse foi o chute do Tino. Olhe onde o VPL zera na bancada.",
+       "en": "That was Tino's guess. Look where NPV hits zero on the workbench."
+      }
+     },
+     {
+      "valor": 15,
+      "tol": 0.04,
+      "fb": {
+       "pt": "15% é a taxa do banco. A TIR é um pouco maior: o VPL ainda é positivo ali.",
+       "en": "15% is the bank's rate. IRR is a little higher: NPV is still positive there."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "% ao ano",
+     "en": "% a year"
+    },
+    "pergunta": {
+     "pt": "Qual a **TIR** do projeto, aproximada?",
+     "en": "What is the project's **IRR**, approximately?"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Com a taxa baixa, o VPL é positivo. Suba até ele cruzar o zero.",
+     "en": "At a low rate, NPV is positive. Raise it until it crosses zero."
+    },
+    {
+     "pt": "A 15% o VPL ainda é positivo, mas pequeno. A 15,5% já fica negativo.",
+     "en": "At 15% NPV is still positive, but small. At 15.5% it turns negative."
+    },
+    {
+     "pt": "Exemplo resolvido: o VPL zera perto de 15,1%. Essa é a TIR.",
+     "en": "Worked example: NPV hits zero near 15.1%. That's the IRR."
+    }
+   ],
+   "regra": {
+    "pt": "TIR é a taxa que zera o VPL. Quando ela mal passa a taxa exigida, qualquer premissa um pouco pior derruba o projeto.",
+    "en": "IRR is the rate that zeroes NPV. When it barely clears the required rate, any slightly worse assumption sinks the project."
+   }
+  },
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "De volta à Praça Aurora (R$ 300 mil, R$ 100 mil por ano por 4 anos), agora com taxa de **12%**. Qual o **payback descontado**, em anos?",
+     "en": "Back to Praça Aurora (R$ 300k, R$ 100k a year for 4 years), now at **12%**. What is the **discounted payback**, in years?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 3.94123,
+    "tol": 0.02,
+    "casas": 2,
+    "erros": [
+     {
+      "valor": 3,
+      "tol": 0.01,
+      "fb": {
+       "pt": "Esse é o simples. Descontados, os fluxos somam menos e demoram mais.",
+       "en": "That's the simple one. Discounted, flows add to less and take longer."
+      }
+     },
+     {
+      "valor": 4,
+      "tol": 0.01,
+      "fb": {
+       "pt": "Quase: no 4º ano o acumulado passa de 300 mil antes do fim do ano.",
+       "en": "Close: in year 4 the cumulative passes 300k before the year ends."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "anos",
+     "en": "years"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Traga cada 100 mil a hoje: 100 ÷ 1,12ᵗ.",
+     "en": "Bring each 100k to today: 100 ÷ 1.12ᵗ."
+    },
+    {
+     "pt": "Acumulados: 89,3; 169,0; 240,2; 303,7 (mil). Ele passa de 300 no 4º ano.",
+     "en": "Cumulative: 89.3; 169.0; 240.2; 303.7 (k). It passes 300 in year 4."
+    },
+    {
+     "pt": "Exemplo resolvido: faltam 300 − 240,2 = 59,8 de um fluxo de 63,6 no ano 4 → 3 + 0,94 ≈ 3,94 anos.",
+     "en": "Worked example: 300 − 240.2 = 59.8 left of a 63.6 flow in year 4 → 3 + 0.94 ≈ 3.94 years."
+    }
+   ],
+   "regra": {
+    "pt": "O payback descontado é sempre mais longo que o simples. Se ele encosta no fim do projeto, o VPL é pequeno e a margem de erro também.",
+    "en": "Discounted payback is always longer than simple. If it nears the project's end, NPV is small and so is the margin for error."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "Só há um ponto livre na Praça Aurora. **Projeto A:** VPL de R$ 50 mil, TIR de 30%. **Projeto B:** VPL de R$ 80 mil, TIR de 20%. Taxa exigida de 12%. Qual escolher?",
+    "en": "There's only one free spot at Praça Aurora. **Project A:** NPV R$ 50k, IRR 30%. **Project B:** NPV R$ 80k, IRR 20%. Required rate 12%. Which one?"
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "B: com projetos excludentes, vale o maior VPL, que é o valor criado em reais",
+      "en": "B: with exclusive projects, the highest NPV wins, which is the value created in reais"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso. A TIR maior de A vem de um projeto menor; B cria R$ 30 mil a mais de valor.",
+      "en": "Right. A's higher IRR comes from a smaller project; B creates R$ 30k more value."
+     }
+    },
+    {
+     "texto": {
+      "pt": "A: a TIR é maior",
+      "en": "A: the IRR is higher"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "TIR é porcentagem, não diz quanto valor o projeto cria.",
+      "en": "IRR is a percentage; it doesn't say how much value the project creates."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Os dois",
+      "en": "Both"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Só há um ponto: são excludentes.",
+      "en": "There's only one spot: they're exclusive."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "Qual medida está em reais e qual em %?",
+    "en": "Which measure is in reais and which in %?"
+   },
+   {
+    "pt": "Se só dá para fazer um, qual cria mais valor à taxa exigida?",
+    "en": "If only one can be done, which creates more value at the required rate?"
+   },
+   {
+    "pt": "Exemplo resolvido: B cria R$ 80 mil; A, R$ 50 mil. Escolha B, e diga ao comitê que a TIR de A é maior porque o projeto é menor.",
+    "en": "Worked example: B creates R$ 80k; A, R$ 50k. Choose B, and tell the committee A's IRR is higher because the project is smaller."
+   }
+  ],
+  "regra": {
+   "pt": "Entre projetos excludentes, vale o maior VPL. A TIR ajuda a ver a folga, mas não decide sozinha.",
+   "en": "Between exclusive projects, the highest NPV wins. IRR helps show the slack but doesn't decide on its own."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "fox",
+   "pergunta": {
+    "pt": "O payback descontado de um projeto é sempre…",
+    "en": "A project's discounted payback is always…"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Maior ou igual ao simples",
+       "en": "Greater than or equal to the simple one"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: os fluxos descontados são menores.",
+       "en": "Right: discounted flows are smaller."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Menor que o simples",
+       "en": "Smaller than the simple one"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Descontar diminui os fluxos: demora mais.",
+       "en": "Discounting shrinks flows: it takes longer."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "VPL diz o valor criado; TIR, a taxa que zera o VPL; payback, em quanto tempo o dinheiro volta (o descontado é sempre mais longo). Entre projetos excludentes, vale o maior VPL. TIR colada na taxa exigida = pouca margem para erro.",
+  "en": "NPV says the value created; IRR, the rate that zeroes NPV; payback, how long until the money returns (discounted is always longer). Between exclusive projects, the highest NPV wins. IRR close to the required rate = little margin for error."
+ }
+}
