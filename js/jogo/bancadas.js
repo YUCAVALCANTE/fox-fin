@@ -412,7 +412,81 @@ function taxas(def, ctx) {
   return { el, pronta: () => feita };
 }
 
-const TIPOS = { tabela, classificar, planilha, juros, fluxo, taxas };
+// =====================================================================
+// 7. Simulação de Monte Carlo: sorteia mil cenários de demanda e mostra a distribuição do VPL
+// =====================================================================
+function simulacao(def, ctx) {
+  const meta = def.meta;
+  let feita = !meta, desvio = def.desvio;
+  const W = 640, H = 260, X0 = 16, Y0 = 210, NB = 24;
+  const svg = s('svg', { viewBox: `0 0 ${W} ${H}`, class: 'grafico histograma', role: 'img' });
+  const titulo = s('title');
+  const g = s('g');
+  svg.append(titulo, g);
+  const painel = h('dl', { class: 'stats' });
+  const metaEl = h('ul', { class: 'metas' });
+  const alt = h('tbody');
+  const desenhar = () => {
+    const v = M.simularVPL({ investimento: def.investimento, fluxo: def.fluxo, anos: def.anos, taxa: def.taxa / 100, desvio: desvio / 100, n: def.n || 1000, semente: def.semente || 7 });
+    const n = v.length;
+    const ord = [...v].sort((a, b) => a - b);
+    const media = v.reduce((a, b) => a + b, 0) / n;
+    const pNeg = v.filter(x => x < 0).length / n;
+    const p5 = ord[Math.floor(n * 0.05)], p95 = ord[Math.floor(n * 0.95)];
+    const lim = Math.max(def.escala || 0, Math.abs(ord[0]), Math.abs(ord[n - 1]), 1);
+    const larg = (W - 2 * X0) / NB;
+    const bins = Array(NB).fill(0);
+    v.forEach(x => { bins[Math.min(NB - 1, Math.max(0, Math.floor((x + lim) / (2 * lim) * NB)))]++; });
+    const maxB = Math.max(...bins);
+    g.replaceChildren();
+    bins.forEach((c, k) => {
+      const x = X0 + k * larg, centro = -lim + (k + 0.5) * (2 * lim / NB);
+      const alt_ = c ? Math.max(2, (c / maxB) * (Y0 - 20)) : 0;
+      g.append(s('rect', { x: x + 1, y: Y0 - alt_, width: larg - 2, height: alt_, fill: centro < 0 ? COR.cobre : COR.verde, rx: 1.5 }));
+    });
+    const xz = X0 + (W - 2 * X0) / 2;
+    g.append(s('line', { x1: X0, x2: W - X0, y1: Y0, y2: Y0, stroke: COR.grafite, 'stroke-width': 1.2 }),
+      s('line', { x1: xz, x2: xz, y1: 12, y2: Y0 + 6, stroke: COR.grafite, 'stroke-dasharray': '4 3' }),
+      s('text', { x: xz, y: Y0 + 22, 'text-anchor': 'middle', class: 'g-num' }, L('VPL = 0', 'NPV = 0')),
+      s('text', { x: X0, y: Y0 + 22, class: 'g-num' }, R$(-lim, 0)),
+      s('text', { x: W - X0, y: Y0 + 22, 'text-anchor': 'end', class: 'g-num' }, R$(lim, 0)),
+      s('text', { x: X0 + 4, y: 24, class: 'g-rot' }, L('VPL negativo', 'Negative NPV')),
+      s('text', { x: W - X0 - 4, y: 24, 'text-anchor': 'end', class: 'g-rot' }, L('VPL positivo', 'Positive NPV')));
+    titulo.textContent = L(`Histograma de ${n} cenários com desvio de demanda de ${desvio}%: VPL médio ${R$(media, 0)}, chance de VPL negativo ${P$(pNeg, 1)}.`,
+      `Histogram of ${n} scenarios with ${desvio}% demand deviation: mean NPV ${R$(media, 0)}, chance of negative NPV ${P$(pNeg, 1)}.`);
+    limpar(painel).append(
+      h('div', {}, h('dt', {}, L('VPL médio', 'Mean NPV')), h('dd', {}, R$(media, 0))),
+      h('div', { class: `destaque ${pNeg > 0.2 ? 'negativo' : 'positivo'}` }, h('dt', {}, L('Chance de VPL negativo', 'Chance of negative NPV')), h('dd', {}, P$(pNeg, 1))),
+      h('div', {}, h('dt', {}, L('5% piores abaixo de', 'Worst 5% below')), h('dd', {}, R$(p5, 0))));
+    alt.replaceChildren(
+      h('tr', {}, h('th', { scope: 'row' }, L('Cenários sorteados', 'Scenarios drawn')), h('td', { class: 'num' }, n0(n))),
+      h('tr', {}, h('th', { scope: 'row' }, L('VPL médio', 'Mean NPV')), h('td', { class: 'num' }, R$(media, 0))),
+      h('tr', {}, h('th', { scope: 'row' }, L('Chance de VPL negativo', 'Chance of negative NPV')), h('td', { class: 'num' }, P$(pNeg, 1))),
+      h('tr', {}, h('th', { scope: 'row' }, L('Percentil 5', '5th percentile')), h('td', { class: 'num' }, R$(p5, 0))),
+      h('tr', {}, h('th', { scope: 'row' }, L('Percentil 95', '95th percentile')), h('td', { class: 'num' }, R$(p95, 0))));
+    if (meta) {
+      const ok = pNeg >= meta.min;
+      limpar(metaEl).append(h('li', { class: ok ? 'ok' : '' }, h('span', { 'aria-hidden': 'true' }, ok ? '✓ ' : '○ '),
+        L(`Meta: incerteza que leve a chance de VPL negativo a pelo menos ${P$(meta.min, 0)} (agora ${P$(pNeg, 1)})`, `Goal: uncertainty that takes the chance of negative NPV to at least ${P$(meta.min, 0)} (now ${P$(pNeg, 1)})`)));
+      if (ok && !feita) { feita = true; anunciar(t('metaFeita')); ctx.aoMeta(); }
+    }
+  };
+  const ctrl = h('div', { class: 'controles-bancada' },
+    controle(L('Incerteza da demanda (desvio, em %)', 'Demand uncertainty (deviation, in %)'), { min: 0, max: def.desvioMax || 40, passo: 1, valor: desvio, sufixo: '%', aoMudar: v => { desvio = v; desenhar(); } }));
+  desenhar();
+  const legenda = h('ul', { class: 'legenda-graf' },
+    h('li', {}, h('span', { class: 'chave chave-vp', 'aria-hidden': 'true' }), L('Cenários com VPL positivo (verde)', 'Scenarios with positive NPV (green)')),
+    h('li', {}, h('span', { class: 'chave chave-neg', 'aria-hidden': 'true' }), L('Cenários com VPL negativo (cobre)', 'Scenarios with negative NPV (copper)')),
+    h('li', {}, L(`Cada cenário sorteia a demanda dos ${def.anos} anos; a mesma semente dá sempre o mesmo sorteio.`, `Each scenario draws demand for the ${def.anos} years; the same seed always gives the same draw.`)));
+  const el = h('div', { class: 'bancada-simulacao' }, ctrl, legenda, svg, painel, meta ? metaEl : null,
+    h('details', { class: 'tabela-alt' }, h('summary', {}, L('Ver o resumo em tabela', 'See the summary as a table')),
+      h('div', { class: 'tab-rolagem', tabindex: '0', role: 'region', 'aria-label': L('Resumo da simulação', 'Simulation summary') },
+        h('table', { class: 'tab-dados' }, h('thead', {}, h('tr', {}, [L('Medida', 'Measure'), L('Valor', 'Value')].map(c => h('th', { scope: 'col' }, c)))), alt))),
+    seloFicticio());
+  return { el, pronta: () => feita };
+}
+
+const TIPOS = { tabela, classificar, planilha, juros, fluxo, taxas, simulacao };
 export const tiposBancada = Object.keys(TIPOS);
 
 export function criarBancada(def, ctx = {}) {

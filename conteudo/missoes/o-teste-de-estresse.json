@@ -1,0 +1,546 @@
+{
+ "id": "o-teste-de-estresse",
+ "mundo": "17",
+ "quem": "vera",
+ "titulo": {
+  "pt": "O teste de estresse",
+  "en": "The stress test"
+ },
+ "seo": {
+  "slug": "teste-de-estresse-de-caixa",
+  "titulo": {
+   "pt": "Teste de estresse de caixa: aula grátis",
+   "en": "Cash stress test: free lesson"
+  },
+  "descricao": {
+   "pt": "Aprenda a fazer um teste de estresse de caixa: quanto a receita pode cair antes de o caixa acabar, quantos meses a empresa aguenta e o caixa mínimo.",
+   "en": "Learn to run a cash stress test: how far revenue can fall before cash runs out, how many months the company lasts and the minimum cash."
+  }
+ },
+ "abertura": {
+  "pt": "No fundo do Laboratório de Risco há uma câmara de testes, como as de túnel de vento. A Vera aperta um botão e as luzes piscam: “Aqui a gente não pergunta o que é provável. Pergunta o que quebra a empresa, e quanto falta para chegar lá”.",
+  "en": "At the back of the Risk Lab there's a test chamber, like a wind tunnel's. Vera presses a button and the lights flicker: “Here we don't ask what's likely. We ask what breaks the company, and how far we are from it”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "O **teste de estresse** aplica um choque severo, mas plausível (receita bem menor, prazo de recebimento maior, juros mais altos), e olha o **caixa** mês a mês. A pergunta é: a empresa atravessa o choque sem o caixa acabar?",
+    "en": "A **stress test** applies a severe but plausible shock (much lower revenue, longer receivable terms, higher interest) and watches **cash** month by month. The question is: does the company get through the shock without running out of cash?"
+   },
+   {
+    "pt": "Duas medidas ajudam: o **fôlego** (meses até o caixa acabar com a queima atual) e o **ponto de quebra** (o tamanho do choque que zera o caixa num prazo). O **caixa mínimo** é a reserva para atravessar o choque.",
+    "en": "Two measures help: the **runway** (months until cash runs out at the current burn) and the **breaking point** (the shock size that zeroes cash within a period). **Minimum cash** is the reserve to get through the shock."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Queima de caixa",
+     "en": "Cash burn"
+    },
+    "def": {
+     "pt": "Quanto caixa a empresa consome por mês quando o resultado é negativo.",
+     "en": "How much cash the company consumes per month when the result is negative."
+    },
+    "dia": {
+     "pt": "Quanto a poupança diminui por mês num período sem salário.",
+     "en": "How much savings shrink per month in a period without salary."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Fôlego (runway)",
+     "en": "Runway"
+    },
+    "def": {
+     "pt": "Caixa ÷ queima mensal: quantos meses até acabar.",
+     "en": "Cash ÷ monthly burn: how many months until it runs out."
+    },
+    "dia": {
+     "pt": "Com 6 mil guardados e gastando 1 mil por mês, você aguenta 6 meses.",
+     "en": "With 6k saved and spending 1k a month, you last 6 months."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Teste de estresse",
+     "en": "Stress test"
+    },
+    "def": {
+     "pt": "Choque severo e plausível aplicado ao modelo para ver se a empresa resiste.",
+     "en": "A severe, plausible shock applied to the model to see whether the company holds up."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Uma loja tem **R$ 90 mil** em caixa. Num choque, passa a perder **R$ 15 mil por mês**.",
+    "en": "A shop has **R$ 90k** in cash. In a shock, it starts losing **R$ 15k a month**."
+   },
+   "passos": [
+    {
+     "pt": "Fôlego = 90.000 ÷ 15.000 = **6 meses**.",
+     "en": "Runway = 90,000 ÷ 15,000 = **6 months**."
+    },
+    {
+     "pt": "Se o choque deve durar 8 meses, faltam **R$ 30 mil**.",
+     "en": "If the shock should last 8 months, **R$ 30k** is missing."
+    },
+    {
+     "pt": "A empresa precisa de reserva, linha de crédito ou corte de custos fixos antes do choque.",
+     "en": "The company needs a reserve, a credit line or fixed-cost cuts before the shock."
+    }
+   ],
+   "conclusao": {
+    "pt": "Empresas quebram por falta de caixa, não por falta de lucro no longo prazo.",
+    "en": "Companies break for lack of cash, not for lack of long-run profit."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Caixa de R$ 120 mil, queima de R$ 20 mil por mês. O fôlego é…",
+    "en": "Cash R$ 120k, burn R$ 20k a month. The runway is…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "6 meses",
+      "en": "6 months"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: 120 ÷ 20.",
+      "en": "Right: 120 ÷ 20."
+     }
+    },
+    {
+     "texto": {
+      "pt": "20 meses",
+      "en": "20 months"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Divida o caixa pela queima.",
+      "en": "Divide cash by the burn."
+     }
+    },
+    {
+     "texto": {
+      "pt": "1/6 de mês",
+      "en": "1/6 of a month"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Inverteu a divisão.",
+      "en": "The division is flipped."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "A Rota Fresca tem **R$ 180 mil** em caixa. Num estresse, ela queimaria **R$ 30 mil por mês**. Qual o **fôlego**, em meses?",
+     "en": "Rota Fresca has **R$ 180k** in cash. In a stress case, it would burn **R$ 30k a month**. What is the **runway**, in months?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 6,
+    "tol": 0.01,
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 5400000,
+      "tol": 1,
+      "fb": {
+       "pt": "Você multiplicou. Divida o caixa pela queima.",
+       "en": "You multiplied. Divide cash by the burn."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "meses",
+     "en": "months"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Quantos meses de 30 mil cabem em 180 mil?",
+     "en": "How many months of 30k fit in 180k?"
+    },
+    {
+     "pt": "Caixa ÷ queima.",
+     "en": "Cash ÷ burn."
+    },
+    {
+     "pt": "Exemplo resolvido: 180.000 ÷ 30.000 = 6 meses.",
+     "en": "Worked example: 180,000 ÷ 30,000 = 6 months."
+    }
+   ],
+   "regra": {
+    "pt": "Fôlego = caixa ÷ queima mensal. O comitê compara com quanto o choque deve durar.",
+    "en": "Runway = cash ÷ monthly burn. The committee compares it with how long the shock should last."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "O banco quer saber quanto a receita da Praça pode cair antes de o caixa acabar em **6 meses**. Eu chutei 10%.",
+     "en": "The bank wants to know how far the food court's revenue can fall before cash runs out in **6 months**. I guessed 10%."
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Com margem de contribuição de 40% e fixos de R$ 70 mil, o caixa de R$ 120 mil aguenta uma queda de receita de…",
+     "en": "With a 40% contribution margin and R$ 70k fixed costs, R$ 120k of cash can bear a revenue drop of…"
+    },
+    "opcoes": [
+     {
+      "pt": "Uns 10%",
+      "en": "About 10%"
+     },
+     {
+      "pt": "Uns 37%",
+      "en": "About 37%"
+     },
+     {
+      "pt": "Uns 70%",
+      "en": "About 70%"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "Sem queda, sobra R$ 10 mil por mês. Para o caixa durar exatos 6 meses, o resultado pode chegar a −R$ 20 mil por mês: a receita pode cair uns 37%.",
+     "en": "With no drop, R$ 10k a month is left over. For cash to last exactly 6 months, the result can reach −R$ 20k a month: revenue can fall about 37%."
+    }
+   },
+   "bancada": {
+    "tipo": "planilha",
+    "titulo": {
+     "pt": "Estresse de caixa da Praça Aurora (6 meses)",
+     "en": "Praça Aurora cash stress (6 months)"
+    },
+    "instrucao": {
+     "pt": "Mude **só a queda da receita** até o caixa depois de 6 meses ficar entre R$ 0 e R$ 6 mil: o ponto de quebra.",
+     "en": "Change **only the revenue drop** until cash after 6 months is between R$ 0 and R$ 6k: the breaking point."
+    },
+    "celulas": [
+     {
+      "ref": "B2",
+      "rotulo": {
+       "pt": "Caixa inicial",
+       "en": "Opening cash"
+      },
+      "fmt": "moeda",
+      "valor": 120000,
+      "entrada": true
+     },
+     {
+      "ref": "B3",
+      "rotulo": {
+       "pt": "Receita mensal normal",
+       "en": "Normal monthly revenue"
+      },
+      "fmt": "moeda",
+      "valor": 200000,
+      "entrada": true
+     },
+     {
+      "ref": "B4",
+      "rotulo": {
+       "pt": "Margem de contribuição",
+       "en": "Contribution margin"
+      },
+      "fmt": "pct",
+      "valor": 0.4,
+      "entrada": true
+     },
+     {
+      "ref": "B5",
+      "rotulo": {
+       "pt": "Custos fixos mensais",
+       "en": "Monthly fixed costs"
+      },
+      "fmt": "moeda",
+      "valor": 70000,
+      "entrada": true
+     },
+     {
+      "ref": "B6",
+      "rotulo": {
+       "pt": "Queda da receita no estresse",
+       "en": "Revenue drop under stress"
+      },
+      "fmt": "pct",
+      "valor": 0,
+      "entrada": true
+     },
+     {
+      "ref": "B7",
+      "rotulo": {
+       "pt": "Meses de estresse",
+       "en": "Stress months"
+      },
+      "fmt": "int",
+      "valor": 6,
+      "entrada": false
+     },
+     {
+      "ref": "B8",
+      "rotulo": {
+       "pt": "Resultado mensal no estresse",
+       "en": "Monthly result under stress"
+      },
+      "fmt": "moeda",
+      "formula": "=B3*(1-B6)*B4-B5"
+     },
+     {
+      "ref": "B9",
+      "rotulo": {
+       "pt": "Caixa depois do estresse",
+       "en": "Cash after the stress"
+      },
+      "fmt": "moeda",
+      "formula": "=B2+B7*B8"
+     }
+    ],
+    "editaveis": [
+     "B6"
+    ],
+    "saida": "B9",
+    "meta": {
+     "tipo": "alvo",
+     "celula": "B9",
+     "min": 0,
+     "max": 6000
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "O ponto de quebra é uma queda de uns 37%. Como apresentar isso ao banco?",
+     "en": "The breaking point is a drop of about 37%. How do you present it to the bank?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Comparar com quedas plausíveis (uma crise forte, uma obra no shopping) e mostrar a reserva ou o corte de custos que aumenta a folga",
+       "en": "Compare with plausible drops (a severe crisis, works at the mall) and show the reserve or cost cuts that widen the slack"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. O ponto de quebra só vira argumento quando comparado com choques que podem acontecer.",
+       "en": "Right. The breaking point only becomes an argument when compared with shocks that can happen."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Dizer que a receita nunca cai tanto",
+       "en": "Say revenue never falls that much"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Afirmar sem fonte é exatamente o que o estresse quer evitar.",
+       "en": "Asserting without a source is exactly what stress testing aims to avoid."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Mostrar só o cenário base",
+       "en": "Show only the base scenario"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "O banco pediu o estresse para ver além do base.",
+       "en": "The bank asked for stress to see beyond the base."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "O caixa depois de 6 meses = caixa inicial + 6 × resultado mensal.",
+     "en": "Cash after 6 months = opening cash + 6 × monthly result."
+    },
+    {
+     "pt": "Para o caixa ficar perto de zero, o resultado mensal fica perto de −20 mil: 200.000 × (1 − queda) × 0,4 ≈ 50.000.",
+     "en": "For cash to be near zero, the monthly result is near −20k: 200,000 × (1 − drop) × 0.4 ≈ 50,000."
+    },
+    {
+     "pt": "Exemplo resolvido: com queda de 37%, resultado = 200.000 × 0,63 × 0,4 − 70.000 = −19.600; caixa = 120.000 − 117.600 = 2.400. Digite 37.",
+     "en": "Worked example: with a 37% drop, result = 200,000 × 0.63 × 0.4 − 70,000 = −19,600; cash = 120,000 − 117,600 = 2,400. Type 37."
+    }
+   ],
+   "regra": {
+    "pt": "Ponto de quebra = o choque que zera o caixa no prazo. Compare-o com choques plausíveis, com fonte.",
+    "en": "Breaking point = the shock that zeroes cash within the period. Compare it with plausible shocks, with a source."
+   }
+  },
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "A política do instituto pede **caixa mínimo de 3 meses de custos fixos**. Com fixos de **R$ 70 mil por mês**, qual o **caixa mínimo**?",
+     "en": "The institute's policy requires **minimum cash of 3 months of fixed costs**. With fixed costs of **R$ 70k a month**, what is **minimum cash**?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 210000,
+    "tol": 0.5,
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 70000,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Esse é um mês. A política pede três.",
+       "en": "That's one month. The policy asks for three."
+      }
+     },
+     {
+      "valor": 23333.33,
+      "tol": 1,
+      "fb": {
+       "pt": "Multiplique, não divida.",
+       "en": "Multiply, don't divide."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "R$",
+     "en": "R$"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Fixos × meses de reserva.",
+     "en": "Fixed costs × months of reserve."
+    },
+    {
+     "pt": "70.000 × 3.",
+     "en": "70,000 × 3."
+    },
+    {
+     "pt": "Exemplo resolvido: R$ 210.000.",
+     "en": "Worked example: R$ 210,000."
+    }
+   ],
+   "regra": {
+    "pt": "Caixa mínimo é política, escrita no modelo como premissa, e o modelo avisa quando o caixa projetado fica abaixo dela.",
+    "en": "Minimum cash is a policy, written into the model as an assumption, and the model warns when projected cash falls below it."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "O comitê pergunta: qual a diferença entre o Monte Carlo e o teste de estresse?",
+    "en": "The committee asks: what's the difference between Monte Carlo and the stress test?"
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Monte Carlo mostra a distribuição do que é provável; o estresse testa um choque severo e plausível para ver se a empresa sobrevive",
+      "en": "Monte Carlo shows the distribution of what's likely; stress tests a severe, plausible shock to see whether the company survives"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso. Um responde “qual a chance?”, o outro “e se acontecer o pior plausível?”. O memorando usa os dois.",
+      "en": "Right. One answers “what's the chance?”, the other “what if the plausible worst happens?”. The memo uses both."
+     }
+    },
+    {
+     "texto": {
+      "pt": "São a mesma coisa",
+      "en": "They're the same thing"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Um olha probabilidades; o outro, sobrevivência num caso extremo.",
+      "en": "One looks at probabilities; the other, survival in an extreme case."
+     }
+    },
+    {
+     "texto": {
+      "pt": "O estresse é mais preciso",
+      "en": "Stress testing is more precise"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Não se trata de precisão: as perguntas são diferentes.",
+      "en": "It's not about precision: the questions are different."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "Qual dos dois sorteia muitos cenários?",
+    "en": "Which of the two draws many scenarios?"
+   },
+   {
+    "pt": "Qual escolhe um caso ruim de propósito?",
+    "en": "Which picks a bad case on purpose?"
+   },
+   {
+    "pt": "Exemplo resolvido: Monte Carlo = chance de perda; estresse = o caixa aguenta o pior plausível?",
+    "en": "Worked example: Monte Carlo = chance of loss; stress = can cash withstand the plausible worst?"
+   }
+  ],
+  "regra": {
+   "pt": "Risco no memorando: cenários, sensibilidade, distribuição (Monte Carlo) e estresse de caixa. Cada um responde uma pergunta.",
+   "en": "Risk in the memo: scenarios, sensitivity, distribution (Monte Carlo) and cash stress. Each answers a question."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "vera",
+   "pergunta": {
+    "pt": "Fôlego de caixa é…",
+    "en": "Cash runway is…"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Caixa ÷ queima mensal",
+       "en": "Cash ÷ monthly burn"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso.",
+       "en": "Right."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Lucro ÷ receita",
+       "en": "Profit ÷ revenue"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Isso é margem.",
+       "en": "That's margin."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Estresse: choque severo e plausível, olhando o caixa mês a mês. Fôlego = caixa ÷ queima. Ponto de quebra = choque que zera o caixa no prazo; compare com choques plausíveis. Caixa mínimo é política escrita no modelo.",
+  "en": "Stress: a severe, plausible shock, watching cash month by month. Runway = cash ÷ burn. Breaking point = the shock that zeroes cash within the period; compare with plausible shocks. Minimum cash is a policy written into the model."
+ }
+}

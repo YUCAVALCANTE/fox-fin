@@ -1,0 +1,506 @@
+{
+ "id": "uma-premissa-por-vez",
+ "mundo": "16",
+ "quem": "vera",
+ "titulo": {
+  "pt": "Uma premissa por vez",
+  "en": "One assumption at a time"
+ },
+ "seo": {
+  "slug": "analise-de-sensibilidade-tornado",
+  "titulo": {
+   "pt": "Análise de sensibilidade: o tornado",
+   "en": "Sensitivity analysis: the tornado chart"
+  },
+  "descricao": {
+   "pt": "Aprenda a fazer análise de sensibilidade: mexer uma premissa por vez, ordenar o impacto num gráfico tornado e saber quais premissas pedem mais fonte.",
+   "en": "Learn sensitivity analysis: move one assumption at a time, rank the impact in a tornado chart and know which assumptions need the best sources."
+  }
+ },
+ "abertura": {
+  "pt": "A Vera desenrola na Sala de Cenários um papel comprido com barras deitadas, a maior em cima, a menor embaixo: parece um funil de vento. “Isto é um tornado. Ele não diz se o projeto é bom. Diz em que premissa você precisa gastar seu tempo”.",
+  "en": "Vera unrolls in the Scenarios Room a long sheet with horizontal bars, the biggest on top, the smallest at the bottom: it looks like a funnel of wind. “This is a tornado. It doesn't say whether the project is good. It says which assumption deserves your time”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Na **análise de sensibilidade**, você mexe **uma premissa por vez**, mantendo as outras no base, e anota quanto o resultado muda. Assim cada efeito fica isolado.",
+    "en": "In **sensitivity analysis**, you move **one assumption at a time**, keeping the others at base, and note how much the result changes. That way each effect is isolated."
+   },
+   {
+    "pt": "Ordenando os impactos do maior para o menor, nasce o **gráfico tornado**. As premissas do topo são as que pedem mais pesquisa, mais fonte e mais conversa com o comitê.",
+    "en": "Ranking the impacts from largest to smallest gives the **tornado chart**. The assumptions at the top are the ones that need the most research, sources and discussion with the committee."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Sensibilidade",
+     "en": "Sensitivity"
+    },
+    "def": {
+     "pt": "Quanto o resultado muda quando uma premissa muda, com as outras paradas.",
+     "en": "How much the result changes when one assumption changes, with the others held still."
+    },
+    "dia": {
+     "pt": "Quanto a conta de luz sobe se o chuveiro ficar 5 minutos a mais por dia.",
+     "en": "How much the power bill rises if the shower runs 5 more minutes a day."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Gráfico tornado",
+     "en": "Tornado chart"
+    },
+    "def": {
+     "pt": "Barras do impacto de cada premissa, da maior para a menor.",
+     "en": "Bars showing each assumption's impact, from largest to smallest."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Tabela de duas entradas",
+     "en": "Two-way table"
+    },
+    "def": {
+     "pt": "Grade com o resultado para combinações de duas premissas.",
+     "en": "A grid with the result for combinations of two assumptions."
+    },
+    "dia": {
+     "pt": "A tabela de frete por peso e distância.",
+     "en": "The shipping table by weight and distance."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Um projeto tem VPL de **R$ 50 mil**. Com o preço 10% menor, vai a **R$ 10 mil**; com o custo 10% maior, a **R$ 30 mil**; com a taxa 1 ponto maior, a **R$ 42 mil**.",
+    "en": "A project has NPV of **R$ 50k**. With price 10% lower, it goes to **R$ 10k**; with cost 10% higher, to **R$ 30k**; with the rate 1 point higher, to **R$ 42k**."
+   },
+   "passos": [
+    {
+     "pt": "Impactos: preço −40 mil; custo −20 mil; taxa −8 mil.",
+     "en": "Impacts: price −40k; cost −20k; rate −8k."
+    },
+    {
+     "pt": "Tornado: **preço** no topo, depois custo, depois taxa.",
+     "en": "Tornado: **price** on top, then cost, then rate."
+    },
+    {
+     "pt": "A pesquisa de preço merece mais tempo que um décimo de ponto na taxa.",
+     "en": "Price research deserves more time than a tenth of a point on the rate."
+    }
+   ],
+   "conclusao": {
+    "pt": "Sensibilidade não é cenário: ela isola efeitos; o cenário junta premissas numa história.",
+    "en": "Sensitivity isn't a scenario: it isolates effects; a scenario combines assumptions into a story."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Na análise de sensibilidade, as outras premissas ficam…",
+    "en": "In sensitivity analysis, the other assumptions stay…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "No valor base",
+      "en": "At their base value"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: uma por vez.",
+      "en": "Right: one at a time."
+     }
+    },
+    {
+     "texto": {
+      "pt": "No pior valor",
+      "en": "At their worst value"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Aí vira cenário de estresse.",
+      "en": "Then it becomes a stress scenario."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Mudando juntas",
+      "en": "Changing together"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Assim não dá para saber qual causou o efeito.",
+      "en": "Then you can't tell which caused the effect."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "Na Praça Aurora (VPL base R$ 3.735), se o **fluxo anual cai 10%**, para R$ 90 mil, qual o **VPL**? (Fator de anuidade 3,0373.)",
+     "en": "At Praça Aurora (base NPV R$ 3,735), if the **annual flow falls 10%**, to R$ 90k, what is **NPV**? (Annuity factor 3.0373.)"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": -26638.558804,
+    "tol": 5,
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 3361.441196,
+      "tol": 5,
+      "fb": {
+       "pt": "O VPL não cai 10%: o investimento fica inteiro.",
+       "en": "NPV doesn't fall 10%: the investment stays whole."
+      }
+     },
+     {
+      "valor": 60000,
+      "tol": 5,
+      "fb": {
+       "pt": "Faltou descontar: use o fator de anuidade.",
+       "en": "Discounting is missing: use the annuity factor."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "R$",
+     "en": "R$"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "VPL = fluxo × 3,0373 − 300.000.",
+     "en": "NPV = flow × 3.0373 − 300,000."
+    },
+    {
+     "pt": "90.000 × 3,0373.",
+     "en": "90,000 × 3.0373."
+    },
+    {
+     "pt": "Exemplo resolvido: 273.361 − 300.000 ≈ −R$ 26.639.",
+     "en": "Worked example: 273,361 − 300,000 ≈ −R$ 26,639."
+    }
+   ],
+   "regra": {
+    "pt": "Sensibilidade: mude uma premissa, segure as outras, anote o efeito.",
+    "en": "Sensitivity: change one assumption, hold the others, note the effect."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "Fiz a sensibilidade das quatro premissas da Praça, ±10% cada (na taxa, ±1,2 ponto). Qual delas manda mais?",
+     "en": "I ran sensitivity on the food court's four assumptions, ±10% each (on the rate, ±1.2 points). Which one matters most?"
+    }
+   ],
+   "dados": {
+    "legenda": {
+     "pt": "Sensibilidade do VPL da Praça Aurora · VPL base R$ 3.735, em R$",
+     "en": "Praça Aurora NPV sensitivity · base NPV R$ 3,735, in R$"
+    },
+    "colunas": [
+     {
+      "pt": "premissa",
+      "en": "assumption"
+     },
+     {
+      "pt": "VPL com −10%",
+      "en": "NPV at −10%"
+     },
+     {
+      "pt": "VPL com +10%",
+      "en": "NPV at +10%"
+     },
+     {
+      "pt": "largura da barra",
+      "en": "bar width"
+     }
+    ],
+    "linhas": [
+     [
+      {
+       "pt": "fluxo anual",
+       "en": "annual flow"
+      },
+      -26639,
+      34108,
+      60747
+     ],
+     [
+      {
+       "pt": "investimento",
+       "en": "investment"
+      },
+      33735,
+      -26265,
+      60000
+     ],
+     [
+      {
+       "pt": "taxa de desconto (10,8% e 13,2%)",
+       "en": "discount rate (10.8% and 13.2%)"
+      },
+      11574,
+      -3785,
+      15359
+     ],
+     [
+      {
+       "pt": "prazo (3 e 5 anos)",
+       "en": "term (3 and 5 years)"
+      },
+      -59817,
+      60478,
+      120294
+     ]
+    ]
+   },
+   "previsao": {
+    "pergunta": {
+     "pt": "Antes de ler a tabela: qual barra deve ficar no topo do tornado?",
+     "en": "Before reading the table: which bar should top the tornado?"
+    },
+    "opcoes": [
+     {
+      "pt": "Taxa de desconto",
+      "en": "Discount rate"
+     },
+     {
+      "pt": "Fluxo anual",
+      "en": "Annual flow"
+     },
+     {
+      "pt": "Prazo",
+      "en": "Term"
+     }
+    ],
+    "certa": 2,
+    "explica": {
+     "pt": "O prazo de 3 ou 5 anos tira ou põe um ano inteiro de fluxo: a barra dele (≈ R$ 120 mil) é a maior. Logo depois vem o fluxo anual (≈ R$ 61 mil).",
+     "en": "A 3- or 5-year term removes or adds a whole year of flow: its bar (≈ R$ 120k) is the largest. Right after comes the annual flow (≈ R$ 61k)."
+    }
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Com o tornado em mãos, onde o analista deve gastar mais pesquisa?",
+     "en": "With the tornado in hand, where should the analyst spend the most research?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "No prazo do contrato e no fluxo anual: são as barras maiores",
+       "en": "On the contract term and the annual flow: they're the biggest bars"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. Confirmar a concessão e a demanda vale mais que discutir décimos da taxa.",
+       "en": "Right. Confirming the concession and demand is worth more than arguing tenths of the rate."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Na taxa de desconto, porque é a mais técnica",
+       "en": "On the discount rate, because it's the most technical"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Ela importa, mas a barra dela é a menor das quatro.",
+       "en": "It matters, but its bar is the smallest of the four."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Em todas igualmente",
+       "en": "On all of them equally"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "O tornado existe justamente para priorizar.",
+       "en": "The tornado exists precisely to prioritise."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Compare a coluna “largura da barra”.",
+     "en": "Compare the “bar width” column."
+    },
+    {
+     "pt": "Ordene da maior para a menor.",
+     "en": "Rank from largest to smallest."
+    },
+    {
+     "pt": "Exemplo resolvido: prazo ≈ 120 mil, fluxo ≈ 61 mil, investimento 60 mil, taxa ≈ 15 mil. Prazo e fluxo no topo.",
+     "en": "Worked example: term ≈ 120k, flow ≈ 61k, investment 60k, rate ≈ 15k. Term and flow on top."
+    }
+   ],
+   "regra": {
+    "pt": "O tornado ordena as premissas pelo impacto. As do topo pedem as melhores fontes e entram na conversa com o comitê.",
+    "en": "The tornado ranks assumptions by impact. Those on top need the best sources and go into the committee discussion."
+   }
+  },
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "Em **porcentagem**, quanto o fluxo anual da Praça pode cair antes de o VPL zerar?",
+     "en": "As a **percentage**, how far can the food court's annual flow fall before NPV hits zero?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 1.229669,
+    "tol": 0.03,
+    "casas": 2,
+    "erros": [
+     {
+      "valor": 10,
+      "tol": 0.05,
+      "fb": {
+       "pt": "Com −10% o VPL já está bem negativo. A folga é bem menor.",
+       "en": "At −10% NPV is already well negative. The slack is much smaller."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "%",
+     "en": "%"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "O VPL zera quando o valor presente dos fluxos cai de 303.735 para 300.000.",
+     "en": "NPV hits zero when the flows' present value falls from 303,735 to 300,000."
+    },
+    {
+     "pt": "Queda = VPL base ÷ valor presente dos fluxos.",
+     "en": "Drop = base NPV ÷ present value of flows."
+    },
+    {
+     "pt": "Exemplo resolvido: 3.735 ÷ 303.735 ≈ 1,23%.",
+     "en": "Worked example: 3,735 ÷ 303,735 ≈ 1.23%."
+    }
+   ],
+   "regra": {
+    "pt": "Folga de uma premissa = quanto ela pode piorar até o VPL zerar. Em % do valor presente, fica fácil de comparar.",
+    "en": "An assumption's slack = how far it can worsen until NPV hits zero. As a % of present value, it's easy to compare."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "O Tino mudou **todas as premissas 10% para pior ao mesmo tempo** e chamou de “análise de sensibilidade”. O comitê pergunta: está certo?",
+    "en": "Tino moved **all assumptions 10% worse at the same time** and called it “sensitivity analysis”. The committee asks: is that right?"
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Não: isso é um choque combinado; sensibilidade isola uma premissa por vez para saber qual pesa mais",
+      "en": "No: that's a combined shock; sensitivity isolates one assumption at a time to know which weighs most"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso. O choque combinado pode ser útil como estresse, mas não diz onde está o risco.",
+      "en": "Right. A combined shock can be useful as a stress test, but it doesn't say where the risk is."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Sim: é mais conservador",
+      "en": "Yes: it's more conservative"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Conservador, talvez; mas não mostra qual premissa causa o efeito.",
+      "en": "Conservative, maybe; but it doesn't show which assumption causes the effect."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Sim, se for 20%",
+      "en": "Yes, if it's 20%"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "O tamanho do choque não é o problema; o problema é mexer em tudo junto.",
+      "en": "The shock's size isn't the problem; moving everything at once is."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "Se tudo muda junto, dá para saber qual premissa causou o quê?",
+    "en": "If everything changes together, can you tell which assumption caused what?"
+   },
+   {
+    "pt": "Sensibilidade: uma por vez. Cenário ou estresse: várias juntas.",
+    "en": "Sensitivity: one at a time. Scenario or stress: several together."
+   },
+   {
+    "pt": "Exemplo resolvido: refaça com uma premissa por vez, monte o tornado e mantenha o choque combinado como teste de estresse.",
+    "en": "Worked example: redo with one assumption at a time, build the tornado and keep the combined shock as a stress test."
+   }
+  ],
+  "regra": {
+   "pt": "Sensibilidade isola; cenário conta uma história; estresse testa o pior plausível. Cada um responde uma pergunta.",
+   "en": "Sensitivity isolates; a scenario tells a story; stress tests the plausible worst. Each answers a question."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "vera",
+   "pergunta": {
+    "pt": "No gráfico tornado, a premissa do topo é…",
+    "en": "On a tornado chart, the assumption on top is…"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "A que mais mexe no resultado",
+       "en": "The one that moves the result the most"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: merece mais pesquisa.",
+       "en": "Right: it deserves the most research."
+      }
+     },
+     {
+      "texto": {
+       "pt": "A mais arriscada de acontecer",
+       "en": "The one most likely to happen"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "O tornado mede impacto, não probabilidade.",
+       "en": "The tornado measures impact, not probability."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Sensibilidade: uma premissa por vez, as outras no base. O tornado ordena os impactos e mostra onde pesquisar. Folga = quanto a premissa aguenta até o VPL zerar. Mexer em tudo junto é estresse, não sensibilidade.",
+  "en": "Sensitivity: one assumption at a time, the rest at base. The tornado ranks impacts and shows where to research. Slack = how much the assumption can take before NPV hits zero. Moving everything together is stress, not sensitivity."
+ }
+}

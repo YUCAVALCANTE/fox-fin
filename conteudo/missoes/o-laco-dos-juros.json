@@ -1,0 +1,485 @@
+{
+ "id": "o-laco-dos-juros",
+ "mundo": "19",
+ "quem": "fox",
+ "titulo": {
+  "pt": "O laço dos juros",
+  "en": "The interest loop"
+ },
+ "seo": {
+  "slug": "referencia-circular-em-planilhas-juros",
+  "titulo": {
+   "pt": "Referência circular em planilhas: juros",
+   "en": "Circular references in spreadsheets: interest"
+  },
+  "descricao": {
+   "pt": "Entenda por que juros sobre o saldo médio de caixa criam referência circular na planilha e como quebrar o laço sem esconder o problema.",
+   "en": "Understand why interest on the average cash balance creates a circular reference in the spreadsheet and how to break the loop without hiding the problem."
+  }
+ },
+ "abertura": {
+  "pt": "No canto da Sala de Auditoria há um desenho de uma cobra mordendo o próprio rabo. A Fox explica: “É o que acontece quando os juros dependem do caixa e o caixa depende dos juros. A planilha corre em círculo, e às vezes ninguém percebe”.",
+  "en": "In the corner of the Audit Room there's a drawing of a snake biting its own tail. Fox explains: “That's what happens when interest depends on cash and cash depends on interest. The spreadsheet runs in a circle, and sometimes nobody notices”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Uma **referência circular** acontece quando uma fórmula depende, direta ou indiretamente, dela mesma. Em finanças, o caso clássico: **juros sobre o saldo médio** da dívida ou do caixa, quando o saldo final depende dos próprios juros.",
+    "en": "A **circular reference** happens when a formula depends, directly or indirectly, on itself. In finance, the classic case: **interest on the average balance** of debt or cash, when the closing balance depends on the interest itself."
+   },
+   {
+    "pt": "Ligar o “cálculo iterativo” resolve a conta, mas esconde outros erros e pode deixar o modelo instável. Prefira **quebrar o laço**: juros sobre o **saldo de abertura**, ou uma amortização definida antes, ou um interruptor visível que zera os juros para conferir.",
+    "en": "Turning on “iterative calculation” solves the sum, but hides other errors and can make the model unstable. Prefer to **break the loop**: interest on the **opening balance**, or an amortisation set beforehand, or a visible switch that zeroes interest to check."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Referência circular",
+     "en": "Circular reference"
+    },
+    "def": {
+     "pt": "Fórmula que depende do próprio resultado, por um caminho de células.",
+     "en": "A formula that depends on its own result, through a path of cells."
+    },
+    "dia": {
+     "pt": "Só posso sair quando você chegar, e você só chega quando eu sair.",
+     "en": "I can only leave when you arrive, and you only arrive when I leave."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Saldo de abertura",
+     "en": "Opening balance"
+    },
+    "def": {
+     "pt": "O saldo no começo do período, que já é conhecido.",
+     "en": "The balance at the start of the period, already known."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Cálculo iterativo",
+     "en": "Iterative calculation"
+    },
+    "def": {
+     "pt": "Opção da planilha que repete a conta até o resultado parar de mudar.",
+     "en": "A spreadsheet option that repeats the calculation until the result stops changing."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Dívida de **R$ 100 mil** no começo do ano, taxa de **12%**.",
+    "en": "Debt of **R$ 100k** at the start of the year, rate **12%**."
+   },
+   "passos": [
+    {
+     "pt": "Juros sobre a abertura: 100.000 × 12% = **R$ 12.000**. Sem laço.",
+     "en": "Interest on the opening balance: 100,000 × 12% = **R$ 12,000**. No loop."
+    },
+    {
+     "pt": "Juros sobre o saldo médio, quando o saldo final depende do caixa, que depende dos juros: laço.",
+     "en": "Interest on the average balance, when the closing balance depends on cash, which depends on interest: loop."
+    },
+    {
+     "pt": "A diferença costuma ser pequena; a clareza do modelo, grande.",
+     "en": "The difference is usually small; the model's clarity, large."
+    }
+   ],
+   "conclusao": {
+    "pt": "Um laço consciente e documentado é melhor que um laço escondido; um modelo sem laço é melhor ainda.",
+    "en": "A conscious, documented loop beats a hidden one; a model with no loop is better still."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "O que cria uma referência circular?",
+    "en": "What creates a circular reference?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Juros que dependem do saldo final, que depende dos juros",
+      "en": "Interest that depends on the closing balance, which depends on interest"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: o laço.",
+      "en": "Right: the loop."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Juros sobre o saldo de abertura",
+      "en": "Interest on the opening balance"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "O saldo de abertura já é conhecido: não há laço.",
+      "en": "The opening balance is already known: no loop."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Uma soma de várias células",
+      "en": "A sum of several cells"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Somar não cria laço, a não ser que a soma inclua a própria célula.",
+      "en": "Summing doesn't create a loop, unless the sum includes its own cell."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "Montei os juros da dívida assim e a planilha avisou de “referência circular”. Onde está o laço?",
+     "en": "I set up the debt interest like this and the spreadsheet warned of a “circular reference”. Where's the loop?"
+    }
+   ],
+   "dados": {
+    "legenda": {
+     "pt": "Fórmulas do Tino · aba Dívida",
+     "en": "Tino's formulas · Debt tab"
+    },
+    "colunas": [
+     {
+      "pt": "célula",
+      "en": "cell"
+     },
+     {
+      "pt": "conta",
+      "en": "line"
+     },
+     {
+      "pt": "fórmula",
+      "en": "formula"
+     }
+    ],
+    "linhas": [
+     [
+      "B2",
+      {
+       "pt": "dívida no início",
+       "en": "opening debt"
+      },
+      "100000"
+     ],
+     [
+      "B3",
+      {
+       "pt": "taxa",
+       "en": "rate"
+      },
+      "12%"
+     ],
+     [
+      "B4",
+      {
+       "pt": "juros",
+       "en": "interest"
+      },
+      "=B3*(B2+B6)/2"
+     ],
+     [
+      "B5",
+      {
+       "pt": "amortização (todo o caixa que sobra)",
+       "en": "repayment (all spare cash)"
+      },
+      "=60000-B4"
+     ],
+     [
+      "B6",
+      {
+       "pt": "dívida no fim",
+       "en": "closing debt"
+      },
+      "=B2-B5"
+     ]
+    ]
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "B4 usa B6, B6 usa B5 e B5 usa B4: os juros dependem deles mesmos",
+       "en": "B4 uses B6, B6 uses B5 and B5 uses B4: interest depends on itself"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. Os juros usam o saldo médio; o saldo final depende da amortização, que depende dos juros.",
+       "en": "Right. Interest uses the average balance; the closing balance depends on repayment, which depends on interest."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Em B2: o número 100000 está digitado",
+       "en": "In B2: the number 100000 is typed"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "B2 é uma entrada; digitar ali está certo.",
+       "en": "B2 is an input; typing there is right."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Em B3: a taxa deveria ser 0,12",
+       "en": "In B3: the rate should be 0.12"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "12% e 0,12 são o mesmo número.",
+       "en": "12% and 0.12 are the same number."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Siga as setas: de onde B4 puxa? De onde essas puxam?",
+     "en": "Follow the arrows: where does B4 pull from? Where do those pull from?"
+    },
+    {
+     "pt": "B4 → B6 → B5 → …",
+     "en": "B4 → B6 → B5 → …"
+    },
+    {
+     "pt": "Exemplo resolvido: B4 → B6 → B5 → B4. Um círculo.",
+     "en": "Worked example: B4 → B6 → B5 → B4. A circle."
+    }
+   ],
+   "regra": {
+    "pt": "Para achar um laço, rastreie os precedentes até voltar à célula de partida.",
+    "en": "To find a loop, trace precedents until you return to the starting cell."
+   }
+  },
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "Para quebrar o laço, a Fox calcula os juros sobre o **saldo de abertura**: R$ 100 mil a 12%. Quanto dão os **juros**?",
+     "en": "To break the loop, Fox calculates interest on the **opening balance**: R$ 100k at 12%. What is the **interest**?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 12000,
+    "tol": 0.5,
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 1200,
+      "tol": 0.5,
+      "fb": {
+       "pt": "12% de 100 mil são 12 mil.",
+       "en": "12% of 100k is 12k."
+      }
+     },
+     {
+      "valor": 112000,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Esse é o saldo com juros. Os juros são só a parte de cima.",
+       "en": "That's the balance with interest. Interest is just the top part."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "R$",
+     "en": "R$"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Juros = saldo de abertura × taxa.",
+     "en": "Interest = opening balance × rate."
+    },
+    {
+     "pt": "100.000 × 0,12.",
+     "en": "100,000 × 0.12."
+    },
+    {
+     "pt": "Exemplo resolvido: R$ 12.000. Sem laço: o saldo de abertura já é conhecido.",
+     "en": "Worked example: R$ 12,000. No loop: the opening balance is already known."
+    }
+   ],
+   "regra": {
+    "pt": "Juros sobre o saldo de abertura quebram o laço. Se o comitê pedir saldo médio, documente e deixe um interruptor visível.",
+    "en": "Interest on the opening balance breaks the loop. If the committee asks for the average balance, document it and leave a visible switch."
+   }
+  },
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "O Tino quer só ligar o “cálculo iterativo” e seguir em frente. O que você aconselha?",
+     "en": "Tino just wants to turn on “iterative calculation” and move on. What do you advise?"
+    }
+   ],
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Evitar: o iterativo esconde novos laços que surgirem por engano; se o laço for mesmo necessário, deixe-o documentado e com um interruptor que zera os juros",
+       "en": "Avoid it: iterative mode hides new loops created by mistake; if the loop is truly needed, keep it documented with a switch that zeroes interest"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. Com o iterativo ligado, a planilha para de avisar de qualquer laço, inclusive os acidentais.",
+       "en": "Right. With iterative mode on, the spreadsheet stops warning about any loop, including accidental ones."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Ligar e esquecer",
+       "en": "Turn it on and forget it"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "O próximo laço acidental passa sem aviso.",
+       "en": "The next accidental loop goes by without warning."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Apagar a fórmula dos juros",
+       "en": "Delete the interest formula"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Os juros existem; apagar só esconde a despesa.",
+       "en": "Interest exists; deleting it only hides the expense."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "O que a planilha deixa de avisar quando o iterativo está ligado?",
+     "en": "What does the spreadsheet stop warning about when iterative mode is on?"
+    },
+    {
+     "pt": "Um laço acidental pode dar número errado sem nenhum aviso.",
+     "en": "An accidental loop can give a wrong number with no warning."
+    },
+    {
+     "pt": "Exemplo resolvido: juros sobre a abertura ou um interruptor “juros sobre saldo médio: sim/não”, documentado na aba de premissas.",
+     "en": "Worked example: interest on the opening balance or a switch “interest on average balance: yes/no”, documented on the assumptions tab."
+    }
+   ],
+   "regra": {
+    "pt": "Prefira modelos sem laço. Laço necessário: documentado, com interruptor, e conferido com o interruptor desligado.",
+    "en": "Prefer models without loops. A necessary loop: documented, with a switch, and checked with the switch off."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "Outro caso: dívida de **R$ 200 mil** no início do ano, **amortização fixa de R$ 50 mil** no contrato, taxa de **10%**. O comitê pede juros sobre o **saldo médio**. Quanto dão, e há laço?",
+    "en": "Another case: debt of **R$ 200k** at the start of the year, a **fixed R$ 50k repayment** in the contract, rate **10%**. The committee asks for interest on the **average balance**. What is it, and is there a loop?"
+   }
+  ],
+  "resposta": {
+   "tipo": "numero",
+   "valor": 17500,
+   "tol": 0.5,
+   "casas": 0,
+   "erros": [
+    {
+     "valor": 20000,
+     "tol": 0.5,
+     "fb": {
+      "pt": "Esse é sobre a abertura. O comitê pediu o saldo médio.",
+      "en": "That's on the opening balance. The committee asked for the average."
+     }
+    },
+    {
+     "valor": 15000,
+     "tol": 0.5,
+     "fb": {
+      "pt": "Esse é sobre o saldo final. Use a média entre abertura e fim.",
+      "en": "That's on the closing balance. Use the average of opening and closing."
+     }
+    }
+   ],
+   "unidade": {
+    "pt": "R$",
+    "en": "R$"
+   },
+   "pergunta": {
+    "pt": "Quanto dão os **juros sobre o saldo médio**? (Como a amortização é fixa no contrato, o saldo final não depende dos juros: não há laço.)",
+    "en": "What is **interest on the average balance**? (Since the repayment is fixed in the contract, the closing balance doesn't depend on interest: there's no loop.)"
+   }
+  },
+  "pistas": [
+   {
+    "pt": "Saldo final = 200.000 − 50.000.",
+    "en": "Closing balance = 200,000 − 50,000."
+   },
+   {
+    "pt": "Saldo médio = (200.000 + 150.000) ÷ 2; juros = média × 10%.",
+    "en": "Average balance = (200,000 + 150,000) ÷ 2; interest = average × 10%."
+   },
+   {
+    "pt": "Exemplo resolvido: média 175.000 × 10% = R$ 17.500. Sem laço, porque a amortização não depende dos juros.",
+    "en": "Worked example: average 175,000 × 10% = R$ 17,500. No loop, because repayment doesn't depend on interest."
+   }
+  ],
+  "regra": {
+   "pt": "Saldo médio só cria laço quando o saldo final depende dos juros. Com amortização definida antes, a conta é direta.",
+   "en": "An average balance only creates a loop when the closing balance depends on interest. With repayment set beforehand, the calculation is direct."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "fox",
+   "pergunta": {
+    "pt": "Juros sobre o saldo de abertura criam referência circular?",
+    "en": "Does interest on the opening balance create a circular reference?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Não: o saldo de abertura já é conhecido",
+       "en": "No: the opening balance is already known"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso.",
+       "en": "Right."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Sim",
+       "en": "Yes"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "O laço aparece com o saldo final, quando ele depende dos juros.",
+       "en": "The loop comes with the closing balance, when it depends on interest."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Referência circular: uma fórmula que depende de si mesma (juros ↔ saldo final). Quebre o laço com juros sobre a abertura ou amortização definida antes. Iterativo esconde laços acidentais; se precisar de laço, documente e ponha um interruptor.",
+  "en": "Circular reference: a formula that depends on itself (interest ↔ closing balance). Break the loop with interest on the opening balance or repayment set beforehand. Iterative mode hides accidental loops; if a loop is needed, document it and add a switch."
+ }
+}

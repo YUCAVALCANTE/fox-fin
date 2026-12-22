@@ -240,6 +240,86 @@
     "o-valor-do-futuro",
     "multiplos-e-a-ponte"
    ]
+  },
+  {
+   "numero": "16",
+   "nome": "Scenarios",
+   "tema": {
+    "pt": "Base, otimista, adverso e sensibilidade",
+    "en": "Base, upside, downside and sensitivity"
+   },
+   "resumo": {
+    "pt": "Montar cenários coerentes, achar o ponto de virada e isolar o impacto de cada premissa.",
+    "en": "Build coherent scenarios, find the tipping point and isolate each assumption's impact."
+   },
+   "missoes": [
+    "base-otimista-e-adverso",
+    "uma-premissa-por-vez"
+   ]
+  },
+  {
+   "numero": "17",
+   "nome": "Risk",
+   "tema": {
+    "pt": "Probabilidade, Monte Carlo e stress tests",
+    "en": "Probability, Monte Carlo and stress tests"
+   },
+   "resumo": {
+    "pt": "Ver a distribuição dos resultados e testar se o caixa sobrevive ao pior plausível.",
+    "en": "See the distribution of outcomes and test whether cash survives the plausible worst."
+   },
+   "missoes": [
+    "mil-futuros-possiveis",
+    "o-teste-de-estresse"
+   ]
+  },
+  {
+   "numero": "18",
+   "nome": "Global",
+   "tema": {
+    "pt": "Moedas, normas e jurisdições",
+    "en": "Currencies, standards and jurisdictions"
+   },
+   "resumo": {
+    "pt": "Comparar projetos em reais e dólares, separar idioma de jurisdição e ajustar normas antes de comparar.",
+    "en": "Compare projects in reais and dollars, separate language from jurisdiction and adjust for standards before comparing."
+   },
+   "missoes": [
+    "idioma-nao-e-pais",
+    "duas-normas-um-negocio"
+   ]
+  },
+  {
+   "numero": "19",
+   "nome": "Audit",
+   "tema": {
+    "pt": "Auditoria, checagens e referências circulares",
+    "en": "Audit, checks and circular references"
+   },
+   "resumo": {
+    "pt": "Auditar o modelo de outra pessoa, achar números digitados em fórmulas e quebrar laços de juros.",
+    "en": "Audit someone else's model, find numbers typed into formulas and break interest loops."
+   },
+   "missoes": [
+    "o-auditor-de-modelos",
+    "o-laco-dos-juros"
+   ]
+  },
+  {
+   "numero": "20",
+   "nome": "Committee",
+   "tema": {
+    "pt": "Projeto final Meridian Expansion",
+    "en": "Meridian Expansion final project"
+   },
+   "resumo": {
+    "pt": "Modelar uma concessão no Brasil e nos EUA e defender a recomendação diante do comitê, com rubrica.",
+    "en": "Model a concession in Brazil and the US and defend the recommendation before the committee, with a rubric."
+   },
+   "missoes": [
+    "meridian-expansion-o-modelo",
+    "meridian-expansion-o-comite"
+   ]
   }
  ],
  "atos": [
@@ -316,46 +396,5 @@
    ]
   }
  ],
- "futuros": [
-  {
-   "numero": "16",
-   "nome": "Scenarios",
-   "tema": {
-    "pt": "Base, otimista, adverso e sensibilidade.",
-    "en": "Base, upside, downside and sensitivity."
-   }
-  },
-  {
-   "numero": "17",
-   "nome": "Risk",
-   "tema": {
-    "pt": "Probabilidade, Monte Carlo e stress tests.",
-    "en": "Probability, Monte Carlo and stress tests."
-   }
-  },
-  {
-   "numero": "18",
-   "nome": "Global",
-   "tema": {
-    "pt": "BRL, USD e EUR; IFRS, CPC e US GAAP.",
-    "en": "BRL, USD and EUR; IFRS, CPC and US GAAP."
-   }
-  },
-  {
-   "numero": "19",
-   "nome": "Audit",
-   "tema": {
-    "pt": "Checagens, documentação, fontes e integridade.",
-    "en": "Checks, documentation, sources and integrity."
-   }
-  },
-  {
-   "numero": "20",
-   "nome": "Committee",
-   "tema": {
-    "pt": "Projeto final e recomendação empresarial.",
-    "en": "Final project and business recommendation."
-   }
-  }
- ]
+ "futuros": []
 }

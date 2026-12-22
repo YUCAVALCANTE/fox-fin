@@ -1,0 +1,464 @@
+{
+ "id": "idioma-nao-e-pais",
+ "mundo": "18",
+ "quem": "fox",
+ "titulo": {
+  "pt": "Idioma não é país",
+  "en": "Language is not country"
+ },
+ "seo": {
+  "slug": "modelo-financeiro-em-moedas-diferentes",
+  "titulo": {
+   "pt": "Modelo financeiro em duas moedas",
+   "en": "Financial model in two currencies"
+  },
+  "descricao": {
+   "pt": "Aprenda a comparar projetos em reais e em dólares: câmbio projetado pela inflação, taxa de desconto em cada moeda e o que muda de um país para outro.",
+   "en": "Learn to compare projects in reais and dollars: FX projected from inflation, discount rates in each currency and what changes between countries."
+  }
+ },
+ "abertura": {
+  "pt": "A Sala do Mundo tem relógios com fusos de São Paulo, Nova York e Londres. A Fox pendura dois mapas: “O comitê vai comparar um quiosque no Brasil com outro nos Estados Unidos. Primeira regra: o modelo pode estar em inglês e o projeto no Brasil. Idioma é como você escreve; jurisdição é onde as regras valem”.",
+  "en": "The World Room has clocks set to São Paulo, New York and London. Fox pins up two maps: “The committee will compare a kiosk in Brazil with one in the United States. First rule: the model can be in English and the project in Brazil. Language is how you write; jurisdiction is where the rules apply”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Num modelo internacional, cada mercado tem sua **moeda**, sua **inflação**, seus **impostos**, suas **normas contábeis** e sua **taxa de desconto**. A lógica do modelo (entradas, cálculos, saídas, checagens, VPL) é a mesma.",
+    "en": "In an international model, each market has its own **currency**, **inflation**, **taxes**, **accounting standards** and **discount rate**. The model's logic (inputs, calculations, outputs, checks, NPV) is the same."
+   },
+   {
+    "pt": "Uma referência simples para projetar câmbio é a **paridade de inflação**: a moeda com inflação maior tende a se desvalorizar na diferença. E a regra de ouro: fluxo em reais se desconta com taxa em reais; fluxo em dólares, com taxa em dólares.",
+    "en": "A simple reference for projecting exchange rates is **inflation parity**: the currency with higher inflation tends to weaken by the difference. And the golden rule: cash flow in reais is discounted at a reais rate; cash flow in dollars, at a dollar rate."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Jurisdição",
+     "en": "Jurisdiction"
+    },
+    "def": {
+     "pt": "O país cujas leis, impostos e normas valem para o projeto.",
+     "en": "The country whose laws, taxes and standards apply to the project."
+    },
+    "dia": {
+     "pt": "Um contrato escrito em inglês para alugar uma loja em Recife segue a lei brasileira.",
+     "en": "A contract written in English to rent a shop in Recife follows Brazilian law."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Paridade de inflação",
+     "en": "Inflation parity"
+    },
+    "def": {
+     "pt": "Câmbio futuro ≈ câmbio de hoje × (1 + inflação local) ÷ (1 + inflação estrangeira).",
+     "en": "Future rate ≈ today's rate × (1 + local inflation) ÷ (1 + foreign inflation)."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Moeda funcional",
+     "en": "Functional currency"
+    },
+    "def": {
+     "pt": "A moeda principal em que a operação ganha e gasta dinheiro.",
+     "en": "The main currency in which the operation earns and spends money."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Hoje US$ 1 = **R$ 5,00**. Inflação esperada: **4,5%** no Brasil e **2,5%** nos EUA.",
+    "en": "Today US$ 1 = **R$ 5.00**. Expected inflation: **4.5%** in Brazil and **2.5%** in the US."
+   },
+   "passos": [
+    {
+     "pt": "Câmbio em 1 ano ≈ 5,00 × 1,045 ÷ 1,025.",
+     "en": "Rate in 1 year ≈ 5.00 × 1.045 ÷ 1.025."
+    },
+    {
+     "pt": "≈ **R$ 5,10** por dólar.",
+     "en": "≈ **R$ 5.10** per dollar."
+    },
+    {
+     "pt": "É uma referência de longo prazo, não uma previsão do câmbio de amanhã.",
+     "en": "It's a long-run reference, not a forecast of tomorrow's rate."
+    }
+   ],
+   "conclusao": {
+    "pt": "Projeção de câmbio precisa de premissa e fonte, como qualquer outra.",
+    "en": "An exchange-rate projection needs an assumption and a source, like any other."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Um modelo escrito em inglês, para um projeto em Curitiba, segue os impostos de…",
+    "en": "A model written in English, for a project in Curitiba, follows the taxes of…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Brasil",
+      "en": "Brazil"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: a jurisdição é onde o projeto está.",
+      "en": "Right: the jurisdiction is where the project is."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Estados Unidos",
+      "en": "United States"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "O idioma do modelo não muda o país.",
+      "en": "The model's language doesn't change the country."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Depende do idioma do analista",
+      "en": "Depends on the analyst's language"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Idioma não é jurisdição.",
+      "en": "Language isn't jurisdiction."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "Hoje US$ 1 = **R$ 5,00**. Inflação esperada de **4,5%** no Brasil e **2,5%** nos EUA. Pela paridade de inflação, qual o **câmbio em 1 ano**, em reais por dólar?",
+     "en": "Today US$ 1 = **R$ 5.00**. Expected inflation of **4.5%** in Brazil and **2.5%** in the US. By inflation parity, what is the **rate in 1 year**, in reais per dollar?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 5.097561,
+    "tol": 0.003,
+    "casas": 4,
+    "erros": [
+     {
+      "valor": 4.904306,
+      "tol": 0.003,
+      "fb": {
+       "pt": "Inverteu: a moeda com mais inflação (o real) se desvaloriza, então o dólar fica mais caro.",
+       "en": "Flipped: the currency with more inflation (the real) weakens, so the dollar gets dearer."
+      }
+     },
+     {
+      "valor": 5.0,
+      "tol": 0.001,
+      "fb": {
+       "pt": "O câmbio não fica parado quando as inflações são diferentes.",
+       "en": "The rate doesn't stand still when inflations differ."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "R$/US$",
+     "en": "R$/US$"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Câmbio futuro = câmbio de hoje × (1 + inflação do Brasil) ÷ (1 + inflação dos EUA).",
+     "en": "Future rate = today's rate × (1 + Brazil inflation) ÷ (1 + US inflation)."
+    },
+    {
+     "pt": "5,00 × 1,045 ÷ 1,025.",
+     "en": "5.00 × 1.045 ÷ 1.025."
+    },
+    {
+     "pt": "Exemplo resolvido: 5,225 ÷ 1,025 ≈ R$ 5,0976 por dólar.",
+     "en": "Worked example: 5.225 ÷ 1.025 ≈ R$ 5.0976 per dollar."
+    }
+   ],
+   "regra": {
+    "pt": "Câmbio projetado é premissa: diga a fonte e o método (paridade de inflação, curva de mercado ou cenário).",
+    "en": "A projected exchange rate is an assumption: state the source and the method (inflation parity, market curve or scenario)."
+   }
+  },
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "A Fox vai montar o mesmo modelo para Brasil e EUA. O que **muda com o mercado** e o que fica **igual em qualquer mercado**?",
+     "en": "Fox will build the same model for Brazil and the US. What **changes with the market** and what stays **the same in any market**?"
+    }
+   ],
+   "bancada": {
+    "tipo": "classificar",
+    "titulo": {
+     "pt": "Dois mercados, um modelo",
+     "en": "Two markets, one model"
+    },
+    "categorias": [
+     {
+      "id": "m",
+      "texto": {
+       "pt": "Muda com o mercado",
+       "en": "Changes with the market"
+      }
+     },
+     {
+      "id": "i",
+      "texto": {
+       "pt": "Igual em qualquer mercado",
+       "en": "Same in any market"
+      }
+     }
+    ],
+    "itens": [
+     {
+      "texto": {
+       "pt": "**Impostos** sobre o lucro e sobre as vendas",
+       "en": "**Taxes** on profit and on sales"
+      },
+      "certa": "m",
+      "fb": {
+       "pt": "Cada país tem os seus, e eles mudam com o tempo.",
+       "en": "Each country has its own, and they change over time."
+      }
+     },
+     {
+      "texto": {
+       "pt": "**Taxa de desconto** e inflação",
+       "en": "**Discount rate** and inflation"
+      },
+      "certa": "m",
+      "fb": {
+       "pt": "Juros e inflação são da moeda e do país.",
+       "en": "Interest and inflation belong to the currency and country."
+      }
+     },
+     {
+      "texto": {
+       "pt": "**Norma contábil** (CPC ou US GAAP)",
+       "en": "**Accounting standard** (CPC or US GAAP)"
+      },
+      "certa": "m",
+      "fb": {
+       "pt": "A norma segue a jurisdição.",
+       "en": "The standard follows the jurisdiction."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Separar **entradas, cálculos e saídas**",
+       "en": "Separating **inputs, calculations and outputs**"
+      },
+      "certa": "i",
+      "fb": {
+       "pt": "Boa estrutura vale em qualquer lugar.",
+       "en": "Good structure works anywhere."
+      }
+     },
+     {
+      "texto": {
+       "pt": "A lógica do **VPL** e as **checagens**",
+       "en": "The **NPV** logic and the **checks**"
+      },
+      "certa": "i",
+      "fb": {
+       "pt": "A matemática não tem passaporte.",
+       "en": "Maths has no passport."
+      }
+     }
+    ]
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "O que depende de lei, governo ou banco central?",
+     "en": "What depends on law, government or central bank?"
+    },
+    {
+     "pt": "O que é só boa prática de modelagem?",
+     "en": "What is just good modelling practice?"
+    },
+    {
+     "pt": "Exemplo resolvido: impostos, taxa e norma mudam; estrutura, VPL e checagens ficam.",
+     "en": "Worked example: taxes, rate and standard change; structure, NPV and checks stay."
+    }
+   ],
+   "regra": {
+    "pt": "Separe no modelo as premissas de cada jurisdição (impostos, taxa, norma, moeda) numa aba própria, com data e fonte.",
+    "en": "Keep each jurisdiction's assumptions (taxes, rate, standard, currency) in a tab of their own, with date and source."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "Para o projeto americano, descontei os fluxos em **dólares** com a taxa do projeto brasileiro, **15% em reais**. É a mesma empresa, a mesma taxa, né?",
+     "en": "For the US project, I discounted the **dollar** flows at the Brazilian project's rate, **15% in reais**. Same company, same rate, right?"
+    }
+   ],
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Não: fluxo em dólares se desconta com taxa em dólares; a taxa em reais embute a inflação e o risco do real",
+       "en": "No: dollar flows are discounted at a dollar rate; the reais rate embeds the real's inflation and risk"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. Moeda do fluxo e moeda da taxa precisam casar.",
+       "en": "Right. The flow's currency and the rate's currency must match."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Sim: a empresa é uma só",
+       "en": "Yes: it's one company"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "A taxa é da moeda e do risco do fluxo, não do CNPJ.",
+       "en": "The rate belongs to the flow's currency and risk, not the legal entity."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Sim, se converter o resultado no fim",
+       "en": "Yes, if the result is converted at the end"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Converter no fim não corrige a taxa errada no meio.",
+       "en": "Converting at the end doesn't fix the wrong rate in the middle."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Uma taxa de 15% em reais inclui uma inflação de uns 4,5%.",
+     "en": "A 15% reais rate includes inflation of about 4.5%."
+    },
+    {
+     "pt": "Os dólares têm outra inflação e outros juros.",
+     "en": "Dollars have different inflation and interest."
+    },
+    {
+     "pt": "Exemplo resolvido: desconte os dólares com a taxa em dólares (por exemplo 9%) e só depois compare em uma moeda.",
+     "en": "Worked example: discount the dollars at the dollar rate (e.g. 9%) and only then compare in one currency."
+    }
+   ],
+   "regra": {
+    "pt": "Fluxo e taxa na mesma moeda: reais com reais, dólares com dólares. Converta o VPL, não misture as taxas.",
+    "en": "Flow and rate in the same currency: reais with reais, dollars with dollars. Convert the NPV, don't mix the rates."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "O comitê quer a taxa **em reais** equivalente a **9% em dólares**, com inflação de **4,5%** no Brasil e **2,5%** nos EUA. Quanto dá, em %?",
+    "en": "The committee wants the rate **in reais** equivalent to **9% in dollars**, with inflation of **4.5%** in Brazil and **2.5%** in the US. What is it, in %?"
+   }
+  ],
+  "resposta": {
+   "tipo": "numero",
+   "valor": 11.126829,
+   "tol": 0.05,
+   "casas": 2,
+   "erros": [
+    {
+     "valor": 11,
+     "tol": 0.05,
+     "fb": {
+      "pt": "Somar 9 + 2 é a aproximação. A conta exata multiplica os fatores.",
+      "en": "Adding 9 + 2 is the approximation. The exact calculation multiplies the factors."
+     }
+    },
+    {
+     "valor": 9,
+     "tol": 0.05,
+     "fb": {
+      "pt": "A taxa em reais precisa embutir a diferença de inflação.",
+      "en": "The reais rate needs to embed the inflation gap."
+     }
+    }
+   ],
+   "unidade": {
+    "pt": "%",
+    "en": "%"
+   }
+  },
+  "pistas": [
+   {
+    "pt": "Fator em reais = fator em dólares × (1 + inflação BR) ÷ (1 + inflação EUA).",
+    "en": "Reais factor = dollar factor × (1 + BR inflation) ÷ (1 + US inflation)."
+   },
+   {
+    "pt": "1,09 × 1,045 ÷ 1,025 − 1.",
+    "en": "1.09 × 1.045 ÷ 1.025 − 1."
+   },
+   {
+    "pt": "Exemplo resolvido: 1,09 × 1,01951 ≈ 1,1113: uns 11,13% em reais.",
+    "en": "Worked example: 1.09 × 1.01951 ≈ 1.1113: about 11.13% in reais."
+   }
+  ],
+  "regra": {
+   "pt": "Para trocar a moeda da taxa, multiplique os fatores: (1 + taxa) × (1 + inflação local) ÷ (1 + inflação estrangeira).",
+   "en": "To change a rate's currency, multiply the factors: (1 + rate) × (1 + local inflation) ÷ (1 + foreign inflation)."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "fox",
+   "pergunta": {
+    "pt": "Fluxo em dólares se desconta com…",
+    "en": "Dollar flows are discounted at…"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Uma taxa em dólares",
+       "en": "A dollar rate"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso.",
+       "en": "Right."
+      }
+     },
+     {
+      "texto": {
+       "pt": "A taxa do projeto brasileiro",
+       "en": "The Brazilian project's rate"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "As moedas precisam casar.",
+       "en": "Currencies must match."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Idioma não é jurisdição. Moeda, inflação, impostos, norma e taxa mudam por país; estrutura, VPL e checagens não. Câmbio por paridade de inflação = hoje × (1 + π local) ÷ (1 + π externa). Fluxo e taxa na mesma moeda.",
+  "en": "Language isn't jurisdiction. Currency, inflation, taxes, standard and rate change by country; structure, NPV and checks don't. Inflation-parity rate = today × (1 + local π) ÷ (1 + foreign π). Flow and rate in the same currency."
+ }
+}

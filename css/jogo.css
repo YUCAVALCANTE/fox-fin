@@ -444,6 +444,7 @@ dialog hr { border: 0; border-top: 1px solid var(--linha); margin: 14px 0; }
 .cert-marca { font: 500 .8rem var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--ocre-txt); }
 .certificado h2 { font-size: 2rem; }
 .cert-texto { font: 500 1.15rem/1.6 var(--serifa); max-width: 60ch; margin: 0 auto 1em; }
+.cert-nota { font: 600 1rem/1.5 var(--serifa); margin: 0 auto 1em; color: var(--verde); }
 .cert-nome { display: block; font: 600 italic 2rem var(--serifa); color: var(--verde-esc); margin: 8px 0; }
 .cert-labs { list-style: none; padding: 0; display: grid; gap: 4px; font-size: .95rem; }
 .cert-selos { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; margin: 14px 0; }
@@ -759,6 +760,7 @@ tr.achada td { background: var(--verde-claro); }
 .legenda-graf li { display: flex; align-items: center; gap: 6px; }
 .chave { display: inline-block; width: 18px; height: 12px; border-radius: 2px; }
 .chave-composto, .chave-vp { background: var(--verde); }
+.chave-neg { background: var(--cobre, #B4643A); }
 .chave-simples { background: #E9D9C8; border: 1.5px solid var(--ocre); }
 .chave-fluxo { border: 1.6px dashed var(--verde); }
 .stats .destaque.negativo dd { color: var(--erro); }
@@ -1025,3 +1027,14 @@ body.em-foco::before { content: ""; position: fixed; left: 0; right: 0; top: 68%
   .foco-trilha > b, .foco-trilha > [aria-hidden="true"] { display: none; }
 }
 @media (max-width: 640px) { .foco .missao { padding: 14px 12px 16px; } .foco .missao::before { width: 120px; } }
+
+/* Projeto final: rubrica do comitê */
+.rubrica { box-sizing: border-box; max-width: 100%; min-width: 0; overflow-x: auto; margin: 16px 0; padding: 14px 16px; border: 1px solid var(--linha); border-left: 4px solid var(--verde); border-radius: 8px; background: #fff; }
+.rubrica.refazer { border-left-color: #B4643A; }
+.rubrica h3 { margin: 0 0 8px; font-family: var(--serifa); }
+.rubrica-tab { width: 100%; }
+.rubrica-tab tfoot th, .rubrica-tab tfoot td { font-weight: 700; border-top: 1.5px solid var(--grafite); }
+.rubrica-veredito { font-weight: 600; margin: 10px 0 4px; }
+/* Histograma do Monte Carlo: no celular o SVG encolhe, então os rótulos crescem em unidades do desenho */
+@media (max-width: 600px) { .histograma .g-num, .histograma .g-rot { font-size: 26px; } }
+@media (max-width: 600px) { .rubrica { padding: 12px; } .rubrica-tab th, .rubrica-tab td { padding: 6px 6px; font-size: .92rem; } }

@@ -1,0 +1,464 @@
+{
+ "id": "meridian-expansion-o-comite",
+ "mundo": "20",
+ "quem": "vera",
+ "rubrica": {
+  "minimo": 80,
+  "dimensoes": [
+   {
+    "id": "compreensao",
+    "nome": {
+     "pt": "Compreensão",
+     "en": "Understanding"
+    },
+    "peso": 20
+   },
+   {
+    "id": "aplicacao",
+    "nome": {
+     "pt": "Aplicação",
+     "en": "Application"
+    },
+    "peso": 30
+   },
+   {
+    "id": "transferencia",
+    "nome": {
+     "pt": "Transferência",
+     "en": "Transfer"
+    },
+    "peso": 30
+   },
+   {
+    "id": "justificativa",
+    "nome": {
+     "pt": "Justificativa",
+     "en": "Justification"
+    },
+    "peso": 20
+   }
+  ]
+ },
+ "titulo": {
+  "pt": "Meridian Expansion: o comitê",
+  "en": "Meridian Expansion: the committee"
+ },
+ "seo": {
+  "slug": "como-apresentar-recomendacao-ao-comite",
+  "titulo": {
+   "pt": "Recomendação financeira ao comitê",
+   "en": "Financial recommendation to the committee"
+  },
+  "descricao": {
+   "pt": "Aprenda a defender um modelo financeiro diante de um comitê: memorando, objeções sobre premissas, risco e mercado, e uma recomendação com condições.",
+   "en": "Learn to defend a financial model before a committee: memo, objections on assumptions, risk and market, and a recommendation with conditions."
+  }
+ },
+ "abertura": {
+  "pt": "As portas do Auditório se abrem. O Comitê, um cervo de óculos e voz calma, pede silêncio. A Vera sussurra para você e para a Fox: “Eles vão fazer três objeções: premissas, risco e mercado. Responder bem não é ter todas as respostas; é mostrar o que o modelo sabe, o que não sabe e o que fazer com isso”.",
+  "en": "The Auditorium doors open. The Committee, a bespectacled deer with a calm voice, asks for silence. Vera whispers to you and Fox: “They'll raise three objections: assumptions, risk and market. Answering well isn't having every answer; it's showing what the model knows, what it doesn't and what to do about it”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Um **memorando de investimento** começa pela **recomendação** e pela pergunta de decisão; depois vêm os números principais, as premissas que mais pesam, os riscos e os **limites** do modelo.",
+    "en": "An **investment memo** starts with the **recommendation** and the decision question; then come the main numbers, the heaviest assumptions, the risks and the model's **limits**."
+   },
+   {
+    "pt": "A recomendação pode ser **aprovar**, **aprovar com condições** ou **não aprovar**, desde que bem justificada. Condições boas são verificáveis: um marco, um limite, um teste. E o curso não faz recomendação de investimento real: o comitê é fictício, o método é que é de verdade.",
+    "en": "The recommendation can be to **approve**, **approve with conditions** or **decline**, as long as it's well justified. Good conditions are verifiable: a milestone, a limit, a test. And the course doesn't make real investment recommendations: the committee is fictional; the method is real."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Memorando de investimento",
+     "en": "Investment memo"
+    },
+    "def": {
+     "pt": "Documento curto que leva a decisão ao comitê: recomendação, números, riscos e limites.",
+     "en": "A short document that brings the decision to the committee: recommendation, numbers, risks and limits."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Aprovação com condições",
+     "en": "Conditional approval"
+    },
+    "def": {
+     "pt": "Sim, desde que marcos ou limites verificáveis sejam cumpridos.",
+     "en": "Yes, provided verifiable milestones or limits are met."
+    },
+    "dia": {
+     "pt": "Pode ir à festa se voltar até meia-noite e mandar mensagem ao chegar.",
+     "en": "You can go to the party if you're back by midnight and text when you arrive."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Covenant",
+     "en": "Covenant"
+    },
+    "def": {
+     "pt": "Limite que o banco põe no contrato, como dívida líquida até 3× o EBITDA.",
+     "en": "A limit the bank puts in the contract, such as net debt up to 3× EBITDA."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "O memorando do Meridian Expansion começa assim:",
+    "en": "The Meridian Expansion memo starts like this:"
+   },
+   "passos": [
+    {
+     "pt": "**Recomendação**: aprovar São Paulo com condições; Miami em estudo.",
+     "en": "**Recommendation**: approve São Paulo with conditions; Miami under study."
+    },
+    {
+     "pt": "**Números**: VPL, TIR, cenários e estresse, com data-base.",
+     "en": "**Numbers**: NPV, IRR, scenarios and stress, with base date."
+    },
+    {
+     "pt": "**Riscos e limites**: o que pode dar errado, o que o modelo não sabe e o que medir nos primeiros meses.",
+     "en": "**Risks and limits**: what can go wrong, what the model doesn't know and what to measure in the first months."
+    }
+   ],
+   "conclusao": {
+    "pt": "O comitê lê a primeira linha e decide se lê o resto: comece pela recomendação.",
+    "en": "The committee reads the first line and decides whether to read the rest: start with the recommendation."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Qual destas é uma condição verificável?",
+    "en": "Which of these is a verifiable condition?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Abrir o segundo quiosque só se o primeiro vender 9 mil pedidos por mês por três meses",
+      "en": "Open the second kiosk only if the first sells 9,000 orders a month for three months"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: dá para medir e decidir.",
+      "en": "Right: it can be measured and decided."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Torcer para a demanda ir bem",
+      "en": "Hope demand goes well"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Torcer não é condição.",
+      "en": "Hoping isn't a condition."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Ficar atento ao mercado",
+      "en": "Keep an eye on the market"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Vago demais para alguém conferir.",
+      "en": "Too vague for anyone to check."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "vera",
+   "dimensao": "compreensao",
+   "pergunta": [
+    {
+     "pt": "Qual a **ordem** certa do memorando do Meridian Expansion?",
+     "en": "What is the right **order** for the Meridian Expansion memo?"
+    }
+   ],
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Recomendação e pergunta de decisão → números principais → premissas que mais pesam → riscos e limites",
+       "en": "Recommendation and decision question → main numbers → heaviest assumptions → risks and limits"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: o comitê sabe logo o que se pede e por quê.",
+       "en": "Right: the committee knows straight away what is asked and why."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Todas as abas da planilha, na ordem em que foram feitas",
+       "en": "Every spreadsheet tab, in the order they were made"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "O memorando resume; a planilha vai como anexo.",
+       "en": "The memo summarises; the spreadsheet goes as an appendix."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Riscos primeiro, recomendação no fim, como suspense",
+       "en": "Risks first, recommendation at the end, as suspense"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Suspense é bom em filme, não em comitê.",
+       "en": "Suspense is good in films, not in committees."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "O que o comitê precisa saber na primeira linha?",
+     "en": "What does the committee need to know in the first line?"
+    },
+    {
+     "pt": "Depois da recomendação, o que a sustenta e o que a ameaça.",
+     "en": "After the recommendation, what supports it and what threatens it."
+    },
+    {
+     "pt": "Exemplo resolvido: recomendação → números → premissas → riscos e limites.",
+     "en": "Worked example: recommendation → numbers → assumptions → risks and limits."
+    }
+   ],
+   "regra": {
+    "pt": "Memorando: comece pela recomendação. Números, premissas, riscos e limites vêm para sustentá-la.",
+    "en": "Memo: start with the recommendation. Numbers, assumptions, risks and limits come to support it."
+   }
+  },
+  {
+   "quem": "comite",
+   "dimensao": "aplicacao",
+   "pergunta": [
+    {
+     "pt": "Objeção de risco: “E se a receita cair?”. No estresse, o EBITDA do grupo vai a **R$ 337,5 mil** e a dívida líquida é de **R$ 900 mil**. O covenant do banco é **até 3,0×**. Quanto dá a **dívida líquida ÷ EBITDA**?",
+     "en": "Risk objection: “What if revenue falls?”. Under stress, group EBITDA goes to **R$ 337.5k** and net debt is **R$ 900k**. The bank covenant is **up to 3.0×**. What is **net debt ÷ EBITDA**?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 2.666667,
+    "tol": 0.02,
+    "casas": 2,
+    "erros": [
+     {
+      "valor": 0.375,
+      "tol": 0.02,
+      "fb": {
+       "pt": "Inverteu: dívida em cima, EBITDA embaixo.",
+       "en": "Flipped: debt on top, EBITDA below."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "×",
+     "en": "×"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Alavancagem = dívida líquida ÷ EBITDA.",
+     "en": "Leverage = net debt ÷ EBITDA."
+    },
+    {
+     "pt": "900.000 ÷ 337.500.",
+     "en": "900,000 ÷ 337,500."
+    },
+    {
+     "pt": "Exemplo resolvido: ≈ 2,67×, abaixo do limite de 3,0×, mas com pouca folga.",
+     "en": "Worked example: ≈ 2.67×, below the 3.0× limit, but with little slack."
+    }
+   ],
+   "regra": {
+    "pt": "Resposta à objeção de risco: o número do estresse, o limite do contrato e a folga entre os dois.",
+    "en": "Answer to the risk objection: the stress number, the contract limit and the slack between them."
+   }
+  },
+  {
+   "quem": "comite",
+   "dimensao": "justificativa",
+   "essencial": true,
+   "pergunta": [
+    {
+     "pt": "Última pergunta do comitê: “Qual é a recomendação?”. São Paulo: VPL de R$ 157 mil, TIR de 19,1%, mas perde R$ 174 mil se os fluxos caírem 20%. Miami: VPL de R$ 292 mil em reais, com câmbio, norma e mercado novos para o instituto.",
+     "en": "The committee's last question: “What is the recommendation?”. São Paulo: NPV R$ 157k, IRR 19.1%, but loses R$ 174k if flows fall 20%. Miami: NPV R$ 292k in reais, with FX, standards and a market new to the institute."
+    }
+   ],
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Aprovar São Paulo com condições (segundo quiosque só com a demanda comprovada, alavancagem abaixo de 3,0×) e levar Miami a um estudo com dados locais e câmbio datado antes de decidir",
+       "en": "Approve São Paulo with conditions (second kiosk only with proven demand, leverage below 3.0×) and take Miami to a study with local data and a dated FX rate before deciding"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. Recomendação clara, condições verificáveis e limites ditos com franqueza.",
+       "en": "Right. A clear recommendation, verifiable conditions and limits stated frankly."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Aprovar Miami, porque tem o maior VPL",
+       "en": "Approve Miami, because it has the highest NPV"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "O maior VPL vem com riscos que o modelo ainda não mediu bem: moeda, norma e mercado novos.",
+       "en": "The highest NPV comes with risks the model hasn't measured well yet: new currency, standards and market."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Recomendar que os sócios comprem ações de redes de café",
+       "en": "Recommend the partners buy coffee-chain shares"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Isso foge da pergunta e é conselho de investimento, que o memorando não dá.",
+       "en": "That dodges the question and is investment advice, which the memo doesn't give."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Não recomendar nada: o futuro é incerto",
+       "en": "Recommend nothing: the future is uncertain"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "O comitê precisa de uma decisão justificada; a incerteza entra como condição e limite.",
+       "en": "The committee needs a justified decision; uncertainty goes in as conditions and limits."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Qual projeto o instituto entende melhor? Qual tem mais incerteza?",
+     "en": "Which project does the institute understand better? Which has more uncertainty?"
+    },
+    {
+     "pt": "Uma boa recomendação tem decisão, condições verificáveis e próximos passos.",
+     "en": "A good recommendation has a decision, verifiable conditions and next steps."
+    },
+    {
+     "pt": "Exemplo resolvido: aprovar São Paulo com condições e estudar Miami com dados locais antes de decidir.",
+     "en": "Worked example: approve São Paulo with conditions and study Miami with local data before deciding."
+    }
+   ],
+   "regra": {
+    "pt": "A recomendação final é uma decisão com condições e limites, apoiada no modelo. Nunca uma promessa, nunca um conselho de investimento.",
+    "en": "The final recommendation is a decision with conditions and limits, backed by the model. Never a promise, never investment advice."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "dimensao": "transferencia",
+  "pergunta": [
+   {
+    "pt": "Objeção de premissa: “E se os fluxos de São Paulo forem **20% menores** em todos os anos?”. O valor presente dos fluxos a 15% é de **R$ 1.657.241**. Qual o **VPL** nesse caso?",
+    "en": "Assumption objection: “What if São Paulo's flows are **20% lower** every year?”. The present value of flows at 15% is **R$ 1,657,241**. What is **NPV** in that case?"
+   }
+  ],
+  "resposta": {
+   "tipo": "numero",
+   "valor": -174207.586513,
+   "tol": 300,
+   "casas": 0,
+   "erros": [
+    {
+     "valor": 125792.413487,
+     "tol": 1,
+     "fb": {
+      "pt": "O investimento não cai 20%: só os fluxos.",
+      "en": "The investment doesn't fall 20%: only the flows."
+     }
+    },
+    {
+     "valor": 1325792.8,
+     "tol": 0.3,
+     "fb": {
+      "pt": "Faltou tirar o investimento de R$ 1,5 milhão.",
+      "en": "The R$ 1.5 million investment still needs subtracting."
+     }
+    }
+   ],
+   "unidade": {
+    "pt": "R$",
+    "en": "R$"
+   }
+  },
+  "pistas": [
+   {
+    "pt": "Fluxos 20% menores = valor presente × 0,8.",
+    "en": "Flows 20% lower = present value × 0.8."
+   },
+   {
+    "pt": "VPL = 1.657.241 × 0,8 − 1.500.000.",
+    "en": "NPV = 1,657,241 × 0.8 − 1,500,000."
+   },
+   {
+    "pt": "Exemplo resolvido: 1.325.793 − 1.500.000 ≈ −R$ 174.208. Por isso a aprovação vem com condições.",
+    "en": "Worked example: 1,325,793 − 1,500,000 ≈ −R$ 174,208. That's why approval comes with conditions."
+   }
+  ],
+  "regra": {
+   "pt": "Responda à objeção com o número: quanto o VPL muda e qual condição protege a decisão.",
+   "en": "Answer the objection with the number: how much NPV changes and which condition protects the decision."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "vera",
+   "pergunta": {
+    "pt": "Uma boa recomendação ao comitê tem…",
+    "en": "A good committee recommendation has…"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Decisão, condições verificáveis e limites",
+       "en": "A decision, verifiable conditions and limits"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso.",
+       "en": "Right."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Uma promessa de retorno",
+       "en": "A promise of return"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Nada de promessa.",
+       "en": "No promises."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Projeto final, parte 2: memorando começa pela recomendação; objeções de premissa, risco e mercado se respondem com números, limites e folgas. Recomendação = decisão + condições verificáveis + limites, sem promessa e sem conselho de investimento.",
+  "en": "Final project, part 2: the memo starts with the recommendation; objections on assumptions, risk and market are answered with numbers, limits and slack. Recommendation = decision + verifiable conditions + limits, no promises and no investment advice."
+ }
+}

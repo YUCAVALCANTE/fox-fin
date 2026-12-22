@@ -40,6 +40,8 @@ const DIGITAR = {
   'o-forecast-que-rola:1': { B4: '90000' },
   'o-vale-do-caixa:2': { B7: '12000' },
   'a-taxa-da-empresa:1': { B3: '550000' },
+  'base-otimista-e-adverso:1': { B2: '61500' },
+  'o-teste-de-estresse:1': { B6: '37' },
 };
 // Bancadas de controle deslizante: valores por controle, na ordem em que aparecem
 const DESLIZAR = {
@@ -48,6 +50,8 @@ const DESLIZAR = {
   real: [40, 30],
   equivalente: [10],
   'vpl-tir-e-payback:1': [15.1],
+  'meridian-expansion-o-modelo:1': [19.1],
+  simulacao: [10],
 };
 
 async function deslizar(corpo, valores) {
@@ -77,7 +81,7 @@ async function cumprirBancada(p, b, chave) {
         : DIGITAR[chave] || {};
       for (const [ref, v] of Object.entries(digitar)) await corpo.locator(`input[aria-label^="${ref} ·"]`).fill(v);
     }
-  } else if (b.tipo === 'juros' || b.tipo === 'fluxo') {
+  } else if (b.tipo === 'juros' || b.tipo === 'fluxo' || b.tipo === 'simulacao') {
     if (b.meta) await deslizar(corpo, DESLIZAR[chave] || DESLIZAR[b.tipo]);
   } else if (b.tipo === 'taxas') {
     await deslizar(corpo, DESLIZAR[b.modo]);

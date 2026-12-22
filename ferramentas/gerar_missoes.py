@@ -1006,7 +1006,7 @@ MUNDOS = [
 MISSOES = [pergunta, unidades, planilha, checagens, juros, vpl_licao, inflacao, equivalente]
 
 # Mundos seguintes, um arquivo por lote
-for _mod in ("mundos_05_07", "mundos_08_10", "mundos_11_13", "mundos_14_15"):
+for _mod in ("mundos_05_07", "mundos_08_10", "mundos_11_13", "mundos_14_15", "mundos_16_17", "mundos_18_19", "mundo_20"):
     _m = __import__(_mod)
     MUNDOS += _m.MUNDOS
     MISSOES += _m.MISSOES

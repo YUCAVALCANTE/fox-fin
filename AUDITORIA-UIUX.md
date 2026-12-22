@@ -79,3 +79,11 @@ A auditoria visual da coleção deixou o Fox.fin como parcial: a fachada do pré
 | 23 | Média | Caderno e Revisão sem identidade | Faixa ilustrada no topo: Biblioteca do Instituto e Sala de Revisão, com a Fox |
 
 Conferido depois: axe 0 problemas (computador, celular, 320 px), 320 px sem rolagem lateral, alvos de 44 px no celular, animações paradas com "reduzir movimento". Capturas em `docs/capturas/instituto/`.
+
+## Lote C (mundos 16 a 20), dezembro de 2026
+
+Telas novas: a bancada de Monte Carlo (sala 17) e a avaliação do comitê com rubrica (sala 20). Capturas em `docs/capturas/uiux/lote-c-*.png` (computador 1280 px e celular 375 px).
+
+- Monte Carlo: controle deslizante com valor visível, histograma em verde (VPL positivo) e cobre (VPL negativo) com linha tracejada no zero, legenda que não depende só da cor, três números em destaque e a tabela alternativa em "Ver o resumo em tabela". No celular, os rótulos do histograma crescem para continuar legíveis.
+- Rubrica: tabela com cabeçalho, pesos e nota final, veredito com ícone e texto (não só cor) e a regra de pontuação logo abaixo. No celular, a caixa ficava 13 px mais larga que a tela; corrigido com largura máxima e espaçamento menor.
+- axe (WCAG 2.2 AA) nas duas telas, em computador e celular: 0 problemas. Sem rolagem lateral em 375 px.

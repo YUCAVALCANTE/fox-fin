@@ -1,0 +1,454 @@
+{
+ "id": "duas-normas-um-negocio",
+ "mundo": "18",
+ "quem": "vera",
+ "titulo": {
+  "pt": "Duas normas, um negócio",
+  "en": "Two standards, one business"
+ },
+ "seo": {
+  "slug": "ifrs-cpc-e-us-gaap-diferencas",
+  "titulo": {
+   "pt": "IFRS, CPC e US GAAP: diferenças",
+   "en": "IFRS, CPC and US GAAP: differences"
+  },
+  "descricao": {
+   "pt": "Entenda como CPC, IFRS e US GAAP mudam números como o EBITDA, com exemplo de arrendamento, e por que comparar empresas pede ajustes.",
+   "en": "Understand how CPC, IFRS and US GAAP change figures like EBITDA, with a lease example, and why comparing companies needs adjustments."
+  }
+ },
+ "abertura": {
+  "pt": "Na estante da Sala do Mundo há dois livros grossos: um verde, “CPC/IFRS”, e um azul, “US GAAP”. A Vera abre os dois na página do aluguel: “O mesmo contrato, o mesmo dinheiro saindo do caixa, e o EBITDA muda. Quem compara empresas sem saber disso compara laranja com tangerina”.",
+  "en": "On the World Room's shelf there are two thick books: a green one, “CPC/IFRS”, and a blue one, “US GAAP”. Vera opens both at the lease page: “The same contract, the same cash going out, and EBITDA changes. Whoever compares companies without knowing this compares oranges with tangerines”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "No Brasil, as normas contábeis do **CPC** seguem, na essência, o **IFRS** internacional. Nos Estados Unidos vale o **US GAAP**. As duas famílias se parecem muito, mas algumas diferenças mudam números que o comitê usa, como EBITDA e dívida.",
+    "en": "In Brazil, the **CPC** accounting standards essentially follow the international **IFRS**. In the United States, **US GAAP** applies. The two families are very similar, but some differences change figures the committee uses, such as EBITDA and debt."
+   },
+   {
+    "pt": "Um exemplo forte, em 2026: no IFRS 16, quase todo **aluguel** vira ativo e dívida, e a despesa sai como depreciação e juros, **fora do EBITDA**. No US GAAP, o arrendamento **operacional** também vai ao balanço, mas a despesa continua como aluguel, **dentro do EBITDA**.",
+    "en": "A strong example, in 2026: under IFRS 16, almost every **lease** becomes an asset and debt, and the expense shows as depreciation and interest, **outside EBITDA**. Under US GAAP, an **operating** lease also goes on the balance sheet, but the expense stays as rent, **inside EBITDA**."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "CPC",
+     "en": "CPC"
+    },
+    "def": {
+     "pt": "Comitê de Pronunciamentos Contábeis: as normas brasileiras, alinhadas ao IFRS.",
+     "en": "Brazil's Accounting Pronouncements Committee: Brazilian standards, aligned with IFRS."
+    }
+   },
+   {
+    "termo": {
+     "pt": "US GAAP",
+     "en": "US GAAP"
+    },
+    "def": {
+     "pt": "Princípios contábeis geralmente aceitos nos Estados Unidos.",
+     "en": "Generally accepted accounting principles in the United States."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Arrendamento",
+     "en": "Lease"
+    },
+    "def": {
+     "pt": "Contrato de uso de um ativo de outra pessoa, como o aluguel de uma loja.",
+     "en": "A contract to use someone else's asset, such as renting a shop."
+    },
+    "dia": {
+     "pt": "Alugar o ponto no shopping por cinco anos.",
+     "en": "Renting the mall spot for five years."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Duas redes de café iguais pagam o mesmo aluguel: uma reporta em IFRS, a outra em US GAAP.",
+    "en": "Two identical coffee chains pay the same rent: one reports under IFRS, the other under US GAAP."
+   },
+   "passos": [
+    {
+     "pt": "Na de IFRS, o aluguel sai do EBITDA (vira depreciação e juros): EBITDA maior.",
+     "en": "Under IFRS, rent leaves EBITDA (it becomes depreciation and interest): higher EBITDA."
+    },
+    {
+     "pt": "Na de US GAAP, o aluguel operacional fica no EBITDA: EBITDA menor.",
+     "en": "Under US GAAP, operating rent stays in EBITDA: lower EBITDA."
+    },
+    {
+     "pt": "O caixa das duas é igual. Para comparar múltiplos, ajuste uma para a base da outra.",
+     "en": "Both have the same cash. To compare multiples, adjust one to the other's basis."
+    }
+   ],
+   "conclusao": {
+    "pt": "Antes de comparar, pergunte: qual norma, e em que data?",
+    "en": "Before comparing, ask: which standard, and as of when?"
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "No Brasil, as normas do CPC são…",
+    "en": "In Brazil, CPC standards are…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Alinhadas ao IFRS",
+      "en": "Aligned with IFRS"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: o Brasil adotou o IFRS por meio do CPC.",
+      "en": "Right: Brazil adopted IFRS through the CPC."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Iguais ao US GAAP",
+      "en": "The same as US GAAP"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "O US GAAP é a norma americana.",
+      "en": "US GAAP is the American standard."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Sem relação com nenhuma das duas",
+      "en": "Unrelated to either"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "O CPC traduz e adapta o IFRS.",
+      "en": "The CPC translates and adapts IFRS."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "Um quiosque tem EBITDA de **R$ 500 mil antes do aluguel** e paga **R$ 120 mil por ano** de aluguel do ponto. No **US GAAP**, como arrendamento operacional, qual o **EBITDA reportado**?",
+     "en": "A kiosk has EBITDA of **R$ 500k before rent** and pays **R$ 120k a year** for the spot. Under **US GAAP**, as an operating lease, what is the **reported EBITDA**?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 380000,
+    "tol": 0.5,
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 500000,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Esse é o EBITDA em IFRS 16, com o aluguel fora. No US GAAP operacional, ele fica dentro.",
+       "en": "That's EBITDA under IFRS 16, with rent outside. Under US GAAP operating, it stays inside."
+      }
+     },
+     {
+      "valor": 620000,
+      "tol": 0.5,
+      "fb": {
+       "pt": "O aluguel é despesa: ele diminui o EBITDA.",
+       "en": "Rent is an expense: it reduces EBITDA."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "R$",
+     "en": "R$"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "No arrendamento operacional do US GAAP, a despesa continua como aluguel, uma despesa operacional.",
+     "en": "In a US GAAP operating lease, the expense stays as rent, an operating expense."
+    },
+    {
+     "pt": "EBITDA = 500.000 − aluguel.",
+     "en": "EBITDA = 500,000 − rent."
+    },
+    {
+     "pt": "Exemplo resolvido: 500.000 − 120.000 = R$ 380.000. Em IFRS 16, o mesmo quiosque reportaria R$ 500.000.",
+     "en": "Worked example: 500,000 − 120,000 = R$ 380,000. Under IFRS 16, the same kiosk would report R$ 500,000."
+    }
+   ],
+   "regra": {
+    "pt": "Mesmo caixa, EBITDA diferente: com arrendamentos, IFRS 16 e US GAAP operacional não se comparam sem ajuste.",
+    "en": "Same cash, different EBITDA: with leases, IFRS 16 and US GAAP operating don't compare without adjustment."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "Achei o múltiplo perfeito: a rede americana vale **10× EBITDA**. Vou aplicar 10× no EBITDA do nosso quiosque brasileiro, em IFRS. Pronto?",
+     "en": "I found the perfect multiple: the US chain is worth **10× EBITDA**. I'll apply 10× to our Brazilian kiosk's EBITDA, under IFRS. Done?"
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "O múltiplo americano aplicado ao EBITDA em IFRS tende a…",
+     "en": "The US multiple applied to IFRS EBITDA tends to…"
+    },
+    "opcoes": [
+     {
+      "pt": "Superavaliar o quiosque",
+      "en": "Overvalue the kiosk"
+     },
+     {
+      "pt": "Subavaliar o quiosque",
+      "en": "Undervalue the kiosk"
+     },
+     {
+      "pt": "Dar o mesmo valor",
+      "en": "Give the same value"
+     }
+    ],
+    "certa": 0,
+    "explica": {
+     "pt": "O EBITDA em IFRS 16 não desconta o aluguel, então é maior. Multiplicar por um múltiplo de EBITDA com aluguel dentro infla o valor.",
+     "en": "IFRS 16 EBITDA doesn't deduct rent, so it's bigger. Multiplying by a multiple of rent-inclusive EBITDA inflates the value."
+    }
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Não: primeiro coloco os dois EBITDAs na mesma base (por exemplo, tirando o aluguel do nosso) e só depois aplico o múltiplo",
+       "en": "No: first I put both EBITDAs on the same basis (e.g. deducting rent from ours) and only then apply the multiple"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. E se usar o EBITDA em IFRS 16, some a dívida de arrendamento na ponte do EV para o equity.",
+       "en": "Right. And if you use IFRS 16 EBITDA, include the lease debt in the EV-to-equity bridge."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Sim: múltiplo é múltiplo",
+       "en": "Yes: a multiple is a multiple"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Múltiplo só compara bases iguais.",
+       "en": "A multiple only compares like with like."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Sim, mas com um desconto de 10% “de segurança”",
+       "en": "Yes, but with a 10% “safety” discount"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Um desconto arbitrário não corrige a diferença de norma.",
+       "en": "An arbitrary discount doesn't fix the difference in standards."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Os dois EBITDAs incluem o aluguel do mesmo jeito?",
+     "en": "Do both EBITDAs treat rent the same way?"
+    },
+    {
+     "pt": "O múltiplo americano foi calculado com o aluguel dentro do EBITDA.",
+     "en": "The US multiple was computed with rent inside EBITDA."
+    },
+    {
+     "pt": "Exemplo resolvido: 10 × 380 mil (com o aluguel descontado) = R$ 3,8 milhões, e não 10 × 500 mil = R$ 5 milhões.",
+     "en": "Worked example: 10 × 380k (with rent deducted) = R$ 3.8 million, not 10 × 500k = R$ 5 million."
+    }
+   ],
+   "regra": {
+    "pt": "Antes de aplicar um múltiplo de outro país, ajuste a base: mesma norma, mesmo tratamento de aluguel e dívida.",
+    "en": "Before applying another country's multiple, adjust the basis: same standard, same treatment of rent and debt."
+   }
+  },
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "O estoque de café da rede americana usa **UEPS (LIFO)**: o último que entra é o primeiro que sai. Pelas regras em vigor em 2026, isso é permitido…",
+     "en": "The US chain's coffee inventory uses **LIFO**: last in, first out. Under the rules in force in 2026, this is allowed…"
+    }
+   ],
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "No US GAAP, mas não no IFRS nem no CPC",
+       "en": "Under US GAAP, but not under IFRS or CPC"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. Por isso, com preços subindo, o lucro e o estoque da rede americana não se comparam direto com os de uma empresa em IFRS.",
+       "en": "Right. That's why, with rising prices, the US chain's profit and inventory don't compare directly with an IFRS company's."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Nas duas normas",
+       "en": "Under both standards"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "O IFRS (e o CPC) proíbem o UEPS.",
+       "en": "IFRS (and CPC) prohibit LIFO."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Em nenhuma das duas",
+       "en": "Under neither"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "O US GAAP ainda permite.",
+       "en": "US GAAP still allows it."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "O IFRS aceita PEPS (FIFO) e custo médio.",
+     "en": "IFRS accepts FIFO and weighted average."
+    },
+    {
+     "pt": "O US GAAP tem uma opção a mais.",
+     "en": "US GAAP has one more option."
+    },
+    {
+     "pt": "Exemplo resolvido: UEPS é permitido no US GAAP e proibido no IFRS e no CPC.",
+     "en": "Worked example: LIFO is allowed under US GAAP and prohibited under IFRS and CPC."
+    }
+   ],
+   "regra": {
+    "pt": "Regras contábeis mudam: anote no modelo qual norma e qual data você usou, e revise antes de cada comitê.",
+    "en": "Accounting rules change: note in the model which standard and which date you used, and review before each committee."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "O comitê pergunta: por que o memorando do Meridian Expansion traz uma linha “normas e regras consultadas em dez/2026”?",
+    "en": "The committee asks: why does the Meridian Expansion memo carry a line “standards and rules consulted in Dec/2026”?"
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Porque normas e impostos mudam; datar as regras mostra o que valia quando o modelo foi feito e o que precisa ser revisto",
+      "en": "Because standards and taxes change; dating the rules shows what applied when the model was built and what needs reviewing"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso. Regra sem data envelhece em silêncio.",
+      "en": "Right. An undated rule ages silently."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Por enfeite",
+      "en": "For decoration"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "É uma informação de auditoria importante.",
+      "en": "It's important audit information."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Porque o comitê não confia na Fox",
+      "en": "Because the committee doesn't trust Fox"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Não é desconfiança: é rastreabilidade.",
+      "en": "It's not distrust: it's traceability."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "Uma regra de 2026 vale em 2030?",
+    "en": "Does a 2026 rule hold in 2030?"
+   },
+   {
+    "pt": "Quem revisar o modelo depois precisa saber o que conferir.",
+    "en": "Whoever reviews the model later needs to know what to check."
+   },
+   {
+    "pt": "Exemplo resolvido: datar normas e impostos deixa claro o que conferir na próxima revisão.",
+    "en": "Worked example: dating standards and taxes makes clear what to check at the next review."
+   }
+  ],
+  "regra": {
+   "pt": "Toda regra de jurisdição no modelo tem fonte e data. Sem data, ninguém sabe se ainda vale.",
+   "en": "Every jurisdiction rule in the model has a source and a date. Without a date, no one knows whether it still applies."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "vera",
+   "pergunta": {
+    "pt": "Com arrendamentos, o EBITDA em IFRS 16 tende a ser…",
+    "en": "With leases, IFRS 16 EBITDA tends to be…"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Maior que no US GAAP operacional",
+       "en": "Higher than under US GAAP operating"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: o aluguel sai do EBITDA.",
+       "en": "Right: rent leaves EBITDA."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Menor",
+       "en": "Lower"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "É o contrário: o aluguel vira depreciação e juros.",
+       "en": "The opposite: rent becomes depreciation and interest."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "CPC ≈ IFRS no Brasil; US GAAP nos EUA. Arrendamento: IFRS 16 tira o aluguel do EBITDA; US GAAP operacional deixa dentro. UEPS só no US GAAP. Ajuste a base antes de aplicar múltiplos e date as regras usadas (referência dez/2026).",
+  "en": "CPC ≈ IFRS in Brazil; US GAAP in the US. Leases: IFRS 16 takes rent out of EBITDA; US GAAP operating keeps it in. LIFO only under US GAAP. Adjust the basis before applying multiples and date the rules used (reference Dec/2026)."
+ }
+}
