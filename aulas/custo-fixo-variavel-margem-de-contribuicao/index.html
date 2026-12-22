@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https://*.goatcounter.com; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; connect-src 'self' https://*.goatcounter.com">
+<title>Custo fixo, variável e margem · Fox.fin</title>
+<meta name="description" content="Aprenda a separar custos fixos e variáveis, calcular a margem de contribuição e ver quanto volume um desconto exige, numa planilha de quiosque fictício.">
+<link rel="canonical" href="https://yucavalcante.com/fox-fin/aulas/custo-fixo-variavel-margem-de-contribuicao/">
+<meta name="theme-color" content="#1F4D3F">
+<link rel="icon" href="../../img/favicon-48.png" type="image/png">
+<link rel="icon" href="../../img/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Custo fixo, variável e margem">
+<meta property="og:description" content="Aprenda a separar custos fixos e variáveis, calcular a margem de contribuição e ver quanto volume um desconto exige, numa planilha de quiosque fictício.">
+<meta property="og:url" content="https://yucavalcante.com/fox-fin/aulas/custo-fixo-variavel-margem-de-contribuicao/">
+<meta property="og:image" content="https://yucavalcante.com/fox-fin/img/og.png">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../css/aula.css?v=1">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Custo fixo, variável e margem",
+  "description": "Aprenda a separar custos fixos e variáveis, calcular a margem de contribuição e ver quanto volume um desconto exige, numa planilha de quiosque fictício.",
+  "url": "https://yucavalcante.com/fox-fin/aulas/custo-fixo-variavel-margem-de-contribuicao/",
+  "inLanguage": "pt-BR",
+  "isAccessibleForFree": true,
+  "learningResourceType": [
+   "Lesson",
+   "Game"
+  ],
+  "educationalLevel": "Iniciante",
+  "teaches": [
+   "Custo variável",
+   "Custo fixo",
+   "Margem de contribuição"
+  ],
+  "image": "https://yucavalcante.com/fox-fin/img/og.png",
+  "isPartOf": {
+   "@type": "Course",
+   "name": "Curso de modelagem financeira grátis · Fox.fin",
+   "url": "https://yucavalcante.com/fox-fin/",
+   "provider": {
+    "@type": "Organization",
+    "name": "Code Fauna",
+    "url": "https://yucavalcante.com/code-fauna/"
+   }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Code Fauna",
+    "item": "https://yucavalcante.com/code-fauna/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Fox.fin",
+    "item": "https://yucavalcante.com/fox-fin/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 3,
+    "name": "Custo fixo, variável e margem",
+    "item": "https://yucavalcante.com/fox-fin/aulas/custo-fixo-variavel-margem-de-contribuicao/"
+   }
+  ]
+ }
+]
+</script>
+<script src="/code-fauna/js/medicao.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#aula">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="topo-in">
+    <a class="voltar-cf" href="/code-fauna/" aria-label="Voltar para a Code Fauna"><span aria-hidden="true">&lt; Code Fauna</span></a>
+    <a class="marca" href="../../"><img src="../../img/icone.svg" alt="" width="32" height="32"><span>Fox<em>.fin</em></span></a>
+    <a class="b-jogar" href="../../#/licao/fixo-variavel-e-margem">Praticar no jogo</a>
+  </div>
+</header>
+<main id="aula">
+  <article class="folha">
+    <nav class="trilha" aria-label="Você está em"><a href="../../">Fox.fin</a> › <a href="../../ementa/#ementa">Mundo 07 · <span lang="en">Costs</span></a></nav>
+    <p class="rotulo">Aula grátis · Mundo 07 · Custos fixos e variáveis, margem e ponto de equilíbrio</p>
+    <h1>Custo fixo, variável e margem</h1>
+    <p class="lead">Aprenda a separar custos fixos e variáveis, calcular a margem de contribuição e ver quanto volume um desconto exige, numa planilha de quiosque fictício.</p>
+    <p><a class="cta" href="../../#/licao/fixo-variavel-e-margem">Praticar esta aula jogando: “Fixo, variável e margem”</a></p>
+
+    <section aria-labelledby="t-ideia">
+      <h2 id="t-ideia">A ideia</h2>
+      <p><strong>Custos variáveis</strong> acompanham o volume: ingredientes, embalagem, taxa do cartão. <strong>Custos fixos</strong> chegam todo mês, num certo intervalo de volume: aluguel, salários da equipe, seguro.</p>
+      <p>A <strong>margem de contribuição</strong> é o que cada venda deixa depois dos custos variáveis: <strong>preço − custo variável</strong>. É com ela que se pagam os fixos; o que sobra é lucro.</p>
+    </section>
+
+    <section aria-labelledby="t-termos">
+      <h2 id="t-termos">Palavras desta aula</h2>
+      <dl class="termos">
+        <div class="termo"><dt>Custo variável</dt><dd><p>Custo que cresce junto com cada unidade vendida.</p><p class="ex"><span>No dia a dia:</span> A gasolina de uma viagem: quanto mais longe, mais gasta.</p><p class="ex"><span>No Instituto Meridian:</span> R$ 12 de insumos e 3% de taxa de cartão por lanche.</p></dd></div>
+        <div class="termo"><dt>Custo fixo</dt><dd><p>Custo que não muda com o volume do mês, dentro de uma capacidade.</p><p class="ex"><span>No dia a dia:</span> O aluguel da casa, com muita ou pouca gente morando nela.</p><p class="ex"><span>No Instituto Meridian:</span> R$ 120 mil por mês de aluguel, equipe e seguros.</p></dd></div>
+        <div class="termo"><dt>Margem de contribuição</dt><dd><p>Preço menos custos variáveis, por unidade ou no total. Paga os fixos.</p><p class="ex"><span>No dia a dia:</span> O que sobra de cada brigadeiro vendido depois do chocolate e da forminha.</p><p class="ex"><span>No Instituto Meridian:</span> R$ 30 − R$ 12 − R$ 0,90 = R$ 17,10 por lanche.</p></dd></div>
+      </dl>
+    </section>
+
+    <section aria-labelledby="t-ex">
+      <h2 id="t-ex">Exemplo resolvido</h2>
+      <p>Uma pizzaria vende pizza a <strong>R$ 50</strong>, com <strong>R$ 20</strong> de ingredientes e caixa. Os fixos são <strong>R$ 30.000 por mês</strong> e ela vende <strong>1.200 pizzas</strong>.</p>
+      <ol>
+        <li>Margem de contribuição = 50 − 20 = <strong>R$ 30 por pizza</strong>.</li>
+        <li>Margem total = 30 × 1.200 = <strong>R$ 36.000</strong>.</li>
+        <li>Lucro = 36.000 − 30.000 = <strong>R$ 6.000</strong>. A margem em % é 30 ÷ 50 = <strong>60%</strong>.</li>
+      </ol>
+      <p class="conclusao">Com a margem por unidade, dá para responder rápido: “e se vender 100 a mais?” São R$ 3.000 a mais de lucro, porque os fixos já estão pagos.</p>
+    </section>
+
+    <section class="diario" aria-labelledby="t-diario">
+      <h2 id="t-diario">Para levar no caderno</h2>
+      <p class="regra">Fixo ou variável: se o volume dobrar, o custo dobra? Margem de contribuição = preço − variáveis; ela paga os fixos e o resto é lucro. Desconto sai inteiro da margem. Volume necessário = (fixos + lucro desejado) ÷ margem por unidade.</p>
+      <ul>
+        <li>Fixo ou variável se decide perguntando: se o volume dobrar, este custo dobra?</li>
+        <li>Desconto sai inteiro da margem de contribuição. Volume necessário = (fixos + lucro) ÷ margem por unidade.</li>
+        <li>Margem de contribuição % = (preço − variáveis) ÷ preço. Mostra quanto de cada real vendido sobra para os fixos.</li>
+        <li>A mesma pergunta serve para qualquer negócio: o custo acompanha o volume?</li>
+      </ul>
+    </section>
+
+    <section class="pratique" aria-labelledby="t-prat">
+      <h2 id="t-prat">Agora, na prática</h2>
+      <p>No jogo, antes de cada simulação você faz uma previsão e diz o quanto tem certeza. Depois mexe na bancada, compara com o que previu e resolve um caso novo sem ajuda. Grátis, sem instalar nada e sem precisar de conta.</p>
+      <p><a class="cta" href="../../#/licao/fixo-variavel-e-margem">Jogar “Fixo, variável e margem”</a> <a class="cta fantasma" href="../../">Ver o mapa do jogo</a></p>
+    </section>
+
+    <details class="em-ingles" lang="en">
+      <summary>In English: Fixed and variable costs and margin</summary>
+      <div>
+        <p>Learn to split fixed and variable costs, work out the contribution margin and see how much volume a discount demands, in a fictional kiosk&#x27;s sheet.</p>
+        <p><strong>Variable costs</strong> follow volume: ingredients, packaging, card fees. <strong>Fixed costs</strong> arrive every month, within a range of volume: rent, staff salaries, insurance.</p>
+        <p>The <strong>contribution margin</strong> is what each sale leaves after variable costs: <strong>price − variable cost</strong>. It pays the fixed costs; what&#x27;s left is profit.</p>
+        <p class="regra">Fixed or variable: if volume doubles, does the cost double? Contribution margin = price − variable costs; it pays the fixed costs and the rest is profit. A discount comes entirely out of the margin. Volume needed = (fixed + target profit) ÷ margin per unit.</p>
+        <p><a href="../../?lang=en#/licao/fixo-variavel-e-margem">Practise it in the game</a></p>
+      </div>
+    </details>
+
+    <nav class="outras" aria-labelledby="t-outras">
+      <h2 id="t-outras">Outras aulas do Fox.fin</h2>
+      <ol>
+        <li><a href="../o-que-e-modelo-financeiro/">Mundo 01 · O que é modelo financeiro</a></li>
+        <li><a href="../unidades-e-periodos-em-modelos-financeiros/">Mundo 01 · Unidades e períodos em planilhas</a></li>
+        <li><a href="../formulas-e-referencias-em-planilhas/">Mundo 02 · Fórmulas e referências em planilhas</a></li>
+        <li><a href="../checagens-em-planilhas-financeiras/">Mundo 02 · Checagens em planilhas financeiras</a></li>
+        <li><a href="../juros-simples-e-compostos/">Mundo 03 · Juros simples e compostos</a></li>
+        <li><a href="../vpl-e-tir/">Mundo 03 · VPL e TIR, valor presente líquido</a></li>
+        <li><a href="../juros-reais-e-nominais/">Mundo 04 · Juros reais e nominais, inflação</a></li>
+        <li><a href="../taxa-equivalente-mensal-anual-e-cambio/">Mundo 04 · Taxa equivalente mensal e anual</a></li>
+        <li><a href="../regime-de-competencia-e-caixa/">Mundo 05 · Competência e caixa</a></li>
+        <li><a href="../balanco-patrimonial-ativo-passivo/">Mundo 05 · Balanço patrimonial</a></li>
+        <li><a href="../como-projetar-receita/">Mundo 06 · Como projetar receita</a></li>
+        <li><a href="../churn-e-receita-recorrente/">Mundo 06 · Churn e receita recorrente</a></li>
+        <li aria-current="page"><span>Mundo 07 · Custo fixo, variável e margem</span></li>
+        <li><a href="../ponto-de-equilibrio-como-calcular/">Mundo 07 · Ponto de equilíbrio</a></li>
+        <li><a href="../ciclo-de-caixa-pmr-pme-pmp/">Mundo 08 · Ciclo de caixa</a></li>
+        <li><a href="../capital-de-giro-no-fluxo-de-caixa/">Mundo 08 · Capital de giro no fluxo de caixa</a></li>
+        <li><a href="../capex-e-depreciacao-linear/">Mundo 09 · CAPEX e depreciação linear</a></li>
+        <li><a href="../calendario-de-ativos-capex-manutencao/">Mundo 09 · Calendário de ativos e CAPEX de manutenção</a></li>
+        <li><a href="../tabela-sac-e-price-amortizacao/">Mundo 10 · Tabela SAC e Price</a></li>
+        <li><a href="../covenants-divida-liquida-ebitda/">Mundo 10 · Covenants</a></li>
+      </ol>
+      <p><a href="../../ementa/#ementa">Ver a ementa completa (16 mundos)</a></p>
+    </nav>
+  </article>
+</main>
+<footer class="rodape">
+  <p>Fox.fin faz parte da <a href="/code-fauna/">Code Fauna</a>: jogos educacionais gratuitos e open source. Conteúdo sob CC BY-NC-SA 4.0. Os casos e números são fictícios, para ensinar, e não são recomendação de investimento.</p>
+  <p><a href="/code-fauna/privacidade/">Privacidade</a> · <a href="/code-fauna/termos/">Termos de uso</a></p>
+</footer>
+</body>
+</html>

@@ -1,4 +1,4 @@
-// Fox.fin · ponta a ponta do jogo: um navegador joga as 8 missões do MVP até o fim, com as respostas
+// Fox.fin · ponta a ponta do jogo: um navegador joga todas as missões até o fim, com as respostas
 // tiradas do próprio conteúdo (e das contas da logica.js), e confere diário, certificado, revisão,
 // métricas sem envio em localhost, ausência de erros no console e acessibilidade (axe, se instalado).
 // Uso: node testes/jogo.mjs http://localhost:8765/   (servidor na raiz do repositório)
@@ -27,6 +27,15 @@ const ok = (cond, msg) => { if (cond) { oks++; } else { falhas++; console.log(' 
 const DIGITAR = {
   'a-pergunta-do-modelo:1': { B3: '116' },
   'a-planilha-que-se-explica:0': { B4: '30' },
+  'lucro-nao-e-caixa:1': { B3: '30' },
+  'volume-vezes-preco:1': { B5: '78' },
+  'clientes-que-ficam:1': { B4: '50' },
+  'fixo-variavel-e-margem:1': { B5: '9641' },
+  'o-ponto-de-equilibrio:1': { B5: '4000' },
+  'o-ciclo-de-caixa:1': { B6: '39' },
+  'capex-e-depreciacao:1': { B5: '36' },
+  'juros-e-amortizacao:1': { B4: '18' },
+  'equity-e-covenants:1': { B5: '10000' },
 };
 // Bancadas de controle deslizante: valores por controle, na ordem em que aparecem
 const DESLIZAR = {
@@ -64,7 +73,7 @@ async function cumprirBancada(p, b, chave) {
       for (const [ref, v] of Object.entries(digitar)) await corpo.locator(`input[aria-label^="${ref} ·"]`).fill(v);
     }
   } else if (b.tipo === 'juros' || b.tipo === 'fluxo') {
-    if (b.meta) await deslizar(corpo, DESLIZAR[b.tipo]);
+    if (b.meta) await deslizar(corpo, DESLIZAR[chave] || DESLIZAR[b.tipo]);
   } else if (b.tipo === 'taxas') {
     await deslizar(corpo, DESLIZAR[b.modo]);
   }
@@ -162,7 +171,7 @@ async function jogarMissao(p, id) {
   ok(await p.locator('.instituto .porta').count() === 20, 'instituto com as 20 portas (salas = mundos)');
   ok(await p.locator('.foco-mesa-fox').count() === 0, 'tela inicial sem a mesa das telas focadas');
   ok(await p.locator('.predio-meridian .pm-sala').count() === 20, 'prédio do instituto desenhado com 20 salas');
-  ok(await p.locator('.instituto .porta-breve').count() === 16, 'salas 05 a 20 em breve');
+  ok(await p.locator('.instituto .porta-breve').count() === 20 - MUNDOS.length, 'salas ainda não abertas aparecem em breve');
   ok(await p.locator('.missao-link.travada').count() === IDS.length - 1, 'missões em ordem: só a primeira liberada');
   await p.goto(`${BASE}#/missao/checagens-que-avisam`);
   await p.waitForSelector('.painel-jornada');
@@ -189,7 +198,7 @@ async function jogarMissao(p, id) {
 
   await p.goto(`${BASE}#/certificado`);
   await p.waitForSelector('.certificado');
-  ok(/8 missões/.test(await p.locator('.certificado').innerText()), 'certificado cita as 8 missões');
+  ok(new RegExp(`${IDS.length} missões`).test(await p.locator('.certificado').innerText()), `certificado cita as ${IDS.length} missões`);
 
   // revisão: um dia depois, as perguntas vencem
   await p.evaluate(() => { const s = JSON.parse(localStorage.getItem('fox-fin:v1')); for (const r of Object.values(s.missoes)) r.concluidaEm -= 2 * 86400000; localStorage.setItem('fox-fin:v1', JSON.stringify(s)); });
@@ -217,7 +226,7 @@ async function jogarMissao(p, id) {
     await pc.locator('.foco-rodape .btn').click();
   }
   await pc.waitForSelector('.resultado-diag');
-  ok(/8 de 8/.test(await pc.locator('.resultado-diag h1').innerText()), 'diagnóstico reconhece o que a pessoa já sabe');
+  ok(new RegExp(`${IDS.length} de ${IDS.length}`).test(await pc.locator('.resultado-diag h1').innerText()), 'diagnóstico reconhece o que a pessoa já sabe');
   await pc.goto(`${BASE}#/licao/trazendo-o-futuro-para-hoje`);
   await pc.waitForSelector('.licao');
   await passarLicao(pc, DEF['trazendo-o-futuro-para-hoje'], 'trazendo-o-futuro-para-hoje');

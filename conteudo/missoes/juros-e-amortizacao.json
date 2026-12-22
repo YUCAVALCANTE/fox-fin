@@ -1,0 +1,590 @@
+{
+ "id": "juros-e-amortizacao",
+ "mundo": "10",
+ "quem": "fox",
+ "titulo": {
+  "pt": "Juros e amortização",
+  "en": "Interest and repayment"
+ },
+ "seo": {
+  "slug": "tabela-sac-e-price-amortizacao",
+  "titulo": {
+   "pt": "Tabela SAC e Price: amortização",
+   "en": "SAC and Price tables: loan repayment"
+  },
+  "descricao": {
+   "pt": "Aprenda a montar o cronograma de uma dívida: juros sobre o saldo, amortização, parcela, tabelas SAC e Price, e o que vai para a DRE.",
+   "en": "Learn to build a debt schedule: interest on the balance, principal repayment, instalment, the SAC and Price tables, and what goes to the income statement."
+  }
+ },
+ "abertura": {
+  "pt": "O Cofre da Tesouraria tem uma porta pesada e, lá dentro, pilhas de contratos de empréstimo. A Fox abre um deles: “Uma dívida tem duas partes que andam juntas e não se misturam: o aluguel do dinheiro, que são os juros, e a devolução do dinheiro, que é a amortização”.",
+  "en": "The Treasury Vault has a heavy door and, inside, stacks of loan contracts. Fox opens one: “A debt has two parts that travel together and don't mix: the rent on the money, which is interest, and giving the money back, which is repayment”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "A cada mês, a dívida cobra **juros sobre o saldo devedor** e a empresa devolve uma parte do principal, a **amortização**. **Parcela = juros + amortização**; **saldo novo = saldo − amortização**.",
+    "en": "Each month, the debt charges **interest on the outstanding balance** and the company returns part of the principal, the **repayment**. **Instalment = interest + repayment**; **new balance = balance − repayment**."
+   },
+   {
+    "pt": "Na **tabela SAC**, a amortização é constante e a parcela cai com o tempo. Na **tabela Price**, a parcela é constante e a amortização cresce. Só os **juros** vão para a DRE; a amortização reduz a dívida e o caixa.",
+    "en": "In the **SAC table**, repayment is constant and the instalment falls over time. In the **Price table**, the instalment is constant and repayment grows. Only **interest** goes to the income statement; repayment reduces debt and cash."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Principal",
+     "en": "Principal"
+    },
+    "def": {
+     "pt": "O valor emprestado, que precisa voltar.",
+     "en": "The amount borrowed, which has to go back."
+    },
+    "dia": {
+     "pt": "Os R$ 1.000 que um amigo te emprestou.",
+     "en": "The R$ 1,000 a friend lent you."
+    },
+    "reserva": {
+     "pt": "R$ 120 mil para a cozinha nova.",
+     "en": "R$ 120k for the new kitchen."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Amortização",
+     "en": "Repayment (principal)"
+    },
+    "def": {
+     "pt": "A parte da parcela que devolve o principal e reduz o saldo.",
+     "en": "The part of the instalment that returns principal and reduces the balance."
+    },
+    "dia": {
+     "pt": "Cada pedaço que você devolve ao amigo.",
+     "en": "Each piece you pay back to your friend."
+    },
+    "reserva": {
+     "pt": "R$ 10 mil por mês numa SAC de 12 meses.",
+     "en": "R$ 10k a month in a 12-month SAC."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Tabela SAC",
+     "en": "SAC (constant repayment)"
+    },
+    "def": {
+     "pt": "Sistema de amortização constante: parcela começa alta e cai.",
+     "en": "Constant repayment system: the instalment starts high and falls."
+    },
+    "dia": {
+     "pt": "Pagar a mesma fatia da dívida todo mês, mais os juros do que falta.",
+     "en": "Paying the same slice of the debt each month, plus interest on what's left."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Tabela Price",
+     "en": "Price (constant instalment)"
+    },
+    "def": {
+     "pt": "Parcela igual todo mês; no começo é quase toda juros.",
+     "en": "The same instalment every month; at first it's almost all interest."
+    },
+    "dia": {
+     "pt": "O financiamento do carro com prestações fixas.",
+     "en": "The car loan with fixed payments."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Um empréstimo de **R$ 60 mil** em SAC de **6 meses**, juros de **2% ao mês**.",
+    "en": "A **R$ 60k** loan on a **6-month** SAC, **2% a month** interest."
+   },
+   "passos": [
+    {
+     "pt": "Amortização = 60.000 ÷ 6 = **R$ 10.000 por mês**.",
+     "en": "Repayment = 60,000 ÷ 6 = **R$ 10,000 a month**."
+    },
+    {
+     "pt": "Mês 1: juros = 60.000 × 2% = R$ 1.200; parcela = **R$ 11.200**; saldo = 50.000.",
+     "en": "Month 1: interest = 60,000 × 2% = R$ 1,200; instalment = **R$ 11,200**; balance = 50,000."
+    },
+    {
+     "pt": "Mês 2: juros = 50.000 × 2% = R$ 1.000; parcela = **R$ 11.000**. Cai todo mês.",
+     "en": "Month 2: interest = 50,000 × 2% = R$ 1,000; instalment = **R$ 11,000**. It falls every month."
+    }
+   ],
+   "conclusao": {
+    "pt": "Na DRE de cada mês entram só os juros (1.200, 1.000…). Os 10.000 de amortização saem do caixa e da dívida.",
+    "en": "Each month's income statement only gets the interest (1,200, 1,000…). The 10,000 repayment leaves cash and debt."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Dívida de R$ 50 mil, juros de 1,5% ao mês. Os juros do primeiro mês são…",
+    "en": "R$ 50k debt, 1.5% monthly interest. The first month's interest is…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "R$ 750",
+      "en": "R$ 750"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: 50.000 × 1,5%.",
+      "en": "Right: 50,000 × 1.5%."
+     }
+    },
+    {
+     "texto": {
+      "pt": "R$ 7.500",
+      "en": "R$ 7,500"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Confira a vírgula: 1,5% de 50.000 = 750.",
+      "en": "Check the decimal: 1.5% of 50,000 = 750."
+     }
+    },
+    {
+     "texto": {
+      "pt": "R$ 9.000",
+      "en": "R$ 9,000"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Isso seria 1,5% × 12 meses × 50.000; os juros do mês são de um mês só.",
+      "en": "That would be 1.5% × 12 months × 50,000; the month's interest is for one month only."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "O Quiosque Brasa pegou **R$ 120 mil** em SAC de **12 meses**, juros de **1% ao mês**. Qual a **primeira parcela**?",
+     "en": "Quiosque Brasa borrowed **R$ 120k** on a **12-month** SAC, **1% a month** interest. What is the **first instalment**?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 11200.0,
+    "tol": 0.5,
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 10000,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Essa é só a amortização. Faltam os juros do mês.",
+       "en": "That's only the repayment. The month's interest is missing."
+      }
+     },
+     {
+      "valor": 1200,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Esses são só os juros. Falta a amortização.",
+       "en": "That's only the interest. The repayment is missing."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "R$",
+     "en": "R$"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Amortização = principal ÷ número de meses.",
+     "en": "Repayment = principal ÷ number of months."
+    },
+    {
+     "pt": "Juros do mês 1 = saldo inteiro × 1%.",
+     "en": "Month 1 interest = whole balance × 1%."
+    },
+    {
+     "pt": "Exemplo resolvido: 120.000 ÷ 12 = 10.000; 120.000 × 1% = 1.200; parcela = R$ 11.200.",
+     "en": "Worked example: 120,000 ÷ 12 = 10,000; 120,000 × 1% = 1,200; instalment = R$ 11,200."
+    }
+   ],
+   "regra": {
+    "pt": "Parcela = amortização + juros sobre o saldo. Na SAC, a amortização é o principal ÷ prazo.",
+    "en": "Instalment = repayment + interest on the balance. In SAC, repayment is principal ÷ term."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "A parcela de R$ 11.200 aperta o caixa do quiosque, que aguenta no máximo **R$ 8.000 por mês**. Dá para resolver?",
+     "en": "The R$ 11,200 instalment squeezes the kiosk's cash, which can handle at most **R$ 8,000 a month**. Can we fix it?"
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Esticar o prazo da SAC baixa a primeira parcela. E o total de juros pagos?",
+     "en": "Stretching the SAC term lowers the first instalment. And the total interest paid?"
+    },
+    "opcoes": [
+     {
+      "pt": "Sobe",
+      "en": "Rises"
+     },
+     {
+      "pt": "Cai",
+      "en": "Falls"
+     },
+     {
+      "pt": "Fica igual",
+      "en": "Stays the same"
+     }
+    ],
+    "certa": 0,
+    "explica": {
+     "pt": "Com prazo maior, o saldo demora mais a cair, e os juros incidem sobre ele por mais meses. A parcela alivia hoje e o custo total sobe.",
+     "en": "With a longer term, the balance takes longer to fall, and interest applies to it for more months. The instalment eases today and the total cost rises."
+    }
+   },
+   "bancada": {
+    "tipo": "planilha",
+    "titulo": {
+     "pt": "Primeiras parcelas da SAC do Quiosque Brasa",
+     "en": "First instalments of Quiosque Brasa's SAC"
+    },
+    "instrucao": {
+     "pt": "Mude **só o prazo** até a primeira parcela ficar entre R$ 7.500 e R$ 8.000.",
+     "en": "Change **only the term** until the first instalment is between R$ 7,500 and R$ 8,000."
+    },
+    "celulas": [
+     {
+      "ref": "B2",
+      "rotulo": {
+       "pt": "Principal",
+       "en": "Principal"
+      },
+      "fmt": "moeda",
+      "valor": 120000,
+      "entrada": true
+     },
+     {
+      "ref": "B3",
+      "rotulo": {
+       "pt": "Juros ao mês",
+       "en": "Monthly interest"
+      },
+      "fmt": "pct",
+      "valor": 0.01,
+      "entrada": true
+     },
+     {
+      "ref": "B4",
+      "rotulo": {
+       "pt": "Prazo",
+       "en": "Term"
+      },
+      "fmt": "int",
+      "valor": 12,
+      "entrada": true,
+      "unidade": {
+       "pt": "meses",
+       "en": "months"
+      }
+     },
+     {
+      "ref": "B5",
+      "rotulo": {
+       "pt": "Amortização mensal",
+       "en": "Monthly repayment"
+      },
+      "fmt": "moeda",
+      "formula": "=B2/B4"
+     },
+     {
+      "ref": "B6",
+      "rotulo": {
+       "pt": "Juros do mês 1",
+       "en": "Month 1 interest"
+      },
+      "fmt": "moeda",
+      "formula": "=B2*B3"
+     },
+     {
+      "ref": "B7",
+      "rotulo": {
+       "pt": "Parcela do mês 1",
+       "en": "Month 1 instalment"
+      },
+      "fmt": "moeda",
+      "formula": "=B5+B6"
+     },
+     {
+      "ref": "B8",
+      "rotulo": {
+       "pt": "Saldo depois do mês 1",
+       "en": "Balance after month 1"
+      },
+      "fmt": "moeda",
+      "formula": "=B2-B5"
+     },
+     {
+      "ref": "B9",
+      "rotulo": {
+       "pt": "Juros do mês 2",
+       "en": "Month 2 interest"
+      },
+      "fmt": "moeda",
+      "formula": "=B8*B3"
+     },
+     {
+      "ref": "B10",
+      "rotulo": {
+       "pt": "Parcela do mês 2",
+       "en": "Month 2 instalment"
+      },
+      "fmt": "moeda",
+      "formula": "=B5+B9"
+     }
+    ],
+    "editaveis": [
+     "B4"
+    ],
+    "saida": "B7",
+    "meta": {
+     "tipo": "alvo",
+     "celula": "B7",
+     "min": 7500,
+     "max": 8000
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Com 18 ou 19 meses a parcela cabe. O que vai para a DRE do mês 1?",
+     "en": "With 18 or 19 months the instalment fits. What goes to month 1's income statement?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Só os juros de R$ 1.200; a amortização reduz a dívida e sai do caixa",
+       "en": "Only the R$ 1,200 interest; repayment reduces debt and leaves cash"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. Na DRE, juros; no caixa, a parcela inteira; no balanço, a dívida menor.",
+       "en": "Right. Income statement: interest; cash: the whole instalment; balance sheet: a smaller debt."
+      }
+     },
+     {
+      "texto": {
+       "pt": "A parcela inteira",
+       "en": "The whole instalment"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Devolver o principal não é despesa: é devolver o que era dos outros.",
+       "en": "Returning principal isn't an expense: it's giving back what belonged to others."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Nada, porque é dívida",
+       "en": "Nothing, because it's debt"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Os juros são o custo do dinheiro emprestado: entram na DRE.",
+       "en": "Interest is the cost of borrowed money: it goes on the income statement."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Os juros do mês 1 são R$ 1.200 com qualquer prazo. Sobra quanto para a amortização?",
+     "en": "Month 1 interest is R$ 1,200 with any term. How much is left for repayment?"
+    },
+    {
+     "pt": "Amortização até 8.000 − 1.200 = 6.800; prazo ≥ 120.000 ÷ 6.800.",
+     "en": "Repayment up to 8,000 − 1,200 = 6,800; term ≥ 120,000 ÷ 6,800."
+    },
+    {
+     "pt": "Exemplo resolvido: 120.000 ÷ 6.800 ≈ 17,6; com 18 meses, parcela = 6.666,67 + 1.200 = R$ 7.866,67. Digite 18.",
+     "en": "Worked example: 120,000 ÷ 6,800 ≈ 17.6; with 18 months, instalment = 6,666.67 + 1,200 = R$ 7,866.67. Type 18."
+    }
+   ],
+   "regra": {
+    "pt": "Prazo maior alivia a parcela e aumenta o total de juros. Na DRE vão só os juros.",
+    "en": "A longer term eases the instalment and raises total interest. Only interest goes to the income statement."
+   }
+  },
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "O banco oferece a mesma dívida (**R$ 120 mil**, **12 meses**, **1% ao mês**) em **Price**, com parcela fixa. Qual a **parcela**?",
+     "en": "The bank offers the same debt (**R$ 120k**, **12 months**, **1% a month**) on the **Price** table, with a fixed instalment. What is the **instalment**?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 10661.854641,
+    "tol": 1,
+    "casas": 2,
+    "erros": [
+     {
+      "valor": 11200.0,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Essa é a primeira parcela da SAC. Na Price a parcela é igual todo mês, e menor no começo.",
+       "en": "That's the first SAC instalment. In Price the instalment is the same every month, and lower at first."
+      }
+     },
+     {
+      "valor": 10000,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Assim não há juros. A Price embute os juros na parcela fixa.",
+       "en": "That way there's no interest. Price builds interest into the fixed instalment."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "R$",
+     "en": "R$"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "A parcela fixa é aquela cujo valor presente, a 1% ao mês, dá exatamente os R$ 120 mil.",
+     "en": "The fixed instalment is the one whose present value, at 1% a month, comes to exactly R$ 120k."
+    },
+    {
+     "pt": "Fórmula: parcela = principal × i ÷ (1 − (1 + i)^−n).",
+     "en": "Formula: instalment = principal × i ÷ (1 − (1 + i)^−n)."
+    },
+    {
+     "pt": "Exemplo resolvido: 120.000 × 0,01 ÷ (1 − 1,01^−12) ≈ R$ 10.661,85.",
+     "en": "Worked example: 120,000 × 0.01 ÷ (1 − 1.01^−12) ≈ R$ 10,661.85."
+    }
+   ],
+   "regra": {
+    "pt": "Price: parcela = P × i ÷ (1 − (1 + i)^−n). Parcela igual, juros caindo e amortização crescendo ao longo do tempo.",
+    "en": "Price: instalment = P × i ÷ (1 − (1 + i)^−n). The same instalment, interest falling and repayment growing over time."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "Pergunta do comitê: entre a SAC e a Price do mesmo empréstimo (R$ 120 mil, 12 meses, 1% ao mês), qual paga **menos juros no total**, e por quê?",
+    "en": "Committee question: between the SAC and the Price for the same loan (R$ 120k, 12 months, 1% a month), which pays **less total interest**, and why?"
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "A SAC: devolve mais principal no começo, então os juros incidem sobre um saldo menor",
+      "en": "SAC: it returns more principal early, so interest applies to a smaller balance"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: R$ 7.800 de juros na SAC contra uns R$ 7.942 na Price. Em troca, a SAC aperta mais o caixa no começo.",
+      "en": "Right: R$ 7,800 of interest in SAC against about R$ 7,942 in Price. In exchange, SAC squeezes cash harder at first."
+     }
+    },
+    {
+     "texto": {
+      "pt": "A Price, porque a parcela é menor",
+      "en": "Price, because the instalment is lower"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "A parcela é menor no começo porque devolve menos principal, e os juros incidem por mais tempo.",
+      "en": "The instalment is lower at first because it returns less principal, and interest applies for longer."
+     }
+    },
+    {
+     "texto": {
+      "pt": "As duas pagam o mesmo, porque a taxa é igual",
+      "en": "Both pay the same, because the rate is the same"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Mesma taxa, saldos diferentes ao longo do tempo: juros diferentes.",
+      "en": "Same rate, different balances over time: different interest."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "Os juros de cada mês dependem do saldo devedor.",
+    "en": "Each month's interest depends on the outstanding balance."
+   },
+   {
+    "pt": "Em qual tabela o saldo cai mais rápido no começo?",
+    "en": "In which table does the balance fall faster at first?"
+   },
+   {
+    "pt": "Exemplo resolvido: SAC devolve 10.000 por mês desde o início; a Price devolve uns 9.462 no mês 1. O saldo da SAC é sempre menor, e os juros também.",
+    "en": "Worked example: SAC repays 10,000 a month from the start; Price repays about 9,462 in month 1. The SAC balance is always lower, and so is the interest."
+   }
+  ],
+  "regra": {
+   "pt": "A escolha entre SAC e Price é sobre o caixa: a SAC paga menos juros e pesa mais no começo; a Price distribui o peso e custa um pouco mais.",
+   "en": "Choosing SAC or Price is about cash: SAC pays less interest and weighs more at first; Price spreads the weight and costs a little more."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "fox",
+   "pergunta": {
+    "pt": "Uma parcela de R$ 11.200 tem R$ 1.200 de juros e R$ 10.000 de amortização. O que entra na DRE?",
+    "en": "An R$ 11,200 instalment has R$ 1,200 of interest and R$ 10,000 of repayment. What goes on the income statement?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Só os R$ 1.200 de juros",
+       "en": "Only the R$ 1,200 of interest"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: a amortização reduz a dívida.",
+       "en": "Right: repayment reduces the debt."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Os R$ 11.200",
+       "en": "The R$ 11,200"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "A amortização não é despesa.",
+       "en": "Repayment isn't an expense."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Parcela = juros sobre o saldo + amortização; saldo novo = saldo − amortização. SAC: amortização constante, parcela caindo, menos juros no total. Price: parcela fixa = P × i ÷ (1 − (1 + i)^−n). Na DRE só os juros; a amortização sai do caixa e reduz a dívida.",
+  "en": "Instalment = interest on the balance + repayment; new balance = balance − repayment. SAC: constant repayment, falling instalment, less total interest. Price: fixed instalment = P × i ÷ (1 − (1 + i)^−n). Only interest goes on the income statement; repayment leaves cash and reduces debt."
+ }
+}

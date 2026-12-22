@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https://*.goatcounter.com; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; connect-src 'self' https://*.goatcounter.com">
+<title>Como projetar receita: volume × preço · Fox.fin</title>
+<meta name="description" content="Aprenda a projetar receita com visitantes, conversão e tíquete, preço médio ponderado pelo mix e índice de sazonalidade, numa planilha fictícia.">
+<link rel="canonical" href="https://yucavalcante.com/fox-fin/aulas/como-projetar-receita/">
+<meta name="theme-color" content="#1F4D3F">
+<link rel="icon" href="../../img/favicon-48.png" type="image/png">
+<link rel="icon" href="../../img/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Como projetar receita: volume × preço">
+<meta property="og:description" content="Aprenda a projetar receita com visitantes, conversão e tíquete, preço médio ponderado pelo mix e índice de sazonalidade, numa planilha fictícia.">
+<meta property="og:url" content="https://yucavalcante.com/fox-fin/aulas/como-projetar-receita/">
+<meta property="og:image" content="https://yucavalcante.com/fox-fin/img/og.png">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../css/aula.css?v=1">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Como projetar receita: volume × preço",
+  "description": "Aprenda a projetar receita com visitantes, conversão e tíquete, preço médio ponderado pelo mix e índice de sazonalidade, numa planilha fictícia.",
+  "url": "https://yucavalcante.com/fox-fin/aulas/como-projetar-receita/",
+  "inLanguage": "pt-BR",
+  "isAccessibleForFree": true,
+  "learningResourceType": [
+   "Lesson",
+   "Game"
+  ],
+  "educationalLevel": "Iniciante",
+  "teaches": [
+   "Conversão",
+   "Tíquete médio",
+   "Mix",
+   "Índice de sazonalidade"
+  ],
+  "image": "https://yucavalcante.com/fox-fin/img/og.png",
+  "isPartOf": {
+   "@type": "Course",
+   "name": "Curso de modelagem financeira grátis · Fox.fin",
+   "url": "https://yucavalcante.com/fox-fin/",
+   "provider": {
+    "@type": "Organization",
+    "name": "Code Fauna",
+    "url": "https://yucavalcante.com/code-fauna/"
+   }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Code Fauna",
+    "item": "https://yucavalcante.com/code-fauna/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Fox.fin",
+    "item": "https://yucavalcante.com/fox-fin/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 3,
+    "name": "Como projetar receita",
+    "item": "https://yucavalcante.com/fox-fin/aulas/como-projetar-receita/"
+   }
+  ]
+ }
+]
+</script>
+<script src="/code-fauna/js/medicao.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#aula">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="topo-in">
+    <a class="voltar-cf" href="/code-fauna/" aria-label="Voltar para a Code Fauna"><span aria-hidden="true">&lt; Code Fauna</span></a>
+    <a class="marca" href="../../"><img src="../../img/icone.svg" alt="" width="32" height="32"><span>Fox<em>.fin</em></span></a>
+    <a class="b-jogar" href="../../#/licao/volume-vezes-preco">Praticar no jogo</a>
+  </div>
+</header>
+<main id="aula">
+  <article class="folha">
+    <nav class="trilha" aria-label="Você está em"><a href="../../">Fox.fin</a> › <a href="../../ementa/#ementa">Mundo 06 · <span lang="en">Revenue</span></a></nav>
+    <p class="rotulo">Aula grátis · Mundo 06 · Volume, preço, mix, sazonalidade e churn</p>
+    <h1>Como projetar receita: volume × preço</h1>
+    <p class="lead">Aprenda a projetar receita com visitantes, conversão e tíquete, preço médio ponderado pelo mix e índice de sazonalidade, numa planilha fictícia.</p>
+    <p><a class="cta" href="../../#/licao/volume-vezes-preco">Praticar esta aula jogando: “Volume vezes preço”</a></p>
+
+    <section aria-labelledby="t-ideia">
+      <h2 id="t-ideia">A ideia</h2>
+      <p>Uma projeção de receita boa é feita de <strong>motores</strong>: quantas pessoas passam (volume), quantas compram (conversão) e quanto cada uma gasta (tíquete). <strong>Receita = volume × conversão × tíquete</strong>.</p>
+      <p>Quando há produtos diferentes, o preço médio é <strong>ponderado pelo mix</strong>. E os meses não são iguais: um <strong>índice de sazonalidade</strong> diz quanto cada mês vende em relação à média.</p>
+    </section>
+
+    <section aria-labelledby="t-termos">
+      <h2 id="t-termos">Palavras desta aula</h2>
+      <dl class="termos">
+        <div class="termo"><dt>Conversão</dt><dd><p>A parte dos visitantes que compra alguma coisa.</p><p class="ex"><span>No dia a dia:</span> De cada 10 pessoas que entram na loja, 3 levam algo: 30%.</p><p class="ex"><span>No Instituto Meridian:</span> 25% dos 40 mil visitantes da Praça Aurora fazem um pedido.</p></dd></div>
+        <div class="termo"><dt>Tíquete médio</dt><dd><p>Quanto, em média, cada compra deixa no caixa.</p><p class="ex"><span>No dia a dia:</span> A conta média de uma mesa no restaurante.</p><p class="ex"><span>No Instituto Meridian:</span> R$ 32 por pedido na praça de alimentação.</p></dd></div>
+        <div class="termo"><dt>Mix</dt><dd><p>A proporção de cada produto nas vendas. Muda o preço médio.</p><p class="ex"><span>No dia a dia:</span> Numa sorveteria, quantos pedem casquinha e quantos pedem taça.</p><p class="ex"><span>No Instituto Meridian:</span> 70% lanches de R$ 30 e 30% sobremesas de R$ 12.</p></dd></div>
+        <div class="termo"><dt>Índice de sazonalidade</dt><dd><p>Quanto um mês vende em relação à média do ano (média = 1).</p><p class="ex"><span>No dia a dia:</span> Dezembro no shopping vende mais; fevereiro, menos.</p><p class="ex"><span>No Instituto Meridian:</span> Índice 1,5 em dezembro: 50% acima de um mês médio.</p></dd></div>
+      </dl>
+    </section>
+
+    <section aria-labelledby="t-ex">
+      <h2 id="t-ex">Exemplo resolvido</h2>
+      <p>Uma sorveteria recebe <strong>8.000 visitantes por mês</strong>, converte <strong>30%</strong> e tem tíquete de <strong>R$ 15</strong>.</p>
+      <ol>
+        <li>Pedidos = 8.000 × 30% = <strong>2.400</strong>.</li>
+        <li>Receita = 2.400 × 15 = <strong>R$ 36.000 por mês</strong>.</li>
+        <li>Em janeiro, com índice <strong>1,4</strong>, a receita esperada é 36.000 × 1,4 = <strong>R$ 50.400</strong>.</li>
+      </ol>
+      <p class="conclusao">Cada motor é uma premissa que alguém pode justificar e testar. “Receita de R$ 36 mil” sozinha não pode.</p>
+    </section>
+
+    <section class="diario" aria-labelledby="t-diario">
+      <h2 id="t-diario">Para levar no caderno</h2>
+      <p class="regra">Receita = volume × conversão × tíquete, cada motor numa entrada com fonte. Preço médio é ponderado pelo mix. Mês = média anual × índice de sazonalidade (índices somam 12). Preço e volume se multiplicam: (1 + Δp) × (1 + Δv) − 1.</p>
+      <ul>
+        <li>Receita = volume × conversão × tíquete. Cada motor fica numa entrada própria, com fonte.</li>
+        <li>Preço médio se pondera pelo mix. Uma mudança no mix mexe na receita mesmo sem mexer em preço.</li>
+        <li>Os índices de sazonalidade dos 12 meses somam 12 (média 1): assim o ano fecha com o total anual.</li>
+        <li>Variações de preço e de volume se multiplicam, não se somam: (1 + Δpreço) × (1 + Δvolume) − 1.</li>
+      </ul>
+    </section>
+
+    <section class="pratique" aria-labelledby="t-prat">
+      <h2 id="t-prat">Agora, na prática</h2>
+      <p>No jogo, antes de cada simulação você faz uma previsão e diz o quanto tem certeza. Depois mexe na bancada, compara com o que previu e resolve um caso novo sem ajuda. Grátis, sem instalar nada e sem precisar de conta.</p>
+      <p><a class="cta" href="../../#/licao/volume-vezes-preco">Jogar “Volume vezes preço”</a> <a class="cta fantasma" href="../../">Ver o mapa do jogo</a></p>
+    </section>
+
+    <details class="em-ingles" lang="en">
+      <summary>In English: How to project revenue: volume × price</summary>
+      <div>
+        <p>Learn to project revenue from visitors, conversion and ticket size, with a mix-weighted average price and a seasonality index, in a fictional sheet.</p>
+        <p>A good revenue projection is made of <strong>drivers</strong>: how many people walk by (volume), how many buy (conversion) and how much each spends (ticket). <strong>Revenue = volume × conversion × ticket</strong>.</p>
+        <p>When there are different products, the average price is <strong>weighted by the mix</strong>. And months aren&#x27;t equal: a <strong>seasonality index</strong> says how much each month sells compared with the average.</p>
+        <p class="regra">Revenue = volume × conversion × ticket, each driver in an input with a source. The average price is weighted by the mix. Month = annual average × seasonality index (indices add to 12). Price and volume multiply: (1 + Δp) × (1 + Δv) − 1.</p>
+        <p><a href="../../?lang=en#/licao/volume-vezes-preco">Practise it in the game</a></p>
+      </div>
+    </details>
+
+    <nav class="outras" aria-labelledby="t-outras">
+      <h2 id="t-outras">Outras aulas do Fox.fin</h2>
+      <ol>
+        <li><a href="../o-que-e-modelo-financeiro/">Mundo 01 · O que é modelo financeiro</a></li>
+        <li><a href="../unidades-e-periodos-em-modelos-financeiros/">Mundo 01 · Unidades e períodos em planilhas</a></li>
+        <li><a href="../formulas-e-referencias-em-planilhas/">Mundo 02 · Fórmulas e referências em planilhas</a></li>
+        <li><a href="../checagens-em-planilhas-financeiras/">Mundo 02 · Checagens em planilhas financeiras</a></li>
+        <li><a href="../juros-simples-e-compostos/">Mundo 03 · Juros simples e compostos</a></li>
+        <li><a href="../vpl-e-tir/">Mundo 03 · VPL e TIR, valor presente líquido</a></li>
+        <li><a href="../juros-reais-e-nominais/">Mundo 04 · Juros reais e nominais, inflação</a></li>
+        <li><a href="../taxa-equivalente-mensal-anual-e-cambio/">Mundo 04 · Taxa equivalente mensal e anual</a></li>
+        <li><a href="../regime-de-competencia-e-caixa/">Mundo 05 · Competência e caixa</a></li>
+        <li><a href="../balanco-patrimonial-ativo-passivo/">Mundo 05 · Balanço patrimonial</a></li>
+        <li aria-current="page"><span>Mundo 06 · Como projetar receita</span></li>
+        <li><a href="../churn-e-receita-recorrente/">Mundo 06 · Churn e receita recorrente</a></li>
+        <li><a href="../custo-fixo-variavel-margem-de-contribuicao/">Mundo 07 · Custo fixo, variável e margem</a></li>
+        <li><a href="../ponto-de-equilibrio-como-calcular/">Mundo 07 · Ponto de equilíbrio</a></li>
+        <li><a href="../ciclo-de-caixa-pmr-pme-pmp/">Mundo 08 · Ciclo de caixa</a></li>
+        <li><a href="../capital-de-giro-no-fluxo-de-caixa/">Mundo 08 · Capital de giro no fluxo de caixa</a></li>
+        <li><a href="../capex-e-depreciacao-linear/">Mundo 09 · CAPEX e depreciação linear</a></li>
+        <li><a href="../calendario-de-ativos-capex-manutencao/">Mundo 09 · Calendário de ativos e CAPEX de manutenção</a></li>
+        <li><a href="../tabela-sac-e-price-amortizacao/">Mundo 10 · Tabela SAC e Price</a></li>
+        <li><a href="../covenants-divida-liquida-ebitda/">Mundo 10 · Covenants</a></li>
+      </ol>
+      <p><a href="../../ementa/#ementa">Ver a ementa completa (16 mundos)</a></p>
+    </nav>
+  </article>
+</main>
+<footer class="rodape">
+  <p>Fox.fin faz parte da <a href="/code-fauna/">Code Fauna</a>: jogos educacionais gratuitos e open source. Conteúdo sob CC BY-NC-SA 4.0. Os casos e números são fictícios, para ensinar, e não são recomendação de investimento.</p>
+  <p><a href="/code-fauna/privacidade/">Privacidade</a> · <a href="/code-fauna/termos/">Termos de uso</a></p>
+</footer>
+</body>
+</html>

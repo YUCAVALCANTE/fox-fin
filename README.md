@@ -10,7 +10,7 @@ Curso de modelagem financeira e Excel grátis, em forma de jogo, da [Code Fauna]
 O Instituto Meridian recebe propostas de expansão de empresas fictícias. A raposa analista Fox acompanha você desde as premissas até a defesa de um modelo financeiro diante do comitê. Você aprende fazendo: prevê o resultado, mexe na planilha, confere com as checagens e leva a regra para o caderno do analista.
 
 - **20 mundos em 4 atos** (Fundamentos, Construção, Diagnóstico, Defesa), do primeiro modelo ao comitê de investimento.
-- **No ar agora: mundos 01 a 04** (8 missões): o que é um modelo financeiro, unidades e períodos, fórmulas auditáveis, checagens, juros compostos, valor presente, VPL e TIR, juros reais e nominais, taxa equivalente e câmbio. Os mundos 05 a 07 (contabilidade, receita e custos) formam o próximo lote do MVP.
+- **No ar agora: mundos 01 a 10** (20 missões): o que é um modelo financeiro, unidades e períodos, fórmulas auditáveis, checagens, juros compostos, VPL e TIR, juros reais e câmbio (Ato I), contabilidade e as três demonstrações, receita, custos e ponto de equilíbrio, capital de giro, CAPEX e depreciação, dívida e covenants (Ato II). Os mundos 11 a 20 e o projeto final chegam nos próximos lotes.
 - **Bancadas interativas:** uma planilha de verdade no navegador (entradas, fórmulas com referências, barra `fx`, "mostrar fórmulas" e checagens que acendem), um gráfico de juros simples × compostos, a linha do tempo do VPL com a taxa de desconto móvel e a comparação entre o atalho e a conta certa de taxas.
 - **Jornada no estilo Coral.py e Silk.web:** início com a Fox viva, XP, níveis (de Estágio a Voz no comitê), sequência de dias, conquistas, revisão espaçada (Leitner), diagnóstico "Já sei um pouco", sons que podem ser desligados e certificado com código de validação para quem entra com conta.
 - Casos, empresas e taxas são fictícios e datados. O jogo ensina método; não é recomendação de investimento nem consultoria tributária.
@@ -23,10 +23,10 @@ A referência oficial é o GDD conceitual, no hub da Code Fauna: [docs/gdd/fox-f
 | --- | --- |
 | `index.html`, `js/jogo/` | o jogo (HTML e módulos JavaScript, sem build) |
 | `ementa/` | página da ementa, **gerada** por `ferramentas/gerar_pagina.py` a partir de `ferramentas/conteudo.py` |
-| `conteudo/` | missões em JSON, **geradas** por `ferramentas/gerar_missoes.py` (as contas são conferidas por `assert`) |
+| `conteudo/` | missões em JSON, **geradas** por `ferramentas/gerar_missoes.py`, que junta os lotes `ferramentas/mundos_*.py` (as contas são conferidas por `assert`) |
 | `aulas/` | aulas abertas para busca, **geradas** por `ferramentas/gerar_aulas.py` |
-| `supabase/esquema.sql` | tabela `progresso_fin`, linha do certificado (sigla FFN, 8 missões) e métricas |
-| `testes/` | `e2e.js` (ementa), `jogo.mjs` (um navegador joga as 8 missões) e `acessibilidade.mjs` (axe, WCAG 2.2 AA) |
+| `supabase/esquema.sql` | tabela `progresso_fin`, linha do certificado (sigla FFN, mínimo = número de missões) e métricas |
+| `testes/` | `e2e.js` (ementa), `jogo.mjs` (um navegador joga todas as missões) e `acessibilidade.mjs` (axe, WCAG 2.2 AA) |
 
 ## Rodar localmente
 

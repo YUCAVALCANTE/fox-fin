@@ -1,0 +1,540 @@
+{
+ "id": "clientes-que-ficam",
+ "mundo": "06",
+ "quem": "fox",
+ "titulo": {
+  "pt": "Clientes que ficam",
+  "en": "Customers who stay"
+ },
+ "seo": {
+  "slug": "churn-e-receita-recorrente",
+  "titulo": {
+   "pt": "Churn e receita recorrente: aula grátis",
+   "en": "Churn and recurring revenue: free lesson"
+  },
+  "descricao": {
+   "pt": "Aprenda a projetar uma base de clientes com churn mensal, novos clientes e receita recorrente, e a converter churn mensal em anual sem errar.",
+   "en": "Learn to project a customer base with monthly churn, new customers and recurring revenue, and to turn monthly churn into annual churn correctly."
+  }
+ },
+ "abertura": {
+  "pt": "Na Sala das Vendas, a Fox desenha um balde com um furo no fundo: “Isto é uma academia. A torneira são os alunos novos. O furo é quem cancela. Se você só olha a torneira, a projeção mente”.",
+  "en": "In the Sales Room, Fox draws a bucket with a hole in the bottom: “This is a gym. The tap is new members. The hole is those who cancel. If you only look at the tap, the projection lies”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Em negócios de assinatura (academia, escola, software), a receita depende da **base de clientes**. A cada mês: **base nova = base anterior − cancelamentos + novos**.",
+    "en": "In subscription businesses (gyms, schools, software), revenue depends on the **customer base**. Each month: **new base = previous base − cancellations + new customers**."
+   },
+   {
+    "pt": "O **churn** é a parte da base que cancela por período. Como o churn age sobre uma base que vai diminuindo, ele **se compõe**: 5% ao mês não são 60% ao ano.",
+    "en": "**Churn** is the share of the base that cancels per period. Because churn acts on a shrinking base, it **compounds**: 5% a month isn't 60% a year."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Churn",
+     "en": "Churn"
+    },
+    "def": {
+     "pt": "A parte dos clientes que cancela em um período.",
+     "en": "The share of customers who cancel in a period."
+    },
+    "dia": {
+     "pt": "De 100 assinantes de uma revista, 3 cancelam por mês: churn de 3%.",
+     "en": "Of 100 magazine subscribers, 3 cancel a month: 3% churn."
+    },
+    "reserva": {
+     "pt": "A Academia Fôlego perde 5% dos alunos todo mês.",
+     "en": "Academia Fôlego loses 5% of its members every month."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Base de clientes",
+     "en": "Customer base"
+    },
+    "def": {
+     "pt": "Quantos clientes ativos existem no fim de cada período.",
+     "en": "How many active customers there are at the end of each period."
+    },
+    "dia": {
+     "pt": "Quantos alunos estão matriculados hoje.",
+     "en": "How many students are enrolled today."
+    },
+    "reserva": {
+     "pt": "1.000 alunos no começo do ano.",
+     "en": "1,000 members at the start of the year."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Receita recorrente (MRR)",
+     "en": "Recurring revenue (MRR)"
+    },
+    "def": {
+     "pt": "Receita mensal que se repete enquanto o cliente fica: base × mensalidade.",
+     "en": "Monthly revenue that repeats while the customer stays: base × fee."
+    },
+    "dia": {
+     "pt": "A conta do streaming que cai todo mês.",
+     "en": "The streaming bill that comes every month."
+    },
+    "reserva": {
+     "pt": "1.000 alunos × R$ 120 = R$ 120 mil por mês.",
+     "en": "1,000 members × R$ 120 = R$ 120k a month."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Um app de idiomas tem **2.000 assinantes**, churn de **4% ao mês** e ganha **60 assinantes novos** por mês.",
+    "en": "A language app has **2,000 subscribers**, **4% monthly** churn and gains **60 new subscribers** a month."
+   },
+   "passos": [
+    {
+     "pt": "Cancelam 2.000 × 4% = **80**.",
+     "en": "2,000 × 4% = **80** cancel."
+    },
+    {
+     "pt": "Base no fim do mês = 2.000 − 80 + 60 = **1.980**.",
+     "en": "Base at month end = 2,000 − 80 + 60 = **1,980**."
+    },
+    {
+     "pt": "Para a base ficar estável, os novos precisam repor o churn: 2.000 × 4% = **80 por mês**.",
+     "en": "For the base to stay stable, new customers must replace churn: 2,000 × 4% = **80 a month**."
+    }
+   ],
+   "conclusao": {
+    "pt": "Crescer com churn alto é encher um balde furado: a equipe de vendas corre só para ficar no lugar.",
+    "en": "Growing with high churn is filling a leaky bucket: the sales team runs just to stand still."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "500 clientes, churn de 10% ao mês, nenhum novo. Quantos ficam depois de 1 mês?",
+    "en": "500 customers, 10% monthly churn, no new ones. How many remain after 1 month?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "450",
+      "en": "450"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: saem 50.",
+      "en": "Right: 50 leave."
+     }
+    },
+    {
+     "texto": {
+      "pt": "490",
+      "en": "490"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "10% de 500 são 50, não 10.",
+      "en": "10% of 500 is 50, not 10."
+     }
+    },
+    {
+     "texto": {
+      "pt": "50",
+      "en": "50"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "50 são os que saem. Ficam 450.",
+      "en": "50 is who leaves. 450 remain."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "A Academia Fôlego tem **1.000 alunos** e churn de **5% ao mês**. Sem nenhum aluno novo, quantos ficam depois de **1 mês**?",
+     "en": "Academia Fôlego has **1,000 members** and **5% monthly** churn. With no new members, how many remain after **1 month**?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 950,
+    "tol": 0.5,
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 50,
+      "tol": 0.5,
+      "fb": {
+       "pt": "50 são os que cancelam. Quantos ficam?",
+       "en": "50 is who cancels. How many remain?"
+      }
+     },
+     {
+      "valor": 995,
+      "tol": 0.5,
+      "fb": {
+       "pt": "5% de 1.000 são 50, não 5.",
+       "en": "5% of 1,000 is 50, not 5."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "alunos",
+     "en": "members"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Quantos cancelam? 1.000 × 5%.",
+     "en": "How many cancel? 1,000 × 5%."
+    },
+    {
+     "pt": "Base nova = base − cancelamentos.",
+     "en": "New base = base − cancellations."
+    },
+    {
+     "pt": "Exemplo resolvido: 1.000 × 5% = 50; 1.000 − 50 = 950.",
+     "en": "Worked example: 1,000 × 5% = 50; 1,000 − 50 = 950."
+    }
+   ],
+   "regra": {
+    "pt": "Base nova = base anterior × (1 − churn) + novos.",
+    "en": "New base = previous base × (1 − churn) + new customers."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "Calculei: 5% ao mês dá **60% de alunos perdidos** no ano. E com 40 alunos novos por mês, a base cresce, certo?",
+     "en": "I worked it out: 5% a month means **60% of members lost** in the year. And with 40 new members a month, the base grows, right?"
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Com 1.000 alunos, churn de 5% ao mês e 40 novos por mês, em 6 meses a base…",
+     "en": "With 1,000 members, 5% monthly churn and 40 new a month, in 6 months the base…"
+    },
+    "opcoes": [
+     {
+      "pt": "Cresce",
+      "en": "Grows"
+     },
+     {
+      "pt": "Diminui",
+      "en": "Shrinks"
+     },
+     {
+      "pt": "Fica igual",
+      "en": "Stays the same"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "Saem 50 por mês no começo e entram só 40: a base encolhe até uns 947 em 6 meses. Para ficar estável, precisa de 50 novos por mês (1.000 × 5%).",
+     "en": "50 leave a month at the start and only 40 come in: the base shrinks to about 947 in 6 months. To stay stable, it needs 50 new a month (1,000 × 5%)."
+    }
+   },
+   "bancada": {
+    "tipo": "planilha",
+    "titulo": {
+     "pt": "Base de alunos da Academia Fôlego",
+     "en": "Academia Fôlego's member base"
+    },
+    "instrucao": {
+     "pt": "Mude **só os alunos novos por mês** até a base do mês 6 ficar entre 1.000 e 1.010: nem encolher, nem prometer demais.",
+     "en": "Change **only new members per month** until the month-6 base is between 1,000 and 1,010: no shrinking, no overpromising."
+    },
+    "celulas": [
+     {
+      "ref": "B2",
+      "rotulo": {
+       "pt": "Alunos no início",
+       "en": "Members at the start"
+      },
+      "fmt": "int",
+      "valor": 1000,
+      "entrada": true
+     },
+     {
+      "ref": "B3",
+      "rotulo": {
+       "pt": "Churn mensal",
+       "en": "Monthly churn"
+      },
+      "fmt": "pct",
+      "valor": 0.05,
+      "entrada": true
+     },
+     {
+      "ref": "B4",
+      "rotulo": {
+       "pt": "Alunos novos por mês",
+       "en": "New members per month"
+      },
+      "fmt": "int",
+      "valor": 40,
+      "entrada": true
+     },
+     {
+      "ref": "B5",
+      "rotulo": {
+       "pt": "Base no mês 1",
+       "en": "Base in month 1"
+      },
+      "fmt": "num",
+      "formula": "=B2*(1-B3)+B4"
+     },
+     {
+      "ref": "B6",
+      "rotulo": {
+       "pt": "Base no mês 2",
+       "en": "Base in month 2"
+      },
+      "fmt": "num",
+      "formula": "=B5*(1-B3)+B4"
+     },
+     {
+      "ref": "B7",
+      "rotulo": {
+       "pt": "Base no mês 3",
+       "en": "Base in month 3"
+      },
+      "fmt": "num",
+      "formula": "=B6*(1-B3)+B4"
+     },
+     {
+      "ref": "B8",
+      "rotulo": {
+       "pt": "Base no mês 4",
+       "en": "Base in month 4"
+      },
+      "fmt": "num",
+      "formula": "=B7*(1-B3)+B4"
+     },
+     {
+      "ref": "B9",
+      "rotulo": {
+       "pt": "Base no mês 5",
+       "en": "Base in month 5"
+      },
+      "fmt": "num",
+      "formula": "=B8*(1-B3)+B4"
+     },
+     {
+      "ref": "B10",
+      "rotulo": {
+       "pt": "Base no mês 6",
+       "en": "Base in month 6"
+      },
+      "fmt": "num",
+      "formula": "=B9*(1-B3)+B4"
+     }
+    ],
+    "editaveis": [
+     "B4"
+    ],
+    "saida": "B10",
+    "meta": {
+     "tipo": "alvo",
+     "celula": "B10",
+     "min": 1000,
+     "max": 1010
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "numero",
+    "valor": 45.963991,
+    "tol": 0.1,
+    "casas": 1,
+    "erros": [
+     {
+      "valor": 60,
+      "tol": 0.1,
+      "fb": {
+       "pt": "Esse é o atalho 5% × 12. Cada mês tira 5% de uma base menor: 1 − 0,95¹².",
+       "en": "That's the 5% × 12 shortcut. Each month takes 5% of a smaller base: 1 − 0.95¹²."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "% da base inicial",
+     "en": "% of the starting base"
+    },
+    "pergunta": {
+     "pt": "Agora a conta do Tino: sem alunos novos, que **porcentagem** dos 1.000 iniciais teria saído depois de 12 meses?",
+     "en": "Now Tino's sum: with no new members, what **percentage** of the original 1,000 would have left after 12 months?"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Para a base ficar parada, os novos repõem quem sai: base × churn.",
+     "en": "For the base to hold still, new members replace those who leave: base × churn."
+    },
+    {
+     "pt": "Sem novos, depois de 12 meses ficam 1.000 × 0,95¹² alunos.",
+     "en": "With no new members, after 12 months 1,000 × 0.95¹² members remain."
+    },
+    {
+     "pt": "Exemplo resolvido: 50 novos por mês mantêm a base em 1.000. Sem novos, 0,95¹² ≈ 0,540: saem 46,0%, não 60%.",
+     "en": "Worked example: 50 new a month keep the base at 1,000. With none, 0.95¹² ≈ 0.540: 46.0% leave, not 60%."
+    }
+   ],
+   "regra": {
+    "pt": "Churn se compõe como juros: perda em n meses = 1 − (1 − churn)ⁿ. Para manter a base, novos = base × churn.",
+    "en": "Churn compounds like interest: loss over n months = 1 − (1 − churn)ⁿ. To hold the base, new = base × churn."
+   }
+  },
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "Um cliente do instituto diz que o churn dele é **3% ao mês**. Qual o **churn anual** equivalente?",
+     "en": "An institute client says their churn is **3% a month**. What is the equivalent **annual churn**?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 30.615764,
+    "tol": 0.1,
+    "casas": 1,
+    "erros": [
+     {
+      "valor": 36,
+      "tol": 0.1,
+      "fb": {
+       "pt": "Isso é 3% × 12. A cada mês, 3% de uma base menor: 1 − 0,97¹².",
+       "en": "That's 3% × 12. Each month, 3% of a smaller base: 1 − 0.97¹²."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "% ao ano",
+     "en": "% a year"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Quanto da base fica depois de 1 mês? E de 12?",
+     "en": "How much of the base remains after 1 month? After 12?"
+    },
+    {
+     "pt": "Fica 0,97¹² da base. O churn anual é o que falta para 1.",
+     "en": "0.97¹² of the base remains. Annual churn is what's missing to reach 1."
+    },
+    {
+     "pt": "Exemplo resolvido: 0,97¹² ≈ 0,694; 1 − 0,694 = 30,6% ao ano.",
+     "en": "Worked example: 0.97¹² ≈ 0.694; 1 − 0.694 = 30.6% a year."
+    }
+   ],
+   "regra": {
+    "pt": "Churn anual = 1 − (1 − churn mensal)¹². Nunca × 12.",
+    "en": "Annual churn = 1 − (1 − monthly churn)¹². Never × 12."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "Caso do comitê: um **software por assinatura** tem receita recorrente de **R$ 200 mil por mês**. Perde **2%** dela por cancelamentos e ganha **1%** com clientes que aumentam o plano. Qual a receita recorrente do **mês seguinte**?",
+    "en": "Committee case: a **subscription software** has recurring revenue of **R$ 200k a month**. It loses **2%** to cancellations and gains **1%** from customers upgrading. What is **next month's** recurring revenue?"
+   }
+  ],
+  "resposta": {
+   "tipo": "numero",
+   "valor": 198000.0,
+   "tol": 0.5,
+   "casas": 0,
+   "erros": [
+    {
+     "valor": 202000,
+     "tol": 0.5,
+     "fb": {
+      "pt": "Os cancelamentos tiram 2% e as ampliações somam 1%: a receita cai.",
+      "en": "Cancellations take 2% and upgrades add 1%: revenue falls."
+     }
+    },
+    {
+     "valor": 196000,
+     "tol": 0.5,
+     "fb": {
+      "pt": "Faltou somar o 1% de clientes que aumentaram o plano.",
+      "en": "You left out the 1% from customers who upgraded."
+     }
+    }
+   ],
+   "unidade": {
+    "pt": "R$ por mês",
+    "en": "R$ per month"
+   }
+  },
+  "pistas": [
+   {
+    "pt": "Comece dos R$ 200 mil, tire o que cancelou e some a ampliação.",
+    "en": "Start from R$ 200k, take off what cancelled and add the upgrades."
+   },
+   {
+    "pt": "200.000 × (1 − 2% + 1%).",
+    "en": "200,000 × (1 − 2% + 1%)."
+   },
+   {
+    "pt": "Exemplo resolvido: 200.000 × 0,99 = R$ 198.000.",
+    "en": "Worked example: 200,000 × 0.99 = R$ 198,000."
+   }
+  ],
+  "regra": {
+   "pt": "Receita recorrente nova = anterior − cancelamentos + ampliações + novos clientes. Cada parte é uma premissa própria.",
+   "en": "New recurring revenue = previous − cancellations + upgrades + new customers. Each part is its own assumption."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "fox",
+   "pergunta": {
+    "pt": "Churn de 4% ao mês. Para estimar o churn anual, o Tino fez 4% × 12 = 48%. O que você diz?",
+    "en": "4% monthly churn. To estimate annual churn, Tino did 4% × 12 = 48%. What do you say?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Exagera: o churn se compõe, 1 − 0,96¹² ≈ 38,7%",
+       "en": "It overstates: churn compounds, 1 − 0.96¹² ≈ 38.7%"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: cada mês perde 4% de uma base menor.",
+       "en": "Right: each month loses 4% of a smaller base."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Está certo",
+       "en": "It's right"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "× 12 trata a base como se não diminuísse.",
+       "en": "× 12 treats the base as if it didn't shrink."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Base nova = base × (1 − churn) + novos. Para a base ficar estável, novos = base × churn. Churn se compõe: perda em n meses = 1 − (1 − churn)ⁿ, nunca × n. Receita recorrente = base × mensalidade, com cancelamentos, ampliações e novos separados.",
+  "en": "New base = base × (1 − churn) + new. For a stable base, new = base × churn. Churn compounds: loss over n months = 1 − (1 − churn)ⁿ, never × n. Recurring revenue = base × fee, with cancellations, upgrades and new customers kept apart."
+ }
+}

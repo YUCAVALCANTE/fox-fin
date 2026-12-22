@@ -1,0 +1,586 @@
+{
+ "id": "o-ciclo-de-caixa",
+ "mundo": "08",
+ "quem": "fox",
+ "titulo": {
+  "pt": "O ciclo do caixa",
+  "en": "The cash cycle"
+ },
+ "seo": {
+  "slug": "ciclo-de-caixa-pmr-pme-pmp",
+  "titulo": {
+   "pt": "Ciclo de caixa: PMR, PME e PMP",
+   "en": "Cash cycle: DSO, DIO and DPO"
+  },
+  "descricao": {
+   "pt": "Aprenda a calcular o ciclo de caixa e a necessidade de capital de giro com prazos de clientes, estoque e fornecedores, e por que crescer consome caixa.",
+   "en": "Learn to work out the cash cycle and working capital needs from customer, inventory and supplier days, and why growth consumes cash."
+  }
+ },
+ "abertura": {
+  "pt": "A Sala do Giro tem um relógio de parede com três ponteiros pintados à mão: estoque, clientes, fornecedores. A Fox dá corda: “O dinheiro de uma empresa passa um tempo preso antes de voltar. Medir esse tempo é medir quanto caixa a operação come”.",
+  "en": "The Turnover Room has a wall clock with three hand-painted hands: inventory, customers, suppliers. Fox winds it up: “A company's money spends some time stuck before it comes back. Measuring that time is measuring how much cash the operation eats”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Uma distribuidora compra mercadoria, guarda no **estoque**, vende a prazo e só recebe depois. Enquanto isso, ela também deve aos **fornecedores**. O **capital de giro** é o dinheiro preso nesse caminho: **clientes + estoque − fornecedores**.",
+    "en": "A distributor buys goods, holds them in **inventory**, sells on credit and only gets paid later. Meanwhile, it also owes its **suppliers**. **Working capital** is the money stuck along the way: **receivables + inventory − payables**."
+   },
+   {
+    "pt": "Em dias: **ciclo de caixa = dias de estoque + dias a receber − dias a pagar**. Quanto mais longo o ciclo, mais caixa a operação precisa, e esse caixa cresce junto com as vendas.",
+    "en": "In days: **cash cycle = inventory days + receivable days − payable days**. The longer the cycle, the more cash the operation needs, and that cash grows with sales."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "PMR (dias a receber)",
+     "en": "DSO (days sales outstanding)"
+    },
+    "def": {
+     "pt": "Quantos dias, em média, os clientes levam para pagar.",
+     "en": "How many days, on average, customers take to pay."
+    },
+    "dia": {
+     "pt": "A loja que vende no cartão e recebe em 30 dias.",
+     "en": "The shop that sells on card and gets paid in 30 days."
+    },
+    "reserva": {
+     "pt": "A Rota Fresca recebe dos mercados em 45 dias.",
+     "en": "Rota Fresca gets paid by supermarkets in 45 days."
+    }
+   },
+   {
+    "termo": {
+     "pt": "PME (dias de estoque)",
+     "en": "DIO (days inventory outstanding)"
+    },
+    "def": {
+     "pt": "Quantos dias a mercadoria fica parada antes de ser vendida.",
+     "en": "How many days goods sit before being sold."
+    },
+    "dia": {
+     "pt": "As latas na despensa que você só abre no fim do mês.",
+     "en": "The tins in the pantry you only open at the end of the month."
+    },
+    "reserva": {
+     "pt": "30 dias de estoque na Rota Fresca.",
+     "en": "30 days of inventory at Rota Fresca."
+    }
+   },
+   {
+    "termo": {
+     "pt": "PMP (dias a pagar)",
+     "en": "DPO (days payables outstanding)"
+    },
+    "def": {
+     "pt": "Quantos dias a empresa leva para pagar os fornecedores.",
+     "en": "How many days the company takes to pay its suppliers."
+    },
+    "dia": {
+     "pt": "A fatura do cartão de crédito, que você paga semanas depois da compra.",
+     "en": "The credit card bill, which you pay weeks after buying."
+    },
+    "reserva": {
+     "pt": "A Rota Fresca paga os produtores em 20 dias.",
+     "en": "Rota Fresca pays its producers in 20 days."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Capital de giro",
+     "en": "Working capital"
+    },
+    "def": {
+     "pt": "Dinheiro preso na operação: clientes + estoque − fornecedores.",
+     "en": "Money tied up in operations: receivables + inventory − payables."
+    },
+    "dia": {
+     "pt": "O troco e o estoque que a barraca precisa antes de abrir.",
+     "en": "The change and stock a stall needs before opening."
+    },
+    "reserva": {
+     "pt": "R$ 510 mil presos na operação da Rota Fresca.",
+     "en": "R$ 510k tied up in Rota Fresca's operations."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Uma loja de roupas vende **R$ 720 mil por ano** e o custo das mercadorias é **R$ 360 mil**. Ela recebe em **30 dias**, guarda estoque por **60 dias** e paga em **30 dias**.",
+    "en": "A clothes shop sells **R$ 720k a year** and the cost of goods is **R$ 360k**. It gets paid in **30 days**, holds stock for **60 days** and pays in **30 days**."
+   },
+   "passos": [
+    {
+     "pt": "Clientes = 720.000 ÷ 360 × 30 = **R$ 60.000**.",
+     "en": "Receivables = 720,000 ÷ 360 × 30 = **R$ 60,000**."
+    },
+    {
+     "pt": "Estoque = 360.000 ÷ 360 × 60 = **R$ 60.000**; fornecedores = 360.000 ÷ 360 × 30 = **R$ 30.000**.",
+     "en": "Inventory = 360,000 ÷ 360 × 60 = **R$ 60,000**; payables = 360,000 ÷ 360 × 30 = **R$ 30,000**."
+    },
+    {
+     "pt": "Capital de giro = 60.000 + 60.000 − 30.000 = **R$ 90.000**. Ciclo = 60 + 30 − 30 = **60 dias**.",
+     "en": "Working capital = 60,000 + 60,000 − 30,000 = **R$ 90,000**. Cycle = 60 + 30 − 30 = **60 days**."
+    }
+   ],
+   "conclusao": {
+    "pt": "Clientes se medem pelas vendas; estoque e fornecedores, pelo custo das mercadorias. Misturar as bases é um erro comum.",
+    "en": "Receivables are measured against sales; inventory and payables, against cost of goods. Mixing the bases is a common mistake."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Uma empresa passa a pagar os fornecedores em 40 dias, em vez de 20. O capital de giro…",
+    "en": "A company starts paying suppliers in 40 days instead of 20. Working capital…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Diminui: os fornecedores financiam mais tempo da operação",
+      "en": "Falls: suppliers fund more of the operation's time"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: mais dias a pagar seguram o dinheiro mais tempo na empresa.",
+      "en": "Right: more payable days keep the money in the company longer."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Aumenta",
+      "en": "Rises"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Pagar mais tarde segura o caixa: o giro diminui.",
+      "en": "Paying later holds on to cash: working capital falls."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Não muda",
+      "en": "Doesn't change"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Fornecedores entram na conta com sinal de menos.",
+      "en": "Payables enter the calculation with a minus sign."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "A Rota Fresca guarda estoque por **30 dias**, recebe dos clientes em **45 dias** e paga os fornecedores em **20 dias**. Qual o **ciclo de caixa**, em dias?",
+     "en": "Rota Fresca holds stock for **30 days**, gets paid by customers in **45 days** and pays suppliers in **20 days**. What is the **cash cycle**, in days?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 55,
+    "tol": 0.5,
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 95,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Os dias a pagar entram com sinal de menos: os fornecedores financiam parte do ciclo.",
+       "en": "Payable days go in with a minus sign: suppliers fund part of the cycle."
+      }
+     },
+     {
+      "valor": 35,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Você tirou os dias a receber. Eles somam: o dinheiro demora a voltar.",
+       "en": "You subtracted receivable days. They add: the money takes time to come back."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "dias",
+     "en": "days"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "O dinheiro sai quando você paga o fornecedor e volta quando o cliente paga.",
+     "en": "Money leaves when you pay the supplier and returns when the customer pays."
+    },
+    {
+     "pt": "Ciclo = estoque + receber − pagar.",
+     "en": "Cycle = inventory + receivable − payable."
+    },
+    {
+     "pt": "Exemplo resolvido: 30 + 45 − 20 = 55 dias.",
+     "en": "Worked example: 30 + 45 − 20 = 55 days."
+    }
+   ],
+   "regra": {
+    "pt": "Ciclo de caixa = dias de estoque + dias a receber − dias a pagar.",
+    "en": "Cash cycle = inventory days + receivable days − payable days."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "O banco só empresta até **R$ 400 mil** de capital de giro para a Rota Fresca, e o giro está em R$ 510 mil. Vamos pedir para os clientes pagarem à vista?",
+     "en": "The bank will only lend up to **R$ 400k** of working capital to Rota Fresca, and working capital is R$ 510k. Shall we ask customers to pay upfront?"
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Sem mexer nos clientes, que alavanca baixa o capital de giro?",
+     "en": "Without touching customers, which lever lowers working capital?"
+    },
+    "opcoes": [
+     {
+      "pt": "Pagar os fornecedores mais tarde",
+      "en": "Paying suppliers later"
+     },
+     {
+      "pt": "Aumentar o estoque",
+      "en": "Increasing inventory"
+     },
+     {
+      "pt": "Vender mais",
+      "en": "Selling more"
+     }
+    ],
+    "certa": 0,
+    "explica": {
+     "pt": "Mais dias a pagar seguram o dinheiro na empresa. Mais estoque ou mais vendas aumentam o dinheiro preso.",
+     "en": "More payable days keep money in the company. More inventory or more sales increase the money tied up."
+    }
+   },
+   "bancada": {
+    "tipo": "planilha",
+    "titulo": {
+     "pt": "Capital de giro da Rota Fresca",
+     "en": "Rota Fresca's working capital"
+    },
+    "instrucao": {
+     "pt": "Negocie **só os dias a pagar** até o capital de giro ficar entre R$ 390 mil e R$ 400 mil.",
+     "en": "Negotiate **only payable days** until working capital is between R$ 390k and R$ 400k."
+    },
+    "celulas": [
+     {
+      "ref": "B2",
+      "rotulo": {
+       "pt": "Vendas do ano",
+       "en": "Sales for the year"
+      },
+      "fmt": "moeda",
+      "valor": 3600000,
+      "entrada": true
+     },
+     {
+      "ref": "B3",
+      "rotulo": {
+       "pt": "Custo das mercadorias do ano",
+       "en": "Cost of goods for the year"
+      },
+      "fmt": "moeda",
+      "valor": 2160000,
+      "entrada": true
+     },
+     {
+      "ref": "B4",
+      "rotulo": {
+       "pt": "Dias a receber (PMR)",
+       "en": "Receivable days (DSO)"
+      },
+      "fmt": "int",
+      "valor": 45,
+      "entrada": true
+     },
+     {
+      "ref": "B5",
+      "rotulo": {
+       "pt": "Dias de estoque (PME)",
+       "en": "Inventory days (DIO)"
+      },
+      "fmt": "int",
+      "valor": 30,
+      "entrada": true
+     },
+     {
+      "ref": "B6",
+      "rotulo": {
+       "pt": "Dias a pagar (PMP)",
+       "en": "Payable days (DPO)"
+      },
+      "fmt": "int",
+      "valor": 20,
+      "entrada": true
+     },
+     {
+      "ref": "B7",
+      "rotulo": {
+       "pt": "Clientes a receber",
+       "en": "Receivables"
+      },
+      "fmt": "moeda",
+      "formula": "=B2/360*B4"
+     },
+     {
+      "ref": "B8",
+      "rotulo": {
+       "pt": "Estoque",
+       "en": "Inventory"
+      },
+      "fmt": "moeda",
+      "formula": "=B3/360*B5"
+     },
+     {
+      "ref": "B9",
+      "rotulo": {
+       "pt": "Fornecedores a pagar",
+       "en": "Payables"
+      },
+      "fmt": "moeda",
+      "formula": "=B3/360*B6"
+     },
+     {
+      "ref": "B10",
+      "rotulo": {
+       "pt": "Capital de giro",
+       "en": "Working capital"
+      },
+      "fmt": "moeda",
+      "formula": "=B7+B8-B9"
+     }
+    ],
+    "editaveis": [
+     "B6"
+    ],
+    "saida": "B10",
+    "meta": {
+     "tipo": "alvo",
+     "celula": "B10",
+     "min": 390000,
+     "max": 400000
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Uns 39 dias a pagar resolvem a conta. Qual o cuidado antes de levar isso ao comitê?",
+     "en": "About 39 payable days solve the sum. What's the caveat before taking it to the committee?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Confirmar que os fornecedores aceitam o prazo, sem cobrar mais caro por ele",
+       "en": "Confirm suppliers accept the terms, without charging more for them"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. Prazo maior pode vir com preço maior ou desconto perdido. É uma premissa a justificar, não um botão.",
+       "en": "Right. Longer terms may come with a higher price or a lost discount. It's an assumption to justify, not a button."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Nenhum: é só mudar o número na planilha",
+       "en": "None: just change the number in the spreadsheet"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Mudar a planilha não convence o fornecedor.",
+       "en": "Changing the spreadsheet doesn't convince the supplier."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Atrasar os pagamentos sem avisar",
+       "en": "Pay late without telling anyone"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Atraso não é prazo negociado: gera multa e quebra a confiança.",
+       "en": "Late payment isn't negotiated terms: it brings penalties and breaks trust."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Cada dia a mais de prazo com fornecedor vale 2.160.000 ÷ 360 = R$ 6.000.",
+     "en": "Each extra day of supplier terms is worth 2,160,000 ÷ 360 = R$ 6,000."
+    },
+    {
+     "pt": "Faltam uns R$ 110 mil a R$ 120 mil para chegar à faixa.",
+     "en": "You need about R$ 110k to R$ 120k to reach the range."
+    },
+    {
+     "pt": "Exemplo resolvido: com 39 dias, fornecedores = 234.000 e o giro = 450.000 + 180.000 − 234.000 = R$ 396.000. Digite 39.",
+     "en": "Worked example: with 39 days, payables = 234,000 and working capital = 450,000 + 180,000 − 234,000 = R$ 396,000. Type 39."
+    }
+   ],
+   "regra": {
+    "pt": "Clientes se calculam sobre as vendas; estoque e fornecedores, sobre o custo das mercadorias. Cada prazo é uma premissa negociada.",
+    "en": "Receivables are based on sales; inventory and payables, on cost of goods. Each term is a negotiated assumption."
+   }
+  },
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "Com os prazos originais (giro de R$ 510 mil), a Rota Fresca planeja **crescer 20%** em vendas e custos. Quanto **caixa a mais** fica preso no capital de giro?",
+     "en": "With the original terms (R$ 510k of working capital), Rota Fresca plans to **grow 20%** in sales and costs. How much **extra cash** gets tied up in working capital?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 102000.0,
+    "tol": 0.5,
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 0,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Os prazos não mudam, mas os valores em reais crescem com as vendas.",
+       "en": "The terms don't change, but the amounts in reais grow with sales."
+      }
+     },
+     {
+      "valor": 612000,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Esse é o giro novo inteiro. A pergunta é quanto a mais.",
+       "en": "That's the whole new working capital. The question is how much extra."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "R$",
+     "en": "R$"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Com os mesmos prazos, cada item do giro cresce na mesma proporção das vendas.",
+     "en": "With the same terms, each working-capital item grows in proportion to sales."
+    },
+    {
+     "pt": "Giro novo = 510.000 × 1,2.",
+     "en": "New working capital = 510,000 × 1.2."
+    },
+    {
+     "pt": "Exemplo resolvido: 612.000 − 510.000 = R$ 102.000 a mais presos na operação.",
+     "en": "Worked example: 612,000 − 510,000 = R$ 102,000 more tied up in operations."
+    }
+   ],
+   "regra": {
+    "pt": "Crescer receita consome caixa: o capital de giro cresce junto com as vendas, antes do lucro virar dinheiro.",
+    "en": "Growing revenue consumes cash: working capital grows with sales, before profit turns into money."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "Caso do comitê: uma **operadora da Praça Aurora** recebe dos cartões em **30 dias**, guarda ingredientes por **5 dias** e paga os fornecedores em **25 dias**. Qual o **ciclo de caixa**?",
+    "en": "Committee case: a **Praça Aurora operator** gets paid by card companies in **30 days**, holds ingredients for **5 days** and pays suppliers in **25 days**. What is the **cash cycle**?"
+   }
+  ],
+  "resposta": {
+   "tipo": "numero",
+   "valor": 10,
+   "tol": 0.5,
+   "casas": 0,
+   "erros": [
+    {
+     "valor": 60,
+     "tol": 0.5,
+     "fb": {
+      "pt": "Os dias a pagar diminuem o ciclo.",
+      "en": "Payable days shorten the cycle."
+     }
+    },
+    {
+     "valor": 0,
+     "tol": 0.5,
+     "fb": {
+      "pt": "Confira: 5 + 30 − 25.",
+      "en": "Check: 5 + 30 − 25."
+     }
+    }
+   ],
+   "unidade": {
+    "pt": "dias",
+    "en": "days"
+   }
+  },
+  "pistas": [
+   {
+    "pt": "Mesma fórmula, negócio novo.",
+    "en": "Same formula, new business."
+   },
+   {
+    "pt": "Estoque + receber − pagar.",
+    "en": "Inventory + receivable − payable."
+   },
+   {
+    "pt": "Exemplo resolvido: 5 + 30 − 25 = 10 dias.",
+    "en": "Worked example: 5 + 30 − 25 = 10 days."
+   }
+  ],
+  "regra": {
+   "pt": "Restaurantes têm pouco estoque, mas o prazo do cartão pesa. O ciclo depende do negócio, não de uma regra geral.",
+   "en": "Restaurants hold little stock, but card terms weigh. The cycle depends on the business, not a general rule."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "fox",
+   "pergunta": {
+    "pt": "Uma empresa vende cada vez mais, o lucro sobe, mas o caixa aperta. Qual a explicação mais provável?",
+    "en": "A company sells more and more, profit rises, but cash gets tight. What's the most likely explanation?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "O capital de giro cresce com as vendas e prende caixa",
+       "en": "Working capital grows with sales and ties up cash"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: mais vendas a prazo e mais estoque antes do dinheiro voltar.",
+       "en": "Right: more credit sales and more stock before the money comes back."
+      }
+     },
+     {
+      "texto": {
+       "pt": "O lucro está errado",
+       "en": "Profit is wrong"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "O lucro pode estar certo; o caixa segue outro ritmo.",
+       "en": "Profit can be right; cash follows a different pace."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Capital de giro = clientes + estoque − fornecedores; ciclo de caixa = dias de estoque + dias a receber − dias a pagar. Clientes sobre as vendas; estoque e fornecedores sobre o custo das mercadorias. Com os mesmos prazos, o giro cresce com as vendas: crescer consome caixa.",
+  "en": "Working capital = receivables + inventory − payables; cash cycle = inventory days + receivable days − payable days. Receivables on sales; inventory and payables on cost of goods. With the same terms, working capital grows with sales: growth consumes cash."
+ }
+}

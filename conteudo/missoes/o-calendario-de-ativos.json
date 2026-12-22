@@ -1,0 +1,585 @@
+{
+ "id": "o-calendario-de-ativos",
+ "mundo": "09",
+ "quem": "vera",
+ "titulo": {
+  "pt": "O calendário de ativos",
+  "en": "The asset schedule"
+ },
+ "seo": {
+  "slug": "calendario-de-ativos-capex-manutencao",
+  "titulo": {
+   "pt": "Calendário de ativos e CAPEX de manutenção",
+   "en": "Asset schedule and maintenance CAPEX"
+  },
+  "descricao": {
+   "pt": "Aprenda a montar o calendário de ativos de um modelo: saldo inicial, CAPEX, depreciação e saldo final, com checagem e CAPEX de manutenção.",
+   "en": "Learn to build a model's asset schedule: opening balance, CAPEX, depreciation and closing balance, with a check and maintenance CAPEX."
+  }
+ },
+ "abertura": {
+  "pt": "Na parede do Almoxarifado há um quadro com colunas de anos e uma única regra escrita a giz: “começo + compras − desgaste = fim”. A Vera bate o giz na lousa: “Esse é o calendário de ativos. Se ele não fecha com o balanço, o modelo inteiro está torto”.",
+  "en": "On the Asset Store wall there's a board with year columns and a single rule in chalk: “start + purchases − wear = end”. Vera taps the chalk on the board: “That's the asset schedule. If it doesn't match the balance sheet, the whole model is crooked”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "O **calendário de ativos** acompanha o imobilizado período a período: **saldo inicial + CAPEX − depreciação = saldo final**. O saldo final de um ano é o inicial do seguinte.",
+    "en": "The **asset schedule** tracks fixed assets period by period: **opening balance + CAPEX − depreciation = closing balance**. One year's closing balance is the next year's opening."
+   },
+   {
+    "pt": "Há dois tipos de CAPEX: o de **expansão** (mais capacidade) e o de **manutenção** (repor o que se desgasta). No longo prazo, o de manutenção anda perto da depreciação; se ficar abaixo por anos, os ativos envelhecem.",
+    "en": "There are two kinds of CAPEX: **expansion** (more capacity) and **maintenance** (replacing what wears out). Over the long run, maintenance CAPEX stays close to depreciation; if it stays below for years, the assets age."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Imobilizado",
+     "en": "Fixed assets (PP&E)"
+    },
+    "def": {
+     "pt": "Bens físicos de uso duradouro: máquinas, móveis, reformas, veículos.",
+     "en": "Long-lived physical goods: machines, furniture, refits, vehicles."
+    },
+    "dia": {
+     "pt": "Os móveis e eletrodomésticos de uma casa.",
+     "en": "A home's furniture and appliances."
+    },
+    "reserva": {
+     "pt": "R$ 200 mil de equipamentos no início do ano.",
+     "en": "R$ 200k of equipment at the start of the year."
+    }
+   },
+   {
+    "termo": {
+     "pt": "CAPEX de manutenção",
+     "en": "Maintenance CAPEX"
+    },
+    "def": {
+     "pt": "Investimento para repor ativos que se desgastam, sem aumentar a capacidade.",
+     "en": "Investment to replace wearing assets, without increasing capacity."
+    },
+    "dia": {
+     "pt": "Trocar os pneus do carro.",
+     "en": "Replacing the car's tyres."
+    }
+   },
+   {
+    "termo": {
+     "pt": "CAPEX de expansão",
+     "en": "Expansion CAPEX"
+    },
+    "def": {
+     "pt": "Investimento que aumenta a capacidade: loja nova, máquina a mais.",
+     "en": "Investment that increases capacity: a new shop, an extra machine."
+    },
+    "dia": {
+     "pt": "Comprar um segundo carro para a família.",
+     "en": "Buying a second car for the family."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Amortização (de intangível)",
+     "en": "Amortisation (of intangibles)"
+    },
+    "def": {
+     "pt": "A “depreciação” de ativos sem corpo: software, licenças, marcas compradas.",
+     "en": "The “depreciation” of assets with no physical form: software, licences, bought brands."
+    },
+    "dia": {
+     "pt": "A licença de um programa paga por 3 anos.",
+     "en": "A programme licence paid for 3 years."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Uma padaria começa o ano com **R$ 80 mil** de equipamentos, compra **R$ 20 mil** e deprecia **R$ 15 mil**.",
+    "en": "A bakery starts the year with **R$ 80k** of equipment, buys **R$ 20k** and depreciates **R$ 15k**."
+   },
+   "passos": [
+    {
+     "pt": "Saldo final = 80.000 + 20.000 − 15.000 = **R$ 85.000**.",
+     "en": "Closing balance = 80,000 + 20,000 − 15,000 = **R$ 85,000**."
+    },
+    {
+     "pt": "No ano seguinte, começa com **R$ 85.000**.",
+     "en": "The next year starts at **R$ 85,000**."
+    },
+    {
+     "pt": "Checagem: o saldo final do calendário tem que ser igual ao imobilizado do balanço.",
+     "en": "Check: the schedule's closing balance must equal fixed assets on the balance sheet."
+    }
+   ],
+   "conclusao": {
+    "pt": "O calendário liga três demonstrações: CAPEX vem do fluxo de caixa, depreciação vai para a DRE e o saldo vai para o balanço.",
+    "en": "The schedule links three statements: CAPEX comes from the cash flow, depreciation goes to the income statement and the balance goes to the balance sheet."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Saldo inicial de R$ 50 mil, CAPEX de R$ 10 mil, depreciação de R$ 8 mil. O saldo final é…",
+    "en": "Opening balance R$ 50k, CAPEX R$ 10k, depreciation R$ 8k. The closing balance is…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "R$ 52 mil",
+      "en": "R$ 52k"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: 50 + 10 − 8.",
+      "en": "Right: 50 + 10 − 8."
+     }
+    },
+    {
+     "texto": {
+      "pt": "R$ 68 mil",
+      "en": "R$ 68k"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "A depreciação tira, não soma.",
+      "en": "Depreciation subtracts, it doesn't add."
+     }
+    },
+    {
+     "texto": {
+      "pt": "R$ 60 mil",
+      "en": "R$ 60k"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Faltou tirar a depreciação.",
+      "en": "Depreciation still needs taking off."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "O imobilizado da Rota Fresca começa o ano 1 com **R$ 200 mil**. No ano há **R$ 50 mil de CAPEX** e **R$ 30 mil de depreciação**. Qual o **saldo final** do ano 1?",
+     "en": "Rota Fresca's fixed assets start year 1 at **R$ 200k**. During the year there's **R$ 50k of CAPEX** and **R$ 30k of depreciation**. What is the year-1 **closing balance**?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 220000,
+    "tol": 0.5,
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 280000,
+      "tol": 0.5,
+      "fb": {
+       "pt": "A depreciação diminui o saldo.",
+       "en": "Depreciation reduces the balance."
+      }
+     },
+     {
+      "valor": 250000,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Faltou tirar a depreciação do ano.",
+       "en": "The year's depreciation still needs taking off."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "R$",
+     "en": "R$"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Começo + compras − desgaste.",
+     "en": "Start + purchases − wear."
+    },
+    {
+     "pt": "200.000 + 50.000 − 30.000.",
+     "en": "200,000 + 50,000 − 30,000."
+    },
+    {
+     "pt": "Exemplo resolvido: 200.000 + 50.000 − 30.000 = R$ 220.000.",
+     "en": "Worked example: 200,000 + 50,000 − 30,000 = R$ 220,000."
+    }
+   ],
+   "regra": {
+    "pt": "Saldo final = saldo inicial + CAPEX − depreciação. O final de um período é o inicial do seguinte.",
+    "en": "Closing balance = opening balance + CAPEX − depreciation. One period's closing is the next one's opening."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "Estendi o calendário para o ano 2, mas a checagem contra o balanço do contador acendeu.",
+     "en": "I extended the schedule to year 2, but the check against the accountant's balance sheet lit up."
+    }
+   ],
+   "dados": {
+    "legenda": {
+     "pt": "Relatório do contador · imobilizado da Rota Fresca, em R$",
+     "en": "Accountant's report · Rota Fresca's fixed assets, in R$"
+    },
+    "colunas": [
+     {
+      "pt": "ano",
+      "en": "year"
+     },
+     {
+      "pt": "CAPEX",
+      "en": "CAPEX"
+     },
+     {
+      "pt": "depreciação",
+      "en": "depreciation"
+     },
+     {
+      "pt": "saldo final",
+      "en": "closing balance"
+     }
+    ],
+    "linhas": [
+     [
+      "1",
+      50000,
+      30000,
+      220000
+     ],
+     [
+      "2",
+      40000,
+      34000,
+      226000
+     ]
+    ]
+   },
+   "previsao": {
+    "pergunta": {
+     "pt": "A checagem mostra **−9.000**. O que você suspeita?",
+     "en": "The check shows **−9,000**. What do you suspect?"
+    },
+    "opcoes": [
+     {
+      "pt": "CAPEX do ano 2 digitado a menos",
+      "en": "Year-2 CAPEX typed too low"
+     },
+     {
+      "pt": "Depreciação do ano 2 com dígitos trocados",
+      "en": "Year-2 depreciation with swapped digits"
+     },
+     {
+      "pt": "Saldo inicial errado",
+      "en": "Wrong opening balance"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "9.000 é 43.000 − 34.000: os dígitos 3 e 4 trocaram de lugar. Diferenças múltiplas de 9 costumam ser dígitos invertidos.",
+     "en": "9,000 is 43,000 − 34,000: the digits 3 and 4 swapped places. Gaps that are multiples of 9 often mean transposed digits."
+    }
+   },
+   "bancada": {
+    "tipo": "planilha",
+    "titulo": {
+     "pt": "Calendário de ativos da Rota Fresca",
+     "en": "Rota Fresca's asset schedule"
+    },
+    "instrucao": {
+     "pt": "Compare com o relatório e corrija a entrada errada até a checagem dar zero.",
+     "en": "Compare with the report and fix the wrong input until the check shows zero."
+    },
+    "celulas": [
+     {
+      "ref": "B2",
+      "rotulo": {
+       "pt": "Saldo inicial do ano 1",
+       "en": "Year 1 opening balance"
+      },
+      "fmt": "moeda",
+      "valor": 200000,
+      "entrada": true
+     },
+     {
+      "ref": "B3",
+      "rotulo": {
+       "pt": "CAPEX do ano 1",
+       "en": "Year 1 CAPEX"
+      },
+      "fmt": "moeda",
+      "valor": 50000,
+      "entrada": true
+     },
+     {
+      "ref": "B4",
+      "rotulo": {
+       "pt": "Depreciação do ano 1",
+       "en": "Year 1 depreciation"
+      },
+      "fmt": "moeda",
+      "valor": 30000,
+      "entrada": true
+     },
+     {
+      "ref": "B5",
+      "rotulo": {
+       "pt": "Saldo final do ano 1",
+       "en": "Year 1 closing balance"
+      },
+      "fmt": "moeda",
+      "formula": "=B2+B3-B4"
+     },
+     {
+      "ref": "B6",
+      "rotulo": {
+       "pt": "CAPEX do ano 2",
+       "en": "Year 2 CAPEX"
+      },
+      "fmt": "moeda",
+      "valor": 40000,
+      "entrada": true
+     },
+     {
+      "ref": "B7",
+      "rotulo": {
+       "pt": "Depreciação do ano 2",
+       "en": "Year 2 depreciation"
+      },
+      "fmt": "moeda",
+      "valor": 43000,
+      "entrada": true
+     },
+     {
+      "ref": "B8",
+      "rotulo": {
+       "pt": "Saldo final do ano 2",
+       "en": "Year 2 closing balance"
+      },
+      "fmt": "moeda",
+      "formula": "=B5+B6-B7"
+     },
+     {
+      "ref": "B9",
+      "rotulo": {
+       "pt": "Imobilizado no balanço do ano 2",
+       "en": "Fixed assets on the year-2 balance sheet"
+      },
+      "fmt": "moeda",
+      "valor": 226000,
+      "entrada": true
+     },
+     {
+      "ref": "B10",
+      "rotulo": {
+       "pt": "Checagem: calendário − balanço",
+       "en": "Check: schedule − balance sheet"
+      },
+      "fmt": "moeda",
+      "formula": "=B8-B9",
+      "check": true
+     }
+    ],
+    "meta": {
+     "tipo": "checks",
+     "valores": {
+      "B7": 34000,
+      "B9": 226000
+     }
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "Compare cada entrada do ano 2 com a linha do relatório.",
+     "en": "Compare each year-2 input with the report's row."
+    },
+    {
+     "pt": "Diferença de 9.000 com dígitos 3 e 4: procure 34.000 escrito ao contrário.",
+     "en": "A 9,000 gap with digits 3 and 4: look for 34,000 written backwards."
+    },
+    {
+     "pt": "Exemplo resolvido: a depreciação do ano 2 está 43.000 e devia ser 34.000. Corrija B7.",
+     "en": "Worked example: year-2 depreciation is 43,000 and should be 34,000. Fix B7."
+    }
+   ],
+   "concluir": {
+    "pt": "Com 34.000, o saldo final do ano 2 é R$ 226.000, igual ao balanço.",
+    "en": "With 34,000, the year-2 closing balance is R$ 226,000, matching the balance sheet."
+   },
+   "regra": {
+    "pt": "O calendário de ativos tem checagem contra o balanço. Diferença múltipla de 9 é pista de dígitos trocados.",
+    "en": "The asset schedule has a check against the balance sheet. A gap that's a multiple of 9 hints at swapped digits."
+   }
+  },
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "Um cliente do instituto deprecia **R$ 30 mil por ano** e, há quatro anos, investe só **R$ 5 mil por ano** em CAPEX. O lucro está ótimo. O que você conclui?",
+     "en": "An institute client depreciates **R$ 30k a year** and, for four years, has only invested **R$ 5k a year** in CAPEX. Profit looks great. What do you conclude?"
+    }
+   ],
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Os ativos estão envelhecendo: logo vai ser preciso repor, e o caixa futuro vai sentir",
+       "en": "The assets are ageing: replacement will be needed soon, and future cash will feel it"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. CAPEX muito abaixo da depreciação por anos é um sinal de alerta, não uma economia.",
+       "en": "Right. CAPEX far below depreciation for years is a warning sign, not a saving."
+      }
+     },
+     {
+      "texto": {
+       "pt": "A empresa está economizando muito bem",
+       "en": "The company is saving very well"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Adiar a reposição só empurra o gasto para frente, e às vezes cobra juros em quebra de máquina.",
+       "en": "Postponing replacement only pushes the outlay forward, sometimes with interest in breakdowns."
+      }
+     },
+     {
+      "texto": {
+       "pt": "A depreciação está errada e deveria ser R$ 5 mil",
+       "en": "Depreciation is wrong and should be R$ 5k"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "A depreciação reflete o desgaste dos ativos que existem, não o quanto se investe.",
+       "en": "Depreciation reflects the wear on existing assets, not how much is invested."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "O que a depreciação mede? E o CAPEX de manutenção, o que repõe?",
+     "en": "What does depreciation measure? And what does maintenance CAPEX replace?"
+    },
+    {
+     "pt": "Se o desgaste é 30 e a reposição é 5, o que acontece com a idade dos equipamentos?",
+     "en": "If wear is 30 and replacement is 5, what happens to the equipment's age?"
+    },
+    {
+     "pt": "Exemplo resolvido: em quatro anos, 120 mil de desgaste e 20 mil de reposição. Os ativos ficam velhos e uma conta grande de reposição está chegando.",
+     "en": "Worked example: over four years, 120k of wear and 20k of replacement. The assets get old and a big replacement bill is coming."
+    }
+   ],
+   "regra": {
+    "pt": "No longo prazo, CAPEX de manutenção anda perto da depreciação. Muito abaixo por anos = ativos envelhecendo e caixa futuro comprometido.",
+    "en": "Over the long run, maintenance CAPEX stays close to depreciation. Far below for years = ageing assets and committed future cash."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "Caso do comitê: a expansão na Praça Aurora tem **R$ 300 mil de obra** (vida útil de 10 anos) e **R$ 60 mil de mobiliário** (vida útil de 5 anos), sem residual. Qual a **depreciação anual** total?",
+    "en": "Committee case: the Praça Aurora expansion has **R$ 300k of build-out** (10-year life) and **R$ 60k of furniture** (5-year life), no residual. What is total **annual depreciation**?"
+   }
+  ],
+  "resposta": {
+   "tipo": "numero",
+   "valor": 42000.0,
+   "tol": 0.5,
+   "casas": 0,
+   "erros": [
+    {
+     "valor": 36000,
+     "tol": 0.5,
+     "fb": {
+      "pt": "Você usou 10 anos para tudo. O mobiliário dura 5.",
+      "en": "You used 10 years for everything. The furniture lasts 5."
+     }
+    },
+    {
+     "valor": 72000,
+     "tol": 0.5,
+     "fb": {
+      "pt": "Você usou 5 anos para tudo. A obra dura 10.",
+      "en": "You used 5 years for everything. The build-out lasts 10."
+     }
+    }
+   ],
+   "unidade": {
+    "pt": "R$ por ano",
+    "en": "R$ per year"
+   }
+  },
+  "pistas": [
+   {
+    "pt": "Cada ativo tem sua vida útil: calcule separado e some.",
+    "en": "Each asset has its own life: calculate separately and add."
+   },
+   {
+    "pt": "300.000 ÷ 10 e 60.000 ÷ 5.",
+    "en": "300,000 ÷ 10 and 60,000 ÷ 5."
+   },
+   {
+    "pt": "Exemplo resolvido: 30.000 + 12.000 = R$ 42.000 por ano.",
+    "en": "Worked example: 30,000 + 12,000 = R$ 42,000 a year."
+   }
+  ],
+  "regra": {
+   "pt": "Ativos com vidas úteis diferentes ficam em linhas separadas no calendário, cada um com sua depreciação.",
+   "en": "Assets with different useful lives sit on separate schedule lines, each with its own depreciation."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "vera",
+   "pergunta": {
+    "pt": "Saldo inicial de R$ 120 mil, CAPEX de R$ 30 mil, depreciação de R$ 25 mil. O saldo final é…",
+    "en": "Opening balance R$ 120k, CAPEX R$ 30k, depreciation R$ 25k. The closing balance is…"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "R$ 125 mil",
+       "en": "R$ 125k"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: 120 + 30 − 25.",
+       "en": "Right: 120 + 30 − 25."
+      }
+     },
+     {
+      "texto": {
+       "pt": "R$ 175 mil",
+       "en": "R$ 175k"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "A depreciação diminui o saldo.",
+       "en": "Depreciation reduces the balance."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Calendário de ativos: saldo inicial + CAPEX − depreciação = saldo final, que vira o inicial do próximo período e confere com o balanço. Cada classe de ativo com sua vida útil. CAPEX de manutenção anda perto da depreciação; muito abaixo por anos é alerta.",
+  "en": "Asset schedule: opening balance + CAPEX − depreciation = closing balance, which becomes the next period's opening and matches the balance sheet. Each asset class with its own life. Maintenance CAPEX stays near depreciation; far below for years is a warning."
+ }
+}

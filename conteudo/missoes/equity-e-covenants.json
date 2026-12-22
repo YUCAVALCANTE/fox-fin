@@ -1,0 +1,599 @@
+{
+ "id": "equity-e-covenants",
+ "mundo": "10",
+ "quem": "vera",
+ "titulo": {
+  "pt": "Equity e covenants",
+  "en": "Equity and covenants"
+ },
+ "seo": {
+  "slug": "covenants-divida-liquida-ebitda",
+  "titulo": {
+   "pt": "Covenants: dívida líquida/EBITDA",
+   "en": "Covenants: net debt to EBITDA"
+  },
+  "descricao": {
+   "pt": "Aprenda o que são covenants, como calcular dívida líquida sobre EBITDA e cobertura de juros, quanto dá para tomar emprestado e quando usar equity.",
+   "en": "Learn what covenants are, how to work out net debt to EBITDA and interest cover, how much you can borrow and when to use equity."
+  }
+ },
+ "abertura": {
+  "pt": "No fundo do Cofre da Tesouraria há uma balança de dois pratos: num deles, notas de banco; no outro, ações com o selo do Instituto Meridian. A Vera equilibra os dois: “Dinheiro emprestado é mais barato e mais exigente. Dinheiro dos sócios é mais paciente e mais caro. E o banco sempre escreve regras no contrato”.",
+  "en": "At the back of the Treasury Vault there's a two-pan scale: on one, banknotes; on the other, shares stamped with the Meridian Institute seal. Vera balances them: “Borrowed money is cheaper and more demanding. Owners' money is more patient and more expensive. And the bank always writes rules into the contract”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Uma expansão se paga com **dívida** (juros e parcelas obrigatórios) ou com **equity**, o dinheiro dos sócios (sem parcela, mas eles passam a dividir o lucro). Quase sempre é uma mistura.",
+    "en": "An expansion is funded with **debt** (mandatory interest and instalments) or **equity**, the owners' money (no instalment, but they then share the profit). It's almost always a mix."
+   },
+   {
+    "pt": "Os bancos protegem o empréstimo com **covenants**, limites no contrato. Os mais comuns: **dívida líquida ÷ EBITDA** abaixo de um teto e **cobertura de juros** (EBIT ÷ juros) acima de um piso. Estourar um covenant pode antecipar a dívida inteira.",
+    "en": "Banks protect the loan with **covenants**, limits in the contract. The most common: **net debt ÷ EBITDA** below a ceiling and **interest cover** (EBIT ÷ interest) above a floor. Breaching a covenant can bring the whole debt forward."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Dívida líquida",
+     "en": "Net debt"
+    },
+    "def": {
+     "pt": "Dívida total menos o caixa disponível.",
+     "en": "Total debt minus available cash."
+    },
+    "dia": {
+     "pt": "O que você deve no cartão menos o que tem na conta.",
+     "en": "What you owe on the card minus what you have in the account."
+    },
+    "reserva": {
+     "pt": "R$ 500 mil de dívida − R$ 140 mil de caixa = R$ 360 mil.",
+     "en": "R$ 500k of debt − R$ 140k of cash = R$ 360k."
+    }
+   },
+   {
+    "termo": {
+     "pt": "EBITDA",
+     "en": "EBITDA"
+    },
+    "def": {
+     "pt": "Lucro antes de juros, impostos, depreciação e amortização: uma medida do que a operação gera.",
+     "en": "Earnings before interest, taxes, depreciation and amortisation: a measure of what operations generate."
+    },
+    "dia": {
+     "pt": "Quanto sobra do seu salário antes da parcela do carro.",
+     "en": "How much is left of your salary before the car payment."
+    },
+    "reserva": {
+     "pt": "R$ 150 mil por ano na Rota Fresca.",
+     "en": "R$ 150k a year at Rota Fresca."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Covenant",
+     "en": "Covenant"
+    },
+    "def": {
+     "pt": "Limite financeiro escrito no contrato de dívida.",
+     "en": "A financial limit written into the debt contract."
+    },
+    "dia": {
+     "pt": "A regra do aluguel: nada de animais, ou o contrato acaba.",
+     "en": "The lease rule: no pets, or the contract ends."
+    },
+    "reserva": {
+     "pt": "Dívida líquida ÷ EBITDA ≤ 2,5 vezes.",
+     "en": "Net debt ÷ EBITDA ≤ 2.5 times."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Cobertura de juros",
+     "en": "Interest cover"
+    },
+    "def": {
+     "pt": "Quantas vezes o lucro operacional (EBIT) paga os juros do ano.",
+     "en": "How many times operating profit (EBIT) pays the year's interest."
+    },
+    "dia": {
+     "pt": "Quantas vezes seu salário cabe na parcela do empréstimo.",
+     "en": "How many times your salary covers the loan payment."
+    },
+    "reserva": {
+     "pt": "EBIT de 120 mil ÷ juros de 40 mil = 3 vezes.",
+     "en": "EBIT of 120k ÷ interest of 40k = 3 times."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Uma empresa tem **R$ 300 mil de dívida**, **R$ 60 mil de caixa** e **EBITDA de R$ 100 mil**. O covenant é de no máximo **3 vezes**.",
+    "en": "A company has **R$ 300k of debt**, **R$ 60k of cash** and **R$ 100k EBITDA**. The covenant is at most **3 times**."
+   },
+   "passos": [
+    {
+     "pt": "Dívida líquida = 300.000 − 60.000 = **R$ 240.000**.",
+     "en": "Net debt = 300,000 − 60,000 = **R$ 240,000**."
+    },
+    {
+     "pt": "Alavancagem = 240.000 ÷ 100.000 = **2,4 vezes**: dentro do limite.",
+     "en": "Leverage = 240,000 ÷ 100,000 = **2.4 times**: within the limit."
+    },
+    {
+     "pt": "Se o EBITDA cair para R$ 75 mil, vira 3,2 vezes: **estoura**, sem a dívida ter mudado.",
+     "en": "If EBITDA falls to R$ 75k, it becomes 3.2 times: **breached**, without debt having changed."
+    }
+   ],
+   "conclusao": {
+    "pt": "Um covenant pode estourar pela operação, não só por dívida nova. Por isso o modelo testa o covenant em cenários ruins.",
+    "en": "A covenant can be breached by operations, not only by new debt. That's why the model tests the covenant in bad scenarios."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Dívida de R$ 200 mil, caixa de R$ 50 mil, EBITDA de R$ 75 mil. Dívida líquida ÷ EBITDA é…",
+    "en": "Debt R$ 200k, cash R$ 50k, EBITDA R$ 75k. Net debt ÷ EBITDA is…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "2 vezes",
+      "en": "2 times"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: (200 − 50) ÷ 75.",
+      "en": "Right: (200 − 50) ÷ 75."
+     }
+    },
+    {
+     "texto": {
+      "pt": "2,67 vezes",
+      "en": "2.67 times"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Isso é a dívida bruta. Tire o caixa antes.",
+      "en": "That's gross debt. Take cash off first."
+     }
+    },
+    {
+     "texto": {
+      "pt": "3,33 vezes",
+      "en": "3.33 times"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Você somou o caixa. Ele diminui a dívida líquida.",
+      "en": "You added cash. It reduces net debt."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "A Rota Fresca tem **R$ 500 mil de dívida**, **R$ 140 mil em caixa** e **EBITDA de R$ 150 mil** no ano. Qual a **dívida líquida ÷ EBITDA**?",
+     "en": "Rota Fresca has **R$ 500k of debt**, **R$ 140k in cash** and **R$ 150k EBITDA** for the year. What is **net debt ÷ EBITDA**?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 2.4,
+    "tol": 0.01,
+    "casas": 2,
+    "erros": [
+     {
+      "valor": 3.333333,
+      "tol": 0.01,
+      "fb": {
+       "pt": "Essa é a dívida bruta. Tire o caixa antes de dividir.",
+       "en": "That's gross debt. Take cash off before dividing."
+      }
+     },
+     {
+      "valor": 4.266667,
+      "tol": 0.01,
+      "fb": {
+       "pt": "O caixa diminui a dívida líquida, não aumenta.",
+       "en": "Cash reduces net debt, it doesn't increase it."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "vezes",
+     "en": "times"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Dívida líquida = dívida − caixa.",
+     "en": "Net debt = debt − cash."
+    },
+    {
+     "pt": "Depois divida pelo EBITDA.",
+     "en": "Then divide by EBITDA."
+    },
+    {
+     "pt": "Exemplo resolvido: (500.000 − 140.000) ÷ 150.000 = 2,4 vezes.",
+     "en": "Worked example: (500,000 − 140,000) ÷ 150,000 = 2.4 times."
+    }
+   ],
+   "regra": {
+    "pt": "Alavancagem = (dívida − caixa) ÷ EBITDA: quantos anos de geração operacional pagariam a dívida líquida.",
+    "en": "Leverage = (debt − cash) ÷ EBITDA: how many years of operating generation would pay off net debt."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "O covenant é de **no máximo 2,5 vezes**. Quero pegar mais dívida para a reforma, que vai ser gasta toda em obras. Quanto dá?",
+     "en": "The covenant is **at most 2.5 times**. I want to take more debt for the refit, which will all be spent on works. How much can we take?"
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Com o EBITDA de R$ 150 mil, quanto de dívida nova cabe antes de chegar a 2,5 vezes?",
+     "en": "With R$ 150k EBITDA, how much new debt fits before reaching 2.5 times?"
+    },
+    "opcoes": [
+     {
+      "pt": "Uns R$ 15 mil",
+      "en": "About R$ 15k"
+     },
+     {
+      "pt": "Uns R$ 375 mil",
+      "en": "About R$ 375k"
+     },
+     {
+      "pt": "Uns R$ 125 mil",
+      "en": "About R$ 125k"
+     }
+    ],
+    "certa": 0,
+    "explica": {
+     "pt": "O teto de dívida líquida é 2,5 × 150.000 = R$ 375 mil. A Rota Fresca já tem R$ 360 mil: sobram só R$ 15 mil de folga.",
+     "en": "The net-debt ceiling is 2.5 × 150,000 = R$ 375k. Rota Fresca already has R$ 360k: only R$ 15k of slack is left."
+    }
+   },
+   "bancada": {
+    "tipo": "planilha",
+    "titulo": {
+     "pt": "Covenant da Rota Fresca",
+     "en": "Rota Fresca's covenant"
+    },
+    "instrucao": {
+     "pt": "Mude **só a dívida nova** até a alavancagem ficar entre 2,45 e 2,50 vezes.",
+     "en": "Change **only the new debt** until leverage is between 2.45 and 2.50 times."
+    },
+    "celulas": [
+     {
+      "ref": "B2",
+      "rotulo": {
+       "pt": "Dívida atual",
+       "en": "Current debt"
+      },
+      "fmt": "moeda",
+      "valor": 500000,
+      "entrada": true
+     },
+     {
+      "ref": "B3",
+      "rotulo": {
+       "pt": "Caixa",
+       "en": "Cash"
+      },
+      "fmt": "moeda",
+      "valor": 140000,
+      "entrada": true
+     },
+     {
+      "ref": "B4",
+      "rotulo": {
+       "pt": "EBITDA do ano",
+       "en": "EBITDA for the year"
+      },
+      "fmt": "moeda",
+      "valor": 150000,
+      "entrada": true
+     },
+     {
+      "ref": "B5",
+      "rotulo": {
+       "pt": "Dívida nova (gasta na obra)",
+       "en": "New debt (spent on the works)"
+      },
+      "fmt": "moeda",
+      "valor": 0,
+      "entrada": true
+     },
+     {
+      "ref": "B6",
+      "rotulo": {
+       "pt": "Dívida líquida",
+       "en": "Net debt"
+      },
+      "fmt": "moeda",
+      "formula": "=B2+B5-B3"
+     },
+     {
+      "ref": "B7",
+      "rotulo": {
+       "pt": "Dívida líquida ÷ EBITDA",
+       "en": "Net debt ÷ EBITDA"
+      },
+      "fmt": "num",
+      "formula": "=B6/B4",
+      "unidade": {
+       "pt": "vezes",
+       "en": "times"
+      }
+     },
+     {
+      "ref": "B8",
+      "rotulo": {
+       "pt": "Limite do covenant",
+       "en": "Covenant limit"
+      },
+      "fmt": "num",
+      "valor": 2.5,
+      "entrada": false,
+      "unidade": {
+       "pt": "vezes",
+       "en": "times"
+      }
+     },
+     {
+      "ref": "B9",
+      "rotulo": {
+       "pt": "Folga até o limite",
+       "en": "Headroom to the limit"
+      },
+      "fmt": "num",
+      "formula": "=B8-B7",
+      "unidade": {
+       "pt": "vezes",
+       "en": "times"
+      }
+     }
+    ],
+    "editaveis": [
+     "B5"
+    ],
+    "saida": "B7",
+    "meta": {
+     "tipo": "alvo",
+     "celula": "B7",
+     "min": 2.45,
+     "max": 2.5
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Cabem de R$ 7,5 mil a R$ 15 mil. Vale tomar a dívida até encostar no limite?",
+     "en": "Between R$ 7.5k and R$ 15k fits. Is it worth borrowing right up to the limit?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Não: sem folga, uma pequena queda do EBITDA estoura o covenant",
+       "en": "No: without headroom, a small drop in EBITDA breaches the covenant"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. Com 2,5 vezes, um EBITDA 2% menor já estoura. A reforma talvez precise de equity.",
+       "en": "Right. At 2.5 times, an EBITDA 2% lower already breaches it. The refit may need equity."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Sim: o limite é para ser usado",
+       "en": "Yes: the limit is there to be used"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "O limite é o ponto de quebra, não a meta.",
+       "en": "The limit is the breaking point, not the target."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Sim, e se estourar é só pedir ao banco",
+       "en": "Yes, and if it's breached just ask the bank"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Estourar pode antecipar a dívida inteira e encarecer a renegociação.",
+       "en": "A breach can bring the whole debt forward and make renegotiation expensive."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Teto de dívida líquida = 2,5 × EBITDA.",
+     "en": "Net-debt ceiling = 2.5 × EBITDA."
+    },
+    {
+     "pt": "Dívida nova máxima = teto − dívida líquida atual.",
+     "en": "Maximum new debt = ceiling − current net debt."
+    },
+    {
+     "pt": "Exemplo resolvido: 375.000 − 360.000 = 15.000; com 10.000, a alavancagem fica em 2,47 vezes. Digite 10000.",
+     "en": "Worked example: 375,000 − 360,000 = 15,000; with 10,000, leverage is 2.47 times. Type 10000."
+    }
+   ],
+   "regra": {
+    "pt": "Capacidade de dívida = limite × EBITDA − dívida líquida atual. Modelo bom deixa folga e testa o covenant em cenário ruim.",
+    "en": "Debt capacity = limit × EBITDA − current net debt. A good model leaves headroom and tests the covenant in a bad scenario."
+   }
+  },
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "O outro covenant pede **cobertura de juros** de pelo menos 2,5 vezes. O **EBIT** da Rota Fresca é **R$ 120 mil** e os **juros do ano** são **R$ 40 mil**. Qual a cobertura?",
+     "en": "The other covenant requires **interest cover** of at least 2.5 times. Rota Fresca's **EBIT** is **R$ 120k** and the **year's interest** is **R$ 40k**. What is the cover?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 3.0,
+    "tol": 0.01,
+    "casas": 2,
+    "erros": [
+     {
+      "valor": 0.333333,
+      "tol": 0.01,
+      "fb": {
+       "pt": "Você inverteu: é o lucro operacional dividido pelos juros.",
+       "en": "You flipped it: it's operating profit divided by interest."
+      }
+     },
+     {
+      "valor": 80000,
+      "tol": 1,
+      "fb": {
+       "pt": "Isso é a diferença em reais. A cobertura é uma divisão.",
+       "en": "That's the difference in reais. Cover is a division."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "vezes",
+     "en": "times"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Quantas vezes os R$ 120 mil cabem nos R$ 40 mil de juros? Ou o contrário?",
+     "en": "How many times does R$ 120k contain the R$ 40k of interest?"
+    },
+    {
+     "pt": "Cobertura = EBIT ÷ juros.",
+     "en": "Cover = EBIT ÷ interest."
+    },
+    {
+     "pt": "Exemplo resolvido: 120.000 ÷ 40.000 = 3 vezes, acima do piso de 2,5.",
+     "en": "Worked example: 120,000 ÷ 40,000 = 3 times, above the 2.5 floor."
+    }
+   ],
+   "regra": {
+    "pt": "Cobertura de juros = EBIT ÷ juros. Mostra se a operação aguenta o custo da dívida com sobra.",
+    "en": "Interest cover = EBIT ÷ interest. It shows whether operations bear the cost of debt with room to spare."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "O comitê pergunta: a expansão da Praça Aurora deveria ser paga com dívida ou com equity dos sócios?",
+    "en": "The committee asks: should the Praça Aurora expansion be paid with debt or the owners' equity?"
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Depende: dívida é mais barata, mas exige parcelas e covenants; o modelo testa quanto de dívida o caixa aguenta em cenário ruim e o resto vem de equity",
+      "en": "It depends: debt is cheaper but demands instalments and covenants; the model tests how much debt cash can bear in a bad scenario and the rest comes from equity"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso. A resposta é condicional e vem dos números: capacidade de pagamento, folga de covenant e custo de cada fonte.",
+      "en": "Right. The answer is conditional and comes from the numbers: ability to pay, covenant headroom and the cost of each source."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Sempre dívida, porque é mais barata",
+      "en": "Always debt, because it's cheaper"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Barata até o caixa não aguentar a parcela.",
+      "en": "Cheap until cash can't bear the instalment."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Sempre equity, porque não tem parcela",
+      "en": "Always equity, because there's no instalment"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Equity também tem custo: os sócios esperam retorno maior que o banco.",
+      "en": "Equity has a cost too: owners expect a higher return than the bank."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "Quais as obrigações de cada fonte? E o custo?",
+    "en": "What are each source's obligations? And the cost?"
+   },
+   {
+    "pt": "Quanto de parcela o caixa da expansão aguenta, mesmo num mês ruim?",
+    "en": "How much instalment can the expansion's cash bear, even in a bad month?"
+   },
+   {
+    "pt": "Exemplo resolvido: dívida até onde o caixa e os covenants aguentam com folga; o restante, equity. A recomendação depende dos números.",
+    "en": "Worked example: debt up to what cash and covenants bear with headroom; the rest, equity. The recommendation depends on the numbers."
+   }
+  ],
+  "regra": {
+   "pt": "Estrutura de capital é uma escolha condicional: dívida até a capacidade de pagamento com folga, equity para o resto.",
+   "en": "Capital structure is a conditional choice: debt up to the ability to pay with headroom, equity for the rest."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "vera",
+   "pergunta": {
+    "pt": "Covenant de 3 vezes dívida líquida ÷ EBITDA. A dívida não mudou, mas o EBITDA caiu 25%. O que pode acontecer?",
+    "en": "Covenant of 3 times net debt ÷ EBITDA. Debt didn't change, but EBITDA fell 25%. What can happen?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "A alavancagem sobe e pode estourar o covenant, mesmo sem dívida nova",
+       "en": "Leverage rises and can breach the covenant, even without new debt"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: o denominador caiu.",
+       "en": "Right: the denominator fell."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Nada: o covenant só olha a dívida",
+       "en": "Nothing: the covenant only looks at debt"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Ele olha a dívida em relação ao EBITDA.",
+       "en": "It looks at debt relative to EBITDA."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Dívida é mais barata e exigente; equity é mais paciente e mais cara. Alavancagem = (dívida − caixa) ÷ EBITDA; cobertura = EBIT ÷ juros. Capacidade de dívida = limite × EBITDA − dívida líquida atual. Deixe folga e teste o covenant em cenário ruim.",
+  "en": "Debt is cheaper and demanding; equity is more patient and more expensive. Leverage = (debt − cash) ÷ EBITDA; cover = EBIT ÷ interest. Debt capacity = limit × EBITDA − current net debt. Leave headroom and test the covenant in a bad scenario."
+ }
+}

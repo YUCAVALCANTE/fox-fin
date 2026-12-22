@@ -1,0 +1,554 @@
+{
+ "id": "o-ponto-de-equilibrio",
+ "mundo": "07",
+ "quem": "vera",
+ "titulo": {
+  "pt": "O ponto de equilíbrio",
+  "en": "The break-even point"
+ },
+ "seo": {
+  "slug": "ponto-de-equilibrio-como-calcular",
+  "titulo": {
+   "pt": "Ponto de equilíbrio: como calcular",
+   "en": "Break-even point: how to calculate it"
+  },
+  "descricao": {
+   "pt": "Aprenda a calcular o ponto de equilíbrio, o volume para um lucro-alvo, a alavancagem operacional e a margem de segurança, com custos fixos em degraus.",
+   "en": "Learn to calculate the break-even point, the volume for a target profit, operating leverage and the margin of safety, with stepped fixed costs."
+  }
+ },
+ "abertura": {
+  "pt": "A Vera chega na Oficina de Custos com um pedido do Quiosque Doce Praça: “Quantos doces precisamos vender para não perder dinheiro?”. Ela sorri: “Essa é a pergunta mais feita no instituto. E a resposta muda quando a fila cresce demais”.",
+  "en": "Vera arrives at the Costs Workshop with a request from Quiosque Doce Praça: “How many sweets do we need to sell not to lose money?”. She smiles: “That's the most asked question at the institute. And the answer changes when the queue grows too long”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "O **ponto de equilíbrio** é o volume em que a margem de contribuição paga exatamente os custos fixos: **lucro zero**. Equilíbrio = **fixos ÷ margem por unidade**.",
+    "en": "The **break-even point** is the volume at which the contribution margin exactly pays the fixed costs: **zero profit**. Break-even = **fixed costs ÷ margin per unit**."
+   },
+   {
+    "pt": "Acima dele, cada unidade soma a margem inteira ao lucro: por isso o lucro cresce, em %, mais que as vendas (**alavancagem operacional**). E custo fixo não é eterno: com mais volume, ele sobe **em degraus**.",
+    "en": "Above it, each unit adds its whole margin to profit: that's why profit grows, in %, faster than sales (**operating leverage**). And fixed costs aren't forever: with more volume, they rise **in steps**."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Ponto de equilíbrio",
+     "en": "Break-even point"
+    },
+    "def": {
+     "pt": "Volume em que receita = custos totais; o lucro é zero.",
+     "en": "The volume at which revenue = total costs; profit is zero."
+    },
+    "dia": {
+     "pt": "Quantos copos de limonada pagam o carrinho alugado.",
+     "en": "How many cups of lemonade pay for the rented cart."
+    },
+    "reserva": {
+     "pt": "3.000 doces por mês pagam os R$ 36 mil de fixos.",
+     "en": "3,000 sweets a month pay the R$ 36k of fixed costs."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Alavancagem operacional",
+     "en": "Operating leverage"
+    },
+    "def": {
+     "pt": "Quanto o lucro varia, em %, para cada % de variação nas vendas. Alta quando os fixos pesam muito.",
+     "en": "How much profit changes, in %, for each % change in sales. High when fixed costs weigh a lot."
+    },
+    "dia": {
+     "pt": "Um cinema cheio ou vazio custa quase o mesmo: cada ingresso a mais é quase todo lucro.",
+     "en": "A full or empty cinema costs almost the same: each extra ticket is nearly all profit."
+    },
+    "reserva": {
+     "pt": "Vendas +10% e lucro +40% no Doce Praça.",
+     "en": "Sales +10% and profit +40% at Doce Praça."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Custo fixo em degraus",
+     "en": "Stepped fixed cost"
+    },
+    "def": {
+     "pt": "Custo fixo que sobe de uma vez quando a capacidade acaba.",
+     "en": "A fixed cost that jumps once capacity runs out."
+    },
+    "dia": {
+     "pt": "Um ônibus lotado: o próximo passageiro exige outro ônibus.",
+     "en": "A full bus: the next passenger needs another bus."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Margem de segurança",
+     "en": "Margin of safety"
+    },
+    "def": {
+     "pt": "Quanto as vendas podem cair antes de chegar ao equilíbrio, em % das vendas atuais.",
+     "en": "How far sales can fall before reaching break-even, as a % of current sales."
+    },
+    "dia": {
+     "pt": "A folga no tanque antes de acender a luz da reserva.",
+     "en": "The slack in the tank before the fuel light comes on."
+    },
+    "reserva": {
+     "pt": "Vende 3.900, equilíbrio em 3.000: folga de 23%.",
+     "en": "Sells 3,900, break-even at 3,000: 23% slack."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Uma barraca vende sucos a **R$ 10**, com **R$ 4** de fruta e copo. Os fixos são **R$ 9.000 por mês**.",
+    "en": "A stall sells juices at **R$ 10**, with **R$ 4** of fruit and cup. Fixed costs are **R$ 9,000 a month**."
+   },
+   "passos": [
+    {
+     "pt": "Margem por suco = 10 − 4 = **R$ 6**.",
+     "en": "Margin per juice = 10 − 4 = **R$ 6**."
+    },
+    {
+     "pt": "Equilíbrio = 9.000 ÷ 6 = **1.500 sucos por mês**.",
+     "en": "Break-even = 9,000 ÷ 6 = **1,500 juices a month**."
+    },
+    {
+     "pt": "Para lucrar R$ 3.000: (9.000 + 3.000) ÷ 6 = **2.000 sucos**.",
+     "en": "To make R$ 3,000: (9,000 + 3,000) ÷ 6 = **2,000 juices**."
+    }
+   ],
+   "conclusao": {
+    "pt": "Dividir os fixos pelo preço inteiro (9.000 ÷ 10 = 900) é o erro clássico: esquece que cada suco também gasta fruta.",
+    "en": "Dividing fixed costs by the full price (9,000 ÷ 10 = 900) is the classic mistake: it forgets each juice also uses fruit."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Fixos de R$ 20.000, preço R$ 25, variável R$ 15. O ponto de equilíbrio é…",
+    "en": "Fixed costs of R$ 20,000, price R$ 25, variable R$ 15. Break-even is…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "2.000 unidades",
+      "en": "2,000 units"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: 20.000 ÷ (25 − 15).",
+      "en": "Right: 20,000 ÷ (25 − 15)."
+     }
+    },
+    {
+     "texto": {
+      "pt": "800 unidades",
+      "en": "800 units"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Você dividiu pelo preço inteiro. Use a margem.",
+      "en": "You divided by the full price. Use the margin."
+     }
+    },
+    {
+     "texto": {
+      "pt": "1.333 unidades",
+      "en": "1,333 units"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Você dividiu pelo custo variável. Use a margem.",
+      "en": "You divided by the variable cost. Use the margin."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "O Doce Praça vende cada doce a **R$ 20**, com **R$ 8** de custo variável. Os fixos são **R$ 36.000 por mês**. Qual o **ponto de equilíbrio** em doces por mês?",
+     "en": "Doce Praça sells each sweet at **R$ 20**, with **R$ 8** of variable cost. Fixed costs are **R$ 36,000 a month**. What is the **break-even point** in sweets per month?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 3000.0,
+    "tol": 0.5,
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 1800,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Você dividiu pelo preço inteiro. Cada doce também gasta R$ 8.",
+       "en": "You divided by the full price. Each sweet also costs R$ 8."
+      }
+     },
+     {
+      "valor": 4500,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Você dividiu pelo custo variável. Use a margem: 20 − 8.",
+       "en": "You divided by the variable cost. Use the margin: 20 − 8."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "doces por mês",
+     "en": "sweets per month"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Quanto cada doce deixa para pagar os fixos?",
+     "en": "How much does each sweet leave to pay fixed costs?"
+    },
+    {
+     "pt": "Equilíbrio = fixos ÷ margem por unidade.",
+     "en": "Break-even = fixed costs ÷ margin per unit."
+    },
+    {
+     "pt": "Exemplo resolvido: margem = 20 − 8 = 12; 36.000 ÷ 12 = 3.000 doces.",
+     "en": "Worked example: margin = 20 − 8 = 12; 36,000 ÷ 12 = 3,000 sweets."
+    }
+   ],
+   "regra": {
+    "pt": "Ponto de equilíbrio = custos fixos ÷ margem de contribuição por unidade.",
+    "en": "Break-even point = fixed costs ÷ contribution margin per unit."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "O dono quer **lucro de R$ 12 mil por mês**. Fácil: é só vender uns 600 doces a mais, porque 12.000 ÷ 20 = 600!",
+     "en": "The owner wants a **R$ 12k monthly profit**. Easy: just sell about 600 more sweets, because 12,000 ÷ 20 = 600!"
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Para lucrar R$ 12 mil, quantos doces a mais que o equilíbrio (3.000)?",
+     "en": "To make R$ 12k, how many sweets above break-even (3,000)?"
+    },
+    "opcoes": [
+     {
+      "pt": "Uns 600",
+      "en": "About 600"
+     },
+     {
+      "pt": "Uns 1.000",
+      "en": "About 1,000"
+     },
+     {
+      "pt": "Uns 1.500",
+      "en": "About 1,500"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "Acima do equilíbrio, cada doce soma a margem de R$ 12, não o preço de R$ 20: 12.000 ÷ 12 = 1.000 doces a mais, 4.000 no total.",
+     "en": "Above break-even, each sweet adds the R$ 12 margin, not the R$ 20 price: 12,000 ÷ 12 = 1,000 more sweets, 4,000 in total."
+    }
+   },
+   "bancada": {
+    "tipo": "planilha",
+    "titulo": {
+     "pt": "Lucro do Doce Praça",
+     "en": "Doce Praça's profit"
+    },
+    "instrucao": {
+     "pt": "Mude **só os doces por mês** até o lucro ficar entre R$ 12.000 e R$ 12.300.",
+     "en": "Change **only sweets per month** until profit is between R$ 12,000 and R$ 12,300."
+    },
+    "celulas": [
+     {
+      "ref": "B2",
+      "rotulo": {
+       "pt": "Preço do doce",
+       "en": "Sweet price"
+      },
+      "fmt": "moeda",
+      "valor": 20,
+      "entrada": true
+     },
+     {
+      "ref": "B3",
+      "rotulo": {
+       "pt": "Custo variável por doce",
+       "en": "Variable cost per sweet"
+      },
+      "fmt": "moeda",
+      "valor": 8,
+      "entrada": true
+     },
+     {
+      "ref": "B4",
+      "rotulo": {
+       "pt": "Custos fixos do mês",
+       "en": "Monthly fixed costs"
+      },
+      "fmt": "moeda",
+      "valor": 36000,
+      "entrada": true
+     },
+     {
+      "ref": "B5",
+      "rotulo": {
+       "pt": "Doces por mês",
+       "en": "Sweets per month"
+      },
+      "fmt": "int",
+      "valor": 3000,
+      "entrada": true
+     },
+     {
+      "ref": "B6",
+      "rotulo": {
+       "pt": "Margem de contribuição total",
+       "en": "Total contribution margin"
+      },
+      "fmt": "moeda",
+      "formula": "=(B2-B3)*B5"
+     },
+     {
+      "ref": "B7",
+      "rotulo": {
+       "pt": "Lucro do mês",
+       "en": "Monthly profit"
+      },
+      "fmt": "moeda",
+      "formula": "=B6-B4"
+     }
+    ],
+    "editaveis": [
+     "B5"
+    ],
+    "saida": "B7",
+    "meta": {
+     "tipo": "alvo",
+     "celula": "B7",
+     "min": 12000,
+     "max": 12300
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Agora, de 4.000 para 4.400 doces (vendas +10%), o lucro vai de R$ 12.000 para R$ 16.800. Quanto subiu o lucro e por quê?",
+     "en": "Now, from 4,000 to 4,400 sweets (sales +10%), profit goes from R$ 12,000 to R$ 16,800. How much did profit rise and why?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "40%: os fixos já estavam pagos, então os 400 doces extras são margem pura",
+       "en": "40%: fixed costs were already paid, so the 400 extra sweets are pure margin"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso é alavancagem operacional. Ela também funciona ao contrário: vendas −10% derrubam o lucro 40%.",
+       "en": "That's operating leverage. It also works in reverse: sales −10% knock profit down 40%."
+      }
+     },
+     {
+      "texto": {
+       "pt": "10%, igual às vendas",
+       "en": "10%, same as sales"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "O lucro subiu R$ 4.800 sobre R$ 12.000: 40%.",
+       "en": "Profit rose R$ 4,800 on R$ 12,000: 40%."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Subiu porque o preço aumentou",
+       "en": "It rose because the price went up"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "O preço continuou R$ 20. Só o volume mudou.",
+       "en": "The price stayed at R$ 20. Only volume changed."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Doces necessários = (fixos + lucro desejado) ÷ margem por doce.",
+     "en": "Sweets needed = (fixed costs + target profit) ÷ margin per sweet."
+    },
+    {
+     "pt": "(36.000 + 12.000) ÷ 12 = ?",
+     "en": "(36,000 + 12,000) ÷ 12 = ?"
+    },
+    {
+     "pt": "Exemplo resolvido: 48.000 ÷ 12 = 4.000 doces. Digite 4000.",
+     "en": "Worked example: 48,000 ÷ 12 = 4,000 sweets. Type 4000."
+    }
+   ],
+   "regra": {
+    "pt": "Volume para um lucro-alvo = (fixos + lucro) ÷ margem por unidade. Acima do equilíbrio, o lucro cresce mais rápido que as vendas.",
+    "en": "Volume for a target profit = (fixed + profit) ÷ margin per unit. Above break-even, profit grows faster than sales."
+   }
+  },
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "Acima de **4.500 doces por mês** o quiosque precisa de um segundo atendente: os fixos sobem **R$ 6.000**, para R$ 42.000. Qual o **lucro** vendendo **5.000 doces**?",
+     "en": "Above **4,500 sweets a month** the kiosk needs a second attendant: fixed costs rise **R$ 6,000**, to R$ 42,000. What is **profit** selling **5,000 sweets**?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 18000,
+    "tol": 0.5,
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 24000,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Esse lucro usa os fixos antigos. Com 5.000 doces, o segundo atendente já entrou.",
+       "en": "That profit uses the old fixed costs. At 5,000 sweets, the second attendant is already in."
+      }
+     },
+     {
+      "valor": 60000,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Essa é a margem total. Falta tirar os fixos.",
+       "en": "That's the total margin. Fixed costs still need taking off."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "R$",
+     "en": "R$"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Margem total = 12 × 5.000.",
+     "en": "Total margin = 12 × 5,000."
+    },
+    {
+     "pt": "Os fixos agora são 36.000 + 6.000.",
+     "en": "Fixed costs are now 36,000 + 6,000."
+    },
+    {
+     "pt": "Exemplo resolvido: 60.000 − 42.000 = R$ 18.000.",
+     "en": "Worked example: 60,000 − 42,000 = R$ 18,000."
+    }
+   ],
+   "regra": {
+    "pt": "Custo fixo é fixo dentro de uma capacidade. O modelo precisa mostrar o degrau quando o volume passa dela.",
+    "en": "A fixed cost is fixed within a capacity. The model has to show the step when volume goes past it."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "O comitê quer a folga do Doce Praça: ele vende hoje **3.900 doces** e o equilíbrio é **3.000**. Qual a **margem de segurança** em % das vendas atuais?",
+    "en": "The committee wants Doce Praça's slack: it sells **3,900 sweets** today and break-even is **3,000**. What is the **margin of safety** as a % of current sales?"
+   }
+  ],
+  "resposta": {
+   "tipo": "numero",
+   "valor": 23.076923,
+   "tol": 0.1,
+   "casas": 1,
+   "erros": [
+    {
+     "valor": 30,
+     "tol": 0.1,
+     "fb": {
+      "pt": "Você dividiu pela venda de equilíbrio. A folga é sobre as vendas atuais.",
+      "en": "You divided by break-even sales. The slack is measured against current sales."
+     }
+    },
+    {
+     "valor": 900,
+     "tol": 1,
+     "fb": {
+      "pt": "900 doces é a folga em unidades. O comitê quer em %.",
+      "en": "900 sweets is the slack in units. The committee wants it in %."
+     }
+    }
+   ],
+   "unidade": {
+    "pt": "%",
+    "en": "%"
+   }
+  },
+  "pistas": [
+   {
+    "pt": "Quanto as vendas podem cair antes do lucro zerar?",
+    "en": "How far can sales fall before profit hits zero?"
+   },
+   {
+    "pt": "(vendas atuais − equilíbrio) ÷ vendas atuais.",
+    "en": "(current sales − break-even) ÷ current sales."
+   },
+   {
+    "pt": "Exemplo resolvido: (3.900 − 3.000) ÷ 3.900 ≈ 23,1%.",
+    "en": "Worked example: (3,900 − 3,000) ÷ 3,900 ≈ 23.1%."
+   }
+  ],
+  "regra": {
+   "pt": "Margem de segurança = (vendas − equilíbrio) ÷ vendas. Quanto menor, mais um tropeço vira prejuízo.",
+   "en": "Margin of safety = (sales − break-even) ÷ sales. The smaller it is, the more a stumble becomes a loss."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "vera",
+   "pergunta": {
+    "pt": "Fixos de R$ 18.000, preço R$ 15, variável R$ 6. Qual o ponto de equilíbrio?",
+    "en": "Fixed costs of R$ 18,000, price R$ 15, variable R$ 6. What is break-even?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "2.000 unidades",
+       "en": "2,000 units"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: 18.000 ÷ (15 − 6).",
+       "en": "Right: 18,000 ÷ (15 − 6)."
+      }
+     },
+     {
+      "texto": {
+       "pt": "1.200 unidades",
+       "en": "1,200 units"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Isso divide pelo preço inteiro; use a margem de R$ 9.",
+       "en": "That divides by the full price; use the R$ 9 margin."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Equilíbrio = fixos ÷ margem por unidade; lucro-alvo = (fixos + lucro) ÷ margem. Acima do equilíbrio cada unidade é margem pura: o lucro varia mais que as vendas (alavancagem operacional), para cima e para baixo. Fixo é fixo até a capacidade; depois sobe em degrau. Margem de segurança = (vendas − equilíbrio) ÷ vendas.",
+  "en": "Break-even = fixed ÷ margin per unit; target profit = (fixed + profit) ÷ margin. Above break-even each unit is pure margin: profit swings more than sales (operating leverage), up and down. Fixed is fixed up to capacity; then it steps up. Margin of safety = (sales − break-even) ÷ sales."
+ }
+}

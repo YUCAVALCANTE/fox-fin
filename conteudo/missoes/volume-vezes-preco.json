@@ -1,0 +1,558 @@
+{
+ "id": "volume-vezes-preco",
+ "mundo": "06",
+ "quem": "fox",
+ "titulo": {
+  "pt": "Volume vezes preço",
+  "en": "Volume times price"
+ },
+ "seo": {
+  "slug": "como-projetar-receita",
+  "titulo": {
+   "pt": "Como projetar receita: volume × preço",
+   "en": "How to project revenue: volume × price"
+  },
+  "descricao": {
+   "pt": "Aprenda a projetar receita com visitantes, conversão e tíquete, preço médio ponderado pelo mix e índice de sazonalidade, numa planilha fictícia.",
+   "en": "Learn to project revenue from visitors, conversion and ticket size, with a mix-weighted average price and a seasonality index, in a fictional sheet."
+  }
+ },
+ "abertura": {
+  "pt": "A Sala das Vendas tem um painel enorme com a planta da Praça Aurora, a praça de alimentação que o Instituto Meridian estuda há meses. A Fox aponta as catracas: “Receita não cai do céu. Ela é gente que passa, gente que compra e quanto cada um gasta”.",
+  "en": "The Sales Room has a huge board with the floor plan of Praça Aurora, the food court the Meridian Institute has been studying for months. Fox points to the turnstiles: “Revenue doesn't fall from the sky. It's people walking by, people buying and how much each one spends”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Uma projeção de receita boa é feita de **motores**: quantas pessoas passam (volume), quantas compram (conversão) e quanto cada uma gasta (tíquete). **Receita = volume × conversão × tíquete**.",
+    "en": "A good revenue projection is made of **drivers**: how many people walk by (volume), how many buy (conversion) and how much each spends (ticket). **Revenue = volume × conversion × ticket**."
+   },
+   {
+    "pt": "Quando há produtos diferentes, o preço médio é **ponderado pelo mix**. E os meses não são iguais: um **índice de sazonalidade** diz quanto cada mês vende em relação à média.",
+    "en": "When there are different products, the average price is **weighted by the mix**. And months aren't equal: a **seasonality index** says how much each month sells compared with the average."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Conversão",
+     "en": "Conversion"
+    },
+    "def": {
+     "pt": "A parte dos visitantes que compra alguma coisa.",
+     "en": "The share of visitors who buy something."
+    },
+    "dia": {
+     "pt": "De cada 10 pessoas que entram na loja, 3 levam algo: 30%.",
+     "en": "Of every 10 people who enter the shop, 3 buy something: 30%."
+    },
+    "reserva": {
+     "pt": "25% dos 40 mil visitantes da Praça Aurora fazem um pedido.",
+     "en": "25% of Praça Aurora's 40k visitors place an order."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Tíquete médio",
+     "en": "Average ticket"
+    },
+    "def": {
+     "pt": "Quanto, em média, cada compra deixa no caixa.",
+     "en": "How much, on average, each purchase leaves at the till."
+    },
+    "dia": {
+     "pt": "A conta média de uma mesa no restaurante.",
+     "en": "A restaurant table's average bill."
+    },
+    "reserva": {
+     "pt": "R$ 32 por pedido na praça de alimentação.",
+     "en": "R$ 32 per order at the food court."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Mix",
+     "en": "Mix"
+    },
+    "def": {
+     "pt": "A proporção de cada produto nas vendas. Muda o preço médio.",
+     "en": "The share of each product in sales. It changes the average price."
+    },
+    "dia": {
+     "pt": "Numa sorveteria, quantos pedem casquinha e quantos pedem taça.",
+     "en": "At an ice-cream shop, how many order a cone and how many a sundae."
+    },
+    "reserva": {
+     "pt": "70% lanches de R$ 30 e 30% sobremesas de R$ 12.",
+     "en": "70% meals at R$ 30 and 30% desserts at R$ 12."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Índice de sazonalidade",
+     "en": "Seasonality index"
+    },
+    "def": {
+     "pt": "Quanto um mês vende em relação à média do ano (média = 1).",
+     "en": "How much a month sells compared with the year's average (average = 1)."
+    },
+    "dia": {
+     "pt": "Dezembro no shopping vende mais; fevereiro, menos.",
+     "en": "December at the mall sells more; February, less."
+    },
+    "reserva": {
+     "pt": "Índice 1,5 em dezembro: 50% acima de um mês médio.",
+     "en": "Index 1.5 in December: 50% above an average month."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Uma sorveteria recebe **8.000 visitantes por mês**, converte **30%** e tem tíquete de **R$ 15**.",
+    "en": "An ice-cream shop gets **8,000 visitors a month**, converts **30%** and has a **R$ 15** ticket."
+   },
+   "passos": [
+    {
+     "pt": "Pedidos = 8.000 × 30% = **2.400**.",
+     "en": "Orders = 8,000 × 30% = **2,400**."
+    },
+    {
+     "pt": "Receita = 2.400 × 15 = **R$ 36.000 por mês**.",
+     "en": "Revenue = 2,400 × 15 = **R$ 36,000 a month**."
+    },
+    {
+     "pt": "Em janeiro, com índice **1,4**, a receita esperada é 36.000 × 1,4 = **R$ 50.400**.",
+     "en": "In January, with an index of **1.4**, expected revenue is 36,000 × 1.4 = **R$ 50,400**."
+    }
+   ],
+   "conclusao": {
+    "pt": "Cada motor é uma premissa que alguém pode justificar e testar. “Receita de R$ 36 mil” sozinha não pode.",
+    "en": "Each driver is an assumption someone can justify and test. “R$ 36k revenue” on its own can't be."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "1.000 visitantes, conversão de 20% e tíquete de R$ 50. A receita é…",
+    "en": "1,000 visitors, 20% conversion and a R$ 50 ticket. Revenue is…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "R$ 10.000",
+      "en": "R$ 10,000"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: 1.000 × 20% = 200 pedidos × 50.",
+      "en": "Right: 1,000 × 20% = 200 orders × 50."
+     }
+    },
+    {
+     "texto": {
+      "pt": "R$ 50.000",
+      "en": "R$ 50,000"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Assim todo visitante compraria. Só 20% compram.",
+      "en": "That way every visitor would buy. Only 20% do."
+     }
+    },
+    {
+     "texto": {
+      "pt": "R$ 200",
+      "en": "R$ 200"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "200 são os pedidos. Falta multiplicar pelo tíquete.",
+      "en": "200 is the number of orders. You still need to multiply by the ticket."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "A Praça Aurora recebe **40.000 visitantes por mês**, **25%** fazem pedido e o **tíquete médio é R$ 32**. Qual a **receita mensal**?",
+     "en": "Praça Aurora gets **40,000 visitors a month**, **25%** place an order and the **average ticket is R$ 32**. What is **monthly revenue**?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 320000.0,
+    "tol": 0.5,
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 1280000,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Assim todos os visitantes comprariam. Aplique a conversão de 25%.",
+       "en": "That way every visitor would buy. Apply the 25% conversion."
+      }
+     },
+     {
+      "valor": 10000,
+      "tol": 0.5,
+      "fb": {
+       "pt": "10.000 são os pedidos. Multiplique pelo tíquete.",
+       "en": "10,000 is the number of orders. Multiply by the ticket."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "R$ por mês",
+     "en": "R$ per month"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Primeiro os pedidos: visitantes × conversão.",
+     "en": "First the orders: visitors × conversion."
+    },
+    {
+     "pt": "Depois, pedidos × tíquete.",
+     "en": "Then, orders × ticket."
+    },
+    {
+     "pt": "Exemplo resolvido: 40.000 × 25% = 10.000 pedidos; 10.000 × 32 = R$ 320.000.",
+     "en": "Worked example: 40,000 × 25% = 10,000 orders; 10,000 × 32 = R$ 320,000."
+    }
+   ],
+   "regra": {
+    "pt": "Receita = volume × conversão × tíquete. Cada motor fica numa entrada própria, com fonte.",
+    "en": "Revenue = volume × conversion × ticket. Each driver has its own input, with a source."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "Para o quiosque de lanches da Praça, fiz a média dos preços: lanche R$ 30, sobremesa R$ 12, média **R$ 21**. Ficou simples!",
+     "en": "For the food court's snack kiosk, I averaged the prices: meal R$ 30, dessert R$ 12, average **R$ 21**. Nice and simple!"
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Se 70% dos pedidos são lanches, o preço médio de verdade é…",
+     "en": "If 70% of orders are meals, the real average price is…"
+    },
+    "opcoes": [
+     {
+      "pt": "R$ 21, a média simples",
+      "en": "R$ 21, the simple average"
+     },
+     {
+      "pt": "Mais que R$ 21",
+      "en": "More than R$ 21"
+     },
+     {
+      "pt": "Menos que R$ 21",
+      "en": "Less than R$ 21"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "O lanche, mais caro, pesa 70%. A média ponderada é 30 × 0,7 + 12 × 0,3 = R$ 24,60.",
+     "en": "The pricier meal weighs 70%. The weighted average is 30 × 0.7 + 12 × 0.3 = R$ 24.60."
+    }
+   },
+   "bancada": {
+    "tipo": "planilha",
+    "titulo": {
+     "pt": "Mix do quiosque da Praça Aurora",
+     "en": "Praça Aurora kiosk mix"
+    },
+    "instrucao": {
+     "pt": "O dono quer preço médio de pelo menos R$ 26 sem mudar os preços. Mude **só a parte de lanches** até o preço médio ficar entre R$ 26,00 e R$ 26,50.",
+     "en": "The owner wants an average price of at least R$ 26 without changing prices. Change **only the meal share** until the average price is between R$ 26.00 and R$ 26.50."
+    },
+    "celulas": [
+     {
+      "ref": "B2",
+      "rotulo": {
+       "pt": "Pedidos por mês",
+       "en": "Orders per month"
+      },
+      "fmt": "int",
+      "valor": 10000,
+      "entrada": true
+     },
+     {
+      "ref": "B3",
+      "rotulo": {
+       "pt": "Preço do lanche",
+       "en": "Meal price"
+      },
+      "fmt": "moeda",
+      "valor": 30,
+      "entrada": true
+     },
+     {
+      "ref": "B4",
+      "rotulo": {
+       "pt": "Preço da sobremesa",
+       "en": "Dessert price"
+      },
+      "fmt": "moeda",
+      "valor": 12,
+      "entrada": true
+     },
+     {
+      "ref": "B5",
+      "rotulo": {
+       "pt": "Parte de lanches no mix",
+       "en": "Meal share of the mix"
+      },
+      "fmt": "pct",
+      "valor": 0.7,
+      "entrada": true
+     },
+     {
+      "ref": "B6",
+      "rotulo": {
+       "pt": "Preço médio ponderado",
+       "en": "Weighted average price"
+      },
+      "fmt": "moeda",
+      "formula": "=B3*B5+B4*(1-B5)"
+     },
+     {
+      "ref": "B7",
+      "rotulo": {
+       "pt": "Receita do mês",
+       "en": "Monthly revenue"
+      },
+      "fmt": "moeda",
+      "formula": "=B2*B6"
+     }
+    ],
+    "editaveis": [
+     "B5"
+    ],
+    "saida": "B6",
+    "meta": {
+     "tipo": "alvo",
+     "celula": "B6",
+     "min": 26,
+     "max": 26.5
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Por que a média simples do Tino (R$ 21) erra a receita?",
+     "en": "Why does Tino's simple average (R$ 21) get revenue wrong?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Ela dá o mesmo peso aos dois produtos, mas se vendem quantidades diferentes de cada um",
+       "en": "It gives both products the same weight, but different quantities of each are sold"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: o preço médio depende do mix. Mudar o mix muda a receita, mesmo com os mesmos preços.",
+       "en": "Right: the average price depends on the mix. Changing the mix changes revenue, even with the same prices."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Porque devia usar o preço mais alto",
+       "en": "Because it should use the highest price"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Usar só o lanche ignora as sobremesas vendidas.",
+       "en": "Using only the meal ignores the desserts sold."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Não erra: média é média",
+       "en": "It's not wrong: an average is an average"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Com 70% de lanches, a receita real é 17% maior que a do Tino.",
+       "en": "With 70% meals, real revenue is 17% higher than Tino's."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Preço médio = preço do lanche × parte de lanches + preço da sobremesa × o resto.",
+     "en": "Average price = meal price × meal share + dessert price × the rest."
+    },
+    {
+     "pt": "Cada ponto a mais de lanches soma 18 × 1% = R$ 0,18 ao preço médio.",
+     "en": "Each extra point of meals adds 18 × 1% = R$ 0.18 to the average price."
+    },
+    {
+     "pt": "Exemplo resolvido: com 78% de lanches, 30 × 0,78 + 12 × 0,22 = R$ 26,04. Digite 78.",
+     "en": "Worked example: with 78% meals, 30 × 0.78 + 12 × 0.22 = R$ 26.04. Type 78."
+    }
+   ],
+   "regra": {
+    "pt": "Preço médio se pondera pelo mix. Uma mudança no mix mexe na receita mesmo sem mexer em preço.",
+    "en": "The average price is weighted by the mix. A change in mix moves revenue even without touching prices."
+   }
+  },
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "A receita anual da Praça Aurora é **R$ 3,6 milhões**, e dezembro tem **índice de sazonalidade 1,5**. Qual a **receita de dezembro**?",
+     "en": "Praça Aurora's annual revenue is **R$ 3.6 million**, and December has a **seasonality index of 1.5**. What is **December revenue**?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 450000.0,
+    "tol": 0.5,
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 300000,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Esse é um mês médio. Dezembro vende 50% acima dele.",
+       "en": "That's an average month. December sells 50% above it."
+      }
+     },
+     {
+      "valor": 5400000,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Você aplicou o índice ao ano. Primeiro ache o mês médio.",
+       "en": "You applied the index to the year. Find the average month first."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "R$",
+     "en": "R$"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "O índice compara com um mês médio. Quanto é um mês médio?",
+     "en": "The index compares with an average month. How much is an average month?"
+    },
+    {
+     "pt": "Mês médio = anual ÷ 12; depois × índice.",
+     "en": "Average month = annual ÷ 12; then × index."
+    },
+    {
+     "pt": "Exemplo resolvido: 3.600.000 ÷ 12 = 300.000; × 1,5 = R$ 450.000.",
+     "en": "Worked example: 3,600,000 ÷ 12 = 300,000; × 1.5 = R$ 450,000."
+    }
+   ],
+   "regra": {
+    "pt": "Os índices de sazonalidade dos 12 meses somam 12 (média 1): assim o ano fecha com o total anual.",
+    "en": "The 12 months' seasonality indices add up to 12 (average 1): that way the year adds up to the annual total."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "Caso do comitê: uma **academia** pensa em subir a mensalidade **10%** e espera perder **5% dos alunos**. Em quantos **por cento** a receita muda?",
+    "en": "Committee case: a **gym** is considering raising the fee **10%** and expects to lose **5% of members**. By what **percentage** does revenue change?"
+   }
+  ],
+  "resposta": {
+   "tipo": "numero",
+   "valor": 4.5,
+   "tol": 0.05,
+   "casas": 1,
+   "erros": [
+    {
+     "valor": 5,
+     "tol": 0.04,
+     "fb": {
+      "pt": "10 − 5 é o atalho. Receita é preço × alunos: multiplique 1,10 × 0,95.",
+      "en": "10 − 5 is the shortcut. Revenue is price × members: multiply 1.10 × 0.95."
+     }
+    },
+    {
+     "valor": 15,
+     "tol": 0.04,
+     "fb": {
+      "pt": "Perder alunos diminui a receita. Multiplique 1,10 × 0,95.",
+      "en": "Losing members lowers revenue. Multiply 1.10 × 0.95."
+     }
+    }
+   ],
+   "unidade": {
+    "pt": "%",
+    "en": "%"
+   }
+  },
+  "pistas": [
+   {
+    "pt": "Receita nova ÷ receita antiga = (preço novo ÷ antigo) × (alunos novos ÷ antigos).",
+    "en": "New revenue ÷ old revenue = (new price ÷ old) × (new members ÷ old)."
+   },
+   {
+    "pt": "1,10 × 0,95 = ?",
+    "en": "1.10 × 0.95 = ?"
+   },
+   {
+    "pt": "Exemplo resolvido: 1,10 × 0,95 = 1,045. A receita sobe 4,5%, não 5%.",
+    "en": "Worked example: 1.10 × 0.95 = 1.045. Revenue rises 4.5%, not 5%."
+   }
+  ],
+  "regra": {
+   "pt": "Variações de preço e de volume se multiplicam, não se somam: (1 + Δpreço) × (1 + Δvolume) − 1.",
+   "en": "Price and volume changes multiply, they don't add: (1 + Δprice) × (1 + Δvolume) − 1."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "tino",
+   "pergunta": {
+    "pt": "Os preços não mudaram, mas a receita caiu: as pessoas passaram a pedir mais sobremesa e menos lanche. Faz sentido?",
+    "en": "Prices didn't change, but revenue fell: people started ordering more dessert and fewer meals. Does that make sense?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Sim: o mix mudou para o produto mais barato e o preço médio caiu",
+       "en": "Yes: the mix shifted to the cheaper product and the average price fell"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: o mix é um motor da receita.",
+       "en": "Right: the mix is a revenue driver."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Não: sem mudar preço, a receita não muda",
+       "en": "No: without changing prices, revenue doesn't change"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Com o mesmo número de pedidos, um mix mais barato reduz o preço médio.",
+       "en": "With the same number of orders, a cheaper mix lowers the average price."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Receita = volume × conversão × tíquete, cada motor numa entrada com fonte. Preço médio é ponderado pelo mix. Mês = média anual × índice de sazonalidade (índices somam 12). Preço e volume se multiplicam: (1 + Δp) × (1 + Δv) − 1.",
+  "en": "Revenue = volume × conversion × ticket, each driver in an input with a source. The average price is weighted by the mix. Month = annual average × seasonality index (indices add to 12). Price and volume multiply: (1 + Δp) × (1 + Δv) − 1."
+ }
+}
