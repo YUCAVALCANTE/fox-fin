@@ -64,6 +64,102 @@
     "juros-reais-e-nominais",
     "mensal-anual-e-cambio"
    ]
+  },
+  {
+   "numero": "05",
+   "nome": "Accounting",
+   "tema": {
+    "pt": "DRE, balanço, DFC e competência versus caixa",
+    "en": "Income statement, balance sheet, cash flow and accrual versus cash"
+   },
+   "resumo": {
+    "pt": "Classificar transações, fechar o balanço e explicar por que lucro não é caixa.",
+    "en": "Classify transactions, balance the balance sheet and explain why profit is not cash."
+   },
+   "missoes": [
+    "lucro-nao-e-caixa",
+    "o-balanco-fecha"
+   ]
+  },
+  {
+   "numero": "06",
+   "nome": "Revenue",
+   "tema": {
+    "pt": "Volume, preço, mix, sazonalidade e churn",
+    "en": "Volume, price, mix, seasonality and churn"
+   },
+   "resumo": {
+    "pt": "Projetar receitas a partir de motores: visitantes, conversão, tíquete, mix e clientes que ficam.",
+    "en": "Project revenue from drivers: visitors, conversion, ticket, mix and customers who stay."
+   },
+   "missoes": [
+    "volume-vezes-preco",
+    "clientes-que-ficam"
+   ]
+  },
+  {
+   "numero": "07",
+   "nome": "Costs",
+   "tema": {
+    "pt": "Custos fixos e variáveis, margem e ponto de equilíbrio",
+    "en": "Fixed and variable costs, margin and break-even"
+   },
+   "resumo": {
+    "pt": "Separar custos, calcular a margem de contribuição e achar o volume que paga a operação.",
+    "en": "Split costs, work out the contribution margin and find the volume that pays for the operation."
+   },
+   "missoes": [
+    "fixo-variavel-e-margem",
+    "o-ponto-de-equilibrio"
+   ]
+  },
+  {
+   "numero": "08",
+   "nome": "Working Capital",
+   "tema": {
+    "pt": "Estoque, recebíveis, fornecedores e ciclo de caixa",
+    "en": "Inventory, receivables, payables and the cash cycle"
+   },
+   "resumo": {
+    "pt": "Medir o dinheiro preso na operação e levar a variação do giro para o fluxo de caixa.",
+    "en": "Measure the money tied up in operations and carry the change in working capital into the cash flow."
+   },
+   "missoes": [
+    "o-ciclo-de-caixa",
+    "o-giro-no-fluxo-de-caixa"
+   ]
+  },
+  {
+   "numero": "09",
+   "nome": "Assets",
+   "tema": {
+    "pt": "CAPEX, depreciação, amortização e manutenção",
+    "en": "CAPEX, depreciation, amortisation and maintenance"
+   },
+   "resumo": {
+    "pt": "Separar investimento de despesa e montar o calendário de ativos que fecha com o balanço.",
+    "en": "Separate investment from expense and build the asset schedule that matches the balance sheet."
+   },
+   "missoes": [
+    "capex-e-depreciacao",
+    "o-calendario-de-ativos"
+   ]
+  },
+  {
+   "numero": "10",
+   "nome": "Funding",
+   "tema": {
+    "pt": "Dívida, amortização, juros, equity e covenants",
+    "en": "Debt, repayment, interest, equity and covenants"
+   },
+   "resumo": {
+    "pt": "Montar o cronograma da dívida, comparar SAC e Price e respeitar os covenants com folga.",
+    "en": "Build the debt schedule, compare SAC and Price and respect covenants with headroom."
+   },
+   "missoes": [
+    "juros-e-amortizacao",
+    "equity-e-covenants"
+   ]
   }
  ],
  "atos": [
@@ -141,54 +237,6 @@
   }
  ],
  "futuros": [
-  {
-   "numero": "05",
-   "nome": "Accounting",
-   "tema": {
-    "pt": "DRE, balanço, DFC e competência versus caixa.",
-    "en": "Income statement, balance sheet, cash flow statement and accrual versus cash."
-   }
-  },
-  {
-   "numero": "06",
-   "nome": "Revenue",
-   "tema": {
-    "pt": "Volume, preço, mix, sazonalidade e churn.",
-    "en": "Volume, price, mix, seasonality and churn."
-   }
-  },
-  {
-   "numero": "07",
-   "nome": "Costs",
-   "tema": {
-    "pt": "Custos fixos e variáveis, margem e ponto de equilíbrio.",
-    "en": "Fixed and variable costs, margin and break-even."
-   }
-  },
-  {
-   "numero": "08",
-   "nome": "Working Capital",
-   "tema": {
-    "pt": "Estoque, recebíveis, fornecedores e ciclo de caixa.",
-    "en": "Inventory, receivables, payables and the cash cycle."
-   }
-  },
-  {
-   "numero": "09",
-   "nome": "Assets",
-   "tema": {
-    "pt": "CAPEX, depreciação, amortização e manutenção.",
-    "en": "CAPEX, depreciation, amortisation and maintenance."
-   }
-  },
-  {
-   "numero": "10",
-   "nome": "Funding",
-   "tema": {
-    "pt": "Dívida, amortização, juros, equity e covenants.",
-    "en": "Debt, repayment, interest, equity and covenants."
-   }
-  },
   {
    "numero": "11",
    "nome": "Three Statements",

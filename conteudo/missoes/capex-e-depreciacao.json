@@ -1,0 +1,616 @@
+{
+ "id": "capex-e-depreciacao",
+ "mundo": "09",
+ "quem": "fox",
+ "titulo": {
+  "pt": "CAPEX e depreciação",
+  "en": "CAPEX and depreciation"
+ },
+ "seo": {
+  "slug": "capex-e-depreciacao-linear",
+  "titulo": {
+   "pt": "CAPEX e depreciação linear: aula grátis",
+   "en": "CAPEX and straight-line depreciation"
+  },
+  "descricao": {
+   "pt": "Aprenda o que é CAPEX, como funciona a depreciação linear, valor residual e valor contábil, e a diferença entre investimento e despesa do mês.",
+   "en": "Learn what CAPEX is, how straight-line depreciation, residual value and book value work, and the difference between investment and monthly expense."
+  }
+ },
+ "abertura": {
+  "pt": "O Almoxarifado de Ativos guarda maquetes de fornos, balcões e geladeiras, cada uma com uma etiqueta: preço, data de compra e vida útil. A Fox pega um forno em miniatura: “Este forno custou R$ 60 mil e vai trabalhar cinco anos. Cobrar tudo dele no primeiro mês seria injusto com janeiro”.",
+  "en": "The Asset Store keeps models of ovens, counters and fridges, each with a tag: price, purchase date and useful life. Fox picks up a miniature oven: “This oven cost R$ 60k and will work for five years. Charging all of it to the first month would be unfair to January”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "**CAPEX** é o dinheiro gasto em bens que duram mais de um ano: máquinas, reformas, móveis. Ele sai do caixa na compra, mas **não é despesa do mês**: vira um ativo no balanço.",
+    "en": "**CAPEX** is money spent on goods that last more than a year: machines, refits, furniture. It leaves cash at purchase, but it **isn't the month's expense**: it becomes an asset on the balance sheet."
+   },
+   {
+    "pt": "Esse ativo vai para a DRE aos poucos, pela **depreciação**. Na linear: **(custo − valor residual) ÷ vida útil**, todo período igual. O que ainda não foi depreciado é o **valor contábil**.",
+    "en": "That asset reaches the income statement gradually, through **depreciation**. Straight-line: **(cost − residual value) ÷ useful life**, the same every period. What hasn't been depreciated yet is the **book value**."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "CAPEX",
+     "en": "CAPEX"
+    },
+    "def": {
+     "pt": "Investimento em bens duráveis. Sai do caixa na compra e entra no balanço como ativo.",
+     "en": "Investment in durable goods. It leaves cash at purchase and enters the balance sheet as an asset."
+    },
+    "dia": {
+     "pt": "Comprar uma geladeira nova para casa.",
+     "en": "Buying a new fridge for the house."
+    },
+    "reserva": {
+     "pt": "O forno de R$ 60 mil do Quiosque Brasa.",
+     "en": "Quiosque Brasa's R$ 60k oven."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Vida útil",
+     "en": "Useful life"
+    },
+    "def": {
+     "pt": "Por quanto tempo o bem deve trabalhar para a empresa.",
+     "en": "How long the asset is expected to work for the company."
+    },
+    "dia": {
+     "pt": "Um celular que você usa por uns três anos.",
+     "en": "A phone you use for about three years."
+    },
+    "reserva": {
+     "pt": "5 anos (60 meses) para o forno.",
+     "en": "5 years (60 months) for the oven."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Valor residual",
+     "en": "Residual value"
+    },
+    "def": {
+     "pt": "Quanto o bem deve valer no fim da vida útil (revenda, sucata).",
+     "en": "How much the asset should be worth at the end of its useful life (resale, scrap)."
+    },
+    "dia": {
+     "pt": "O preço do carro usado quando você troca por outro.",
+     "en": "The used car's price when you trade it in."
+    },
+    "reserva": {
+     "pt": "R$ 20 mil de revenda de uma máquina de R$ 100 mil.",
+     "en": "R$ 20k resale for a R$ 100k machine."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Valor contábil",
+     "en": "Book value"
+    },
+    "def": {
+     "pt": "Custo menos a depreciação acumulada até a data.",
+     "en": "Cost minus depreciation accumulated to date."
+    },
+    "dia": {
+     "pt": "O que sobra do valor do bem nos livros, não no mercado.",
+     "en": "What's left of the asset's value on the books, not in the market."
+    },
+    "reserva": {
+     "pt": "Depois de 24 meses, o forno vale R$ 36 mil nos livros.",
+     "en": "After 24 months, the oven is worth R$ 36k on the books."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Uma gráfica compra uma impressora de **R$ 48 mil**, com vida útil de **4 anos** e **sem valor residual**.",
+    "en": "A print shop buys a **R$ 48k** printer, with a **4-year** useful life and **no residual value**."
+   },
+   "passos": [
+    {
+     "pt": "Depreciação anual = 48.000 ÷ 4 = **R$ 12.000**; mensal = **R$ 1.000**.",
+     "en": "Annual depreciation = 48,000 ÷ 4 = **R$ 12,000**; monthly = **R$ 1,000**."
+    },
+    {
+     "pt": "No mês da compra, o **caixa cai R$ 48 mil**, mas o **lucro cai só R$ 1 mil**.",
+     "en": "In the month of purchase, **cash falls R$ 48k**, but **profit only falls R$ 1k**."
+    },
+    {
+     "pt": "Depois de 1 ano, o valor contábil é 48.000 − 12.000 = **R$ 36.000**.",
+     "en": "After 1 year, book value is 48,000 − 12,000 = **R$ 36,000**."
+    }
+   ],
+   "conclusao": {
+    "pt": "O caixa conta a compra; a DRE conta o uso. Num modelo, CAPEX fica numa linha do fluxo de caixa e a depreciação numa linha da DRE.",
+    "en": "Cash counts the purchase; the income statement counts the use. In a model, CAPEX sits in a cash-flow line and depreciation in an income-statement line."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Uma máquina de R$ 30 mil, vida útil de 5 anos, sem residual. A depreciação anual é…",
+    "en": "A R$ 30k machine, 5-year life, no residual. Annual depreciation is…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "R$ 6.000",
+      "en": "R$ 6,000"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: 30.000 ÷ 5.",
+      "en": "Right: 30,000 ÷ 5."
+     }
+    },
+    {
+     "texto": {
+      "pt": "R$ 30.000 no primeiro ano",
+      "en": "R$ 30,000 in the first year"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Isso trataria a máquina como despesa do ano.",
+      "en": "That would treat the machine as the year's expense."
+     }
+    },
+    {
+     "texto": {
+      "pt": "R$ 500",
+      "en": "R$ 500"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "R$ 500 é por mês (6.000 ÷ 12).",
+      "en": "R$ 500 is per month (6,000 ÷ 12)."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "O forno do Quiosque Brasa custou **R$ 60 mil**, vida útil de **5 anos**, sem valor residual. Qual a **depreciação por mês**?",
+     "en": "Quiosque Brasa's oven cost **R$ 60k**, a **5-year** useful life, no residual value. What is **monthly depreciation**?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 1000.0,
+    "tol": 0.5,
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 12000,
+      "tol": 0.5,
+      "fb": {
+       "pt": "R$ 12 mil é por ano. O modelo é mensal.",
+       "en": "R$ 12k is per year. The model is monthly."
+      }
+     },
+     {
+      "valor": 5000,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Você dividiu por 12, mas a vida útil é de 60 meses.",
+       "en": "You divided by 12, but the useful life is 60 months."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "R$ por mês",
+     "en": "R$ per month"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "5 anos são quantos meses?",
+     "en": "How many months are 5 years?"
+    },
+    {
+     "pt": "Custo ÷ vida útil em meses.",
+     "en": "Cost ÷ useful life in months."
+    },
+    {
+     "pt": "Exemplo resolvido: 60.000 ÷ 60 = R$ 1.000 por mês.",
+     "en": "Worked example: 60,000 ÷ 60 = R$ 1,000 a month."
+    }
+   ],
+   "regra": {
+    "pt": "Depreciação linear = (custo − residual) ÷ vida útil, no mesmo período do modelo.",
+    "en": "Straight-line depreciation = (cost − residual) ÷ useful life, in the model's period."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "Comprei o forno em janeiro, à vista. Então o lucro de janeiro caiu R$ 60 mil, e o forno não vale mais nada, né?",
+     "en": "I bought the oven in January, upfront. So January's profit fell R$ 60k, and the oven is worth nothing now, right?"
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "No mês da compra, quanto o forno tira do lucro de janeiro?",
+     "en": "In the month of purchase, how much does the oven take off January's profit?"
+    },
+    "opcoes": [
+     {
+      "pt": "R$ 60 mil",
+      "en": "R$ 60k"
+     },
+     {
+      "pt": "R$ 1 mil",
+      "en": "R$ 1k"
+     },
+     {
+      "pt": "Nada",
+      "en": "Nothing"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "Só a depreciação do mês, R$ 1 mil. Os R$ 60 mil saem do caixa, não do lucro.",
+     "en": "Only the month's depreciation, R$ 1k. The R$ 60k leaves cash, not profit."
+    }
+   },
+   "bancada": {
+    "tipo": "planilha",
+    "titulo": {
+     "pt": "Forno do Quiosque Brasa nos livros",
+     "en": "Quiosque Brasa's oven on the books"
+    },
+    "instrucao": {
+     "pt": "Mude **só os meses de uso** até o valor contábil do forno ser exatamente R$ 24.000.",
+     "en": "Change **only months in use** until the oven's book value is exactly R$ 24,000."
+    },
+    "celulas": [
+     {
+      "ref": "B2",
+      "rotulo": {
+       "pt": "Custo do forno (CAPEX)",
+       "en": "Oven cost (CAPEX)"
+      },
+      "fmt": "moeda",
+      "valor": 60000,
+      "entrada": true
+     },
+     {
+      "ref": "B3",
+      "rotulo": {
+       "pt": "Vida útil",
+       "en": "Useful life"
+      },
+      "fmt": "int",
+      "valor": 60,
+      "entrada": true,
+      "unidade": {
+       "pt": "meses",
+       "en": "months"
+      }
+     },
+     {
+      "ref": "B4",
+      "rotulo": {
+       "pt": "Depreciação mensal",
+       "en": "Monthly depreciation"
+      },
+      "fmt": "moeda",
+      "formula": "=B2/B3"
+     },
+     {
+      "ref": "B5",
+      "rotulo": {
+       "pt": "Meses de uso",
+       "en": "Months in use"
+      },
+      "fmt": "int",
+      "valor": 1,
+      "entrada": true
+     },
+     {
+      "ref": "B6",
+      "rotulo": {
+       "pt": "Depreciação acumulada",
+       "en": "Accumulated depreciation"
+      },
+      "fmt": "moeda",
+      "formula": "=B4*B5"
+     },
+     {
+      "ref": "B7",
+      "rotulo": {
+       "pt": "Valor contábil",
+       "en": "Book value"
+      },
+      "fmt": "moeda",
+      "formula": "=B2-B6"
+     }
+    ],
+    "editaveis": [
+     "B5"
+    ],
+    "saida": "B7",
+    "meta": {
+     "tipo": "alvo",
+     "celula": "B7",
+     "min": 24000,
+     "max": 24000
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Depois de 36 meses o forno vale R$ 24 mil nos livros. Em janeiro, o lucro caiu R$ 1 mil e o caixa R$ 60 mil. O que é verdade?",
+     "en": "After 36 months the oven is worth R$ 24k on the books. In January, profit fell R$ 1k and cash fell R$ 60k. What's true?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Os dois: o caixa conta a compra, o lucro conta o uso mês a mês",
+       "en": "Both: cash counts the purchase, profit counts the use month by month"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. Um modelo precisa das duas linhas: CAPEX no caixa, depreciação na DRE.",
+       "en": "Right. A model needs both lines: CAPEX in cash, depreciation in the income statement."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Só o caixa: depreciação é invenção contábil",
+       "en": "Only cash: depreciation is an accounting invention"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "A depreciação mostra o custo de usar o forno; sem ela, os meses seguintes pareceriam lucrar mais do que lucram.",
+       "en": "Depreciation shows the cost of using the oven; without it, later months would look more profitable than they are."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Só o lucro: o caixa se recupera sozinho",
+       "en": "Only profit: cash recovers on its own"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "O dinheiro saiu de verdade em janeiro.",
+       "en": "The money really left in January."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Cada mês tira R$ 1.000 do valor contábil.",
+     "en": "Each month takes R$ 1,000 off book value."
+    },
+    {
+     "pt": "Faltam 60.000 − 24.000 = 36.000 de depreciação.",
+     "en": "You need 60,000 − 24,000 = 36,000 of depreciation."
+    },
+    {
+     "pt": "Exemplo resolvido: 36.000 ÷ 1.000 = 36 meses. Digite 36.",
+     "en": "Worked example: 36,000 ÷ 1,000 = 36 months. Type 36."
+    }
+   ],
+   "regra": {
+    "pt": "CAPEX sai do caixa na compra; a depreciação vai para a DRE ao longo da vida útil; o valor contábil é o que ainda não foi depreciado.",
+    "en": "CAPEX leaves cash at purchase; depreciation goes to the income statement over the useful life; book value is what hasn't been depreciated yet."
+   }
+  },
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "Uma máquina de embalar custa **R$ 100 mil**, dura **8 anos** e deve ser revendida por **R$ 20 mil** no fim. Qual a **depreciação anual**?",
+     "en": "A packing machine costs **R$ 100k**, lasts **8 years** and should resell for **R$ 20k** at the end. What is **annual depreciation**?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 10000.0,
+    "tol": 0.5,
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 12500,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Você esqueceu o valor residual: a máquina não vai a zero.",
+       "en": "You forgot the residual value: the machine doesn't go to zero."
+      }
+     },
+     {
+      "valor": 15000,
+      "tol": 0.5,
+      "fb": {
+       "pt": "O residual sai do custo antes de dividir: (100 − 20) ÷ 8.",
+       "en": "The residual comes off the cost before dividing: (100 − 20) ÷ 8."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "R$ por ano",
+     "en": "R$ per year"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Quanto do custo a máquina vai realmente perder em 8 anos?",
+     "en": "How much of its cost will the machine actually lose in 8 years?"
+    },
+    {
+     "pt": "(custo − residual) ÷ vida útil.",
+     "en": "(cost − residual) ÷ useful life."
+    },
+    {
+     "pt": "Exemplo resolvido: (100.000 − 20.000) ÷ 8 = R$ 10.000 por ano.",
+     "en": "Worked example: (100,000 − 20,000) ÷ 8 = R$ 10,000 a year."
+    }
+   ],
+   "regra": {
+    "pt": "Só se deprecia o que o bem vai perder: custo menos valor residual.",
+    "en": "You only depreciate what the asset will lose: cost minus residual value."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "Caso do comitê: num restaurante novo, o que é **CAPEX** e o que é **despesa do mês**?",
+    "en": "Committee case: in a new restaurant, what is **CAPEX** and what is the **month's expense**?"
+   }
+  ],
+  "bancada": {
+   "tipo": "classificar",
+   "titulo": {
+    "pt": "Gastos do restaurante",
+    "en": "Restaurant outlays"
+   },
+   "categorias": [
+    {
+     "id": "k",
+     "texto": {
+      "pt": "CAPEX (vira ativo e é depreciado)",
+      "en": "CAPEX (becomes an asset and is depreciated)"
+     }
+    },
+    {
+     "id": "o",
+     "texto": {
+      "pt": "Despesa do período (OPEX)",
+      "en": "Period expense (OPEX)"
+     }
+    }
+   ],
+   "itens": [
+    {
+     "texto": {
+      "pt": "**Fogão industrial** novo",
+      "en": "New **industrial stove**"
+     },
+     "certa": "k",
+     "fb": {
+      "pt": "Dura anos: CAPEX.",
+      "en": "It lasts years: CAPEX."
+     }
+    },
+    {
+     "texto": {
+      "pt": "**Conserto de rotina** de uma torneira",
+      "en": "**Routine repair** of a tap"
+     },
+     "certa": "o",
+     "fb": {
+      "pt": "Mantém o que existe, sem aumentar a vida útil: despesa.",
+      "en": "It keeps what exists, without extending its life: expense."
+     }
+    },
+    {
+     "texto": {
+      "pt": "**Reforma que amplia** o salão em 20 lugares",
+      "en": "**Refit that expands** the dining room by 20 seats"
+     },
+     "certa": "k",
+     "fb": {
+      "pt": "Aumenta a capacidade por anos: CAPEX.",
+      "en": "It increases capacity for years: CAPEX."
+     }
+    },
+    {
+     "texto": {
+      "pt": "**Troca de lâmpadas** queimadas",
+      "en": "**Replacing** burnt-out **bulbs**"
+     },
+     "certa": "o",
+     "fb": {
+      "pt": "Gasto pequeno e recorrente: despesa.",
+      "en": "A small, recurring outlay: expense."
+     }
+    },
+    {
+     "texto": {
+      "pt": "**Sistema de caixa** com licença de uso por 5 anos",
+      "en": "**Point-of-sale system** with a 5-year licence"
+     },
+     "certa": "k",
+     "fb": {
+      "pt": "Ativo intangível que dura 5 anos: CAPEX, amortizado.",
+      "en": "An intangible asset that lasts 5 years: CAPEX, amortised."
+     }
+    }
+   ]
+  },
+  "resposta": {
+   "tipo": "meta"
+  },
+  "pistas": [
+   {
+    "pt": "O gasto cria algo que serve por mais de um ano?",
+    "en": "Does the outlay create something that serves for more than a year?"
+   },
+   {
+    "pt": "Conserto que só mantém é despesa; reforma que amplia é investimento.",
+    "en": "A repair that only maintains is an expense; a refit that expands is an investment."
+   },
+   {
+    "pt": "Exemplo resolvido: fogão, reforma e sistema = CAPEX; conserto e lâmpadas = despesa.",
+    "en": "Worked example: stove, refit and system = CAPEX; repair and bulbs = expense."
+   }
+  ],
+  "regra": {
+   "pt": "CAPEX cria ou amplia algo que dura mais de um ano; manutenção do dia a dia é despesa. Intangíveis (software, licenças) se amortizam como a depreciação.",
+   "en": "CAPEX creates or expands something that lasts more than a year; day-to-day upkeep is an expense. Intangibles (software, licences) are amortised like depreciation."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "tino",
+   "pergunta": {
+    "pt": "A depreciação de R$ 5 mil do mês apareceu na DRE. Ela também sai do caixa?",
+    "en": "This month's R$ 5k depreciation showed up on the income statement. Does it also leave cash?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Não: o dinheiro saiu na compra; a depreciação só distribui o custo no tempo",
+       "en": "No: the money left at purchase; depreciation only spreads the cost over time"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: por isso ela volta somada no caixa operacional.",
+       "en": "Right: that's why it's added back in operating cash."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Sim, todo mês",
+       "en": "Yes, every month"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Nenhum dinheiro sai por depreciar.",
+       "en": "No money leaves through depreciation."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "CAPEX sai do caixa na compra e vira ativo. A depreciação leva o custo à DRE aos poucos: (custo − residual) ÷ vida útil. Valor contábil = custo − depreciação acumulada. Conserto de rotina é despesa; o que cria ou amplia por mais de um ano é CAPEX.",
+  "en": "CAPEX leaves cash at purchase and becomes an asset. Depreciation carries the cost to the income statement gradually: (cost − residual) ÷ useful life. Book value = cost − accumulated depreciation. Routine repairs are expenses; what creates or expands for over a year is CAPEX."
+ }
+}

@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https://*.goatcounter.com; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; connect-src 'self' https://*.goatcounter.com">
+<title>Ponto de equilíbrio: como calcular · Fox.fin</title>
+<meta name="description" content="Aprenda a calcular o ponto de equilíbrio, o volume para um lucro-alvo, a alavancagem operacional e a margem de segurança, com custos fixos em degraus.">
+<link rel="canonical" href="https://yucavalcante.com/fox-fin/aulas/ponto-de-equilibrio-como-calcular/">
+<meta name="theme-color" content="#1F4D3F">
+<link rel="icon" href="../../img/favicon-48.png" type="image/png">
+<link rel="icon" href="../../img/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Ponto de equilíbrio: como calcular">
+<meta property="og:description" content="Aprenda a calcular o ponto de equilíbrio, o volume para um lucro-alvo, a alavancagem operacional e a margem de segurança, com custos fixos em degraus.">
+<meta property="og:url" content="https://yucavalcante.com/fox-fin/aulas/ponto-de-equilibrio-como-calcular/">
+<meta property="og:image" content="https://yucavalcante.com/fox-fin/img/og.png">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../css/aula.css?v=1">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Ponto de equilíbrio: como calcular",
+  "description": "Aprenda a calcular o ponto de equilíbrio, o volume para um lucro-alvo, a alavancagem operacional e a margem de segurança, com custos fixos em degraus.",
+  "url": "https://yucavalcante.com/fox-fin/aulas/ponto-de-equilibrio-como-calcular/",
+  "inLanguage": "pt-BR",
+  "isAccessibleForFree": true,
+  "learningResourceType": [
+   "Lesson",
+   "Game"
+  ],
+  "educationalLevel": "Iniciante",
+  "teaches": [
+   "Ponto de equilíbrio",
+   "Alavancagem operacional",
+   "Custo fixo em degraus",
+   "Margem de segurança"
+  ],
+  "image": "https://yucavalcante.com/fox-fin/img/og.png",
+  "isPartOf": {
+   "@type": "Course",
+   "name": "Curso de modelagem financeira grátis · Fox.fin",
+   "url": "https://yucavalcante.com/fox-fin/",
+   "provider": {
+    "@type": "Organization",
+    "name": "Code Fauna",
+    "url": "https://yucavalcante.com/code-fauna/"
+   }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Code Fauna",
+    "item": "https://yucavalcante.com/code-fauna/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Fox.fin",
+    "item": "https://yucavalcante.com/fox-fin/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 3,
+    "name": "Ponto de equilíbrio",
+    "item": "https://yucavalcante.com/fox-fin/aulas/ponto-de-equilibrio-como-calcular/"
+   }
+  ]
+ }
+]
+</script>
+<script src="/code-fauna/js/medicao.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#aula">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="topo-in">
+    <a class="voltar-cf" href="/code-fauna/" aria-label="Voltar para a Code Fauna"><span aria-hidden="true">&lt; Code Fauna</span></a>
+    <a class="marca" href="../../"><img src="../../img/icone.svg" alt="" width="32" height="32"><span>Fox<em>.fin</em></span></a>
+    <a class="b-jogar" href="../../#/licao/o-ponto-de-equilibrio">Praticar no jogo</a>
+  </div>
+</header>
+<main id="aula">
+  <article class="folha">
+    <nav class="trilha" aria-label="Você está em"><a href="../../">Fox.fin</a> › <a href="../../ementa/#ementa">Mundo 07 · <span lang="en">Costs</span></a></nav>
+    <p class="rotulo">Aula grátis · Mundo 07 · Custos fixos e variáveis, margem e ponto de equilíbrio</p>
+    <h1>Ponto de equilíbrio: como calcular</h1>
+    <p class="lead">Aprenda a calcular o ponto de equilíbrio, o volume para um lucro-alvo, a alavancagem operacional e a margem de segurança, com custos fixos em degraus.</p>
+    <p><a class="cta" href="../../#/licao/o-ponto-de-equilibrio">Praticar esta aula jogando: “O ponto de equilíbrio”</a></p>
+
+    <section aria-labelledby="t-ideia">
+      <h2 id="t-ideia">A ideia</h2>
+      <p>O <strong>ponto de equilíbrio</strong> é o volume em que a margem de contribuição paga exatamente os custos fixos: <strong>lucro zero</strong>. Equilíbrio = <strong>fixos ÷ margem por unidade</strong>.</p>
+      <p>Acima dele, cada unidade soma a margem inteira ao lucro: por isso o lucro cresce, em %, mais que as vendas (<strong>alavancagem operacional</strong>). E custo fixo não é eterno: com mais volume, ele sobe <strong>em degraus</strong>.</p>
+    </section>
+
+    <section aria-labelledby="t-termos">
+      <h2 id="t-termos">Palavras desta aula</h2>
+      <dl class="termos">
+        <div class="termo"><dt>Ponto de equilíbrio</dt><dd><p>Volume em que receita = custos totais; o lucro é zero.</p><p class="ex"><span>No dia a dia:</span> Quantos copos de limonada pagam o carrinho alugado.</p><p class="ex"><span>No Instituto Meridian:</span> 3.000 doces por mês pagam os R$ 36 mil de fixos.</p></dd></div>
+        <div class="termo"><dt>Alavancagem operacional</dt><dd><p>Quanto o lucro varia, em %, para cada % de variação nas vendas. Alta quando os fixos pesam muito.</p><p class="ex"><span>No dia a dia:</span> Um cinema cheio ou vazio custa quase o mesmo: cada ingresso a mais é quase todo lucro.</p><p class="ex"><span>No Instituto Meridian:</span> Vendas +10% e lucro +40% no Doce Praça.</p></dd></div>
+        <div class="termo"><dt>Custo fixo em degraus</dt><dd><p>Custo fixo que sobe de uma vez quando a capacidade acaba.</p><p class="ex"><span>No dia a dia:</span> Um ônibus lotado: o próximo passageiro exige outro ônibus.</p></dd></div>
+        <div class="termo"><dt>Margem de segurança</dt><dd><p>Quanto as vendas podem cair antes de chegar ao equilíbrio, em % das vendas atuais.</p><p class="ex"><span>No dia a dia:</span> A folga no tanque antes de acender a luz da reserva.</p><p class="ex"><span>No Instituto Meridian:</span> Vende 3.900, equilíbrio em 3.000: folga de 23%.</p></dd></div>
+      </dl>
+    </section>
+
+    <section aria-labelledby="t-ex">
+      <h2 id="t-ex">Exemplo resolvido</h2>
+      <p>Uma barraca vende sucos a <strong>R$ 10</strong>, com <strong>R$ 4</strong> de fruta e copo. Os fixos são <strong>R$ 9.000 por mês</strong>.</p>
+      <ol>
+        <li>Margem por suco = 10 − 4 = <strong>R$ 6</strong>.</li>
+        <li>Equilíbrio = 9.000 ÷ 6 = <strong>1.500 sucos por mês</strong>.</li>
+        <li>Para lucrar R$ 3.000: (9.000 + 3.000) ÷ 6 = <strong>2.000 sucos</strong>.</li>
+      </ol>
+      <p class="conclusao">Dividir os fixos pelo preço inteiro (9.000 ÷ 10 = 900) é o erro clássico: esquece que cada suco também gasta fruta.</p>
+    </section>
+
+    <section class="diario" aria-labelledby="t-diario">
+      <h2 id="t-diario">Para levar no caderno</h2>
+      <p class="regra">Equilíbrio = fixos ÷ margem por unidade; lucro-alvo = (fixos + lucro) ÷ margem. Acima do equilíbrio cada unidade é margem pura: o lucro varia mais que as vendas (alavancagem operacional), para cima e para baixo. Fixo é fixo até a capacidade; depois sobe em degrau. Margem de segurança = (vendas − equilíbrio) ÷ vendas.</p>
+      <ul>
+        <li>Ponto de equilíbrio = custos fixos ÷ margem de contribuição por unidade.</li>
+        <li>Volume para um lucro-alvo = (fixos + lucro) ÷ margem por unidade. Acima do equilíbrio, o lucro cresce mais rápido que as vendas.</li>
+        <li>Custo fixo é fixo dentro de uma capacidade. O modelo precisa mostrar o degrau quando o volume passa dela.</li>
+        <li>Margem de segurança = (vendas − equilíbrio) ÷ vendas. Quanto menor, mais um tropeço vira prejuízo.</li>
+      </ul>
+    </section>
+
+    <section class="pratique" aria-labelledby="t-prat">
+      <h2 id="t-prat">Agora, na prática</h2>
+      <p>No jogo, antes de cada simulação você faz uma previsão e diz o quanto tem certeza. Depois mexe na bancada, compara com o que previu e resolve um caso novo sem ajuda. Grátis, sem instalar nada e sem precisar de conta.</p>
+      <p><a class="cta" href="../../#/licao/o-ponto-de-equilibrio">Jogar “O ponto de equilíbrio”</a> <a class="cta fantasma" href="../../">Ver o mapa do jogo</a></p>
+    </section>
+
+    <details class="em-ingles" lang="en">
+      <summary>In English: Break-even point: how to calculate it</summary>
+      <div>
+        <p>Learn to calculate the break-even point, the volume for a target profit, operating leverage and the margin of safety, with stepped fixed costs.</p>
+        <p>The <strong>break-even point</strong> is the volume at which the contribution margin exactly pays the fixed costs: <strong>zero profit</strong>. Break-even = <strong>fixed costs ÷ margin per unit</strong>.</p>
+        <p>Above it, each unit adds its whole margin to profit: that&#x27;s why profit grows, in %, faster than sales (<strong>operating leverage</strong>). And fixed costs aren&#x27;t forever: with more volume, they rise <strong>in steps</strong>.</p>
+        <p class="regra">Break-even = fixed ÷ margin per unit; target profit = (fixed + profit) ÷ margin. Above break-even each unit is pure margin: profit swings more than sales (operating leverage), up and down. Fixed is fixed up to capacity; then it steps up. Margin of safety = (sales − break-even) ÷ sales.</p>
+        <p><a href="../../?lang=en#/licao/o-ponto-de-equilibrio">Practise it in the game</a></p>
+      </div>
+    </details>
+
+    <nav class="outras" aria-labelledby="t-outras">
+      <h2 id="t-outras">Outras aulas do Fox.fin</h2>
+      <ol>
+        <li><a href="../o-que-e-modelo-financeiro/">Mundo 01 · O que é modelo financeiro</a></li>
+        <li><a href="../unidades-e-periodos-em-modelos-financeiros/">Mundo 01 · Unidades e períodos em planilhas</a></li>
+        <li><a href="../formulas-e-referencias-em-planilhas/">Mundo 02 · Fórmulas e referências em planilhas</a></li>
+        <li><a href="../checagens-em-planilhas-financeiras/">Mundo 02 · Checagens em planilhas financeiras</a></li>
+        <li><a href="../juros-simples-e-compostos/">Mundo 03 · Juros simples e compostos</a></li>
+        <li><a href="../vpl-e-tir/">Mundo 03 · VPL e TIR, valor presente líquido</a></li>
+        <li><a href="../juros-reais-e-nominais/">Mundo 04 · Juros reais e nominais, inflação</a></li>
+        <li><a href="../taxa-equivalente-mensal-anual-e-cambio/">Mundo 04 · Taxa equivalente mensal e anual</a></li>
+        <li><a href="../regime-de-competencia-e-caixa/">Mundo 05 · Competência e caixa</a></li>
+        <li><a href="../balanco-patrimonial-ativo-passivo/">Mundo 05 · Balanço patrimonial</a></li>
+        <li><a href="../como-projetar-receita/">Mundo 06 · Como projetar receita</a></li>
+        <li><a href="../churn-e-receita-recorrente/">Mundo 06 · Churn e receita recorrente</a></li>
+        <li><a href="../custo-fixo-variavel-margem-de-contribuicao/">Mundo 07 · Custo fixo, variável e margem</a></li>
+        <li aria-current="page"><span>Mundo 07 · Ponto de equilíbrio</span></li>
+        <li><a href="../ciclo-de-caixa-pmr-pme-pmp/">Mundo 08 · Ciclo de caixa</a></li>
+        <li><a href="../capital-de-giro-no-fluxo-de-caixa/">Mundo 08 · Capital de giro no fluxo de caixa</a></li>
+        <li><a href="../capex-e-depreciacao-linear/">Mundo 09 · CAPEX e depreciação linear</a></li>
+        <li><a href="../calendario-de-ativos-capex-manutencao/">Mundo 09 · Calendário de ativos e CAPEX de manutenção</a></li>
+        <li><a href="../tabela-sac-e-price-amortizacao/">Mundo 10 · Tabela SAC e Price</a></li>
+        <li><a href="../covenants-divida-liquida-ebitda/">Mundo 10 · Covenants</a></li>
+      </ol>
+      <p><a href="../../ementa/#ementa">Ver a ementa completa (16 mundos)</a></p>
+    </nav>
+  </article>
+</main>
+<footer class="rodape">
+  <p>Fox.fin faz parte da <a href="/code-fauna/">Code Fauna</a>: jogos educacionais gratuitos e open source. Conteúdo sob CC BY-NC-SA 4.0. Os casos e números são fictícios, para ensinar, e não são recomendação de investimento.</p>
+  <p><a href="/code-fauna/privacidade/">Privacidade</a> · <a href="/code-fauna/termos/">Termos de uso</a></p>
+</footer>
+</body>
+</html>

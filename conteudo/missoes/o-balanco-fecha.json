@@ -1,0 +1,785 @@
+{
+ "id": "o-balanco-fecha",
+ "mundo": "05",
+ "quem": "vera",
+ "titulo": {
+  "pt": "O balanço que fecha",
+  "en": "The balance sheet that balances"
+ },
+ "seo": {
+  "slug": "balanco-patrimonial-ativo-passivo",
+  "titulo": {
+   "pt": "Balanço patrimonial: ativo, passivo e PL",
+   "en": "Balance sheet: assets, liabilities, equity"
+  },
+  "descricao": {
+   "pt": "Aprenda a ler e fechar um balanço: ativo = passivo + patrimônio líquido, reconciliação do caixa e as três demonstrações, numa padaria fictícia.",
+   "en": "Learn to read and balance a balance sheet: assets = liabilities + equity, cash reconciliation and the three statements, in a fictional bakery."
+  }
+ },
+ "abertura": {
+  "pt": "No fundo do Arquivo Contábil fica um cofre antigo com uma plaqueta: “Ativo = Passivo + PL”. A Vera bate na porta de ferro: “Todo balanço que passa por esta sala tem que fechar. Quando não fecha, alguém digitou errado, e é a gente que acha”.",
+  "en": "At the back of the Accounting Archive stands an old safe with a small plate: “Assets = Liabilities + Equity”. Vera knocks on the iron door: “Every balance sheet that comes through this room has to balance. When it doesn't, someone mistyped, and we're the ones who find it”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "O **balanço** mostra, numa data, de um lado o que a empresa **tem** (ativos) e do outro **de onde veio o dinheiro** para ter isso: de terceiros (passivos) ou dos sócios (patrimônio líquido).",
+    "en": "The **balance sheet** shows, on a date, on one side what the company **owns** (assets) and on the other **where the money to own it came from**: from others (liabilities) or from the owners (equity)."
+   },
+   {
+    "pt": "Por isso ele sempre fecha: **ativo = passivo + patrimônio líquido**. Num modelo, essa igualdade vira uma **checagem** que deve dar zero em todos os meses.",
+    "en": "That's why it always balances: **assets = liabilities + equity**. In a model, that equality becomes a **check** that must be zero every month."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Ativo",
+     "en": "Asset"
+    },
+    "def": {
+     "pt": "Recursos da empresa: caixa, contas a receber, estoque, máquinas.",
+     "en": "The company's resources: cash, receivables, inventory, machines."
+    },
+    "dia": {
+     "pt": "Sua bicicleta, o dinheiro na carteira e o que um amigo te deve.",
+     "en": "Your bike, the cash in your wallet and what a friend owes you."
+    },
+    "reserva": {
+     "pt": "A Padaria Trigal tem R$ 41 mil em fornos e balcões.",
+     "en": "Padaria Trigal has R$ 41k in ovens and counters."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Passivo",
+     "en": "Liability"
+    },
+    "def": {
+     "pt": "Obrigações com terceiros: fornecedores, empréstimos, salários a pagar.",
+     "en": "Obligations to others: suppliers, loans, salaries payable."
+    },
+    "dia": {
+     "pt": "A fatura do cartão que vence mês que vem.",
+     "en": "The credit card bill due next month."
+    },
+    "reserva": {
+     "pt": "R$ 25 mil de empréstimo bancário.",
+     "en": "A R$ 25k bank loan."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Patrimônio líquido",
+     "en": "Equity"
+    },
+    "def": {
+     "pt": "A parte dos sócios: o capital que puseram mais os lucros que ficaram na empresa.",
+     "en": "The owners' part: the capital they put in plus the profits kept in the company."
+    },
+    "dia": {
+     "pt": "O que sobra se você vender tudo o que tem e pagar tudo o que deve.",
+     "en": "What's left if you sell everything you own and pay everything you owe."
+    },
+    "reserva": {
+     "pt": "Capital de R$ 30 mil e lucros acumulados de R$ 18 mil.",
+     "en": "R$ 30k of capital and R$ 18k of retained earnings."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Reconciliação do caixa",
+     "en": "Cash reconciliation"
+    },
+    "def": {
+     "pt": "Explicar o caixa final a partir do inicial: lucro, ajustes do que não é dinheiro e investimentos.",
+     "en": "Explaining closing cash from opening cash: profit, adjustments for non-cash items and investments."
+    },
+    "dia": {
+     "pt": "Conferir o extrato do mês com as suas anotações de gastos.",
+     "en": "Checking the month's statement against your spending notes."
+    },
+    "reserva": {
+     "pt": "Inicial 12 mil + lucro 15 mil − clientes 6 mil − forno 10 mil = 11 mil.",
+     "en": "Opening 12k + profit 15k − receivables 6k − oven 10k = 11k."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Uma loja começa com **R$ 50 mil dos sócios** em caixa e pega **R$ 20 mil emprestados**. Depois compra **R$ 30 mil de equipamento**.",
+    "en": "A shop starts with **R$ 50k from the owners** in cash and borrows **R$ 20k**. Then it buys **R$ 30k of equipment**."
+   },
+   "passos": [
+    {
+     "pt": "Antes da compra: ativo = caixa de 70 mil; passivo = 20 mil; PL = 50 mil. 70 = 20 + 50.",
+     "en": "Before the purchase: assets = 70k cash; liabilities = 20k; equity = 50k. 70 = 20 + 50."
+    },
+    {
+     "pt": "A compra troca caixa por equipamento: ativo = 40 mil de caixa + 30 mil de equipamento = 70 mil.",
+     "en": "The purchase swaps cash for equipment: assets = 40k cash + 30k equipment = 70k."
+    },
+    {
+     "pt": "O lado direito não mudou: 70 = 20 + 50. **Fecha**.",
+     "en": "The right side didn't change: 70 = 20 + 50. **It balances**."
+    }
+   ],
+   "conclusao": {
+    "pt": "Toda transação mexe nos dois lados ou troca coisas do mesmo lado. Se a checagem não der zero, faltou registrar uma das pontas.",
+    "en": "Every transaction moves both sides or swaps items on the same side. If the check isn't zero, one end wasn't recorded."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Ativo de R$ 100 mil e passivo de R$ 60 mil. Qual o patrimônio líquido?",
+    "en": "Assets of R$ 100k and liabilities of R$ 60k. What is equity?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "R$ 40 mil",
+      "en": "R$ 40k"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: 100 = 60 + PL, então PL = 40.",
+      "en": "Right: 100 = 60 + equity, so equity = 40."
+     }
+    },
+    {
+     "texto": {
+      "pt": "R$ 160 mil",
+      "en": "R$ 160k"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Você somou. O PL é o que sobra do ativo depois do passivo.",
+      "en": "You added. Equity is what's left of assets after liabilities."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Não dá para saber",
+      "en": "Can't tell"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Dá: o balanço sempre fecha, então PL = ativo − passivo.",
+      "en": "You can: the balance sheet always balances, so equity = assets − liabilities."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "Primeiro, os nomes da gaveta. Em que lado do balanço fica cada item da Padaria Trigal?",
+     "en": "First, the drawer labels. Which side of the balance sheet does each Padaria Trigal item go on?"
+    }
+   ],
+   "bancada": {
+    "tipo": "classificar",
+    "titulo": {
+     "pt": "Balanço da Padaria Trigal",
+     "en": "Padaria Trigal's balance sheet"
+    },
+    "categorias": [
+     {
+      "id": "a",
+      "texto": {
+       "pt": "Ativo (o que a empresa tem ou vai receber)",
+       "en": "Asset (what the company owns or will receive)"
+      }
+     },
+     {
+      "id": "p",
+      "texto": {
+       "pt": "Passivo (o que deve a terceiros)",
+       "en": "Liability (what it owes to others)"
+      }
+     },
+     {
+      "id": "l",
+      "texto": {
+       "pt": "Patrimônio líquido (o que é dos sócios)",
+       "en": "Equity (what belongs to the owners)"
+      }
+     }
+    ],
+    "itens": [
+     {
+      "texto": {
+       "pt": "**Caixa e banco**",
+       "en": "**Cash and bank**"
+      },
+      "certa": "a",
+      "fb": {
+       "pt": "Dinheiro da empresa é ativo.",
+       "en": "The company's money is an asset."
+      }
+     },
+     {
+      "texto": {
+       "pt": "**Estoque** de farinha e embalagens",
+       "en": "Flour and packaging **inventory**"
+      },
+      "certa": "a",
+      "fb": {
+       "pt": "Estoque é um recurso que vai virar venda: ativo.",
+       "en": "Inventory is a resource that will become sales: an asset."
+      }
+     },
+     {
+      "texto": {
+       "pt": "**Fornecedores a pagar**",
+       "en": "**Payables to suppliers**"
+      },
+      "certa": "p",
+      "fb": {
+       "pt": "É uma dívida com terceiros: passivo.",
+       "en": "It's a debt to others: a liability."
+      }
+     },
+     {
+      "texto": {
+       "pt": "**Empréstimo** do banco",
+       "en": "Bank **loan**"
+      },
+      "certa": "p",
+      "fb": {
+       "pt": "Dinheiro de terceiros que precisa voltar: passivo.",
+       "en": "Others' money that must go back: a liability."
+      }
+     },
+     {
+      "texto": {
+       "pt": "**Capital** que os sócios puseram",
+       "en": "**Capital** the owners put in"
+      },
+      "certa": "l",
+      "fb": {
+       "pt": "É dinheiro dos donos: patrimônio líquido.",
+       "en": "It's the owners' money: equity."
+      }
+     },
+     {
+      "texto": {
+       "pt": "**Lucros acumulados** que ficaram na padaria",
+       "en": "**Retained earnings** kept in the bakery"
+      },
+      "certa": "l",
+      "fb": {
+       "pt": "Lucro não distribuído pertence aos sócios: patrimônio líquido.",
+       "en": "Undistributed profit belongs to the owners: equity."
+      }
+     }
+    ]
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "A empresa tem ou deve? Se deve, a quem: a terceiros ou aos donos?",
+     "en": "Does the company own it or owe it? If it owes, to whom: others or the owners?"
+    },
+    {
+     "pt": "Tudo o que vem dos sócios, inclusive o lucro que eles deixaram, é patrimônio líquido.",
+     "en": "Everything from the owners, including profit they left in, is equity."
+    },
+    {
+     "pt": "Exemplo resolvido: caixa e estoque = ativo; fornecedores e empréstimo = passivo; capital e lucros acumulados = patrimônio líquido.",
+     "en": "Worked example: cash and inventory = assets; suppliers and loan = liabilities; capital and retained earnings = equity."
+    }
+   ],
+   "regra": {
+    "pt": "Ativo é o que a empresa tem; passivo, o que deve a terceiros; patrimônio líquido, o que é dos sócios.",
+    "en": "Assets are what the company owns; liabilities, what it owes others; equity, what belongs to the owners."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "Montei o balanço da Trigal no modelo, mas a checagem acendeu. Juro que copiei do contador!",
+     "en": "I built Trigal's balance sheet in the model, but the check lit up. I swear I copied it from the accountant!"
+    }
+   ],
+   "dados": {
+    "legenda": {
+     "pt": "Balanço do contador · Padaria Trigal, 31/12, em R$",
+     "en": "Accountant's balance sheet · Padaria Trigal, 31 Dec, in R$"
+    },
+    "colunas": [
+     {
+      "pt": "conta",
+      "en": "account"
+     },
+     {
+      "pt": "valor (R$)",
+      "en": "amount (R$)"
+     }
+    ],
+    "linhas": [
+     [
+      {
+       "pt": "caixa",
+       "en": "cash"
+      },
+      12000
+     ],
+     [
+      {
+       "pt": "clientes a receber",
+       "en": "receivables"
+      },
+      9000
+     ],
+     [
+      {
+       "pt": "estoque",
+       "en": "inventory"
+      },
+      18000
+     ],
+     [
+      {
+       "pt": "equipamentos",
+       "en": "equipment"
+      },
+      41000
+     ],
+     [
+      {
+       "pt": "fornecedores",
+       "en": "suppliers"
+      },
+      7000
+     ],
+     [
+      {
+       "pt": "empréstimo",
+       "en": "loan"
+      },
+      25000
+     ],
+     [
+      {
+       "pt": "capital",
+       "en": "capital"
+      },
+      30000
+     ],
+     [
+      {
+       "pt": "lucros acumulados",
+       "en": "retained earnings"
+      },
+      18000
+     ]
+    ]
+   },
+   "previsao": {
+    "pergunta": {
+     "pt": "A checagem mostra **−16.200**. Qual entrada você suspeita?",
+     "en": "The check shows **−16,200**. Which input do you suspect?"
+    },
+    "opcoes": [
+     {
+      "pt": "Uma do ativo, digitada a menos",
+      "en": "An asset, typed too low"
+     },
+     {
+      "pt": "Uma do passivo, digitada a mais",
+      "en": "A liability, typed too high"
+     },
+     {
+      "pt": "A fórmula da checagem",
+      "en": "The check formula"
+     }
+    ],
+    "certa": 0,
+    "explica": {
+     "pt": "Ativo − (passivo + PL) negativo quer dizer ativo pequeno demais (ou o outro lado grande demais). 16.200 é exatamente 18.000 − 1.800: um zero sumiu no estoque.",
+     "en": "Assets − (liabilities + equity) negative means assets too small (or the other side too large). 16,200 is exactly 18,000 − 1,800: a zero went missing in inventory."
+    }
+   },
+   "bancada": {
+    "tipo": "planilha",
+    "titulo": {
+     "pt": "Balanço da Padaria Trigal no modelo",
+     "en": "Padaria Trigal's balance sheet in the model"
+    },
+    "instrucao": {
+     "pt": "Compare com o documento e corrija a entrada errada até a checagem dar zero.",
+     "en": "Compare with the document and fix the wrong input until the check shows zero."
+    },
+    "celulas": [
+     {
+      "ref": "B2",
+      "rotulo": {
+       "pt": "Caixa",
+       "en": "Cash"
+      },
+      "fmt": "moeda",
+      "valor": 12000,
+      "entrada": true
+     },
+     {
+      "ref": "B3",
+      "rotulo": {
+       "pt": "Clientes a receber",
+       "en": "Receivables"
+      },
+      "fmt": "moeda",
+      "valor": 9000,
+      "entrada": true
+     },
+     {
+      "ref": "B4",
+      "rotulo": {
+       "pt": "Estoque",
+       "en": "Inventory"
+      },
+      "fmt": "moeda",
+      "valor": 1800,
+      "entrada": true
+     },
+     {
+      "ref": "B5",
+      "rotulo": {
+       "pt": "Equipamentos",
+       "en": "Equipment"
+      },
+      "fmt": "moeda",
+      "valor": 41000,
+      "entrada": true
+     },
+     {
+      "ref": "B6",
+      "rotulo": {
+       "pt": "Ativo total",
+       "en": "Total assets"
+      },
+      "fmt": "moeda",
+      "formula": "=SUM(B2:B5)"
+     },
+     {
+      "ref": "B7",
+      "rotulo": {
+       "pt": "Fornecedores",
+       "en": "Suppliers"
+      },
+      "fmt": "moeda",
+      "valor": 7000,
+      "entrada": true
+     },
+     {
+      "ref": "B8",
+      "rotulo": {
+       "pt": "Empréstimo",
+       "en": "Loan"
+      },
+      "fmt": "moeda",
+      "valor": 25000,
+      "entrada": true
+     },
+     {
+      "ref": "B9",
+      "rotulo": {
+       "pt": "Capital",
+       "en": "Capital"
+      },
+      "fmt": "moeda",
+      "valor": 30000,
+      "entrada": true
+     },
+     {
+      "ref": "B10",
+      "rotulo": {
+       "pt": "Lucros acumulados",
+       "en": "Retained earnings"
+      },
+      "fmt": "moeda",
+      "valor": 18000,
+      "entrada": true
+     },
+     {
+      "ref": "B11",
+      "rotulo": {
+       "pt": "Passivo + PL",
+       "en": "Liabilities + equity"
+      },
+      "fmt": "moeda",
+      "formula": "=SUM(B7:B10)"
+     },
+     {
+      "ref": "B12",
+      "rotulo": {
+       "pt": "Checagem: ativo − (passivo + PL)",
+       "en": "Check: assets − (liabilities + equity)"
+      },
+      "fmt": "moeda",
+      "formula": "=B6-B11",
+      "check": true
+     }
+    ],
+    "meta": {
+     "tipo": "checks",
+     "valores": {
+      "B4": 18000
+     }
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "Compare linha a linha com o documento do contador.",
+     "en": "Compare line by line with the accountant's document."
+    },
+    {
+     "pt": "A diferença de 16.200 é 18.000 − 1.800.",
+     "en": "The 16,200 gap is 18,000 − 1,800."
+    },
+    {
+     "pt": "Exemplo resolvido: o estoque está 1.800 no modelo e 18.000 no documento. Corrija B4 para 18.000: ativo e passivo + PL ficam em 80.000.",
+     "en": "Worked example: inventory is 1,800 in the model and 18,000 in the document. Fix B4 to 18,000: assets and liabilities + equity both reach 80,000."
+    }
+   ],
+   "concluir": {
+    "pt": "Ativo de R$ 80 mil = passivo de R$ 32 mil + PL de R$ 48 mil. Fecha.",
+    "en": "Assets of R$ 80k = liabilities of R$ 32k + equity of R$ 48k. It balances."
+   },
+   "regra": {
+    "pt": "Todo modelo com balanço tem a checagem ativo − (passivo + PL) = 0. O tamanho da diferença costuma apontar o erro.",
+    "en": "Every model with a balance sheet has the check assets − (liabilities + equity) = 0. The size of the gap often points to the mistake."
+   }
+  },
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "Agora o caixa do ano seguinte. A Trigal começou com **R$ 12 mil**, teve **lucro de R$ 15 mil**, os **clientes a receber aumentaram R$ 6 mil** e ela **comprou um forno de R$ 10 mil** à vista. Qual o **caixa final**?",
+     "en": "Now the next year's cash. Trigal started with **R$ 12k**, made a **R$ 15k profit**, **receivables rose R$ 6k** and it **bought a R$ 10k oven** upfront. What is **closing cash**?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 11000,
+    "tol": 0.5,
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 27000,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Você somou só o lucro. Parte dele ficou com os clientes e o forno saiu do caixa.",
+       "en": "You only added profit. Part of it stayed with customers and the oven left cash."
+      }
+     },
+     {
+      "valor": 21000,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Faltou o forno: ele sai do caixa, mesmo sem passar pela DRE.",
+       "en": "The oven is missing: it leaves cash, even without going through the income statement."
+      }
+     },
+     {
+      "valor": 17000,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Faltou o aumento dos clientes: venda não recebida não virou dinheiro.",
+       "en": "The rise in receivables is missing: sales not received didn't become money."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "R$",
+     "en": "R$"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Comece do caixa inicial e some o lucro.",
+     "en": "Start from opening cash and add profit."
+    },
+    {
+     "pt": "Clientes a receber subiram: parte do lucro ainda não virou dinheiro. O forno saiu do caixa.",
+     "en": "Receivables rose: part of profit hasn't become money yet. The oven left cash."
+    },
+    {
+     "pt": "Exemplo resolvido: 12.000 + 15.000 − 6.000 − 10.000 = 11.000.",
+     "en": "Worked example: 12,000 + 15,000 − 6,000 − 10,000 = 11,000."
+    }
+   ],
+   "regra": {
+    "pt": "Caixa final = caixa inicial + lucro − aumento do que ficou para receber − investimentos (± financiamentos). Essa ponte é a DFC.",
+    "en": "Closing cash = opening cash + profit − increase in what's still to be received − investments (± financing). That bridge is the cash flow statement."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "O comitê quer saber se você sabe onde procurar cada número de uma empresa nova. Em qual demonstração está cada um?",
+    "en": "The committee wants to know if you know where to look for each number in a new company. Which statement holds each one?"
+   }
+  ],
+  "bancada": {
+   "tipo": "classificar",
+   "titulo": {
+    "pt": "Onde está cada número",
+    "en": "Where each number lives"
+   },
+   "categorias": [
+    {
+     "id": "r",
+     "texto": {
+      "pt": "DRE (resultado do período)",
+      "en": "Income statement (period result)"
+     }
+    },
+    {
+     "id": "b",
+     "texto": {
+      "pt": "Balanço (foto numa data)",
+      "en": "Balance sheet (snapshot on a date)"
+     }
+    },
+    {
+     "id": "f",
+     "texto": {
+      "pt": "DFC (movimento do caixa)",
+      "en": "Cash flow statement (cash movement)"
+     }
+    }
+   ],
+   "itens": [
+    {
+     "texto": {
+      "pt": "**Receita do ano**",
+      "en": "**Revenue for the year**"
+     },
+     "certa": "r",
+     "fb": {
+      "pt": "Receita é resultado de um período: DRE.",
+      "en": "Revenue is a period result: income statement."
+     }
+    },
+    {
+     "texto": {
+      "pt": "**Despesa de juros do ano**",
+      "en": "**Interest expense for the year**"
+     },
+     "certa": "r",
+     "fb": {
+      "pt": "Juros são custo do período: DRE.",
+      "en": "Interest is a period cost: income statement."
+     }
+    },
+    {
+     "texto": {
+      "pt": "**Saldo de caixa em 31/12**",
+      "en": "**Cash balance on 31 Dec**"
+     },
+     "certa": "b",
+     "fb": {
+      "pt": "Saldo numa data é foto: balanço.",
+      "en": "A balance on a date is a snapshot: balance sheet."
+     }
+    },
+    {
+     "texto": {
+      "pt": "**Dívida total em 31/12**",
+      "en": "**Total debt on 31 Dec**"
+     },
+     "certa": "b",
+     "fb": {
+      "pt": "O que se deve numa data: balanço.",
+      "en": "What's owed on a date: balance sheet."
+     }
+    },
+    {
+     "texto": {
+      "pt": "**Dinheiro pago por máquinas no ano**",
+      "en": "**Money paid for machines in the year**"
+     },
+     "certa": "f",
+     "fb": {
+      "pt": "Saída de caixa para investir: DFC, em investimento.",
+      "en": "Cash out to invest: cash flow statement, under investing."
+     }
+    }
+   ]
+  },
+  "resposta": {
+   "tipo": "meta"
+  },
+  "pistas": [
+   {
+    "pt": "É um movimento do período, uma foto numa data ou dinheiro que passou?",
+    "en": "Is it a movement over the period, a snapshot on a date or money that moved?"
+   },
+   {
+    "pt": "Compra de máquinas não é despesa do ano: aparece como saída de caixa.",
+    "en": "Buying machines isn't the year's expense: it shows up as cash out."
+   },
+   {
+    "pt": "Exemplo resolvido: receita e juros = DRE; caixa e dívida em 31/12 = balanço; dinheiro pago por máquinas = DFC.",
+    "en": "Worked example: revenue and interest = income statement; cash and debt on 31 Dec = balance sheet; money paid for machines = cash flow statement."
+   }
+  ],
+  "regra": {
+   "pt": "DRE é o filme do resultado; balanço é a foto numa data; DFC é o filme do dinheiro.",
+   "en": "The income statement is the film of the result; the balance sheet is the snapshot on a date; the cash flow statement is the film of the money."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "vera",
+   "pergunta": {
+    "pt": "A empresa comprou R$ 10.000 de equipamento à vista. O lucro do mês cai R$ 10.000?",
+    "en": "The company bought R$ 10,000 of equipment upfront. Does the month's profit fall R$ 10,000?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Não: o equipamento vira ativo e vai para a DRE aos poucos, pela depreciação",
+       "en": "No: the equipment becomes an asset and reaches the income statement little by little, through depreciation"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: o caixa cai 10.000 agora; o lucro sente aos poucos.",
+       "en": "Right: cash falls 10,000 now; profit feels it gradually."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Sim, todo gasto é despesa",
+       "en": "Yes, every outlay is an expense"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Comprar um bem durável troca caixa por ativo. A despesa vem com o uso.",
+       "en": "Buying a durable asset swaps cash for an asset. The expense comes with use."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Ativo = passivo + patrimônio líquido, sempre; no modelo, uma checagem que dá zero. A diferença costuma apontar o erro. Caixa final = inicial + lucro − aumento de recebíveis e estoque − investimentos ± financiamentos. DRE é filme do resultado, balanço é foto, DFC é filme do dinheiro.",
+  "en": "Assets = liabilities + equity, always; in the model, a check that comes to zero. The gap often points to the mistake. Closing cash = opening + profit − increase in receivables and inventory − investments ± financing. Income statement is the film of the result, balance sheet the snapshot, cash flow statement the film of the money."
+ }
+}

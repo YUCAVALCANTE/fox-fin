@@ -113,8 +113,17 @@ def json_ld():
     return json.dumps(dado, ensure_ascii=False, indent=1)
 
 
+RAIZ_REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# Mundos jogáveis: vêm do conteúdo do jogo (conteudo/mundos.json), para a ementa nunca prometer o que não está no ar
+JOGAVEIS = [m["numero"] for m in json.load(open(os.path.join(RAIZ_REPO, "conteudo", "mundos.json"), encoding="utf-8"))["mundos"]]
+
+
+def faixa(nums):
+    return f"{nums[0]} a {nums[-1]}", f"{nums[0]} to {nums[-1]}"
+
+
 def aulas_html():
-    raiz = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    raiz = RAIZ_REPO
     mundos = json.load(open(os.path.join(raiz, "conteudo", "mundos.json"), encoding="utf-8"))["mundos"]
     itens = []
     for m in mundos:
@@ -124,13 +133,13 @@ def aulas_html():
             en = seo["titulo"]["en"].split(":")[0]
             itens.append(f'          <li><span class="aula-no">{m["numero"]}</span> <a href="aulas/{seo["slug"]}/">{T(pt, en)}</a></li>')
     return ('      <div class="aulas-abertas">\n'
-            f'        <h3>{T("Aulas abertas dos mundos 01 a 04", "Open lessons from worlds 01 to 04")}</h3>\n'
+            f'        <h3>{T("Aulas abertas dos mundos " + faixa(JOGAVEIS)[0], "Open lessons from worlds " + faixa(JOGAVEIS)[1])}</h3>\n'
             f'        <p>{T("Cada aula explica a ideia com exemplos e leva direto para a missão jogável.", "Each lesson explains the idea with examples and takes you straight to the playable mission.")}</p>\n'
             '        <ul>\n' + "\n".join(itens) + '\n        </ul>\n      </div>')
 
 
 def mundo_html(no, nome, cont, missao, mvp):
-    selo = T("MVP", "MVP", "span", "mvp") if mvp else ""
+    selo = T("No ar", "Live", "span", "mvp") if mvp else ""
     return f'''          <li class="mundo revela"{' data-mvp' if mvp else ''}>
             <div class="mundo-topo"><svg class="glifo" aria-hidden="true"><use href="img/glifos.svg#g{no}"/></svg><span class="mundo-no">{no}</span>{selo}</div>
             <h4 lang="en">{e(nome)}</h4>
@@ -140,7 +149,7 @@ def mundo_html(no, nome, cont, missao, mvp):
 
 
 def ato_html(k, ato):
-    mundos = "\n".join(mundo_html(no, nome, cont, m, int(no) <= 4) for no, nome, cont, m in ato["mundos"])
+    mundos = "\n".join(mundo_html(no, nome, cont, m, no in JOGAVEIS) for no, nome, cont, m in ato["mundos"])
     mitos = ""
     if ato.get("mitos"):
         itens = "".join(f"<li>{P(m)}</li>" for m in ato["mitos"])
@@ -187,6 +196,12 @@ def pagina():
     entregas = "\n".join(f'''        <li class="entrega revela"><span class="entrega-no">{k + 1:02d}</span>{P(n, "h3")}{P(d, "p")}</li>''' for k, (n, d) in enumerate(ENTREGAS))
     local = "\n".join(f'''            <tr><th scope="row">{P(t)}</th><td>{P(br)}</td><td>{P(us)}</td></tr>''' for t, br, us in LOCALIZACAO)
     refs = "\n".join(f'          <li><a href="{u}" rel="noopener">{e(n)}</a></li>' for u, n in REFERENCIAS)
+    if len(JOGAVEIS) == 20:
+        AVISO_PT, AVISO_EN = "Os 20 mundos já estão no ar, do primeiro modelo ao projeto final diante do comitê.", "All 20 worlds are live, from the first model to the final project before the committee."
+    else:
+        fp, fe = faixa(JOGAVEIS)
+        AVISO_PT = f"Os mundos {fp} já estão no ar; os outros chegam nos próximos lotes."
+        AVISO_EN = f"Worlds {fe} are already live; the rest arrive in the next batches."
 
     return f'''<!DOCTYPE html>
 <html lang="pt-BR">
@@ -315,7 +330,7 @@ def pagina():
       <div class="secao-cab">
         <p class="rotulo" data-pt="Ementa" data-en="Syllabus">Ementa</p>
         <h2 id="ementa-tit" data-pt="Vinte mundos em quatro atos" data-en="Twenty worlds in four acts">Vinte mundos em quatro atos</h2>
-        <p data-pt="Da primeira planilha ao comitê de investimento. Cada mundo termina com um caso novo de transferência, e a revisão espaçada traz os conceitos de volta sem punir ausências. O MVP começa pelos mundos 01 a 04; os mundos 05 a 07 chegam no próximo lote." data-en="From the first spreadsheet to the investment committee. Each world ends with a new transfer case, and spaced review brings concepts back without punishing absences. The MVP starts with worlds 01 to 04; worlds 05 to 07 arrive in the next batch.">Da primeira planilha ao comitê de investimento. Cada mundo termina com um caso novo de transferência, e a revisão espaçada traz os conceitos de volta sem punir ausências. O MVP começa pelos mundos 01 a 04; os mundos 05 a 07 chegam no próximo lote.</p>
+        <p data-pt="Da primeira planilha ao comitê de investimento. Cada mundo termina com um caso novo de transferência, e a revisão espaçada traz os conceitos de volta sem punir ausências. {AVISO_PT}" data-en="From the first spreadsheet to the investment committee. Each world ends with a new transfer case, and spaced review brings concepts back without punishing absences. {AVISO_EN}">Da primeira planilha ao comitê de investimento. Cada mundo termina com um caso novo de transferência, e a revisão espaçada traz os conceitos de volta sem punir ausências. {AVISO_PT}</p>
       </div>
 {atos}
 {aulas}

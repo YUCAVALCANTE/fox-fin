@@ -7,6 +7,8 @@ const path = require('path');
 const BASE = process.argv[2] || 'http://localhost:8765/';
 const EMENTA = BASE + 'ementa/'; // a raiz abre o jogo; a página da ementa mora em /ementa/
 const RAIZ = path.resolve(__dirname, '..');
+const JOGO = JSON.parse(fs.readFileSync(path.join(RAIZ, 'conteudo', 'mundos.json'), 'utf8'));
+const NAULAS = JOGO.mundos.reduce((s, m) => s + m.missoes.length, 0);
 let falhas = 0;
 function ok(cond, msg) {
   if (cond) console.log('  ok  ' + msg);
@@ -40,7 +42,7 @@ function ok(cond, msg) {
   ok((await p.evaluate(() => document.activeElement.className)) === 'pular', 'o primeiro Tab leva ao link "Pular para o conteúdo"');
   ok((await p.locator('.mundo').count()) === 20, 'a ementa mostra os 20 mundos');
   ok((await p.locator('.ato').count()) === 4, 'os 4 atos aparecem');
-  ok((await p.locator('.mundo[data-mvp]').count()) === 4, 'os 4 mundos do MVP estão marcados');
+  ok((await p.locator('.mundo[data-mvp]').count()) === JOGO.mundos.length, `os ${JOGO.mundos.length} mundos jogáveis estão marcados`);
   ok((await p.locator('.etapa').count()) === 6, 'o ciclo tem as 6 etapas');
   const semPar = await p.evaluate(() => [...document.querySelectorAll('[data-pt]')].filter(e => !e.hasAttribute('data-en')).length);
   ok(semPar === 0, 'todo texto em PT tem versão em EN');
@@ -51,7 +53,7 @@ function ok(cond, msg) {
   console.log('Seções do Fox.fin');
   ok((await p.locator('.entrega').count()) === 7, 'as 7 entregas do projeto final aparecem');
   ok((await p.locator('.tabela-local tbody tr').count()) === 4, 'a tabela Brasil × EUA tem 4 linhas');
-  ok((await p.locator('.aulas-abertas li').count()) === 8, 'a ementa lista as 8 aulas abertas');
+  ok((await p.locator('.aulas-abertas li').count()) === NAULAS, `a ementa lista as ${NAULAS} aulas abertas`);
   ok((await p.locator('.prancha .raposa').count()) === 1, 'a Fox aparece na ilustração do topo');
 
   await p.click('#b-idioma');

@@ -1,0 +1,680 @@
+{
+ "id": "fixo-variavel-e-margem",
+ "mundo": "07",
+ "quem": "fox",
+ "titulo": {
+  "pt": "Fixo, variável e margem",
+  "en": "Fixed, variable and margin"
+ },
+ "seo": {
+  "slug": "custo-fixo-variavel-margem-de-contribuicao",
+  "titulo": {
+   "pt": "Custo fixo, variável e margem",
+   "en": "Fixed and variable costs and margin"
+  },
+  "descricao": {
+   "pt": "Aprenda a separar custos fixos e variáveis, calcular a margem de contribuição e ver quanto volume um desconto exige, numa planilha de quiosque fictício.",
+   "en": "Learn to split fixed and variable costs, work out the contribution margin and see how much volume a discount demands, in a fictional kiosk's sheet."
+  }
+ },
+ "abertura": {
+  "pt": "A Oficina de Custos tem uma balança antiga em cima da mesa. A Fox põe um pedido de lanche num prato e o aluguel da loja no outro: “Um destes sobe e desce com as vendas. O outro chega todo mês, vendendo ou não. Confundir os dois é o erro mais caro de uma planilha”.",
+  "en": "The Costs Workshop has an old scale on the desk. Fox puts a meal order on one pan and the shop's rent on the other: “One of these goes up and down with sales. The other arrives every month, sell or not. Mixing them up is a spreadsheet's most expensive mistake”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "**Custos variáveis** acompanham o volume: ingredientes, embalagem, taxa do cartão. **Custos fixos** chegam todo mês, num certo intervalo de volume: aluguel, salários da equipe, seguro.",
+    "en": "**Variable costs** follow volume: ingredients, packaging, card fees. **Fixed costs** arrive every month, within a range of volume: rent, staff salaries, insurance."
+   },
+   {
+    "pt": "A **margem de contribuição** é o que cada venda deixa depois dos custos variáveis: **preço − custo variável**. É com ela que se pagam os fixos; o que sobra é lucro.",
+    "en": "The **contribution margin** is what each sale leaves after variable costs: **price − variable cost**. It pays the fixed costs; what's left is profit."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Custo variável",
+     "en": "Variable cost"
+    },
+    "def": {
+     "pt": "Custo que cresce junto com cada unidade vendida.",
+     "en": "A cost that grows with each unit sold."
+    },
+    "dia": {
+     "pt": "A gasolina de uma viagem: quanto mais longe, mais gasta.",
+     "en": "The fuel for a trip: the further, the more you spend."
+    },
+    "reserva": {
+     "pt": "R$ 12 de insumos e 3% de taxa de cartão por lanche.",
+     "en": "R$ 12 of ingredients and a 3% card fee per meal."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Custo fixo",
+     "en": "Fixed cost"
+    },
+    "def": {
+     "pt": "Custo que não muda com o volume do mês, dentro de uma capacidade.",
+     "en": "A cost that doesn't change with the month's volume, within a capacity."
+    },
+    "dia": {
+     "pt": "O aluguel da casa, com muita ou pouca gente morando nela.",
+     "en": "The house rent, however many people live there."
+    },
+    "reserva": {
+     "pt": "R$ 120 mil por mês de aluguel, equipe e seguros.",
+     "en": "R$ 120k a month of rent, staff and insurance."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Margem de contribuição",
+     "en": "Contribution margin"
+    },
+    "def": {
+     "pt": "Preço menos custos variáveis, por unidade ou no total. Paga os fixos.",
+     "en": "Price minus variable costs, per unit or in total. It pays the fixed costs."
+    },
+    "dia": {
+     "pt": "O que sobra de cada brigadeiro vendido depois do chocolate e da forminha.",
+     "en": "What's left from each brigadeiro sold after the chocolate and the paper cup."
+    },
+    "reserva": {
+     "pt": "R$ 30 − R$ 12 − R$ 0,90 = R$ 17,10 por lanche.",
+     "en": "R$ 30 − R$ 12 − R$ 0.90 = R$ 17.10 per meal."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Uma pizzaria vende pizza a **R$ 50**, com **R$ 20** de ingredientes e caixa. Os fixos são **R$ 30.000 por mês** e ela vende **1.200 pizzas**.",
+    "en": "A pizzeria sells pizza at **R$ 50**, with **R$ 20** of ingredients and box. Fixed costs are **R$ 30,000 a month** and it sells **1,200 pizzas**."
+   },
+   "passos": [
+    {
+     "pt": "Margem de contribuição = 50 − 20 = **R$ 30 por pizza**.",
+     "en": "Contribution margin = 50 − 20 = **R$ 30 per pizza**."
+    },
+    {
+     "pt": "Margem total = 30 × 1.200 = **R$ 36.000**.",
+     "en": "Total margin = 30 × 1,200 = **R$ 36,000**."
+    },
+    {
+     "pt": "Lucro = 36.000 − 30.000 = **R$ 6.000**. A margem em % é 30 ÷ 50 = **60%**.",
+     "en": "Profit = 36,000 − 30,000 = **R$ 6,000**. The margin in % is 30 ÷ 50 = **60%**."
+    }
+   ],
+   "conclusao": {
+    "pt": "Com a margem por unidade, dá para responder rápido: “e se vender 100 a mais?” São R$ 3.000 a mais de lucro, porque os fixos já estão pagos.",
+    "en": "With the per-unit margin you can answer fast: “what if we sell 100 more?” That's R$ 3,000 more profit, because the fixed costs are already paid."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Um produto custa R$ 8 de material e é vendido por R$ 20. A margem de contribuição por unidade é…",
+    "en": "A product costs R$ 8 in materials and sells for R$ 20. The contribution margin per unit is…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "R$ 12",
+      "en": "R$ 12"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: 20 − 8.",
+      "en": "Right: 20 − 8."
+     }
+    },
+    {
+     "texto": {
+      "pt": "R$ 28",
+      "en": "R$ 28"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "A margem é o que sobra, não a soma.",
+      "en": "The margin is what's left, not the sum."
+     }
+    },
+    {
+     "texto": {
+      "pt": "40%",
+      "en": "40%"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "40% é 8 ÷ 20, a parte do custo. A margem é 60% (12 ÷ 20).",
+      "en": "40% is 8 ÷ 20, the cost share. The margin is 60% (12 ÷ 20)."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "Os custos do Quiosque Brasa, na Praça Aurora, vieram numa lista só. Separe os fixos dos variáveis.",
+     "en": "Quiosque Brasa's costs, at Praça Aurora, came in a single list. Separate fixed from variable."
+    }
+   ],
+   "bancada": {
+    "tipo": "classificar",
+    "titulo": {
+     "pt": "Custos do Quiosque Brasa",
+     "en": "Quiosque Brasa's costs"
+    },
+    "categorias": [
+     {
+      "id": "f",
+      "texto": {
+       "pt": "Fixo (não muda com o volume no mês)",
+       "en": "Fixed (doesn't change with volume in the month)"
+      }
+     },
+     {
+      "id": "v",
+      "texto": {
+       "pt": "Variável (acompanha o volume)",
+       "en": "Variable (follows volume)"
+      }
+     }
+    ],
+    "itens": [
+     {
+      "texto": {
+       "pt": "**Aluguel** do ponto na praça",
+       "en": "Food court spot **rent**"
+      },
+      "certa": "f",
+      "fb": {
+       "pt": "O aluguel vem igual, vendendo 5 ou 500 lanches.",
+       "en": "Rent is the same whether you sell 5 or 500 meals."
+      }
+     },
+     {
+      "texto": {
+       "pt": "**Pão, carne e queijo** de cada lanche",
+       "en": "**Bread, meat and cheese** for each meal"
+      },
+      "certa": "v",
+      "fb": {
+       "pt": "Cada lanche vendido gasta mais insumo.",
+       "en": "Every meal sold uses more ingredients."
+      }
+     },
+     {
+      "texto": {
+       "pt": "**Taxa do cartão**, 3% de cada venda",
+       "en": "**Card fee**, 3% of each sale"
+      },
+      "certa": "v",
+      "fb": {
+       "pt": "É uma porcentagem da venda: cresce com ela.",
+       "en": "It's a percentage of the sale: it grows with it."
+      }
+     },
+     {
+      "texto": {
+       "pt": "**Salário do gerente**",
+       "en": "**Manager's salary**"
+      },
+      "certa": "f",
+      "fb": {
+       "pt": "O gerente recebe o mesmo, num mês fraco ou forte.",
+       "en": "The manager is paid the same in a weak or strong month."
+      }
+     },
+     {
+      "texto": {
+       "pt": "**Embalagem** de cada pedido",
+       "en": "**Packaging** for each order"
+      },
+      "certa": "v",
+      "fb": {
+       "pt": "Uma embalagem por pedido: variável.",
+       "en": "One package per order: variable."
+      }
+     },
+     {
+      "texto": {
+       "pt": "**Seguro** anual do quiosque, pago em 12 parcelas",
+       "en": "Kiosk's annual **insurance**, paid in 12 instalments"
+      },
+      "certa": "f",
+      "fb": {
+       "pt": "Não depende de quantos lanches saem.",
+       "en": "It doesn't depend on how many meals go out."
+      }
+     }
+    ]
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "Imagine um mês com o dobro de pedidos. Que custos dobram?",
+     "en": "Imagine a month with twice the orders. Which costs double?"
+    },
+    {
+     "pt": "Porcentagem sobre a venda é variável, mesmo sendo cobrada pelo banco.",
+     "en": "A percentage of the sale is variable, even if the bank charges it."
+    },
+    {
+     "pt": "Exemplo resolvido: insumos, taxa do cartão e embalagem = variáveis; aluguel, gerente e seguro = fixos.",
+     "en": "Worked example: ingredients, card fee and packaging = variable; rent, manager and insurance = fixed."
+    }
+   ],
+   "regra": {
+    "pt": "Fixo ou variável se decide perguntando: se o volume dobrar, este custo dobra?",
+    "en": "Fixed or variable is decided by asking: if volume doubles, does this cost double?"
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "Ideia: baixar o lanche de R$ 30 para **R$ 27**, 10% de desconto. Se vender uns 10% a mais, o lucro fica igual, né?",
+     "en": "Idea: cut the meal from R$ 30 to **R$ 27**, a 10% discount. If we sell about 10% more, profit stays the same, right?"
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Para manter o lucro de R$ 16.800 com o preço 10% menor, o volume precisa subir…",
+     "en": "To keep the R$ 16,800 profit with a 10% lower price, volume must rise…"
+    },
+    "opcoes": [
+     {
+      "pt": "Uns 10%",
+      "en": "About 10%"
+     },
+     {
+      "pt": "Uns 20%",
+      "en": "About 20%"
+     },
+     {
+      "pt": "Uns 5%",
+      "en": "About 5%"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "O desconto sai inteiro da margem: ela cai de R$ 17,10 para R$ 14,19 por lanche (−17%). Para pagar os mesmos fixos e o mesmo lucro, o volume sobe uns 20%.",
+     "en": "The discount comes entirely out of the margin: it falls from R$ 17.10 to R$ 14.19 per meal (−17%). To pay the same fixed costs and profit, volume rises about 20%."
+    }
+   },
+   "bancada": {
+    "tipo": "planilha",
+    "titulo": {
+     "pt": "Quiosque Brasa com o lanche a R$ 27",
+     "en": "Quiosque Brasa with the meal at R$ 27"
+    },
+    "instrucao": {
+     "pt": "Hoje são 8.000 lanches e lucro de R$ 16.800. Mude **só os lanches por mês** até o lucro voltar a ficar entre R$ 16.800 e R$ 17.000.",
+     "en": "Today it's 8,000 meals and a R$ 16,800 profit. Change **only meals per month** until profit is back between R$ 16,800 and R$ 17,000."
+    },
+    "celulas": [
+     {
+      "ref": "B2",
+      "rotulo": {
+       "pt": "Preço do lanche",
+       "en": "Meal price"
+      },
+      "fmt": "moeda",
+      "valor": 27,
+      "entrada": true
+     },
+     {
+      "ref": "B3",
+      "rotulo": {
+       "pt": "Insumos por lanche",
+       "en": "Ingredients per meal"
+      },
+      "fmt": "moeda",
+      "valor": 12,
+      "entrada": true
+     },
+     {
+      "ref": "B4",
+      "rotulo": {
+       "pt": "Taxa do cartão",
+       "en": "Card fee"
+      },
+      "fmt": "pct",
+      "valor": 0.03,
+      "entrada": true
+     },
+     {
+      "ref": "B5",
+      "rotulo": {
+       "pt": "Lanches por mês",
+       "en": "Meals per month"
+      },
+      "fmt": "int",
+      "valor": 8000,
+      "entrada": true
+     },
+     {
+      "ref": "B6",
+      "rotulo": {
+       "pt": "Custos fixos do mês",
+       "en": "Monthly fixed costs"
+      },
+      "fmt": "moeda",
+      "valor": 120000,
+      "entrada": true
+     },
+     {
+      "ref": "B7",
+      "rotulo": {
+       "pt": "Margem de contribuição por lanche",
+       "en": "Contribution margin per meal"
+      },
+      "fmt": "moeda",
+      "formula": "=B2-B3-B2*B4"
+     },
+     {
+      "ref": "B8",
+      "rotulo": {
+       "pt": "Margem de contribuição total",
+       "en": "Total contribution margin"
+      },
+      "fmt": "moeda",
+      "formula": "=B7*B5"
+     },
+     {
+      "ref": "B9",
+      "rotulo": {
+       "pt": "Lucro do mês",
+       "en": "Monthly profit"
+      },
+      "fmt": "moeda",
+      "formula": "=B8-B6"
+     }
+    ],
+    "editaveis": [
+     "B5"
+    ],
+    "saida": "B9",
+    "meta": {
+     "tipo": "alvo",
+     "celula": "B9",
+     "min": 16800,
+     "max": 17000
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "São uns 9.641 lanches, 20,5% a mais. O que você diz ao Tino?",
+     "en": "That's about 9,641 meals, 20.5% more. What do you tell Tino?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "O desconto só compensa se o volume subir uns 20%: é preciso justificar essa premissa antes de baixar o preço",
+       "en": "The discount only pays if volume rises about 20%: that assumption needs justifying before cutting the price"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. Um desconto pequeno no preço vira um corte grande na margem, e a premissa de volume tem que aguentar isso.",
+       "en": "Right. A small price discount becomes a big margin cut, and the volume assumption has to carry that."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Pode baixar: 10% de desconto pede 10% de volume",
+       "en": "Go ahead: a 10% discount needs 10% more volume"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Com 8.800 lanches o lucro cai para uns R$ 4.900.",
+       "en": "With 8,800 meals profit drops to about R$ 4,900."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Desconto sempre aumenta o lucro, porque vende mais",
+       "en": "Discounts always raise profit, because you sell more"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Só se o volume extra cobrir a margem perdida em todos os lanches.",
+       "en": "Only if the extra volume covers the margin lost on every meal."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Com R$ 27, quanto sobra de cada lanche? 27 − 12 − 3% de 27.",
+     "en": "At R$ 27, how much is left from each meal? 27 − 12 − 3% of 27."
+    },
+    {
+     "pt": "Lanches necessários = (fixos + lucro desejado) ÷ margem por lanche.",
+     "en": "Meals needed = (fixed costs + target profit) ÷ margin per meal."
+    },
+    {
+     "pt": "Exemplo resolvido: margem = 14,19; (120.000 + 16.800) ÷ 14,19 ≈ 9.641 lanches. Digite 9641.",
+     "en": "Worked example: margin = 14.19; (120,000 + 16,800) ÷ 14.19 ≈ 9,641 meals. Type 9641."
+    }
+   ],
+   "regra": {
+    "pt": "Desconto sai inteiro da margem de contribuição. Volume necessário = (fixos + lucro) ÷ margem por unidade.",
+    "en": "A discount comes entirely out of the contribution margin. Volume needed = (fixed + profit) ÷ margin per unit."
+   }
+  },
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "De volta ao preço de R$ 30: margem de R$ 17,10 por lanche. Qual a **margem de contribuição em %** do preço?",
+     "en": "Back to the R$ 30 price: a R$ 17.10 margin per meal. What is the **contribution margin as a %** of price?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 57.0,
+    "tol": 0.05,
+    "casas": 1,
+    "erros": [
+     {
+      "valor": 60,
+      "tol": 0.05,
+      "fb": {
+       "pt": "60% esquece a taxa do cartão. Ela também é variável.",
+       "en": "60% forgets the card fee. It's variable too."
+      }
+     },
+     {
+      "valor": 43,
+      "tol": 0.05,
+      "fb": {
+       "pt": "43% é a parte dos custos variáveis. A margem é o resto.",
+       "en": "43% is the variable-cost share. The margin is the rest."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "%",
+     "en": "%"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Margem em % = margem por unidade ÷ preço.",
+     "en": "Margin in % = margin per unit ÷ price."
+    },
+    {
+     "pt": "17,10 ÷ 30 = ?",
+     "en": "17.10 ÷ 30 = ?"
+    },
+    {
+     "pt": "Exemplo resolvido: 17,10 ÷ 30 = 0,57 = 57%.",
+     "en": "Worked example: 17.10 ÷ 30 = 0.57 = 57%."
+    }
+   ],
+   "regra": {
+    "pt": "Margem de contribuição % = (preço − variáveis) ÷ preço. Mostra quanto de cada real vendido sobra para os fixos.",
+    "en": "Contribution margin % = (price − variable) ÷ price. It shows how much of each real sold is left for fixed costs."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "Caso do comitê: uma **lavanderia de autoatendimento**. Classifique cada custo.",
+    "en": "Committee case: a **self-service laundromat**. Classify each cost."
+   }
+  ],
+  "bancada": {
+   "tipo": "classificar",
+   "titulo": {
+    "pt": "Custos da lavanderia",
+    "en": "Laundromat costs"
+   },
+   "categorias": [
+    {
+     "id": "f",
+     "texto": {
+      "pt": "Fixo (não muda com o volume no mês)",
+      "en": "Fixed (doesn't change with volume in the month)"
+     }
+    },
+    {
+     "id": "v",
+     "texto": {
+      "pt": "Variável (acompanha o volume)",
+      "en": "Variable (follows volume)"
+     }
+    }
+   ],
+   "itens": [
+    {
+     "texto": {
+      "pt": "**Energia e água** de cada ciclo de lavagem",
+      "en": "**Power and water** for each wash cycle"
+     },
+     "certa": "v",
+     "fb": {
+      "pt": "Cada ciclo gasta mais: variável.",
+      "en": "Each cycle uses more: variable."
+     }
+    },
+    {
+     "texto": {
+      "pt": "**Aluguel** da loja",
+      "en": "Shop **rent**"
+     },
+     "certa": "f",
+     "fb": {
+      "pt": "Igual todo mês: fixo.",
+      "en": "The same every month: fixed."
+     }
+    },
+    {
+     "texto": {
+      "pt": "**Sabão** por lavagem",
+      "en": "**Detergent** per wash"
+     },
+     "certa": "v",
+     "fb": {
+      "pt": "Acompanha as lavagens: variável.",
+      "en": "Follows the washes: variable."
+     }
+    },
+    {
+     "texto": {
+      "pt": "**Contador**, mensalidade fixa",
+      "en": "**Accountant**, flat monthly fee"
+     },
+     "certa": "f",
+     "fb": {
+      "pt": "Não muda com o número de lavagens.",
+      "en": "It doesn't change with the number of washes."
+     }
+    },
+    {
+     "texto": {
+      "pt": "**Comissão do aplicativo**, 15% de cada pagamento",
+      "en": "**App commission**, 15% of each payment"
+     },
+     "certa": "v",
+     "fb": {
+      "pt": "Porcentagem da venda: variável.",
+      "en": "A percentage of the sale: variable."
+     }
+    }
+   ]
+  },
+  "resposta": {
+   "tipo": "meta"
+  },
+  "pistas": [
+   {
+    "pt": "Se o número de lavagens dobrar, o que dobra junto?",
+    "en": "If the number of washes doubles, what doubles with it?"
+   },
+   {
+    "pt": "Comissão em % da venda é variável.",
+    "en": "A commission as a % of sales is variable."
+   },
+   {
+    "pt": "Exemplo resolvido: energia, sabão e comissão = variáveis; aluguel e contador = fixos.",
+    "en": "Worked example: power, detergent and commission = variable; rent and accountant = fixed."
+   }
+  ],
+  "regra": {
+   "pt": "A mesma pergunta serve para qualquer negócio: o custo acompanha o volume?",
+   "en": "The same question works for any business: does the cost follow volume?"
+  }
+ },
+ "revisao": [
+  {
+   "quem": "tino",
+   "pergunta": {
+    "pt": "Margem de contribuição de R$ 10 por unidade e fixos já pagos. Vender 50 unidades a mais aumenta o lucro em…",
+    "en": "Contribution margin of R$ 10 per unit and fixed costs already covered. Selling 50 more units raises profit by…"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "R$ 500",
+       "en": "R$ 500"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: 50 × 10. Os fixos não mudam.",
+       "en": "Right: 50 × 10. Fixed costs don't change."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Depende do preço de venda inteiro",
+       "en": "It depends on the whole selling price"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "O preço inteiro não vira lucro: os variáveis saem de cada unidade.",
+       "en": "The whole price doesn't become profit: variable costs come out of each unit."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Fixo ou variável: se o volume dobrar, o custo dobra? Margem de contribuição = preço − variáveis; ela paga os fixos e o resto é lucro. Desconto sai inteiro da margem. Volume necessário = (fixos + lucro desejado) ÷ margem por unidade.",
+  "en": "Fixed or variable: if volume doubles, does the cost double? Contribution margin = price − variable costs; it pays the fixed costs and the rest is profit. A discount comes entirely out of the margin. Volume needed = (fixed + target profit) ÷ margin per unit."
+ }
+}
