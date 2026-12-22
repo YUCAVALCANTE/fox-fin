@@ -1,0 +1,511 @@
+{
+ "id": "o-preco-do-risco",
+ "mundo": "14",
+ "quem": "fox",
+ "titulo": {
+  "pt": "O preço do risco",
+  "en": "The price of risk"
+ },
+ "seo": {
+  "slug": "capm-custo-de-capital-proprio",
+  "titulo": {
+   "pt": "CAPM e custo do capital próprio",
+   "en": "CAPM and the cost of equity"
+  },
+  "descricao": {
+   "pt": "Aprenda o CAPM: taxa livre de risco, beta e prêmio de mercado, quando somar risco país e como não contar o mesmo risco duas vezes.",
+   "en": "Learn CAPM: risk-free rate, beta and market premium, when to add country risk and how not to count the same risk twice."
+  }
+ },
+ "abertura": {
+  "pt": "A Sala das Taxas tem uma escada de vidro: cada degrau é um risco a mais que o investidor aceita. A Fox sobe dois degraus: “Sócio não empresta de graça. Ele quer o que ganharia sem risco, mais um prêmio por cada degrau que sobe com você”.",
+  "en": "The Rates Room has a glass staircase: each step is one more risk the investor accepts. Fox climbs two steps: “Owners don't lend for free. They want what they'd earn risk-free, plus a premium for each step they climb with you”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "O **custo do capital próprio** (Ke) é o retorno que os sócios exigem. O **CAPM** monta essa taxa em degraus: **Ke = taxa livre de risco + beta × prêmio de mercado**.",
+    "en": "The **cost of equity** (Ke) is the return owners require. **CAPM** builds that rate in steps: **Ke = risk-free rate + beta × market premium**."
+   },
+   {
+    "pt": "Se a taxa livre de risco vem de outro país (por exemplo, títulos americanos em dólar), soma-se um **risco país** para um negócio no Brasil. Mas se a base já é um título brasileiro, o risco país **já está dentro** dela: somar de novo conta o mesmo risco duas vezes.",
+    "en": "If the risk-free rate comes from another country (for example, US bonds in dollars), a **country risk** is added for a business in Brazil. But if the base is already a Brazilian bond, country risk is **already inside** it: adding it again counts the same risk twice."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Taxa livre de risco",
+     "en": "Risk-free rate"
+    },
+    "def": {
+     "pt": "O retorno de um título público considerado seguro, na moeda do fluxo.",
+     "en": "The return on a government bond considered safe, in the cash flow's currency."
+    },
+    "dia": {
+     "pt": "O rendimento da aplicação mais segura que você conhece.",
+     "en": "The yield on the safest investment you know."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Beta",
+     "en": "Beta"
+    },
+    "def": {
+     "pt": "Quanto o negócio sobe e desce em relação ao mercado. Beta 1 acompanha; acima de 1 oscila mais.",
+     "en": "How much the business moves up and down relative to the market. Beta 1 follows it; above 1 swings more."
+    },
+    "dia": {
+     "pt": "Um barco pequeno sente mais as ondas que um navio.",
+     "en": "A small boat feels the waves more than a ship."
+    },
+    "reserva": {
+     "pt": "Beta 1,2 para restaurantes: mais sensíveis à economia.",
+     "en": "Beta 1.2 for restaurants: more sensitive to the economy."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Prêmio de mercado",
+     "en": "Market premium"
+    },
+    "def": {
+     "pt": "Quanto, em média, ações rendem acima da taxa livre de risco.",
+     "en": "How much, on average, shares yield above the risk-free rate."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Risco país",
+     "en": "Country risk"
+    },
+    "def": {
+     "pt": "Prêmio extra exigido por investir num país com mais incerteza que o da taxa base.",
+     "en": "Extra premium for investing in a country with more uncertainty than the base rate's."
+    },
+    "dia": {
+     "pt": "Cobrar um pouco mais para emprestar a quem mora longe e você conhece pouco.",
+     "en": "Charging a bit more to lend to someone far away you barely know."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Taxa livre de risco de **5%**, beta de **0,9** e prêmio de mercado de **6%**.",
+    "en": "Risk-free rate **5%**, beta **0.9** and market premium **6%**."
+   },
+   "passos": [
+    {
+     "pt": "Prêmio do negócio = 0,9 × 6% = **5,4%**.",
+     "en": "Business premium = 0.9 × 6% = **5.4%**."
+    },
+    {
+     "pt": "Ke = 5% + 5,4% = **10,4% ao ano**.",
+     "en": "Ke = 5% + 5.4% = **10.4% a year**."
+    },
+    {
+     "pt": "Essa taxa está na moeda e no país da taxa livre de risco usada. Fluxo em outra moeda pede outra taxa.",
+     "en": "This rate is in the currency and country of the risk-free rate used. A flow in another currency needs another rate."
+    }
+   ],
+   "conclusao": {
+    "pt": "Cada degrau tem uma fonte e uma data. O comitê pergunta de onde veio cada um, não só o resultado.",
+    "en": "Each step has a source and a date. The committee asks where each one came from, not just the result."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Beta de 1,5 quer dizer que o negócio…",
+    "en": "A beta of 1.5 means the business…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Oscila mais que o mercado e exige prêmio maior",
+      "en": "Swings more than the market and requires a higher premium"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: 1,5 × o prêmio de mercado.",
+      "en": "Right: 1.5 × the market premium."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Rende 1,5% ao ano",
+      "en": "Yields 1.5% a year"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Beta não é taxa: é um multiplicador do prêmio.",
+      "en": "Beta isn't a rate: it's a multiplier of the premium."
+     }
+    },
+    {
+     "texto": {
+      "pt": "É menos arriscado que o mercado",
+      "en": "Is less risky than the market"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Abaixo de 1 seria menos sensível; 1,5 é mais.",
+      "en": "Below 1 would be less sensitive; 1.5 is more."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "Num caso em dólar, a taxa livre de risco é **4%**, o beta de um restaurante é **1,2** e o prêmio de mercado é **5,5%**. Qual o **Ke**?",
+     "en": "In a dollar case, the risk-free rate is **4%**, a restaurant's beta is **1.2** and the market premium is **5.5%**. What is **Ke**?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 10.6,
+    "tol": 0.01,
+    "casas": 2,
+    "erros": [
+     {
+      "valor": 9.5,
+      "tol": 0.01,
+      "fb": {
+       "pt": "Faltou multiplicar o prêmio pelo beta.",
+       "en": "The premium still needs multiplying by beta."
+      }
+     },
+     {
+      "valor": 11.2,
+      "tol": 0.01,
+      "fb": {
+       "pt": "O beta multiplica só o prêmio, não a taxa livre de risco.",
+       "en": "Beta multiplies only the premium, not the risk-free rate."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "% ao ano",
+     "en": "% a year"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Primeiro o prêmio do negócio: beta × prêmio de mercado.",
+     "en": "First the business premium: beta × market premium."
+    },
+    {
+     "pt": "Depois some a taxa livre de risco.",
+     "en": "Then add the risk-free rate."
+    },
+    {
+     "pt": "Exemplo resolvido: 1,2 × 5,5% = 6,6%; 4% + 6,6% = 10,6%.",
+     "en": "Worked example: 1.2 × 5.5% = 6.6%; 4% + 6.6% = 10.6%."
+    }
+   ],
+   "regra": {
+    "pt": "CAPM: Ke = taxa livre de risco + beta × prêmio de mercado, tudo na moeda do fluxo.",
+    "en": "CAPM: Ke = risk-free rate + beta × market premium, all in the cash flow's currency."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "Para a praça no Brasil, peguei a taxa do título público em reais (11%) e, para não esquecer o risco do país, somei o risco país de 2,5%. Deu Ke de quase 20%!",
+     "en": "For the Brazilian food court, I took the government bond rate in reais (11%) and, so as not to forget the country's risk, added 2.5% country risk. Ke came to almost 20%!"
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "O título público brasileiro em reais já embute o risco do Brasil?",
+     "en": "Does the Brazilian government bond in reais already include Brazil's risk?"
+    },
+    "opcoes": [
+     {
+      "pt": "Sim",
+      "en": "Yes"
+     },
+     {
+      "pt": "Não",
+      "en": "No"
+     }
+    ],
+    "certa": 0,
+    "explica": {
+     "pt": "Sim: a taxa do título brasileiro já paga o risco de emprestar ao Brasil (e a inflação em reais). Somar o risco país de novo conta o mesmo risco duas vezes.",
+     "en": "Yes: the Brazilian bond rate already pays for the risk of lending to Brazil (and inflation in reais). Adding country risk again counts the same risk twice."
+    }
+   },
+   "bancada": {
+    "tipo": "planilha",
+    "titulo": {
+     "pt": "Ke da Praça Aurora em reais (modelo do Tino)",
+     "en": "Praça Aurora's Ke in reais (Tino's model)"
+    },
+    "instrucao": {
+     "pt": "Selecione a célula que conta um risco duas vezes e confirme.",
+     "en": "Select the cell that counts a risk twice and confirm."
+    },
+    "mostrarFormulas": true,
+    "celulas": [
+     {
+      "ref": "B2",
+      "rotulo": {
+       "pt": "Taxa livre de risco: título público em R$",
+       "en": "Risk-free rate: government bond in R$"
+      },
+      "fmt": "pct",
+      "valor": 0.11,
+      "entrada": true
+     },
+     {
+      "ref": "B3",
+      "rotulo": {
+       "pt": "Beta do setor",
+       "en": "Sector beta"
+      },
+      "fmt": "num",
+      "valor": 1.1,
+      "entrada": true
+     },
+     {
+      "ref": "B4",
+      "rotulo": {
+       "pt": "Prêmio de mercado",
+       "en": "Market premium"
+      },
+      "fmt": "pct",
+      "valor": 0.055,
+      "entrada": true
+     },
+     {
+      "ref": "B5",
+      "rotulo": {
+       "pt": "Risco país (spread sobre títulos americanos)",
+       "en": "Country risk (spread over US bonds)"
+      },
+      "fmt": "pct",
+      "valor": 0.025,
+      "entrada": true
+     },
+     {
+      "ref": "B6",
+      "rotulo": {
+       "pt": "Prêmio do negócio",
+       "en": "Business premium"
+      },
+      "fmt": "pct",
+      "formula": "=B3*B4"
+     },
+     {
+      "ref": "B7",
+      "rotulo": {
+       "pt": "Ke em reais",
+       "en": "Ke in reais"
+      },
+      "fmt": "pct",
+      "formula": "=B2+B6+B5"
+     }
+    ],
+    "meta": {
+     "tipo": "clicar",
+     "certa": "B7",
+     "fbs": {
+      "B6": {
+       "pt": "Beta × prêmio está certo.",
+       "en": "Beta × premium is right."
+      },
+      "B5": {
+       "pt": "O número do risco país pode estar certo. O problema é onde ele é usado.",
+       "en": "The country-risk number may be right. The problem is where it's used."
+      },
+      "B2": {
+       "pt": "Uma taxa base em reais é uma boa escolha para um fluxo em reais.",
+       "en": "A base rate in reais is a good choice for a flow in reais."
+      }
+     }
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "Ligue “Mostrar fórmulas”: quais células entram no Ke?",
+     "en": "Turn on “Show formulas”: which cells go into Ke?"
+    },
+    {
+     "pt": "O risco país mede o spread sobre títulos americanos. A base aqui já é brasileira.",
+     "en": "Country risk measures the spread over US bonds. The base here is already Brazilian."
+    },
+    {
+     "pt": "Exemplo resolvido: B7 soma B5 sem precisar. Com base brasileira, Ke = B2 + B6.",
+     "en": "Worked example: B7 adds B5 needlessly. With a Brazilian base, Ke = B2 + B6."
+    }
+   ],
+   "concluir": {
+    "pt": "Risco país só entra quando a base é de outro país, como títulos americanos.",
+    "en": "Country risk only goes in when the base is from another country, like US bonds."
+   },
+   "regra": {
+    "pt": "Não duplique risco: com taxa base local, o risco país já está nela; com base americana, soma-se o risco país.",
+    "en": "Don't double-count risk: with a local base rate, country risk is already in it; with a US base, add country risk."
+   }
+  },
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "Então, com a base brasileira de **11%**, beta de **1,1** e prêmio de **5,5%**, qual o **Ke em reais**?",
+     "en": "So, with the **11%** Brazilian base, beta **1.1** and **5.5%** premium, what is **Ke in reais**?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 17.05,
+    "tol": 0.01,
+    "casas": 2,
+    "erros": [
+     {
+      "valor": 19.55,
+      "tol": 0.01,
+      "fb": {
+       "pt": "Esse soma o risco país de novo. A base brasileira já tem ele.",
+       "en": "That adds country risk again. The Brazilian base already includes it."
+      }
+     },
+     {
+      "valor": 16.5,
+      "tol": 0.01,
+      "fb": {
+       "pt": "Faltou o beta: 1,1 × 5,5%.",
+       "en": "Beta is missing: 1.1 × 5.5%."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "% ao ano",
+     "en": "% a year"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Ke = base + beta × prêmio.",
+     "en": "Ke = base + beta × premium."
+    },
+    {
+     "pt": "11% + 1,1 × 5,5%.",
+     "en": "11% + 1.1 × 5.5%."
+    },
+    {
+     "pt": "Exemplo resolvido: 1,1 × 5,5% = 6,05%; 11% + 6,05% = 17,05%.",
+     "en": "Worked example: 1.1 × 5.5% = 6.05%; 11% + 6.05% = 17.05%."
+    }
+   ],
+   "regra": {
+    "pt": "Uma taxa em reais nominais serve para fluxos em reais nominais. Taxa e fluxo na mesma moeda e na mesma base (nominal ou real).",
+    "en": "A rate in nominal reais suits flows in nominal reais. Rate and flow in the same currency and the same basis (nominal or real)."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "Caso do comitê: uma lavanderia em euros, com taxa livre de risco de **4%**, beta de **0,8** e prêmio de mercado de **6%**. Qual o **Ke**?",
+    "en": "Committee case: a laundromat in euros, with a **4%** risk-free rate, beta **0.8** and **6%** market premium. What is **Ke**?"
+   }
+  ],
+  "resposta": {
+   "tipo": "numero",
+   "valor": 8.8,
+   "tol": 0.01,
+   "casas": 2,
+   "erros": [
+    {
+     "valor": 10,
+     "tol": 0.01,
+     "fb": {
+      "pt": "Beta abaixo de 1 reduz o prêmio: 0,8 × 6%.",
+      "en": "A beta below 1 reduces the premium: 0.8 × 6%."
+     }
+    },
+    {
+     "valor": 3.2,
+     "tol": 0.01,
+     "fb": {
+      "pt": "Faltou somar a taxa livre de risco.",
+      "en": "The risk-free rate still needs adding."
+     }
+    }
+   ],
+   "unidade": {
+    "pt": "% ao ano",
+    "en": "% a year"
+   }
+  },
+  "pistas": [
+   {
+    "pt": "Mesma fórmula, outro mercado.",
+    "en": "Same formula, another market."
+   },
+   {
+    "pt": "4% + 0,8 × 6%.",
+    "en": "4% + 0.8 × 6%."
+   },
+   {
+    "pt": "Exemplo resolvido: 0,8 × 6% = 4,8%; 4% + 4,8% = 8,8%.",
+    "en": "Worked example: 0.8 × 6% = 4.8%; 4% + 4.8% = 8.8%."
+   }
+  ],
+  "regra": {
+   "pt": "Cada mercado tem sua taxa base, seu prêmio e sua data. O método é o mesmo; as premissas não.",
+   "en": "Each market has its own base rate, premium and date. The method is the same; the assumptions aren't."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "fox",
+   "pergunta": {
+    "pt": "Com taxa livre de risco de um título brasileiro em reais, o risco país…",
+    "en": "With a risk-free rate from a Brazilian bond in reais, country risk…"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Já está dentro da base: não se soma de novo",
+       "en": "Is already inside the base: don't add it again"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: somar duplicaria o risco.",
+       "en": "Right: adding it would double the risk."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Precisa ser somado sempre",
+       "en": "Must always be added"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Só quando a base é de outro país.",
+       "en": "Only when the base is from another country."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "CAPM: Ke = taxa livre de risco + beta × prêmio de mercado. Risco país só se soma a uma base de outro país; com base local, já está dentro. Taxa e fluxo na mesma moeda e na mesma base. Cada degrau com fonte e data.",
+  "en": "CAPM: Ke = risk-free rate + beta × market premium. Country risk is only added to a foreign base; with a local base, it's already inside. Rate and flow in the same currency and basis. Each step with a source and a date."
+ }
+}

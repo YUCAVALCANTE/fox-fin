@@ -1,0 +1,546 @@
+{
+ "id": "o-forecast-que-rola",
+ "mundo": "12",
+ "quem": "vera",
+ "titulo": {
+  "pt": "O forecast que rola",
+  "en": "The rolling forecast"
+ },
+ "seo": {
+  "slug": "forecast-e-rolling-forecast",
+  "titulo": {
+   "pt": "Forecast e rolling forecast: aula grátis",
+   "en": "Forecast and rolling forecast: free lesson"
+  },
+  "descricao": {
+   "pt": "Aprenda a atualizar projeções com o realizado: forecast do ano, ritmo real, sazonalidade e rolling forecast de 12 meses, sem reescrever o orçamento.",
+   "en": "Learn to update projections with actuals: full-year forecast, actual run rate, seasonality and a 12-month rolling forecast, without rewriting the budget."
+  }
+ },
+ "abertura": {
+  "pt": "Abril na Sala de Planejamento. A Vera vira a primeira folha do calendário e deixa as outras: “O orçamento foi a promessa de dezembro. Três meses depois, a gente sabe mais. O forecast é a melhor estimativa de hoje, sem apagar a promessa”.",
+  "en": "April in the Planning Room. Vera turns the calendar's first page and leaves the rest: “The budget was December's promise. Three months later, we know more. The forecast is today's best estimate, without erasing the promise”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "O **forecast** do ano junta o que já aconteceu com o que falta: **forecast = realizado até agora + projeção dos meses restantes**. A projeção usa o que se aprendeu com o realizado, não o orçamento antigo.",
+    "en": "The year's **forecast** combines what has happened with what's left: **forecast = actuals to date + projection of the remaining months**. The projection uses what was learned from actuals, not the old budget."
+   },
+   {
+    "pt": "O **rolling forecast** olha sempre a mesma distância para a frente, por exemplo 12 meses: a cada mês fechado, um mês novo entra no fim. O orçamento continua como referência para medir variações.",
+    "en": "The **rolling forecast** always looks the same distance ahead, for example 12 months: each closed month, a new month enters at the end. The budget stays as the reference to measure variances."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Forecast",
+     "en": "Forecast"
+    },
+    "def": {
+     "pt": "A melhor estimativa atual para o período: realizado + projeção do que falta.",
+     "en": "The current best estimate for the period: actuals + projection of what's left."
+    },
+    "dia": {
+     "pt": "Prever a nota final do ano já sabendo as notas do primeiro bimestre.",
+     "en": "Predicting the final grade already knowing the first term's grades."
+    },
+    "reserva": {
+     "pt": "270 mil realizados + 9 meses projetados.",
+     "en": "270k actual + 9 projected months."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Run rate",
+     "en": "Run rate"
+    },
+    "def": {
+     "pt": "O ritmo recente, usado para projetar adiante.",
+     "en": "The recent pace, used to project ahead."
+    },
+    "dia": {
+     "pt": "Se você leu 30 páginas por dia esta semana, deve terminar o livro em tantos dias.",
+     "en": "If you read 30 pages a day this week, you'll finish the book in so many days."
+    },
+    "reserva": {
+     "pt": "90 mil por mês no 1º trimestre.",
+     "en": "90k a month in Q1."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Rolling forecast",
+     "en": "Rolling forecast"
+    },
+    "def": {
+     "pt": "Projeção que sempre cobre os próximos N meses, renovada todo mês.",
+     "en": "A projection that always covers the next N months, renewed every month."
+    },
+    "dia": {
+     "pt": "A previsão do tempo, que sempre mostra os próximos 7 dias.",
+     "en": "The weather forecast, which always shows the next 7 days."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Uma loja orçou **R$ 120 mil por mês**. Nos 4 primeiros meses vendeu **R$ 440 mil**, 110 mil por mês.",
+    "en": "A shop budgeted **R$ 120k a month**. In the first 4 months it sold **R$ 440k**, 110k a month."
+   },
+   "passos": [
+    {
+     "pt": "Orçamento do ano = 120 × 12 = **R$ 1,44 milhão**.",
+     "en": "Annual budget = 120 × 12 = **R$ 1.44 million**."
+    },
+    {
+     "pt": "Forecast pelo ritmo = 440 + 8 × 110 = **R$ 1,32 milhão**.",
+     "en": "Forecast at run rate = 440 + 8 × 110 = **R$ 1.32 million**."
+    },
+    {
+     "pt": "Variação esperada = 1,32 − 1,44 = **−R$ 120 mil**. O orçamento não muda; o forecast mostra o desvio cedo.",
+     "en": "Expected variance = 1.32 − 1.44 = **−R$ 120k**. The budget doesn't change; the forecast shows the gap early."
+    }
+   ],
+   "conclusao": {
+    "pt": "Projetar o resto do ano com o orçamento antigo esconderia o problema até dezembro.",
+    "en": "Projecting the rest of the year with the old budget would hide the problem until December."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "O realizado veio abaixo do plano. O que acontece com o orçamento?",
+    "en": "Actuals came in below plan. What happens to the budget?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Fica como está; o forecast é que se atualiza",
+      "en": "It stays as is; the forecast is what gets updated"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: o orçamento é a régua das variações.",
+      "en": "Right: the budget is the ruler for variances."
+     }
+    },
+    {
+     "texto": {
+      "pt": "É reescrito para bater com o realizado",
+      "en": "It's rewritten to match actuals"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Aí nunca haveria variação para explicar.",
+      "en": "Then there would never be a variance to explain."
+     }
+    },
+    {
+     "texto": {
+      "pt": "É jogado fora",
+      "en": "It's thrown away"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Ele segue útil como referência.",
+      "en": "It remains useful as a reference."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "A Praça Aurora realizou **R$ 270 mil** de janeiro a março. Se os outros **9 meses** vierem a **R$ 100 mil** cada, qual o **forecast do ano**?",
+     "en": "Praça Aurora achieved **R$ 270k** from January to March. If the other **9 months** come in at **R$ 100k** each, what is the **full-year forecast**?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 1170000,
+    "tol": 0.5,
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 1200000,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Esse é o orçamento de 12 × 100 mil. O forecast usa o realizado dos três primeiros meses.",
+       "en": "That's the 12 × 100k budget. The forecast uses actuals for the first three months."
+      }
+     },
+     {
+      "valor": 900000,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Faltou somar o realizado.",
+       "en": "Actuals still need adding."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "R$",
+     "en": "R$"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Realizado + meses restantes × projeção mensal.",
+     "en": "Actuals + remaining months × monthly projection."
+    },
+    {
+     "pt": "270.000 + 9 × 100.000.",
+     "en": "270,000 + 9 × 100,000."
+    },
+    {
+     "pt": "Exemplo resolvido: 270.000 + 900.000 = R$ 1.170.000.",
+     "en": "Worked example: 270,000 + 900,000 = R$ 1,170,000."
+    }
+   ],
+   "regra": {
+    "pt": "Forecast = realizado até agora + projeção dos meses restantes.",
+    "en": "Forecast = actuals to date + projection of the remaining months."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "Projetei abril a dezembro pelo orçamento: R$ 100 mil por mês. Mas o primeiro trimestre deu só R$ 90 mil por mês...",
+     "en": "I projected April to December from the budget: R$ 100k a month. But the first quarter only did R$ 90k a month..."
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Se o ritmo de 90 mil continuar, o forecast fica acima ou abaixo do orçamento de R$ 1,2 milhão?",
+     "en": "If the 90k pace continues, does the forecast end above or below the R$ 1.2 million budget?"
+    },
+    "opcoes": [
+     {
+      "pt": "Acima",
+      "en": "Above"
+     },
+     {
+      "pt": "Abaixo, uns R$ 120 mil",
+      "en": "Below, by about R$ 120k"
+     },
+     {
+      "pt": "Igual",
+      "en": "Equal"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "270 + 9 × 90 = R$ 1,08 milhão: R$ 120 mil abaixo do orçado. Ver isso em abril dá tempo de agir.",
+     "en": "270 + 9 × 90 = R$ 1.08 million: R$ 120k below budget. Seeing it in April leaves time to act."
+    }
+   },
+   "bancada": {
+    "tipo": "planilha",
+    "titulo": {
+     "pt": "Forecast do ano da Praça Aurora",
+     "en": "Praça Aurora full-year forecast"
+    },
+    "instrucao": {
+     "pt": "Ponha na projeção mensal o **ritmo do realizado** até o forecast ficar exatamente em R$ 1.080.000.",
+     "en": "Put the **actual run rate** in the monthly projection until the forecast is exactly R$ 1,080,000."
+    },
+    "celulas": [
+     {
+      "ref": "B2",
+      "rotulo": {
+       "pt": "Realizado de janeiro a março",
+       "en": "Actual January to March"
+      },
+      "fmt": "moeda",
+      "valor": 270000,
+      "entrada": true
+     },
+     {
+      "ref": "B3",
+      "rotulo": {
+       "pt": "Meses restantes",
+       "en": "Remaining months"
+      },
+      "fmt": "int",
+      "valor": 9,
+      "entrada": false
+     },
+     {
+      "ref": "B4",
+      "rotulo": {
+       "pt": "Projeção mensal de abril a dezembro",
+       "en": "Monthly projection April to December"
+      },
+      "fmt": "moeda",
+      "valor": 100000,
+      "entrada": true
+     },
+     {
+      "ref": "B5",
+      "rotulo": {
+       "pt": "Forecast do ano",
+       "en": "Full-year forecast"
+      },
+      "fmt": "moeda",
+      "formula": "=B2+B3*B4"
+     },
+     {
+      "ref": "B6",
+      "rotulo": {
+       "pt": "Orçamento do ano",
+       "en": "Annual budget"
+      },
+      "fmt": "moeda",
+      "valor": 1200000,
+      "entrada": false
+     },
+     {
+      "ref": "B7",
+      "rotulo": {
+       "pt": "Variação esperada",
+       "en": "Expected variance"
+      },
+      "fmt": "moeda",
+      "formula": "=B5-B6"
+     }
+    ],
+    "editaveis": [
+     "B4"
+    ],
+    "saida": "B5",
+    "meta": {
+     "tipo": "alvo",
+     "celula": "B5",
+     "min": 1080000,
+     "max": 1080000
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "O forecast mostra R$ 120 mil abaixo do orçado. O Tino quer mudar o orçamento para 1,08 milhão, para não ter variação. E você?",
+     "en": "The forecast shows R$ 120k below budget. Tino wants to change the budget to 1.08 million, so there's no variance. And you?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Manter o orçamento e mostrar a variação esperada, com as ações para reduzi-la",
+       "en": "Keep the budget and show the expected variance, with actions to reduce it"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. O orçamento é a referência; o forecast avisa cedo e a variação vira plano de ação.",
+       "en": "Right. The budget is the reference; the forecast warns early and the variance becomes an action plan."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Mudar o orçamento: assim a planilha fica bonita",
+       "en": "Change the budget: that way the sheet looks good"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Esconder a variação tira do comitê a chance de agir.",
+       "en": "Hiding the variance takes away the committee's chance to act."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Voltar a projetar 100 mil por mês, porque é a meta",
+       "en": "Go back to projecting 100k a month, because that's the target"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Meta não é estimativa. O forecast tem que ser a melhor estimativa.",
+       "en": "A target isn't an estimate. The forecast has to be the best estimate."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Qual foi a média mensal do realizado?",
+     "en": "What was actuals' monthly average?"
+    },
+    {
+     "pt": "270.000 ÷ 3 meses.",
+     "en": "270,000 ÷ 3 months."
+    },
+    {
+     "pt": "Exemplo resolvido: 90.000 por mês; 270.000 + 9 × 90.000 = R$ 1.080.000. Digite 90000.",
+     "en": "Worked example: 90,000 a month; 270,000 + 9 × 90,000 = R$ 1,080,000. Type 90000."
+    }
+   ],
+   "regra": {
+    "pt": "Forecast é a melhor estimativa, não a meta. O orçamento fica como régua para medir a variação.",
+    "en": "The forecast is the best estimate, not the target. The budget stays as the ruler to measure the variance."
+   }
+  },
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "No fim de **abril**, a Praça Aurora atualiza o **rolling forecast de 12 meses**. Que meses ele cobre?",
+     "en": "At the end of **April**, Praça Aurora updates its **12-month rolling forecast**. Which months does it cover?"
+    }
+   ],
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "De maio deste ano a abril do ano que vem",
+       "en": "From May this year to April next year"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: sempre os próximos 12 meses a partir do último mês fechado.",
+       "en": "Right: always the next 12 months from the last closed month."
+      }
+     },
+     {
+      "texto": {
+       "pt": "De maio a dezembro deste ano",
+       "en": "From May to December this year"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Esse é o resto do ano fiscal. O rolling sempre olha 12 meses à frente.",
+       "en": "That's the rest of the fiscal year. Rolling always looks 12 months ahead."
+      }
+     },
+     {
+      "texto": {
+       "pt": "De janeiro a dezembro deste ano",
+       "en": "From January to December this year"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Esse é o ano-calendário, com meses que já passaram.",
+       "en": "That's the calendar year, including months already past."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "O último mês fechado é abril.",
+     "en": "The last closed month is April."
+    },
+    {
+     "pt": "Conte 12 meses a partir de maio.",
+     "en": "Count 12 months starting in May."
+    },
+    {
+     "pt": "Exemplo resolvido: maio, junho... dezembro (8 meses) + janeiro a abril do ano seguinte (4 meses) = 12.",
+     "en": "Worked example: May, June... December (8 months) + January to April next year (4 months) = 12."
+    }
+   ],
+   "regra": {
+    "pt": "O rolling forecast mantém o horizonte fixo: o que acaba de fechar sai, um mês novo entra no fim.",
+    "en": "The rolling forecast keeps the horizon fixed: what just closed drops out, a new month enters at the end."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "Caso do comitê: uma escola realizou **R$ 540 mil** no 1º semestre (90 mil por mês). O 2º semestre costuma vender **20% acima** do ritmo do 1º. Qual o **forecast do ano**?",
+    "en": "Committee case: a school achieved **R$ 540k** in the 1st half (90k a month). The 2nd half usually sells **20% above** the 1st half's pace. What is the **full-year forecast**?"
+   }
+  ],
+  "resposta": {
+   "tipo": "numero",
+   "valor": 1188000.0,
+   "tol": 0.5,
+   "casas": 0,
+   "erros": [
+    {
+     "valor": 1080000,
+     "tol": 0.5,
+     "fb": {
+      "pt": "Assim você ignora a sazonalidade do 2º semestre.",
+      "en": "That ignores the 2nd half's seasonality."
+     }
+    },
+    {
+     "valor": 648000,
+     "tol": 0.5,
+     "fb": {
+      "pt": "Esse é só o 2º semestre. Some o realizado.",
+      "en": "That's only the 2nd half. Add actuals."
+     }
+    }
+   ],
+   "unidade": {
+    "pt": "R$",
+    "en": "R$"
+   }
+  },
+  "pistas": [
+   {
+    "pt": "Ritmo do 2º semestre = 90 mil × 1,2.",
+    "en": "2nd-half pace = 90k × 1.2."
+   },
+   {
+    "pt": "Forecast = 540 mil + 6 × ritmo novo.",
+    "en": "Forecast = 540k + 6 × new pace."
+   },
+   {
+    "pt": "Exemplo resolvido: 90.000 × 1,2 = 108.000; 540.000 + 6 × 108.000 = R$ 1.188.000.",
+    "en": "Worked example: 90,000 × 1.2 = 108,000; 540,000 + 6 × 108,000 = R$ 1,188,000."
+   }
+  ],
+  "regra": {
+   "pt": "O ritmo do realizado precisa ser ajustado pela sazonalidade dos meses que faltam.",
+   "en": "The actual run rate must be adjusted for the seasonality of the remaining months."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "vera",
+   "pergunta": {
+    "pt": "Qual a diferença entre orçamento e forecast?",
+    "en": "What's the difference between budget and forecast?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "O orçamento é o plano acordado; o forecast é a melhor estimativa atual",
+       "en": "The budget is the agreed plan; the forecast is the current best estimate"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: um é régua, o outro é bússola.",
+       "en": "Right: one is a ruler, the other a compass."
+      }
+     },
+     {
+      "texto": {
+       "pt": "São a mesma coisa com nomes diferentes",
+       "en": "They're the same thing with different names"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Se fossem, não haveria variação a explicar.",
+       "en": "If they were, there'd be no variance to explain."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Forecast = realizado + projeção do que falta, com o ritmo real ajustado pela sazonalidade. O orçamento fica como régua; o forecast avisa cedo. Rolling forecast: sempre os próximos 12 meses a partir do último mês fechado.",
+  "en": "Forecast = actuals + projection of what's left, at the actual pace adjusted for seasonality. The budget stays as the ruler; the forecast warns early. Rolling forecast: always the next 12 months from the last closed month."
+ }
+}

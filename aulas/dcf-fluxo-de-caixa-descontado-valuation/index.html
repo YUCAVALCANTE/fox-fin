@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https://*.goatcounter.com; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; connect-src 'self' https://*.goatcounter.com">
+<title>DCF e valor terminal: aula grátis · Fox.fin</title>
+<meta name="description" content="Aprenda a avaliar uma empresa por fluxo de caixa descontado: projeção explícita, valor terminal pelo crescimento perpétuo e o peso do terminal no valor.">
+<link rel="canonical" href="https://yucavalcante.com/fox-fin/aulas/dcf-fluxo-de-caixa-descontado-valuation/">
+<meta name="theme-color" content="#1F4D3F">
+<link rel="icon" href="../../img/favicon-48.png" type="image/png">
+<link rel="icon" href="../../img/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:title" content="DCF e valor terminal: aula grátis">
+<meta property="og:description" content="Aprenda a avaliar uma empresa por fluxo de caixa descontado: projeção explícita, valor terminal pelo crescimento perpétuo e o peso do terminal no valor.">
+<meta property="og:url" content="https://yucavalcante.com/fox-fin/aulas/dcf-fluxo-de-caixa-descontado-valuation/">
+<meta property="og:image" content="https://yucavalcante.com/fox-fin/img/og.png">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../css/aula.css?v=1">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "DCF e valor terminal: aula grátis",
+  "description": "Aprenda a avaliar uma empresa por fluxo de caixa descontado: projeção explícita, valor terminal pelo crescimento perpétuo e o peso do terminal no valor.",
+  "url": "https://yucavalcante.com/fox-fin/aulas/dcf-fluxo-de-caixa-descontado-valuation/",
+  "inLanguage": "pt-BR",
+  "isAccessibleForFree": true,
+  "learningResourceType": [
+   "Lesson",
+   "Game"
+  ],
+  "educationalLevel": "Iniciante",
+  "teaches": [
+   "Valor da empresa (EV)",
+   "Valor terminal",
+   "Crescimento perpétuo (g)"
+  ],
+  "image": "https://yucavalcante.com/fox-fin/img/og.png",
+  "isPartOf": {
+   "@type": "Course",
+   "name": "Curso de modelagem financeira grátis · Fox.fin",
+   "url": "https://yucavalcante.com/fox-fin/",
+   "provider": {
+    "@type": "Organization",
+    "name": "Code Fauna",
+    "url": "https://yucavalcante.com/code-fauna/"
+   }
+  },
+  "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+   {
+    "@type": "ListItem",
+    "position": 1,
+    "name": "Code Fauna",
+    "item": "https://yucavalcante.com/code-fauna/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 2,
+    "name": "Fox.fin",
+    "item": "https://yucavalcante.com/fox-fin/"
+   },
+   {
+    "@type": "ListItem",
+    "position": 3,
+    "name": "DCF e valor terminal",
+    "item": "https://yucavalcante.com/fox-fin/aulas/dcf-fluxo-de-caixa-descontado-valuation/"
+   }
+  ]
+ }
+]
+</script>
+<script src="/code-fauna/js/medicao.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#aula">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="topo-in">
+    <a class="voltar-cf" href="/code-fauna/" aria-label="Voltar para a Code Fauna"><span aria-hidden="true">&lt; Code Fauna</span></a>
+    <a class="marca" href="../../"><img src="../../img/icone.svg" alt="" width="32" height="32"><span>Fox<em>.fin</em></span></a>
+    <a class="b-jogar" href="../../#/licao/o-valor-do-futuro">Praticar no jogo</a>
+  </div>
+</header>
+<main id="aula">
+  <article class="folha">
+    <nav class="trilha" aria-label="Você está em"><a href="../../">Fox.fin</a> › <a href="../../ementa/#ementa">Mundo 15 · <span lang="en">Valuation</span></a></nav>
+    <p class="rotulo">Aula grátis · Mundo 15 · DCF, valor terminal, múltiplos e ponte EV/equity</p>
+    <h1>DCF e valor terminal: aula grátis</h1>
+    <p class="lead">Aprenda a avaliar uma empresa por fluxo de caixa descontado: projeção explícita, valor terminal pelo crescimento perpétuo e o peso do terminal no valor.</p>
+    <p><a class="cta" href="../../#/licao/o-valor-do-futuro">Praticar esta aula jogando: “O valor do futuro”</a></p>
+
+    <section aria-labelledby="t-ideia">
+      <h2 id="t-ideia">A ideia</h2>
+      <p>No <strong>DCF</strong>, o valor da empresa (<strong>EV</strong>) é o valor presente dos fluxos de caixa livres projetados mais o valor presente do <strong>valor terminal</strong>, que resume tudo o que vem depois do horizonte.</p>
+      <p>O jeito mais comum é o <strong>crescimento perpétuo</strong>: <strong>TV = FCF do ano seguinte ÷ (WACC − g)</strong>. O g precisa ficar abaixo do WACC e, no longo prazo, perto do crescimento da economia. Pequenas mudanças em g mexem muito no valor.</p>
+    </section>
+
+    <section aria-labelledby="t-termos">
+      <h2 id="t-termos">Palavras desta aula</h2>
+      <dl class="termos">
+        <div class="termo"><dt>Valor da empresa (EV)</dt><dd><p>Valor da operação inteira, para todos os financiadores (sócios e credores).</p></dd></div>
+        <div class="termo"><dt>Valor terminal</dt><dd><p>O valor, no fim do horizonte, de todos os fluxos depois dele.</p><p class="ex"><span>No dia a dia:</span> Quanto vale um pomar que continua dando frutas depois que você para de contar.</p></dd></div>
+        <div class="termo"><dt>Crescimento perpétuo (g)</dt><dd><p>Taxa a que os fluxos crescem para sempre depois do horizonte.</p><p class="ex"><span>No dia a dia:</span> Uma árvore adulta: cresce, mas devagar.</p></dd></div>
+      </dl>
+    </section>
+
+    <section aria-labelledby="t-ex">
+      <h2 id="t-ex">Exemplo resolvido</h2>
+      <p>O FCF do último ano projetado é <strong>R$ 50 mil</strong>. WACC de <strong>12%</strong> e g de <strong>2%</strong>.</p>
+      <ol>
+        <li>FCF do ano seguinte = 50.000 × 1,02 = <strong>R$ 51.000</strong>.</li>
+        <li>TV = 51.000 ÷ (12% − 2%) = <strong>R$ 510.000</strong>, no fim do horizonte.</li>
+        <li>Esse valor ainda precisa ser trazido a hoje, como o fluxo do último ano.</li>
+      </ol>
+      <p class="conclusao">Com g de 3% em vez de 2%, o TV iria a 51.500 ÷ 9% ≈ R$ 572 mil: 12% a mais por um ponto de crescimento.</p>
+    </section>
+
+    <section class="diario" aria-labelledby="t-diario">
+      <h2 id="t-diario">Para levar no caderno</h2>
+      <p class="regra">EV = valor presente dos FCFs projetados + valor presente do terminal. TV = FCF do ano seguinte ÷ (WACC − g), com g &lt; WACC e perto da economia no longo prazo. O terminal costuma ser a maior parte do valor: justifique g e WACC.</p>
+      <ul>
+        <li>Valor terminal = FCF do ano seguinte ÷ (WACC − g), com g abaixo do WACC.</li>
+        <li>O valor terminal costuma ser a maior parte do DCF. As premissas dele (g e WACC) pedem mais justificativa, não menos.</li>
+        <li>g perpétuo &lt; WACC, e perto do crescimento de longo prazo da economia. Crescimento alto fica na projeção explícita.</li>
+        <li>A mesma fórmula serve em qualquer mercado; WACC e g é que mudam com a moeda e o país.</li>
+      </ul>
+    </section>
+
+    <section class="pratique" aria-labelledby="t-prat">
+      <h2 id="t-prat">Agora, na prática</h2>
+      <p>No jogo, antes de cada simulação você faz uma previsão e diz o quanto tem certeza. Depois mexe na bancada, compara com o que previu e resolve um caso novo sem ajuda. Grátis, sem instalar nada e sem precisar de conta.</p>
+      <p><a class="cta" href="../../#/licao/o-valor-do-futuro">Jogar “O valor do futuro”</a> <a class="cta fantasma" href="../../">Ver o mapa do jogo</a></p>
+    </section>
+
+    <details class="em-ingles" lang="en">
+      <summary>In English: DCF and terminal value: free lesson</summary>
+      <div>
+        <p>Learn to value a company by discounted cash flow: explicit projection, terminal value by perpetual growth and the terminal value&#x27;s weight in the total.</p>
+        <p>In a <strong>DCF</strong>, the company&#x27;s value (<strong>EV</strong>) is the present value of projected free cash flows plus the present value of the <strong>terminal value</strong>, which sums up everything after the horizon.</p>
+        <p>The most common way is <strong>perpetual growth</strong>: <strong>TV = next year&#x27;s FCF ÷ (WACC − g)</strong>. g must stay below WACC and, in the long run, close to the economy&#x27;s growth. Small changes in g move the value a lot.</p>
+        <p class="regra">EV = present value of projected FCFs + present value of the terminal. TV = next year&#x27;s FCF ÷ (WACC − g), with g &lt; WACC and near the economy&#x27;s long-run growth. The terminal is usually most of the value: justify g and WACC.</p>
+        <p><a href="../../?lang=en#/licao/o-valor-do-futuro">Practise it in the game</a></p>
+      </div>
+    </details>
+
+    <nav class="outras" aria-labelledby="t-outras">
+      <h2 id="t-outras">Outras aulas do Fox.fin</h2>
+      <ol>
+        <li><a href="../o-que-e-modelo-financeiro/">Mundo 01 · O que é modelo financeiro</a></li>
+        <li><a href="../unidades-e-periodos-em-modelos-financeiros/">Mundo 01 · Unidades e períodos em planilhas</a></li>
+        <li><a href="../formulas-e-referencias-em-planilhas/">Mundo 02 · Fórmulas e referências em planilhas</a></li>
+        <li><a href="../checagens-em-planilhas-financeiras/">Mundo 02 · Checagens em planilhas financeiras</a></li>
+        <li><a href="../juros-simples-e-compostos/">Mundo 03 · Juros simples e compostos</a></li>
+        <li><a href="../vpl-e-tir/">Mundo 03 · VPL e TIR, valor presente líquido</a></li>
+        <li><a href="../juros-reais-e-nominais/">Mundo 04 · Juros reais e nominais, inflação</a></li>
+        <li><a href="../taxa-equivalente-mensal-anual-e-cambio/">Mundo 04 · Taxa equivalente mensal e anual</a></li>
+        <li><a href="../regime-de-competencia-e-caixa/">Mundo 05 · Competência e caixa</a></li>
+        <li><a href="../balanco-patrimonial-ativo-passivo/">Mundo 05 · Balanço patrimonial</a></li>
+        <li><a href="../como-projetar-receita/">Mundo 06 · Como projetar receita</a></li>
+        <li><a href="../churn-e-receita-recorrente/">Mundo 06 · Churn e receita recorrente</a></li>
+        <li><a href="../custo-fixo-variavel-margem-de-contribuicao/">Mundo 07 · Custo fixo, variável e margem</a></li>
+        <li><a href="../ponto-de-equilibrio-como-calcular/">Mundo 07 · Ponto de equilíbrio</a></li>
+        <li><a href="../ciclo-de-caixa-pmr-pme-pmp/">Mundo 08 · Ciclo de caixa</a></li>
+        <li><a href="../capital-de-giro-no-fluxo-de-caixa/">Mundo 08 · Capital de giro no fluxo de caixa</a></li>
+        <li><a href="../capex-e-depreciacao-linear/">Mundo 09 · CAPEX e depreciação linear</a></li>
+        <li><a href="../calendario-de-ativos-capex-manutencao/">Mundo 09 · Calendário de ativos e CAPEX de manutenção</a></li>
+        <li><a href="../tabela-sac-e-price-amortizacao/">Mundo 10 · Tabela SAC e Price</a></li>
+        <li><a href="../covenants-divida-liquida-ebitda/">Mundo 10 · Covenants</a></li>
+        <li><a href="../como-ligar-dre-balanco-e-fluxo-de-caixa/">Mundo 11 · Como ligar DRE, balanço e caixa</a></li>
+        <li><a href="../fluxo-de-caixa-metodo-indireto/">Mundo 11 · Fluxo de caixa pelo método indireto</a></li>
+        <li><a href="../orcado-x-realizado-analise-de-variacoes/">Mundo 12 · Orçado x realizado</a></li>
+        <li><a href="../forecast-e-rolling-forecast/">Mundo 12 · Forecast e rolling forecast</a></li>
+        <li><a href="../payback-simples-e-descontado/">Mundo 13 · Payback simples e descontado</a></li>
+        <li><a href="../vpl-com-restricao-de-caixa/">Mundo 13 · Projetos com caixa limitado</a></li>
+        <li><a href="../capm-custo-de-capital-proprio/">Mundo 14 · CAPM e custo do capital próprio</a></li>
+        <li><a href="../wacc-custo-medio-ponderado-de-capital/">Mundo 14 · WACC</a></li>
+        <li aria-current="page"><span>Mundo 15 · DCF e valor terminal</span></li>
+        <li><a href="../ev-ebitda-multiplos-e-equity-value/">Mundo 15 · Múltiplos e ponte EV para equity</a></li>
+      </ol>
+      <p><a href="../../ementa/#ementa">Ver a ementa completa (16 mundos)</a></p>
+    </nav>
+  </article>
+</main>
+<footer class="rodape">
+  <p>Fox.fin faz parte da <a href="/code-fauna/">Code Fauna</a>: jogos educacionais gratuitos e open source. Conteúdo sob CC BY-NC-SA 4.0. Os casos e números são fictícios, para ensinar, e não são recomendação de investimento.</p>
+  <p><a href="/code-fauna/privacidade/">Privacidade</a> · <a href="/code-fauna/termos/">Termos de uso</a></p>
+</footer>
+</body>
+</html>

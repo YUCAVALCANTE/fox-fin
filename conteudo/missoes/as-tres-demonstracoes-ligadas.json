@@ -1,0 +1,733 @@
+{
+ "id": "as-tres-demonstracoes-ligadas",
+ "mundo": "11",
+ "quem": "fox",
+ "titulo": {
+  "pt": "As três demonstrações ligadas",
+  "en": "The three statements linked"
+ },
+ "seo": {
+  "slug": "como-ligar-dre-balanco-e-fluxo-de-caixa",
+  "titulo": {
+   "pt": "Como ligar DRE, balanço e caixa",
+   "en": "How to link the three statements"
+  },
+  "descricao": {
+   "pt": "Aprenda a integrar DRE, balanço e fluxo de caixa num modelo: lucro vai ao patrimônio, caixa da DFC vai ao balanço e a checagem fecha.",
+   "en": "Learn to link the income statement, balance sheet and cash flow in a model: profit goes to equity, cash to the balance sheet, and the check closes."
+  }
+ },
+ "abertura": {
+  "pt": "No 3º andar do Instituto Meridian fica a Sala de Integração: três quadros na parede, ligados por fios vermelhos. A Fox puxa um deles e os outros dois balançam: “Num modelo de verdade, nenhum número vive sozinho. Mexeu no lucro, o balanço e o caixa sentem”.",
+  "en": "On the Meridian Institute's 3rd floor is the Integration Room: three boards on the wall, tied by red threads. Fox tugs one and the other two sway: “In a real model, no number lives alone. Touch profit, and the balance sheet and cash feel it”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "As três demonstrações são uma só história. O **lucro** da DRE vai para os **lucros acumulados** do patrimônio líquido (menos os dividendos). O **caixa final** da DFC é o **caixa** do balanço. CAPEX e depreciação movem o imobilizado; dívida nova e amortização movem o passivo.",
+    "en": "The three statements are one story. The income statement's **profit** goes to **retained earnings** in equity (minus dividends). The cash flow statement's **closing cash** is the balance sheet's **cash**. CAPEX and depreciation move fixed assets; new debt and repayments move liabilities."
+   },
+   {
+    "pt": "Se tudo está ligado, o balanço fecha sozinho todo mês. A checagem **ativo − (passivo + PL) = 0** é o alarme do modelo integrado. Mas atenção: um erro que mexe nos dois lados ao mesmo tempo não acende a checagem.",
+    "en": "If everything is linked, the balance sheet balances by itself every month. The check **assets − (liabilities + equity) = 0** is the integrated model's alarm. But beware: an error that moves both sides at once won't light the check."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Lucros acumulados",
+     "en": "Retained earnings"
+    },
+    "def": {
+     "pt": "Lucros que ficaram na empresa: saldo anterior + lucro do período − dividendos.",
+     "en": "Profits kept in the company: previous balance + period profit − dividends."
+    },
+    "dia": {
+     "pt": "A poupança que cresce com o que sobra do salário, menos o que você saca.",
+     "en": "Savings that grow with what's left of your salary, minus what you withdraw."
+    },
+    "reserva": {
+     "pt": "30 mil + lucro de 30 mil − dividendos de 12 mil = 48 mil.",
+     "en": "30k + 30k profit − 12k dividends = 48k."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Dividendos",
+     "en": "Dividends"
+    },
+    "def": {
+     "pt": "Parte do lucro paga aos sócios. Sai do caixa e do patrimônio; não é despesa da DRE.",
+     "en": "Part of the profit paid to owners. It leaves cash and equity; it isn't an income-statement expense."
+    },
+    "dia": {
+     "pt": "A mesada que sai do que a família guardou.",
+     "en": "Pocket money taken from what the family saved."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Modelo integrado",
+     "en": "Integrated model"
+    },
+    "def": {
+     "pt": "Modelo em que DRE, balanço e fluxo de caixa são calculados uns a partir dos outros.",
+     "en": "A model in which the income statement, balance sheet and cash flow are calculated from one another."
+    },
+    "dia": {
+     "pt": "Uma planilha de casa em que o extrato, o orçamento e a poupança se conferem.",
+     "en": "A household sheet in which the bank statement, budget and savings check each other."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Uma loja abre o ano com **caixa de R$ 10 mil** e **lucros acumulados de R$ 10 mil**. No ano, lucra **R$ 6 mil**, tudo em dinheiro, e paga **R$ 2 mil** de dividendos.",
+    "en": "A shop starts the year with **R$ 10k cash** and **R$ 10k retained earnings**. In the year it makes **R$ 6k profit**, all in cash, and pays **R$ 2k** of dividends."
+   },
+   "passos": [
+    {
+     "pt": "DFC: caixa final = 10 + 6 − 2 = **R$ 14 mil**.",
+     "en": "Cash flow: closing cash = 10 + 6 − 2 = **R$ 14k**."
+    },
+    {
+     "pt": "Balanço, ativo: caixa sobe 4 mil. PL: lucros acumulados = 10 + 6 − 2 = **R$ 14 mil**, também sobe 4 mil.",
+     "en": "Balance sheet, assets: cash rises 4k. Equity: retained earnings = 10 + 6 − 2 = **R$ 14k**, also up 4k."
+    },
+    {
+     "pt": "Os dois lados subiram igual: **fecha**.",
+     "en": "Both sides rose equally: **it balances**."
+    }
+   ],
+   "conclusao": {
+    "pt": "Cada fato aparece em duas pontas. O modelo integrado só calcula as duas a partir da mesma entrada.",
+    "en": "Each event shows up at two ends. The integrated model just calculates both from the same input."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "A empresa pagou R$ 5 mil de dividendos. O que acontece?",
+    "en": "The company paid R$ 5k of dividends. What happens?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Caixa cai 5 mil e lucros acumulados caem 5 mil",
+      "en": "Cash falls 5k and retained earnings fall 5k"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: os dois lados do balanço caem juntos.",
+      "en": "Right: both sides of the balance sheet fall together."
+     }
+    },
+    {
+     "texto": {
+      "pt": "O lucro da DRE cai 5 mil",
+      "en": "Income-statement profit falls 5k"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Dividendo é destino do lucro, não despesa.",
+      "en": "A dividend is where profit goes, not an expense."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Só o caixa cai",
+      "en": "Only cash falls"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Aí o balanço não fecharia: o PL também cai.",
+      "en": "Then the balance sheet wouldn't balance: equity falls too."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "Onde cada número da Lavanderia Bolha termina no **balanço de fim de ano**?",
+     "en": "Where does each Lavanderia Bolha number end up on the **year-end balance sheet**?"
+    }
+   ],
+   "bancada": {
+    "tipo": "classificar",
+    "titulo": {
+     "pt": "Os fios entre as demonstrações",
+     "en": "The threads between the statements"
+    },
+    "categorias": [
+     {
+      "id": "l",
+      "texto": {
+       "pt": "Patrimônio líquido",
+       "en": "Equity"
+      }
+     },
+     {
+      "id": "a",
+      "texto": {
+       "pt": "Ativo",
+       "en": "Assets"
+      }
+     },
+     {
+      "id": "p",
+      "texto": {
+       "pt": "Passivo",
+       "en": "Liabilities"
+      }
+     }
+    ],
+    "itens": [
+     {
+      "texto": {
+       "pt": "**Lucro do ano** (DRE)",
+       "en": "**Profit for the year** (income statement)"
+      },
+      "certa": "l",
+      "fb": {
+       "pt": "O lucro vai para os lucros acumulados, no patrimônio líquido.",
+       "en": "Profit goes to retained earnings, in equity."
+      }
+     },
+     {
+      "texto": {
+       "pt": "**Caixa final** da DFC",
+       "en": "**Closing cash** from the cash flow statement"
+      },
+      "certa": "a",
+      "fb": {
+       "pt": "É o caixa do balanço: ativo.",
+       "en": "It's the balance sheet's cash: an asset."
+      }
+     },
+     {
+      "texto": {
+       "pt": "**CAPEX** do ano menos a **depreciação**",
+       "en": "The year's **CAPEX** minus **depreciation**"
+      },
+      "certa": "a",
+      "fb": {
+       "pt": "Movem o imobilizado: ativo.",
+       "en": "They move fixed assets: assets."
+      }
+     },
+     {
+      "texto": {
+       "pt": "**Empréstimo novo** recebido",
+       "en": "**New loan** received"
+      },
+      "certa": "p",
+      "fb": {
+       "pt": "Aumenta a dívida: passivo (e o caixa, no ativo).",
+       "en": "It increases debt: liabilities (and cash, in assets)."
+      }
+     },
+     {
+      "texto": {
+       "pt": "**Dividendos** pagos aos sócios",
+       "en": "**Dividends** paid to owners"
+      },
+      "certa": "l",
+      "fb": {
+       "pt": "Diminuem os lucros acumulados: patrimônio líquido (e o caixa).",
+       "en": "They reduce retained earnings: equity (and cash)."
+      }
+     }
+    ]
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "Lucro e dividendos são assuntos dos sócios.",
+     "en": "Profit and dividends are the owners' business."
+    },
+    {
+     "pt": "Caixa e máquinas a empresa tem; empréstimo ela deve.",
+     "en": "Cash and machines the company owns; loans it owes."
+    },
+    {
+     "pt": "Exemplo resolvido: lucro e dividendos = PL; caixa final e imobilizado = ativo; empréstimo = passivo.",
+     "en": "Worked example: profit and dividends = equity; closing cash and fixed assets = assets; loan = liabilities."
+    }
+   ],
+   "regra": {
+    "pt": "Lucro − dividendos vai ao PL; caixa final da DFC é o caixa do balanço; CAPEX − depreciação move o imobilizado; dívida move o passivo.",
+    "en": "Profit − dividends goes to equity; the cash flow's closing cash is the balance sheet's cash; CAPEX − depreciation moves fixed assets; debt moves liabilities."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "Liguei as três demonstrações da Lavanderia Bolha, mas a checagem acendeu. Conferi as fórmulas três vezes!",
+     "en": "I linked Lavanderia Bolha's three statements, but the check lit up. I checked the formulas three times!"
+    }
+   ],
+   "dados": {
+    "legenda": {
+     "pt": "Balanço de abertura · Lavanderia Bolha, em R$",
+     "en": "Opening balance sheet · Lavanderia Bolha, in R$"
+    },
+    "colunas": [
+     {
+      "pt": "conta",
+      "en": "account"
+     },
+     {
+      "pt": "valor (R$)",
+      "en": "amount (R$)"
+     }
+    ],
+    "linhas": [
+     [
+      {
+       "pt": "caixa",
+       "en": "cash"
+      },
+      50000
+     ],
+     [
+      {
+       "pt": "clientes a receber",
+       "en": "receivables"
+      },
+      40000
+     ],
+     [
+      {
+       "pt": "imobilizado",
+       "en": "fixed assets"
+      },
+      100000
+     ],
+     [
+      {
+       "pt": "dívida",
+       "en": "debt"
+      },
+      60000
+     ],
+     [
+      {
+       "pt": "capital",
+       "en": "capital"
+      },
+      100000
+     ],
+     [
+      {
+       "pt": "lucros acumulados",
+       "en": "retained earnings"
+      },
+      30000
+     ]
+    ]
+   },
+   "previsao": {
+    "pergunta": {
+     "pt": "A checagem mostra **+27.000**: o ativo está maior que passivo + PL. O que você suspeita?",
+     "en": "The check shows **+27,000**: assets exceed liabilities + equity. What do you suspect?"
+    },
+    "opcoes": [
+     {
+      "pt": "Um saldo de abertura do lado direito digitado a menos",
+      "en": "An opening balance on the right side typed too low"
+     },
+     {
+      "pt": "O lucro do ano errado",
+      "en": "The year's profit is wrong"
+     },
+     {
+      "pt": "A fórmula do caixa",
+      "en": "The cash formula"
+     }
+    ],
+    "certa": 0,
+    "explica": {
+     "pt": "Se as fórmulas ligam tudo, o erro costuma estar numa entrada usada de um lado só, como um saldo de abertura. 27.000 = 30.000 − 3.000: um zero sumiu nos lucros acumulados iniciais.",
+     "en": "If the formulas link everything, the error is usually in an input used on one side only, like an opening balance. 27,000 = 30,000 − 3,000: a zero went missing in opening retained earnings."
+    }
+   },
+   "bancada": {
+    "tipo": "planilha",
+    "titulo": {
+     "pt": "Modelo integrado da Lavanderia Bolha (um ano)",
+     "en": "Lavanderia Bolha's integrated model (one year)"
+    },
+    "instrucao": {
+     "pt": "Compare as entradas com o balanço de abertura e corrija a errada até a checagem dar zero.",
+     "en": "Compare the inputs with the opening balance sheet and fix the wrong one until the check shows zero."
+    },
+    "celulas": [
+     {
+      "ref": "B2",
+      "rotulo": {
+       "pt": "Caixa inicial",
+       "en": "Opening cash"
+      },
+      "fmt": "moeda",
+      "valor": 50000,
+      "entrada": true
+     },
+     {
+      "ref": "B3",
+      "rotulo": {
+       "pt": "Clientes iniciais",
+       "en": "Opening receivables"
+      },
+      "fmt": "moeda",
+      "valor": 40000,
+      "entrada": true
+     },
+     {
+      "ref": "B4",
+      "rotulo": {
+       "pt": "Imobilizado inicial",
+       "en": "Opening fixed assets"
+      },
+      "fmt": "moeda",
+      "valor": 100000,
+      "entrada": true
+     },
+     {
+      "ref": "B5",
+      "rotulo": {
+       "pt": "Dívida inicial",
+       "en": "Opening debt"
+      },
+      "fmt": "moeda",
+      "valor": 60000,
+      "entrada": true
+     },
+     {
+      "ref": "B6",
+      "rotulo": {
+       "pt": "Capital",
+       "en": "Capital"
+      },
+      "fmt": "moeda",
+      "valor": 100000,
+      "entrada": true
+     },
+     {
+      "ref": "B7",
+      "rotulo": {
+       "pt": "Lucros acumulados iniciais",
+       "en": "Opening retained earnings"
+      },
+      "fmt": "moeda",
+      "valor": 3000,
+      "entrada": true
+     },
+     {
+      "ref": "B8",
+      "rotulo": {
+       "pt": "Lucro do ano",
+       "en": "Profit for the year"
+      },
+      "fmt": "moeda",
+      "valor": 30000,
+      "entrada": true
+     },
+     {
+      "ref": "B9",
+      "rotulo": {
+       "pt": "Depreciação",
+       "en": "Depreciation"
+      },
+      "fmt": "moeda",
+      "valor": 10000,
+      "entrada": true
+     },
+     {
+      "ref": "B10",
+      "rotulo": {
+       "pt": "Aumento de clientes",
+       "en": "Increase in receivables"
+      },
+      "fmt": "moeda",
+      "valor": 8000,
+      "entrada": true
+     },
+     {
+      "ref": "B11",
+      "rotulo": {
+       "pt": "CAPEX",
+       "en": "CAPEX"
+      },
+      "fmt": "moeda",
+      "valor": 25000,
+      "entrada": true
+     },
+     {
+      "ref": "B12",
+      "rotulo": {
+       "pt": "Empréstimo novo",
+       "en": "New loan"
+      },
+      "fmt": "moeda",
+      "valor": 20000,
+      "entrada": true
+     },
+     {
+      "ref": "B13",
+      "rotulo": {
+       "pt": "Dividendos",
+       "en": "Dividends"
+      },
+      "fmt": "moeda",
+      "valor": 12000,
+      "entrada": true
+     },
+     {
+      "ref": "B14",
+      "rotulo": {
+       "pt": "Caixa final (DFC)",
+       "en": "Closing cash (cash flow)"
+      },
+      "fmt": "moeda",
+      "formula": "=B2+B8+B9-B10-B11+B12-B13"
+     },
+     {
+      "ref": "B15",
+      "rotulo": {
+       "pt": "Ativo final",
+       "en": "Closing assets"
+      },
+      "fmt": "moeda",
+      "formula": "=B14+B3+B10+B4+B11-B9"
+     },
+     {
+      "ref": "B16",
+      "rotulo": {
+       "pt": "Passivo + PL final",
+       "en": "Closing liabilities + equity"
+      },
+      "fmt": "moeda",
+      "formula": "=B5+B12+B6+B7+B8-B13"
+     },
+     {
+      "ref": "B17",
+      "rotulo": {
+       "pt": "Checagem: ativo − (passivo + PL)",
+       "en": "Check: assets − (liabilities + equity)"
+      },
+      "fmt": "moeda",
+      "formula": "=B15-B16",
+      "check": true
+     }
+    ],
+    "meta": {
+     "tipo": "checks",
+     "valores": {
+      "B7": 30000
+     }
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "Compare os seis saldos de abertura com o documento.",
+     "en": "Compare the six opening balances with the document."
+    },
+    {
+     "pt": "A diferença de 27.000 é 30.000 − 3.000.",
+     "en": "The 27,000 gap is 30,000 − 3,000."
+    },
+    {
+     "pt": "Exemplo resolvido: os lucros acumulados iniciais estão 3.000 e deviam ser 30.000. Corrija B7: os dois lados ficam em 228.000.",
+     "en": "Worked example: opening retained earnings are 3,000 and should be 30,000. Fix B7: both sides reach 228,000."
+    }
+   ],
+   "concluir": {
+    "pt": "Caixa final de R$ 65 mil; ativo e passivo + PL de R$ 228 mil. Fecha.",
+    "en": "Closing cash R$ 65k; assets and liabilities + equity R$ 228k. It balances."
+   },
+   "regra": {
+    "pt": "Num modelo integrado, a checagem do balanço costuma pegar erros de entrada usada de um lado só, como saldos de abertura.",
+    "en": "In an integrated model, the balance check usually catches input errors used on one side only, like opening balances."
+   }
+  },
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "Pergunta de auditora: se o Tino tivesse digitado a **depreciação** como 1.000 em vez de 10.000, a checagem acenderia?",
+     "en": "Auditor's question: if Tino had typed **depreciation** as 1,000 instead of 10,000, would the check light up?"
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "O que você acha?",
+     "en": "What do you think?"
+    },
+    "opcoes": [
+     {
+      "pt": "Sim, qualquer erro acende",
+      "en": "Yes, any error lights it"
+     },
+     {
+      "pt": "Não, o erro se compensa",
+      "en": "No, the error cancels out"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "A depreciação entra em dois lugares do ativo: soma no caixa e tira do imobilizado. Com 1.000, o caixa cai 9.000 e o imobilizado sobe 9.000: o ativo total não muda e a checagem fica em zero.",
+     "en": "Depreciation enters two places in assets: it adds to cash and takes from fixed assets. With 1,000, cash falls 9,000 and fixed assets rise 9,000: total assets don't change and the check stays at zero."
+    }
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Não: o erro mexe em duas contas do ativo e se compensa. A checagem não pega tudo; é preciso conferir entradas com a fonte",
+       "en": "No: the error moves two asset accounts and cancels out. The check doesn't catch everything; inputs must be checked against the source"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. Checagem zerada é necessária, não suficiente. Fontes, revisão e testes de sensibilidade completam.",
+       "en": "Right. A zero check is necessary, not sufficient. Sources, review and sensitivity tests complete it."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Sim: qualquer erro desequilibra o balanço",
+       "en": "Yes: any error unbalances the balance sheet"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Erros que mexem nas duas pontas de um mesmo lado, ou nos dois lados igualmente, passam.",
+       "en": "Errors that move both ends on the same side, or both sides equally, slip through."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Onde a depreciação aparece no modelo? Conte as fórmulas que usam B9.",
+     "en": "Where does depreciation appear in the model? Count the formulas that use B9."
+    },
+    {
+     "pt": "Ela soma no caixa final e tira do imobilizado. Os dois são ativo.",
+     "en": "It adds to closing cash and takes from fixed assets. Both are assets."
+    },
+    {
+     "pt": "Exemplo resolvido: caixa −9.000 e imobilizado +9.000. Ativo total igual, checagem zero, e o modelo errado.",
+     "en": "Worked example: cash −9,000 and fixed assets +9,000. Same total assets, zero check, and a wrong model."
+    }
+   ],
+   "regra": {
+    "pt": "Checagem zerada não prova que o modelo está certo. Erros que se compensam passam: confira as entradas com as fontes.",
+    "en": "A zero check doesn't prove the model is right. Offsetting errors slip through: check inputs against sources."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "Caso do comitê: uma rede de padarias tinha **R$ 200 mil** de lucros acumulados, lucrou **R$ 80 mil** no ano e pagou **R$ 30 mil** de dividendos. Quais os **lucros acumulados finais**?",
+    "en": "Committee case: a bakery chain had **R$ 200k** of retained earnings, made **R$ 80k** profit in the year and paid **R$ 30k** of dividends. What are **closing retained earnings**?"
+   }
+  ],
+  "resposta": {
+   "tipo": "numero",
+   "valor": 250000,
+   "tol": 0.5,
+   "casas": 0,
+   "erros": [
+    {
+     "valor": 280000,
+     "tol": 0.5,
+     "fb": {
+      "pt": "Faltou tirar os dividendos pagos.",
+      "en": "The dividends paid still need taking off."
+     }
+    },
+    {
+     "valor": 310000,
+     "tol": 0.5,
+     "fb": {
+      "pt": "Dividendos saem do patrimônio, não entram.",
+      "en": "Dividends leave equity, they don't enter it."
+     }
+    }
+   ],
+   "unidade": {
+    "pt": "R$",
+    "en": "R$"
+   }
+  },
+  "pistas": [
+   {
+    "pt": "Saldo anterior + lucro − dividendos.",
+    "en": "Previous balance + profit − dividends."
+   },
+   {
+    "pt": "200 + 80 − 30.",
+    "en": "200 + 80 − 30."
+   },
+   {
+    "pt": "Exemplo resolvido: 200.000 + 80.000 − 30.000 = R$ 250.000.",
+    "en": "Worked example: 200,000 + 80,000 − 30,000 = R$ 250,000."
+   }
+  ],
+  "regra": {
+   "pt": "Lucros acumulados finais = iniciais + lucro − dividendos. É o fio entre a DRE e o balanço.",
+   "en": "Closing retained earnings = opening + profit − dividends. It's the thread between the income statement and the balance sheet."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "fox",
+   "pergunta": {
+    "pt": "Num modelo integrado, o caixa do balanço deve vir de onde?",
+    "en": "In an integrated model, where should the balance sheet's cash come from?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Do caixa final da DFC, por fórmula",
+       "en": "From the cash flow's closing cash, by formula"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: digitar o caixa à mão quebra a integração.",
+       "en": "Right: typing cash by hand breaks the integration."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Digitado do extrato todo mês",
+       "en": "Typed from the statement every month"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Num modelo de projeção não há extrato futuro; o caixa sai da DFC.",
+       "en": "A projection model has no future statement; cash comes from the cash flow."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Lucro − dividendos vai aos lucros acumulados; caixa final da DFC é o caixa do balanço; CAPEX − depreciação move o imobilizado; dívida move o passivo. A checagem ativo − (passivo + PL) = 0 pega erros de um lado só, mas não pega erros que se compensam: confira as fontes.",
+  "en": "Profit − dividends goes to retained earnings; the cash flow's closing cash is the balance sheet's cash; CAPEX − depreciation moves fixed assets; debt moves liabilities. The check assets − (liabilities + equity) = 0 catches one-sided errors but not offsetting ones: check the sources."
+ }
+}

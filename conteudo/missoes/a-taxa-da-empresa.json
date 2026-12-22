@@ -1,0 +1,557 @@
+{
+ "id": "a-taxa-da-empresa",
+ "mundo": "14",
+ "quem": "vera",
+ "titulo": {
+  "pt": "A taxa da empresa",
+  "en": "The company's rate"
+ },
+ "seo": {
+  "slug": "wacc-custo-medio-ponderado-de-capital",
+  "titulo": {
+   "pt": "WACC: custo médio ponderado de capital",
+   "en": "WACC: weighted average cost of capital"
+  },
+  "descricao": {
+   "pt": "Aprenda a calcular o WACC: pesos de dívida e equity, custo da dívida depois do imposto, e por que a taxa precisa combinar com o fluxo descontado.",
+   "en": "Learn to work out WACC: debt and equity weights, after-tax cost of debt, and why the rate must match the cash flow being discounted."
+  }
+ },
+ "abertura": {
+  "pt": "A Vera põe dois potes na mesa da Sala das Taxas: um cheio de moedas do banco, outro de moedas dos sócios. “A empresa usa dinheiro dos dois. A taxa para avaliar a empresa inteira é a média do que cada pote custa, pesada pelo tamanho de cada um”.",
+  "en": "Vera puts two jars on the Rates Room table: one full of bank coins, the other of owners' coins. “The company uses money from both. The rate to value the whole company is the average of what each jar costs, weighted by its size”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "O **WACC** é o custo médio do dinheiro da empresa: **WACC = E/(D+E) × Ke + D/(D+E) × Kd × (1 − imposto)**. A dívida entra **depois do imposto**, porque os juros reduzem o imposto a pagar.",
+    "en": "**WACC** is the average cost of the company's money: **WACC = E/(D+E) × Ke + D/(D+E) × Kd × (1 − tax)**. Debt goes in **after tax**, because interest reduces the tax payable."
+   },
+   {
+    "pt": "O WACC desconta o **fluxo de caixa livre da empresa** (FCFF), que é **antes dos juros**. Pôr os juros no fluxo e ainda descontar pelo WACC conta a dívida duas vezes. E a taxa tem que estar na mesma moeda e base (nominal ou real) do fluxo.",
+    "en": "WACC discounts **free cash flow to the firm** (FCFF), which is **before interest**. Putting interest in the flow and still discounting at WACC counts debt twice. And the rate must be in the same currency and basis (nominal or real) as the flow."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "WACC",
+     "en": "WACC"
+    },
+    "def": {
+     "pt": "Custo médio ponderado do capital: equity e dívida, pesados pela participação de cada um.",
+     "en": "Weighted average cost of capital: equity and debt, weighted by each one's share."
+    },
+    "dia": {
+     "pt": "O juro médio de quem paga parte da casa com poupança e parte com financiamento.",
+     "en": "The average rate for someone who pays for a house partly with savings and partly with a mortgage."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Kd depois do imposto",
+     "en": "After-tax cost of debt"
+    },
+    "def": {
+     "pt": "Juros da dívida × (1 − alíquota), porque os juros abatem o imposto.",
+     "en": "Debt interest × (1 − tax rate), because interest reduces tax."
+    },
+    "dia": {
+     "pt": "Um desconto no imposto que torna o empréstimo mais barato do que parece.",
+     "en": "A tax break that makes the loan cheaper than it looks."
+    },
+    "reserva": {
+     "pt": "12% × (1 − 34%) = 7,92%.",
+     "en": "12% × (1 − 34%) = 7.92%."
+    }
+   },
+   {
+    "termo": {
+     "pt": "FCFF",
+     "en": "FCFF"
+    },
+    "def": {
+     "pt": "Fluxo de caixa livre da empresa, antes de pagar juros e dívida: o que sobra para todos os financiadores.",
+     "en": "Free cash flow to the firm, before paying interest and debt: what's left for all funders."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Uma empresa vale **R$ 800 mil** de equity e tem **R$ 200 mil** de dívida. Ke de **15%**, Kd de **10%**, imposto de **30%**.",
+    "en": "A company has **R$ 800k** of equity and **R$ 200k** of debt. Ke **15%**, Kd **10%**, tax **30%**."
+   },
+   "passos": [
+    {
+     "pt": "Pesos: equity 80%, dívida 20%.",
+     "en": "Weights: equity 80%, debt 20%."
+    },
+    {
+     "pt": "Kd depois do imposto = 10% × 0,7 = **7%**.",
+     "en": "After-tax Kd = 10% × 0.7 = **7%**."
+    },
+    {
+     "pt": "WACC = 0,8 × 15% + 0,2 × 7% = 12% + 1,4% = **13,4%**.",
+     "en": "WACC = 0.8 × 15% + 0.2 × 7% = 12% + 1.4% = **13.4%**."
+    }
+   ],
+   "conclusao": {
+    "pt": "O WACC fica entre o Ke e o Kd líquido, mais perto de quem pesa mais.",
+    "en": "WACC sits between Ke and after-tax Kd, closer to whichever weighs more."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "O WACC desconta qual fluxo?",
+    "en": "Which flow does WACC discount?"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "O fluxo livre da empresa, antes dos juros",
+      "en": "Free cash flow to the firm, before interest"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: os juros já estão na taxa.",
+      "en": "Right: interest is already in the rate."
+     }
+    },
+    {
+     "texto": {
+      "pt": "O fluxo depois de pagar juros e dívida",
+      "en": "The flow after paying interest and debt"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Esse é o fluxo do acionista, descontado pelo Ke.",
+      "en": "That's the equity flow, discounted at Ke."
+     }
+    },
+    {
+     "texto": {
+      "pt": "O lucro da DRE",
+      "en": "Income-statement profit"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Lucro não é caixa.",
+      "en": "Profit is not cash."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "O empréstimo da Praça Aurora custa **12% ao ano** e a alíquota de imposto do caso é **34%**. Qual o **custo da dívida depois do imposto**?",
+     "en": "Praça Aurora's loan costs **12% a year** and the case's tax rate is **34%**. What is the **after-tax cost of debt**?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 7.92,
+    "tol": 0.01,
+    "casas": 2,
+    "erros": [
+     {
+      "valor": 12,
+      "tol": 0.01,
+      "fb": {
+       "pt": "Esse é o custo antes do imposto. Os juros abatem o imposto.",
+       "en": "That's the pre-tax cost. Interest reduces tax."
+      }
+     },
+     {
+      "valor": 4.08,
+      "tol": 0.01,
+      "fb": {
+       "pt": "Esse é o benefício do imposto. O custo líquido é o que sobra: 12% × 0,66.",
+       "en": "That's the tax benefit. The net cost is what's left: 12% × 0.66."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "% ao ano",
+     "en": "% a year"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Cada real de juros economiza 34 centavos de imposto.",
+     "en": "Each real of interest saves 34 cents of tax."
+    },
+    {
+     "pt": "Kd × (1 − imposto).",
+     "en": "Kd × (1 − tax)."
+    },
+    {
+     "pt": "Exemplo resolvido: 12% × 0,66 = 7,92%.",
+     "en": "Worked example: 12% × 0.66 = 7.92%."
+    }
+   ],
+   "regra": {
+    "pt": "Custo da dívida no WACC = Kd × (1 − alíquota). A alíquota é do caso e da data, nunca uma regra universal.",
+    "en": "Cost of debt in WACC = Kd × (1 − tax rate). The tax rate belongs to the case and date, never a universal rule."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "Descobri como baixar o WACC: é só pegar mais dívida, que é mais barata! Vou pôr bastante.",
+     "en": "I found how to lower WACC: just take more debt, which is cheaper! I'll put in lots."
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Na fórmula, mais dívida baixa o WACC. Na vida real, o que acontece com Ke e Kd quando a dívida cresce muito?",
+     "en": "In the formula, more debt lowers WACC. In real life, what happens to Ke and Kd when debt grows a lot?"
+    },
+    "opcoes": [
+     {
+      "pt": "Ficam iguais",
+      "en": "They stay the same"
+     },
+     {
+      "pt": "Sobem, porque o risco aumenta",
+      "en": "They rise, because risk increases"
+     },
+     {
+      "pt": "Caem",
+      "en": "They fall"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "Mais dívida deixa sócios e bancos mais expostos: os dois cobram mais. A fórmula com Ke e Kd fixos exagera o ganho.",
+     "en": "More debt leaves owners and banks more exposed: both charge more. The formula with fixed Ke and Kd overstates the gain."
+    }
+   },
+   "bancada": {
+    "tipo": "planilha",
+    "titulo": {
+     "pt": "WACC da Praça Aurora",
+     "en": "Praça Aurora's WACC"
+    },
+    "instrucao": {
+     "pt": "Mude **só a dívida** até o WACC ficar entre 12,0% e 12,3%, para ver quanto de dívida isso pede.",
+     "en": "Change **only debt** until WACC is between 12.0% and 12.3%, to see how much debt that takes."
+    },
+    "celulas": [
+     {
+      "ref": "B2",
+      "rotulo": {
+       "pt": "Equity (valor dos sócios)",
+       "en": "Equity (owners' value)"
+      },
+      "fmt": "moeda",
+      "valor": 600000,
+      "entrada": true
+     },
+     {
+      "ref": "B3",
+      "rotulo": {
+       "pt": "Dívida",
+       "en": "Debt"
+      },
+      "fmt": "moeda",
+      "valor": 400000,
+      "entrada": true
+     },
+     {
+      "ref": "B4",
+      "rotulo": {
+       "pt": "Ke",
+       "en": "Ke"
+      },
+      "fmt": "pct",
+      "valor": 0.16,
+      "entrada": true
+     },
+     {
+      "ref": "B5",
+      "rotulo": {
+       "pt": "Kd antes do imposto",
+       "en": "Pre-tax Kd"
+      },
+      "fmt": "pct",
+      "valor": 0.12,
+      "entrada": true
+     },
+     {
+      "ref": "B6",
+      "rotulo": {
+       "pt": "Alíquota de imposto",
+       "en": "Tax rate"
+      },
+      "fmt": "pct",
+      "valor": 0.34,
+      "entrada": true
+     },
+     {
+      "ref": "B7",
+      "rotulo": {
+       "pt": "Peso do equity",
+       "en": "Equity weight"
+      },
+      "fmt": "pct",
+      "formula": "=B2/(B2+B3)"
+     },
+     {
+      "ref": "B8",
+      "rotulo": {
+       "pt": "Peso da dívida",
+       "en": "Debt weight"
+      },
+      "fmt": "pct",
+      "formula": "=B3/(B2+B3)"
+     },
+     {
+      "ref": "B9",
+      "rotulo": {
+       "pt": "WACC",
+       "en": "WACC"
+      },
+      "fmt": "pct",
+      "formula": "=B7*B4+B8*B5*(1-B6)"
+     }
+    ],
+    "editaveis": [
+     "B3"
+    ],
+    "saida": "B9",
+    "meta": {
+     "tipo": "alvo",
+     "celula": "B9",
+     "min": 0.12,
+     "max": 0.123
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "A dívida quase igualou o equity para cortar meio ponto do WACC. O que você diz ao Tino?",
+     "en": "Debt almost matched equity to cut half a point off WACC. What do you tell Tino?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Com mais dívida, Ke e Kd deveriam subir; o modelo precisa refletir o risco novo, e os covenants também limitam",
+       "en": "With more debt, Ke and Kd should rise; the model must reflect the new risk, and covenants also limit it"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. O WACC não é um botão: mudar a estrutura muda o custo de cada parte.",
+       "en": "Right. WACC isn't a button: changing the structure changes each part's cost."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Ótimo: quanto mais dívida, melhor",
+       "en": "Great: the more debt, the better"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Até o banco cobrar mais, o covenant estourar e o sócio exigir mais retorno.",
+       "en": "Until the bank charges more, the covenant breaks and the owners demand more return."
+      }
+     },
+     {
+      "texto": {
+       "pt": "O WACC não muda com a dívida",
+       "en": "WACC doesn't change with debt"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Na fórmula muda, sim; o cuidado é com as premissas que deveriam mudar junto.",
+       "en": "In the formula it does; the care is with the assumptions that should change along with it."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "O WACC cai conforme a dívida, mais barata, pesa mais.",
+     "en": "WACC falls as cheaper debt weighs more."
+    },
+    {
+     "pt": "Experimente entre 510 mil e 580 mil de dívida.",
+     "en": "Try between 510k and 580k of debt."
+    },
+    {
+     "pt": "Exemplo resolvido: com 550.000 de dívida, WACC ≈ 12,14%. Digite 550000.",
+     "en": "Worked example: with 550,000 of debt, WACC ≈ 12.14%. Type 550000."
+    }
+   ],
+   "regra": {
+    "pt": "WACC = E/(D+E) × Ke + D/(D+E) × Kd × (1 − t). Mais dívida baixa o WACC na conta, mas aumenta Ke e Kd na vida real.",
+    "en": "WACC = E/(D+E) × Ke + D/(D+E) × Kd × (1 − t). More debt lowers WACC on paper, but raises Ke and Kd in real life."
+   }
+  },
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "O Tino montou o fluxo da praça em **reais nominais**, depois de pagar os **juros** do empréstimo, e descontou pelo **WACC em dólar real**. Quantos problemas há?",
+     "en": "Tino built the food court's flow in **nominal reais**, after paying loan **interest**, and discounted it at a **real dollar WACC**. How many problems are there?"
+    }
+   ],
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Três: juros no fluxo descontado pelo WACC, moeda diferente e nominal contra real",
+       "en": "Three: interest in a flow discounted at WACC, different currency and nominal against real"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. O fluxo do WACC é antes dos juros, e taxa e fluxo precisam estar na mesma moeda e na mesma base.",
+       "en": "Right. The WACC flow is before interest, and rate and flow must be in the same currency and basis."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Um: só a moeda",
+       "en": "One: just the currency"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Também há juros contados duas vezes e mistura de nominal com real.",
+       "en": "There's also interest counted twice and nominal mixed with real."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Nenhum: WACC serve para qualquer fluxo",
+       "en": "None: WACC works for any flow"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Cada taxa casa com um tipo de fluxo.",
+       "en": "Each rate matches one kind of flow."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "O WACC já cobra os juros da dívida. O fluxo deveria tê-los?",
+     "en": "WACC already charges debt interest. Should the flow include it?"
+    },
+    {
+     "pt": "Reais com dólar? Nominal com real?",
+     "en": "Reais with dollars? Nominal with real?"
+    },
+    {
+     "pt": "Exemplo resolvido: tire os juros do fluxo (FCFF) e use um WACC em reais nominais, ou converta o fluxo para dólar real.",
+     "en": "Worked example: remove interest from the flow (FCFF) and use a WACC in nominal reais, or convert the flow to real dollars."
+    }
+   ],
+   "regra": {
+    "pt": "Taxa e fluxo combinam: FCFF com WACC, fluxo do acionista com Ke; mesma moeda; nominal com nominal, real com real.",
+    "en": "Rate and flow match: FCFF with WACC, equity flow with Ke; same currency; nominal with nominal, real with real."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "Caso do comitê: **70%** equity a **14%**, **30%** dívida a **10%** antes do imposto, alíquota de **25%**. Qual o **WACC**?",
+    "en": "Committee case: **70%** equity at **14%**, **30%** debt at **10%** pre-tax, **25%** tax rate. What is **WACC**?"
+   }
+  ],
+  "resposta": {
+   "tipo": "numero",
+   "valor": 12.05,
+   "tol": 0.01,
+   "casas": 2,
+   "erros": [
+    {
+     "valor": 12.8,
+     "tol": 0.01,
+     "fb": {
+      "pt": "Faltou o imposto na dívida: 10% × 0,75.",
+      "en": "Tax on debt is missing: 10% × 0.75."
+     }
+    },
+    {
+     "valor": 12,
+     "tol": 0.01,
+     "fb": {
+      "pt": "Média simples não serve: pese pelos 70% e 30%.",
+      "en": "A simple average won't do: weight by 70% and 30%."
+     }
+    }
+   ],
+   "unidade": {
+    "pt": "% ao ano",
+    "en": "% a year"
+   }
+  },
+  "pistas": [
+   {
+    "pt": "Kd líquido = 10% × (1 − 25%).",
+    "en": "After-tax Kd = 10% × (1 − 25%)."
+   },
+   {
+    "pt": "0,7 × 14% + 0,3 × 7,5%.",
+    "en": "0.7 × 14% + 0.3 × 7.5%."
+   },
+   {
+    "pt": "Exemplo resolvido: 9,8% + 2,25% = 12,05%.",
+    "en": "Worked example: 9.8% + 2.25% = 12.05%."
+   }
+  ],
+  "regra": {
+   "pt": "WACC é média ponderada pelos valores de mercado de equity e dívida, com a dívida depois do imposto.",
+   "en": "WACC is a weighted average by the market values of equity and debt, with debt after tax."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "vera",
+   "pergunta": {
+    "pt": "O fluxo descontado pelo WACC deve incluir os juros da dívida?",
+    "en": "Should the flow discounted at WACC include debt interest?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Não: o WACC já cobra a dívida; o fluxo é antes dos juros",
+       "en": "No: WACC already charges for debt; the flow is before interest"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: senão a dívida conta duas vezes.",
+       "en": "Right: otherwise debt counts twice."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Sim, juros são uma saída de caixa",
+       "en": "Yes, interest is a cash outflow"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "São, mas já estão na taxa.",
+       "en": "It is, but it's already in the rate."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "WACC = E/(D+E) × Ke + D/(D+E) × Kd × (1 − t). Desconta o FCFF, antes dos juros. Taxa e fluxo na mesma moeda e base. Mais dívida baixa o WACC na conta, mas sobe Ke e Kd na vida real.",
+  "en": "WACC = E/(D+E) × Ke + D/(D+E) × Kd × (1 − t). It discounts FCFF, before interest. Rate and flow in the same currency and basis. More debt lowers WACC on paper but raises Ke and Kd in real life."
+ }
+}

@@ -1,0 +1,504 @@
+{
+ "id": "multiplos-e-a-ponte",
+ "mundo": "15",
+ "quem": "vera",
+ "titulo": {
+  "pt": "Múltiplos e a ponte",
+  "en": "Multiples and the bridge"
+ },
+ "seo": {
+  "slug": "ev-ebitda-multiplos-e-equity-value",
+  "titulo": {
+   "pt": "Múltiplos e ponte EV para equity",
+   "en": "Multiples and the EV-to-equity bridge"
+  },
+  "descricao": {
+   "pt": "Aprenda a avaliar por múltiplos (EV/EBITDA), a fazer a ponte do valor da empresa para o valor dos sócios e a usar comparáveis com cuidado.",
+   "en": "Learn to value with multiples (EV/EBITDA), to bridge enterprise value to equity value and to use comparables with care."
+  }
+ },
+ "abertura": {
+  "pt": "Na parede do Gabinete de Valuation há um quadro com preços de empresas parecidas, recortados de relatórios fictícios. A Vera passa o dedo pela coluna dos múltiplos: “O mercado dá uma segunda opinião. Mas cuidado com a ponte: valor da empresa não é valor do sócio”.",
+  "en": "On the Valuation Office wall there's a board with prices of similar companies, cut from fictional reports. Vera runs a finger down the multiples column: “The market gives a second opinion. But watch the bridge: company value isn't owner value”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Um **múltiplo** compara o valor de empresas parecidas com uma medida de resultado. O mais usado em modelos é **EV/EBITDA**: se comparáveis valem 7 vezes o EBITDA, a empresa avaliada vale perto de 7 × o EBITDA dela.",
+    "en": "A **multiple** compares similar companies' value with a measure of results. The most used in models is **EV/EBITDA**: if comparables are worth 7 times EBITDA, the company being valued is worth about 7 × its EBITDA."
+   },
+   {
+    "pt": "O EV é de **todos os financiadores**. Para chegar ao valor dos sócios: **equity = EV − dívida líquida** (dívida − caixa). Dividido pelo número de ações, dá o valor por ação.",
+    "en": "EV belongs to **all funders**. To reach owner value: **equity = EV − net debt** (debt − cash). Divided by the number of shares, it gives the value per share."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Múltiplo",
+     "en": "Multiple"
+    },
+    "def": {
+     "pt": "Valor ÷ uma medida de resultado (EBITDA, lucro, receita) de empresas comparáveis.",
+     "en": "Value ÷ a results measure (EBITDA, profit, revenue) of comparable companies."
+    },
+    "dia": {
+     "pt": "O preço do metro quadrado dos apartamentos vizinhos.",
+     "en": "The price per square metre of neighbouring flats."
+    },
+    "reserva": {
+     "pt": "Restaurantes comparáveis a 7 vezes o EBITDA.",
+     "en": "Comparable restaurants at 7 times EBITDA."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Ponte EV → equity",
+     "en": "EV-to-equity bridge"
+    },
+    "def": {
+     "pt": "Do valor da empresa ao valor dos sócios: tira a dívida, soma o caixa.",
+     "en": "From company value to owner value: subtract debt, add cash."
+    },
+    "dia": {
+     "pt": "Do preço da casa ao que é seu: preço − financiamento que falta + dinheiro guardado.",
+     "en": "From the house price to what's yours: price − remaining mortgage + savings."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Comparáveis",
+     "en": "Comparables"
+    },
+    "def": {
+     "pt": "Empresas parecidas em setor, tamanho, crescimento e risco.",
+     "en": "Companies similar in sector, size, growth and risk."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Uma empresa tem **EBITDA de R$ 1 milhão**; comparáveis valem **8 vezes** o EBITDA. Ela tem **R$ 3 milhões de dívida** e **R$ 500 mil de caixa**.",
+    "en": "A company has **R$ 1 million EBITDA**; comparables are worth **8 times** EBITDA. It has **R$ 3 million of debt** and **R$ 500k of cash**."
+   },
+   "passos": [
+    {
+     "pt": "EV = 8 × 1.000.000 = **R$ 8 milhões**.",
+     "en": "EV = 8 × 1,000,000 = **R$ 8 million**."
+    },
+    {
+     "pt": "Dívida líquida = 3.000.000 − 500.000 = **R$ 2,5 milhões**.",
+     "en": "Net debt = 3,000,000 − 500,000 = **R$ 2.5 million**."
+    },
+    {
+     "pt": "Equity = 8 − 2,5 = **R$ 5,5 milhões**.",
+     "en": "Equity = 8 − 2.5 = **R$ 5.5 million**."
+    }
+   ],
+   "conclusao": {
+    "pt": "Somar a dívida em vez de tirar é o erro mais comum da ponte: daria aos sócios dinheiro que é do banco.",
+    "en": "Adding debt instead of subtracting it is the bridge's most common mistake: it would give owners money that belongs to the bank."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "EV de R$ 10 milhões, dívida de R$ 3 milhões, caixa de R$ 1 milhão. O equity é…",
+    "en": "EV R$ 10 million, debt R$ 3 million, cash R$ 1 million. Equity is…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "R$ 8 milhões",
+      "en": "R$ 8 million"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: 10 − (3 − 1).",
+      "en": "Right: 10 − (3 − 1)."
+     }
+    },
+    {
+     "texto": {
+      "pt": "R$ 12 milhões",
+      "en": "R$ 12 million"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Somou a dívida líquida. Ela sai.",
+      "en": "You added net debt. It comes off."
+     }
+    },
+    {
+     "texto": {
+      "pt": "R$ 7 milhões",
+      "en": "R$ 7 million"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Faltou devolver o caixa, que é dos sócios.",
+      "en": "Cash, which belongs to owners, needs adding back."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "Uma rede de restaurantes tem **EBITDA de R$ 2 milhões**. Comparáveis valem **7 vezes** o EBITDA. Qual o **EV** pelo múltiplo?",
+     "en": "A restaurant chain has **R$ 2 million EBITDA**. Comparables are worth **7 times** EBITDA. What is **EV** by the multiple?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 14000000,
+    "tol": 1,
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 285714.285714,
+      "tol": 1,
+      "fb": {
+       "pt": "Inverteu: EV = múltiplo × EBITDA.",
+       "en": "Flipped: EV = multiple × EBITDA."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "R$",
+     "en": "R$"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "O múltiplo diz quantas vezes o EBITDA a empresa vale.",
+     "en": "The multiple says how many times EBITDA the company is worth."
+    },
+    {
+     "pt": "7 × 2.000.000.",
+     "en": "7 × 2,000,000."
+    },
+    {
+     "pt": "Exemplo resolvido: 7 × 2.000.000 = R$ 14.000.000.",
+     "en": "Worked example: 7 × 2,000,000 = R$ 14,000,000."
+    }
+   ],
+   "regra": {
+    "pt": "EV pelo múltiplo = múltiplo dos comparáveis × métrica da empresa. Múltiplo de EV combina com métrica antes dos juros (EBITDA).",
+    "en": "EV by multiple = comparables' multiple × the company's metric. An EV multiple pairs with a pre-interest metric (EBITDA)."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "Fiz a ponte da rede: o valor dos sócios ficou maior que o da empresa! Ótima notícia, né?",
+     "en": "I did the chain's bridge: the owners' value came out bigger than the company's! Great news, right?"
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Com dívida maior que o caixa, o equity deve ficar maior ou menor que o EV?",
+     "en": "With debt larger than cash, should equity be bigger or smaller than EV?"
+    },
+    "opcoes": [
+     {
+      "pt": "Maior",
+      "en": "Bigger"
+     },
+     {
+      "pt": "Menor",
+      "en": "Smaller"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "A dívida líquida é dos bancos. Se ela é positiva, sobra menos para os sócios: equity < EV.",
+     "en": "Net debt belongs to the banks. If it's positive, less is left for owners: equity < EV."
+    }
+   },
+   "bancada": {
+    "tipo": "planilha",
+    "titulo": {
+     "pt": "Ponte EV → equity da rede (modelo do Tino)",
+     "en": "The chain's EV-to-equity bridge (Tino's model)"
+    },
+    "instrucao": {
+     "pt": "Selecione a célula com a fórmula errada e confirme.",
+     "en": "Select the cell with the wrong formula and confirm."
+    },
+    "mostrarFormulas": true,
+    "celulas": [
+     {
+      "ref": "B2",
+      "rotulo": {
+       "pt": "EV pelo múltiplo",
+       "en": "EV by multiple"
+      },
+      "fmt": "moeda",
+      "valor": 14000000,
+      "entrada": true
+     },
+     {
+      "ref": "B3",
+      "rotulo": {
+       "pt": "Dívida",
+       "en": "Debt"
+      },
+      "fmt": "moeda",
+      "valor": 4000000,
+      "entrada": true
+     },
+     {
+      "ref": "B4",
+      "rotulo": {
+       "pt": "Caixa",
+       "en": "Cash"
+      },
+      "fmt": "moeda",
+      "valor": 1500000,
+      "entrada": true
+     },
+     {
+      "ref": "B5",
+      "rotulo": {
+       "pt": "Ações",
+       "en": "Shares"
+      },
+      "fmt": "int",
+      "valor": 1000000,
+      "entrada": true
+     },
+     {
+      "ref": "B6",
+      "rotulo": {
+       "pt": "Dívida líquida",
+       "en": "Net debt"
+      },
+      "fmt": "moeda",
+      "formula": "=B3-B4"
+     },
+     {
+      "ref": "B7",
+      "rotulo": {
+       "pt": "Equity (valor dos sócios)",
+       "en": "Equity (owners' value)"
+      },
+      "fmt": "moeda",
+      "formula": "=B2+B6"
+     },
+     {
+      "ref": "B8",
+      "rotulo": {
+       "pt": "Valor por ação",
+       "en": "Value per share"
+      },
+      "fmt": "num",
+      "formula": "=B7/B5"
+     }
+    ],
+    "meta": {
+     "tipo": "clicar",
+     "certa": "B7",
+     "fbs": {
+      "B6": {
+       "pt": "Dívida menos caixa: está certo.",
+       "en": "Debt minus cash: that's right."
+      },
+      "B8": {
+       "pt": "A divisão está certa, mas herda o erro de outra célula.",
+       "en": "The division is right, but it inherits another cell's error."
+      }
+     }
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "Ligue “Mostrar fórmulas” e leia B7.",
+     "en": "Turn on “Show formulas” and read B7."
+    },
+    {
+     "pt": "Equity = EV − dívida líquida.",
+     "en": "Equity = EV − net debt."
+    },
+    {
+     "pt": "Exemplo resolvido: B7 soma a dívida líquida. Devia ser =B2−B6.",
+     "en": "Worked example: B7 adds net debt. It should be =B2−B6."
+    }
+   ],
+   "concluir": {
+    "pt": "Com o sinal certo, o equity é R$ 11,5 milhões e o valor por ação, R$ 11,50.",
+    "en": "With the right sign, equity is R$ 11.5 million and value per share R$ 11.50."
+   },
+   "regra": {
+    "pt": "Equity = EV − dívida líquida. O caixa é dos sócios, a dívida é dos credores.",
+    "en": "Equity = EV − net debt. Cash belongs to owners, debt to lenders."
+   }
+  },
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "Então: EV de **R$ 14 milhões**, dívida de **R$ 4 milhões**, caixa de **R$ 1,5 milhão**. Qual o **equity**?",
+     "en": "So: EV **R$ 14 million**, debt **R$ 4 million**, cash **R$ 1.5 million**. What is **equity**?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 11500000,
+    "tol": 1,
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 16500000,
+      "tol": 1,
+      "fb": {
+       "pt": "Esse é o número do Tino, com a dívida somada.",
+       "en": "That's Tino's number, with debt added."
+      }
+     },
+     {
+      "valor": 10000000,
+      "tol": 1,
+      "fb": {
+       "pt": "Faltou devolver o caixa: a dívida líquida é 4 − 1,5.",
+       "en": "Cash needs adding back: net debt is 4 − 1.5."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "R$",
+     "en": "R$"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Dívida líquida = 4.000.000 − 1.500.000.",
+     "en": "Net debt = 4,000,000 − 1,500,000."
+    },
+    {
+     "pt": "Equity = EV − dívida líquida.",
+     "en": "Equity = EV − net debt."
+    },
+    {
+     "pt": "Exemplo resolvido: 14.000.000 − 2.500.000 = R$ 11.500.000.",
+     "en": "Worked example: 14,000,000 − 2,500,000 = R$ 11,500,000."
+    }
+   ],
+   "regra": {
+    "pt": "A ponte EV → equity sempre aparece no modelo, linha a linha, para o comitê ver de onde vem o valor dos sócios.",
+    "en": "The EV-to-equity bridge always appears in the model, line by line, so the committee sees where owner value comes from."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "Para a praça no Brasil, o Tino quer usar direto o múltiplo de uma rede americana grande e listada: **12 vezes** o EBITDA. O comitê pergunta: pode?",
+    "en": "For the Brazilian food court, Tino wants to use a large listed US chain's multiple directly: **12 times** EBITDA. The committee asks: can he?"
+   }
+  ],
+  "resposta": {
+   "tipo": "escolha",
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "Só como referência: o comparável difere em tamanho, risco, crescimento, moeda e liquidez; é preciso ajustar e conferir com o DCF",
+      "en": "Only as a reference: the comparable differs in size, risk, growth, currency and liquidity; it must be adjusted and checked against the DCF"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso. Múltiplo é segunda opinião, não verdade. O mercado e o país mudam o preço do risco.",
+      "en": "Right. A multiple is a second opinion, not the truth. The market and country change the price of risk."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Pode: restaurante é restaurante",
+      "en": "Yes: a restaurant is a restaurant"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Um ponto num mercado com outro risco e outro custo de capital não vale o mesmo múltiplo.",
+      "en": "A spot in a market with different risk and cost of capital doesn't get the same multiple."
+     }
+    },
+    {
+     "texto": {
+      "pt": "Não pode usar múltiplo nunca",
+      "en": "Multiples can never be used"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Múltiplos ajudam a checar o DCF, com comparáveis bem escolhidos.",
+      "en": "Multiples help check the DCF, with well-chosen comparables."
+     }
+    }
+   ]
+  },
+  "pistas": [
+   {
+    "pt": "O que torna duas empresas comparáveis?",
+    "en": "What makes two companies comparable?"
+   },
+   {
+    "pt": "Uma rede grande e listada nos EUA tem o mesmo risco e crescimento de um ponto no Brasil?",
+    "en": "Does a large listed US chain have the same risk and growth as one spot in Brazil?"
+   },
+   {
+    "pt": "Exemplo resolvido: use o múltiplo como faixa de referência, ajuste pelas diferenças e compare com o DCF em reais.",
+    "en": "Worked example: use the multiple as a reference range, adjust for the differences and compare with the DCF in reais."
+   }
+  ],
+  "regra": {
+   "pt": "Múltiplos vêm de comparáveis parecidos de verdade; quando não há, servem só de faixa e o DCF lidera.",
+   "en": "Multiples come from truly similar comparables; when there are none, they're only a range and the DCF leads."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "vera",
+   "pergunta": {
+    "pt": "Equity = ?",
+    "en": "Equity = ?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "EV − (dívida − caixa)",
+       "en": "EV − (debt − cash)"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: a ponte.",
+       "en": "Right: the bridge."
+      }
+     },
+     {
+      "texto": {
+       "pt": "EV + dívida",
+       "en": "EV + debt"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "A dívida é dos credores, sai do valor dos sócios.",
+       "en": "Debt belongs to lenders and comes off owner value."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "EV pelo múltiplo = múltiplo dos comparáveis × EBITDA. Equity = EV − dívida líquida (dívida − caixa); por ação, ÷ número de ações. Comparáveis precisam ser parecidos em setor, tamanho, risco, crescimento e mercado; múltiplo é segunda opinião ao DCF.",
+  "en": "EV by multiple = comparables' multiple × EBITDA. Equity = EV − net debt (debt − cash); per share, ÷ number of shares. Comparables must be similar in sector, size, risk, growth and market; a multiple is a second opinion to the DCF."
+ }
+}

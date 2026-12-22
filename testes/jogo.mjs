@@ -36,6 +36,10 @@ const DIGITAR = {
   'capex-e-depreciacao:1': { B5: '36' },
   'juros-e-amortizacao:1': { B4: '18' },
   'equity-e-covenants:1': { B5: '10000' },
+  'o-caixa-explicado:2': { B6: '15000' },
+  'o-forecast-que-rola:1': { B4: '90000' },
+  'o-vale-do-caixa:2': { B7: '12000' },
+  'a-taxa-da-empresa:1': { B3: '550000' },
 };
 // Bancadas de controle deslizante: valores por controle, na ordem em que aparecem
 const DESLIZAR = {
@@ -43,6 +47,7 @@ const DESLIZAR = {
   fluxo: [12.6],
   real: [40, 30],
   equivalente: [10],
+  'vpl-tir-e-payback:1': [15.1],
 };
 
 async function deslizar(corpo, valores) {

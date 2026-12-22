@@ -1,0 +1,552 @@
+{
+ "id": "orcado-contra-realizado",
+ "mundo": "12",
+ "quem": "fox",
+ "titulo": {
+  "pt": "Orçado contra realizado",
+  "en": "Budget against actuals"
+ },
+ "seo": {
+  "slug": "orcado-x-realizado-analise-de-variacoes",
+  "titulo": {
+   "pt": "Orçado x realizado: variações",
+   "en": "Budget vs actuals: variance analysis"
+  },
+  "descricao": {
+   "pt": "Aprenda a comparar orçado e realizado: variação favorável e desfavorável, efeito volume e efeito preço, e orçamento flexível, com casos fictícios.",
+   "en": "Learn to compare budget and actuals: favourable and adverse variances, volume and price effects, and the flexible budget, with fictional cases."
+  }
+ },
+ "abertura": {
+  "pt": "A Sala de Planejamento tem um calendário enorme com duas cores de alfinete: azul para o que foi planejado, cobre para o que aconteceu. A Fox aponta março, onde os alfinetes se afastam: “A diferença não é culpa de ninguém ainda. Primeiro a gente explica de onde ela veio”.",
+  "en": "The Planning Room has a huge calendar with two colours of pin: blue for what was planned, copper for what happened. Fox points at March, where the pins drift apart: “The gap isn't anyone's fault yet. First we explain where it came from”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "O **orçamento** é o plano acordado para o ano. Todo mês, o **realizado** é comparado com ele, e a diferença é a **variação**: favorável quando ajuda o lucro, desfavorável quando atrapalha.",
+    "en": "The **budget** is the agreed plan for the year. Every month, **actuals** are compared with it, and the difference is the **variance**: favourable when it helps profit, adverse when it hurts."
+   },
+   {
+    "pt": "Uma variação de receita se explica em duas partes: **efeito volume** = (volume real − orçado) × preço orçado; **efeito preço** = (preço real − orçado) × volume real. As duas somam a variação total.",
+    "en": "A revenue variance is explained in two parts: **volume effect** = (actual − budget volume) × budget price; **price effect** = (actual − budget price) × actual volume. The two add up to the total variance."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Orçamento",
+     "en": "Budget"
+    },
+    "def": {
+     "pt": "O plano financeiro acordado para um período, usado como referência.",
+     "en": "The agreed financial plan for a period, used as a reference."
+    },
+    "dia": {
+     "pt": "Quanto a família planeja gastar com mercado no mês.",
+     "en": "How much the family plans to spend on groceries in the month."
+    },
+    "reserva": {
+     "pt": "R$ 200 mil de receita orçada para março.",
+     "en": "R$ 200k of budgeted revenue for March."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Variação",
+     "en": "Variance"
+    },
+    "def": {
+     "pt": "Realizado menos orçado. Favorável se melhora o lucro; desfavorável se piora.",
+     "en": "Actual minus budget. Favourable if it improves profit; adverse if it worsens it."
+    },
+    "dia": {
+     "pt": "Gastou R$ 50 a menos no mercado: variação favorável.",
+     "en": "Spent R$ 50 less on groceries: a favourable variance."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Efeito volume e efeito preço",
+     "en": "Volume and price effects"
+    },
+    "def": {
+     "pt": "As duas partes de uma variação de receita: quanto veio de vender mais ou menos, e quanto de vender mais caro ou mais barato.",
+     "en": "The two parts of a revenue variance: how much came from selling more or less, and how much from selling dearer or cheaper."
+    },
+    "dia": {
+     "pt": "Gastou mais no mercado porque comprou mais ou porque os preços subiram?",
+     "en": "Did you spend more on groceries because you bought more or because prices rose?"
+    }
+   },
+   {
+    "termo": {
+     "pt": "Orçamento flexível",
+     "en": "Flexible budget"
+    },
+    "def": {
+     "pt": "O orçamento refeito com o volume real, para comparar custos de forma justa.",
+     "en": "The budget redone at actual volume, to compare costs fairly."
+    },
+    "dia": {
+     "pt": "Se vieram mais convidados à festa, o gasto com comida tinha que subir.",
+     "en": "If more guests came to the party, food spending had to rise."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Orçado: **1.000 unidades a R$ 50**. Realizado: **1.100 unidades a R$ 48**.",
+    "en": "Budget: **1,000 units at R$ 50**. Actual: **1,100 units at R$ 48**."
+   },
+   "passos": [
+    {
+     "pt": "Variação total = 1.100 × 48 − 1.000 × 50 = 52.800 − 50.000 = **+R$ 2.800**.",
+     "en": "Total variance = 1,100 × 48 − 1,000 × 50 = 52,800 − 50,000 = **+R$ 2,800**."
+    },
+    {
+     "pt": "Efeito volume = (1.100 − 1.000) × 50 = **+R$ 5.000**.",
+     "en": "Volume effect = (1,100 − 1,000) × 50 = **+R$ 5,000**."
+    },
+    {
+     "pt": "Efeito preço = (48 − 50) × 1.100 = **−R$ 2.200**. Soma: 5.000 − 2.200 = 2.800.",
+     "en": "Price effect = (48 − 50) × 1,100 = **−R$ 2,200**. Sum: 5,000 − 2,200 = 2,800."
+    }
+   ],
+   "conclusao": {
+    "pt": "A receita bateu o orçamento, mas o preço caiu. Talvez o desconto tenha comprado o volume. Sem a decomposição, essa história some.",
+    "en": "Revenue beat the budget, but the price fell. Maybe the discount bought the volume. Without the breakdown, that story disappears."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "Custo orçado de R$ 30 mil, realizado de R$ 33 mil. A variação é…",
+    "en": "Budgeted cost R$ 30k, actual R$ 33k. The variance is…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "R$ 3 mil desfavorável",
+      "en": "R$ 3k adverse"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: custo acima do plano piora o lucro.",
+      "en": "Right: cost above plan worsens profit."
+     }
+    },
+    {
+     "texto": {
+      "pt": "R$ 3 mil favorável",
+      "en": "R$ 3k favourable"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Custo maior que o orçado atrapalha o lucro.",
+      "en": "Cost above budget hurts profit."
+     }
+    },
+    {
+     "texto": {
+      "pt": "10% favorável",
+      "en": "10% favourable"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "É 10%, mas desfavorável.",
+      "en": "It's 10%, but adverse."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "A Praça Aurora orçou **R$ 200 mil** de receita para março e realizou **R$ 184 mil**. Qual a **variação em %**? (Use sinal.)",
+     "en": "Praça Aurora budgeted **R$ 200k** of revenue for March and achieved **R$ 184k**. What is the **variance in %**? (Use a sign.)"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": -8.0,
+    "tol": 0.05,
+    "casas": 1,
+    "erros": [
+     {
+      "valor": 8,
+      "tol": 0.05,
+      "fb": {
+       "pt": "O valor está certo, mas a receita ficou abaixo do plano: sinal negativo.",
+       "en": "The amount is right, but revenue fell short of plan: negative sign."
+      }
+     },
+     {
+      "valor": -8.7,
+      "tol": 0.05,
+      "fb": {
+       "pt": "Você dividiu pelo realizado. A base é o orçado.",
+       "en": "You divided by actuals. The base is the budget."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "%",
+     "en": "%"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "Variação = realizado ÷ orçado − 1.",
+     "en": "Variance = actual ÷ budget − 1."
+    },
+    {
+     "pt": "184 ÷ 200 = ?",
+     "en": "184 ÷ 200 = ?"
+    },
+    {
+     "pt": "Exemplo resolvido: 184 ÷ 200 = 0,92; 0,92 − 1 = −8%.",
+     "en": "Worked example: 184 ÷ 200 = 0.92; 0.92 − 1 = −8%."
+    }
+   ],
+   "regra": {
+    "pt": "Variação % = realizado ÷ orçado − 1, sempre com o orçado como base.",
+    "en": "Variance % = actual ÷ budget − 1, always with the budget as the base."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "Decompus a variação do quiosque em volume e preço, mas a checagem diz que as partes não somam o total. Que chato!",
+     "en": "I broke the kiosk's variance into volume and price, but the check says the parts don't add up to the total. How annoying!"
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "Orçado: 10.000 pedidos a R$ 20. Realizado: 8.800 a R$ 21. O efeito preço deve usar que volume?",
+     "en": "Budget: 10,000 orders at R$ 20. Actual: 8,800 at R$ 21. Which volume should the price effect use?"
+    },
+    "opcoes": [
+     {
+      "pt": "O volume orçado (10.000)",
+      "en": "Budget volume (10,000)"
+     },
+     {
+      "pt": "O volume real (8.800)",
+      "en": "Actual volume (8,800)"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "O efeito volume já usa o preço orçado; o efeito preço usa o volume real. Assim as duas partes somam exatamente a variação total.",
+     "en": "The volume effect already uses budget price; the price effect uses actual volume. That way the two parts add up exactly to the total variance."
+    }
+   },
+   "bancada": {
+    "tipo": "planilha",
+    "titulo": {
+     "pt": "Variação de receita do quiosque, em março",
+     "en": "Kiosk revenue variance, March"
+    },
+    "instrucao": {
+     "pt": "Selecione a célula com a fórmula errada e confirme.",
+     "en": "Select the cell with the wrong formula and confirm."
+    },
+    "mostrarFormulas": true,
+    "celulas": [
+     {
+      "ref": "B2",
+      "rotulo": {
+       "pt": "Pedidos orçados",
+       "en": "Budget orders"
+      },
+      "fmt": "int",
+      "valor": 10000,
+      "entrada": true
+     },
+     {
+      "ref": "B3",
+      "rotulo": {
+       "pt": "Preço orçado",
+       "en": "Budget price"
+      },
+      "fmt": "moeda",
+      "valor": 20,
+      "entrada": true
+     },
+     {
+      "ref": "B4",
+      "rotulo": {
+       "pt": "Pedidos realizados",
+       "en": "Actual orders"
+      },
+      "fmt": "int",
+      "valor": 8800,
+      "entrada": true
+     },
+     {
+      "ref": "B5",
+      "rotulo": {
+       "pt": "Preço realizado",
+       "en": "Actual price"
+      },
+      "fmt": "moeda",
+      "valor": 21,
+      "entrada": true
+     },
+     {
+      "ref": "B6",
+      "rotulo": {
+       "pt": "Receita orçada",
+       "en": "Budget revenue"
+      },
+      "fmt": "moeda",
+      "formula": "=B2*B3"
+     },
+     {
+      "ref": "B7",
+      "rotulo": {
+       "pt": "Receita realizada",
+       "en": "Actual revenue"
+      },
+      "fmt": "moeda",
+      "formula": "=B4*B5"
+     },
+     {
+      "ref": "B8",
+      "rotulo": {
+       "pt": "Variação total",
+       "en": "Total variance"
+      },
+      "fmt": "moeda",
+      "formula": "=B7-B6"
+     },
+     {
+      "ref": "B9",
+      "rotulo": {
+       "pt": "Efeito volume",
+       "en": "Volume effect"
+      },
+      "fmt": "moeda",
+      "formula": "=(B4-B2)*B3"
+     },
+     {
+      "ref": "B10",
+      "rotulo": {
+       "pt": "Efeito preço",
+       "en": "Price effect"
+      },
+      "fmt": "moeda",
+      "formula": "=(B5-B3)*B2"
+     },
+     {
+      "ref": "B11",
+      "rotulo": {
+       "pt": "Checagem: total − volume − preço",
+       "en": "Check: total − volume − price"
+      },
+      "fmt": "moeda",
+      "formula": "=B8-B9-B10",
+      "check": true
+     }
+    ],
+    "meta": {
+     "tipo": "clicar",
+     "certa": "B10",
+     "fbs": {
+      "B9": {
+       "pt": "Volume real menos orçado, ao preço orçado: está certo.",
+       "en": "Actual minus budget volume, at budget price: that's right."
+      },
+      "B8": {
+       "pt": "Realizado menos orçado: certo.",
+       "en": "Actual minus budget: right."
+      },
+      "B11": {
+       "pt": "A checagem está certa: é ela que mostra o problema.",
+       "en": "The check is right: it's what shows the problem."
+      }
+     }
+    }
+   },
+   "resposta": {
+    "tipo": "meta"
+   },
+   "pistas": [
+    {
+     "pt": "Ligue “Mostrar fórmulas” e compare os volumes usados em B9 e B10.",
+     "en": "Turn on “Show formulas” and compare the volumes used in B9 and B10."
+    },
+    {
+     "pt": "O efeito preço deveria multiplicar pelo volume real (B4).",
+     "en": "The price effect should multiply by actual volume (B4)."
+    },
+    {
+     "pt": "Exemplo resolvido: B10 usa B2 (orçado). Devia ser =(B5−B3)*B4.",
+     "en": "Worked example: B10 uses B2 (budget). It should be =(B5−B3)*B4."
+    }
+   ],
+   "concluir": {
+    "pt": "Com o volume real, o efeito preço é +8.800 e o efeito volume −24.000: somam os −15.200 da variação total.",
+    "en": "With actual volume, the price effect is +8,800 and the volume effect −24,000: they add to the −15,200 total variance."
+   },
+   "regra": {
+    "pt": "Efeito volume ao preço orçado; efeito preço ao volume real. A checagem garante que as partes somam o total.",
+    "en": "Volume effect at budget price; price effect at actual volume. The check ensures the parts add to the total."
+   }
+  },
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "Com a fórmula certa: preço real **R$ 21**, orçado **R$ 20**, **8.800** pedidos reais. Qual o **efeito preço**?",
+     "en": "With the right formula: actual price **R$ 21**, budget **R$ 20**, **8,800** actual orders. What is the **price effect**?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 8800,
+    "tol": 0.5,
+    "casas": 0,
+    "erros": [
+     {
+      "valor": 10000,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Esse usa o volume orçado. Use o real.",
+       "en": "That uses budget volume. Use actual."
+      }
+     },
+     {
+      "valor": -15200,
+      "tol": 0.5,
+      "fb": {
+       "pt": "Essa é a variação total. O efeito preço é só uma parte dela.",
+       "en": "That's the total variance. The price effect is only part of it."
+      }
+     }
+    ],
+    "unidade": {
+     "pt": "R$",
+     "en": "R$"
+    }
+   },
+   "pistas": [
+    {
+     "pt": "(preço real − orçado) × volume real.",
+     "en": "(actual − budget price) × actual volume."
+    },
+    {
+     "pt": "(21 − 20) × 8.800.",
+     "en": "(21 − 20) × 8,800."
+    },
+    {
+     "pt": "Exemplo resolvido: 1 × 8.800 = +R$ 8.800, favorável.",
+     "en": "Worked example: 1 × 8,800 = +R$ 8,800, favourable."
+    }
+   ],
+   "regra": {
+    "pt": "A decomposição conta a história: aqui o preço ajudou e o volume derrubou a receita.",
+    "en": "The breakdown tells the story: here price helped and volume pulled revenue down."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "Caso do comitê: o orçamento previa **R$ 60 mil de insumos para 10.000 pedidos**. Vieram **11.500 pedidos** e o custo real foi **R$ 66 mil**. Quanto o **orçamento flexível** previa de custo para o volume real?",
+    "en": "Committee case: the budget planned **R$ 60k of ingredients for 10,000 orders**. **11,500 orders** came and actual cost was **R$ 66k**. How much cost did the **flexible budget** expect at actual volume?"
+   }
+  ],
+  "resposta": {
+   "tipo": "numero",
+   "valor": 69000.0,
+   "tol": 0.5,
+   "casas": 0,
+   "erros": [
+    {
+     "valor": 60000,
+     "tol": 0.5,
+     "fb": {
+      "pt": "Esse é o orçamento original, para 10.000 pedidos. Ajuste ao volume real.",
+      "en": "That's the original budget, for 10,000 orders. Adjust to actual volume."
+     }
+    },
+    {
+     "valor": 66000,
+     "tol": 0.5,
+     "fb": {
+      "pt": "Esse é o custo real. O flexível é o que o plano previa para 11.500.",
+      "en": "That's the actual cost. The flexible budget is what the plan expected for 11,500."
+     }
+    }
+   ],
+   "unidade": {
+    "pt": "R$",
+    "en": "R$"
+   }
+  },
+  "pistas": [
+   {
+    "pt": "Custo orçado por pedido = 60.000 ÷ 10.000.",
+    "en": "Budget cost per order = 60,000 ÷ 10,000."
+   },
+   {
+    "pt": "× 11.500 pedidos reais.",
+    "en": "× 11,500 actual orders."
+   },
+   {
+    "pt": "Exemplo resolvido: 6 × 11.500 = R$ 69.000. O real de 66 mil ficou R$ 3 mil abaixo: favorável, mesmo acima do orçamento original.",
+    "en": "Worked example: 6 × 11,500 = R$ 69,000. The actual 66k came in R$ 3k below: favourable, even though above the original budget."
+   }
+  ],
+  "regra": {
+   "pt": "Custos variáveis se comparam com o orçamento flexível, ajustado ao volume real. Comparar com o original pune quem vendeu mais.",
+   "en": "Variable costs are compared with the flexible budget, adjusted to actual volume. Comparing with the original punishes whoever sold more."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "fox",
+   "pergunta": {
+    "pt": "Efeito preço se calcula com qual volume?",
+    "en": "Which volume does the price effect use?"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "O volume real",
+       "en": "Actual volume"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: e o efeito volume usa o preço orçado.",
+       "en": "Right: and the volume effect uses budget price."
+      }
+     },
+     {
+      "texto": {
+       "pt": "O volume orçado",
+       "en": "Budget volume"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Assim as partes não somam o total.",
+       "en": "Then the parts don't add to the total."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Variação = realizado − orçado (em % sobre o orçado), favorável se ajuda o lucro. Receita: efeito volume = (Vr − Vo) × Po; efeito preço = (Pr − Po) × Vr; somam o total. Custos variáveis se comparam com o orçamento flexível, ajustado ao volume real.",
+  "en": "Variance = actual − budget (as % of budget), favourable if it helps profit. Revenue: volume effect = (Va − Vb) × Pb; price effect = (Pa − Pb) × Va; they add to the total. Variable costs are compared with the flexible budget, adjusted to actual volume."
+ }
+}

@@ -160,6 +160,86 @@
     "juros-e-amortizacao",
     "equity-e-covenants"
    ]
+  },
+  {
+   "numero": "11",
+   "nome": "Three Statements",
+   "tema": {
+    "pt": "Integração de DRE, balanço e DFC",
+    "en": "Linking the income statement, balance sheet and cash flow"
+   },
+   "resumo": {
+    "pt": "Ligar as três demonstrações, fechar o balanço e explicar o caixa em operação, investimento e financiamento.",
+    "en": "Link the three statements, balance the balance sheet and explain cash as operating, investing and financing."
+   },
+   "missoes": [
+    "as-tres-demonstracoes-ligadas",
+    "o-caixa-explicado"
+   ]
+  },
+  {
+   "numero": "12",
+   "nome": "Planning",
+   "tema": {
+    "pt": "Orçamento, forecast, rolling forecast e variações",
+    "en": "Budget, forecast, rolling forecast and variances"
+   },
+   "resumo": {
+    "pt": "Comparar orçado e realizado, decompor variações e atualizar projeções sem apagar o plano.",
+    "en": "Compare budget and actuals, break down variances and update projections without erasing the plan."
+   },
+   "missoes": [
+    "orcado-contra-realizado",
+    "o-forecast-que-rola"
+   ]
+  },
+  {
+   "numero": "13",
+   "nome": "Project Finance",
+   "tema": {
+    "pt": "VPL, TIR, payback e restrições de caixa",
+    "en": "NPV, IRR, payback and cash constraints"
+   },
+   "resumo": {
+    "pt": "Avaliar projetos com VPL, TIR e payback, escolher com caixa limitado e financiar o vale do caixa.",
+    "en": "Appraise projects with NPV, IRR and payback, choose with limited cash and fund the cash valley."
+   },
+   "missoes": [
+    "vpl-tir-e-payback",
+    "o-vale-do-caixa"
+   ]
+  },
+  {
+   "numero": "14",
+   "nome": "Cost of Capital",
+   "tema": {
+    "pt": "CAPM, risco país, custo da dívida e WACC",
+    "en": "CAPM, country risk, cost of debt and WACC"
+   },
+   "resumo": {
+    "pt": "Construir a taxa de desconto em degraus, sem duplicar risco e na mesma moeda e base do fluxo.",
+    "en": "Build the discount rate in steps, without double-counting risk and in the flow's currency and basis."
+   },
+   "missoes": [
+    "o-preco-do-risco",
+    "a-taxa-da-empresa"
+   ]
+  },
+  {
+   "numero": "15",
+   "nome": "Valuation",
+   "tema": {
+    "pt": "DCF, valor terminal, múltiplos e ponte EV/equity",
+    "en": "DCF, terminal value, multiples and the EV-to-equity bridge"
+   },
+   "resumo": {
+    "pt": "Avaliar uma empresa por DCF e por múltiplos, e fazer a ponte até o valor dos sócios.",
+    "en": "Value a company by DCF and by multiples, and bridge to owner value."
+   },
+   "missoes": [
+    "o-valor-do-futuro",
+    "multiplos-e-a-ponte"
+   ]
   }
  ],
  "atos": [
@@ -237,46 +317,6 @@
   }
  ],
  "futuros": [
-  {
-   "numero": "11",
-   "nome": "Three Statements",
-   "tema": {
-    "pt": "Integração de DRE, balanço e DFC.",
-    "en": "Linking the income statement, balance sheet and cash flow statement."
-   }
-  },
-  {
-   "numero": "12",
-   "nome": "Planning",
-   "tema": {
-    "pt": "Orçamento, forecast, rolling forecast e variações.",
-    "en": "Budget, forecast, rolling forecast and variances."
-   }
-  },
-  {
-   "numero": "13",
-   "nome": "Project Finance",
-   "tema": {
-    "pt": "VPL, TIR, payback e restrições de caixa.",
-    "en": "NPV, IRR, payback and cash constraints."
-   }
-  },
-  {
-   "numero": "14",
-   "nome": "Cost of Capital",
-   "tema": {
-    "pt": "CAPM, risco país, custo da dívida e WACC.",
-    "en": "CAPM, country risk, cost of debt and WACC."
-   }
-  },
-  {
-   "numero": "15",
-   "nome": "Valuation",
-   "tema": {
-    "pt": "DCF, valor terminal, múltiplos e ponte EV/equity.",
-    "en": "DCF, terminal value, multiples and the EV-to-equity bridge."
-   }
-  },
   {
    "numero": "16",
    "nome": "Scenarios",

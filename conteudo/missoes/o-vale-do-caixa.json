@@ -1,0 +1,630 @@
+{
+ "id": "o-vale-do-caixa",
+ "mundo": "13",
+ "quem": "vera",
+ "titulo": {
+  "pt": "O vale do caixa",
+  "en": "The cash valley"
+ },
+ "seo": {
+  "slug": "vpl-com-restricao-de-caixa",
+  "titulo": {
+   "pt": "Projetos com caixa limitado",
+   "en": "Choosing projects with limited cash"
+  },
+  "descricao": {
+   "pt": "Aprenda a escolher projetos com orçamento limitado, usar o índice de lucratividade com cuidado e medir o pico de necessidade de caixa de uma expansão.",
+   "en": "Learn to choose projects on a limited budget, use the profitability index with care and measure an expansion's peak cash need."
+  }
+ },
+ "abertura": {
+  "pt": "A Vera desenha no quadro do Canteiro uma linha que desce, chega ao fundo e só depois sobe: “Todo projeto bom passa por este vale. O VPL diz se vale a pena chegar do outro lado. O caixa diz se você sobrevive à descida”.",
+  "en": "Vera draws on the Yard's board a line that falls, hits bottom and only then rises: “Every good project goes through this valley. NPV says whether it's worth reaching the other side. Cash says whether you survive the descent”."
+ },
+ "licao": {
+  "ideia": [
+   {
+    "pt": "Na vida real, o caixa é limitado. Quando não dá para fazer todos os projetos com VPL positivo, o **índice de lucratividade** (VPL ÷ investimento) ajuda a ordenar, mas a melhor **combinação** que cabe no orçamento é o que decide.",
+    "en": "In real life, cash is limited. When not every positive-NPV project can be done, the **profitability index** (NPV ÷ investment) helps rank them, but the best **combination** that fits the budget is what decides."
+   },
+   {
+    "pt": "E um projeto não pede só o investimento inicial: no começo, a operação ainda dá prejuízo. O **pico de necessidade de caixa** é o fundo do vale, o pior saldo acumulado. É ele que precisa estar financiado.",
+    "en": "And a project doesn't only need the initial investment: at first, operations still lose money. The **peak cash need** is the bottom of the valley, the worst cumulative balance. That's what must be funded."
+   }
+  ],
+  "termos": [
+   {
+    "termo": {
+     "pt": "Índice de lucratividade",
+     "en": "Profitability index"
+    },
+    "def": {
+     "pt": "VPL ÷ investimento: quanto valor cada real investido cria.",
+     "en": "NPV ÷ investment: how much value each real invested creates."
+    },
+    "dia": {
+     "pt": "Quantos pontos de nota cada hora de estudo rende.",
+     "en": "How many grade points each hour of study yields."
+    },
+    "reserva": {
+     "pt": "VPL de 30 mil num projeto de 120 mil: 0,25.",
+     "en": "NPV 30k on a 120k project: 0.25."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Pico de necessidade de caixa",
+     "en": "Peak cash need"
+    },
+    "def": {
+     "pt": "O pior saldo acumulado do projeto antes de começar a se pagar.",
+     "en": "The project's worst cumulative balance before it starts paying for itself."
+    },
+    "dia": {
+     "pt": "O mês mais apertado da reforma da casa, antes de alugar o quarto novo.",
+     "en": "The tightest month of the house refit, before renting out the new room."
+    },
+    "reserva": {
+     "pt": "300 mil de obra + 3 meses de 20 mil de prejuízo = 360 mil.",
+     "en": "300k of build-out + 3 months of 20k losses = 360k."
+    }
+   },
+   {
+    "termo": {
+     "pt": "Rampa (ramp-up)",
+     "en": "Ramp-up"
+    },
+    "def": {
+     "pt": "Meses iniciais em que a operação ainda não chegou ao volume normal.",
+     "en": "The first months in which operations haven't reached normal volume yet."
+    },
+    "dia": {
+     "pt": "As primeiras semanas de um restaurante novo, ainda sem clientes fiéis.",
+     "en": "A new restaurant's first weeks, still without regulars."
+    }
+   }
+  ],
+  "exemplo": {
+   "contexto": {
+    "pt": "Uma loja nova custa **R$ 100 mil**. Nos primeiros **2 meses**, perde **R$ 15 mil por mês**; depois, ganha **R$ 10 mil por mês**.",
+    "en": "A new shop costs **R$ 100k**. In the first **2 months** it loses **R$ 15k a month**; then it earns **R$ 10k a month**."
+   },
+   "passos": [
+    {
+     "pt": "Mês 0: −100. Mês 1: −115. Mês 2: **−130** (fundo do vale).",
+     "en": "Month 0: −100. Month 1: −115. Month 2: **−130** (bottom of the valley)."
+    },
+    {
+     "pt": "Mês 3: −120. A partir daí, o saldo sobe 10 por mês.",
+     "en": "Month 3: −120. From then on, the balance rises 10 a month."
+    },
+    {
+     "pt": "O financiamento precisa cobrir **R$ 130 mil**, não só os 100 mil da obra.",
+     "en": "Funding has to cover **R$ 130k**, not just the 100k of build-out."
+    }
+   ],
+   "conclusao": {
+    "pt": "Projetos bons quebram por falta de caixa no vale, não por VPL negativo.",
+    "en": "Good projects break for lack of cash in the valley, not for negative NPV."
+   }
+  },
+  "confira": {
+   "pergunta": {
+    "pt": "VPL de R$ 20 mil num investimento de R$ 100 mil. O índice de lucratividade é…",
+    "en": "NPV R$ 20k on a R$ 100k investment. The profitability index is…"
+   },
+   "opcoes": [
+    {
+     "texto": {
+      "pt": "0,2",
+      "en": "0.2"
+     },
+     "ok": true,
+     "fb": {
+      "pt": "Isso: 20 ÷ 100.",
+      "en": "Right: 20 ÷ 100."
+     }
+    },
+    {
+     "texto": {
+      "pt": "5",
+      "en": "5"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Inverteu: VPL ÷ investimento.",
+      "en": "Flipped: NPV ÷ investment."
+     }
+    },
+    {
+     "texto": {
+      "pt": "1,2",
+      "en": "1.2"
+     },
+     "ok": false,
+     "fb": {
+      "pt": "Essa é outra versão (valor presente ÷ investimento). Aqui usamos VPL ÷ investimento.",
+      "en": "That's another version (present value ÷ investment). Here we use NPV ÷ investment."
+     }
+    }
+   ]
+  }
+ },
+ "etapas": [
+  {
+   "quem": "vera",
+   "pergunta": [
+    {
+     "pt": "Um quiosque tem **VPL de R$ 30 mil** e investimento de **R$ 120 mil**. Qual o **índice de lucratividade**?",
+     "en": "A kiosk has **NPV R$ 30k** and a **R$ 120k** investment. What is the **profitability index**?"
+    }
+   ],
+   "resposta": {
+    "tipo": "numero",
+    "valor": 0.25,
+    "tol": 0.005,
+    "casas": 2,
+    "erros": [
+     {
+      "valor": 4,
+      "tol": 0.01,
+      "fb": {
+       "pt": "Inverteu: VPL ÷ investimento.",
+       "en": "Flipped: NPV ÷ investment."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Quanto valor cada real investido cria?",
+     "en": "How much value does each real invested create?"
+    },
+    {
+     "pt": "30 ÷ 120.",
+     "en": "30 ÷ 120."
+    },
+    {
+     "pt": "Exemplo resolvido: 30.000 ÷ 120.000 = 0,25.",
+     "en": "Worked example: 30,000 ÷ 120,000 = 0.25."
+    }
+   ],
+   "regra": {
+    "pt": "Índice de lucratividade = VPL ÷ investimento. Útil para comparar projetos de tamanhos diferentes.",
+    "en": "Profitability index = NPV ÷ investment. Useful for comparing projects of different sizes."
+   }
+  },
+  {
+   "quem": "tino",
+   "pergunta": [
+    {
+     "pt": "O instituto tem **R$ 500 mil** para investir. Ordenei pelo índice e peguei os melhores: B e C. Fechado?",
+     "en": "The institute has **R$ 500k** to invest. I ranked by index and took the best: B and C. Done?"
+    }
+   ],
+   "dados": {
+    "legenda": {
+     "pt": "Projetos candidatos · valores em R$ mil",
+     "en": "Candidate projects · amounts in R$ thousand"
+    },
+    "colunas": [
+     {
+      "pt": "projeto",
+      "en": "project"
+     },
+     {
+      "pt": "investimento",
+      "en": "investment"
+     },
+     {
+      "pt": "VPL",
+      "en": "NPV"
+     },
+     {
+      "pt": "índice",
+      "en": "index"
+     }
+    ],
+    "linhas": [
+     [
+      "A",
+      300,
+      60,
+      0.2
+     ],
+     [
+      "B",
+      200,
+      50,
+      0.25
+     ],
+     [
+      "C",
+      250,
+      55,
+      0.22
+     ],
+     [
+      "D",
+      150,
+      30,
+      0.2
+     ]
+    ]
+   },
+   "previsao": {
+    "pergunta": {
+     "pt": "B + C usam 450 mil e criam 105 mil de VPL. Existe combinação melhor que caiba em 500 mil?",
+     "en": "B + C use 450k and create 105k NPV. Is there a better combination that fits in 500k?"
+    },
+    "opcoes": [
+     {
+      "pt": "Não, o índice já resolveu",
+      "en": "No, the index already solved it"
+     },
+     {
+      "pt": "Sim",
+      "en": "Yes"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "A + B usam exatamente 500 mil e criam 110 mil. O índice ordena, mas sobra caixa parado na escolha do Tino.",
+     "en": "A + B use exactly 500k and create 110k. The index ranks, but Tino's choice leaves cash idle."
+    }
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Qual combinação o comitê deve aprovar?",
+     "en": "Which combination should the committee approve?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "A + B: 500 mil e VPL de 110 mil",
+       "en": "A + B: 500k and 110k NPV"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: usa todo o orçamento e cria mais valor.",
+       "en": "Right: it uses the whole budget and creates more value."
+      }
+     },
+     {
+      "texto": {
+       "pt": "B + C: 450 mil e VPL de 105 mil",
+       "en": "B + C: 450k and 105k NPV"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Segue o índice, mas deixa 50 mil parados e cria menos valor.",
+       "en": "It follows the index, but leaves 50k idle and creates less value."
+      }
+     },
+     {
+      "texto": {
+       "pt": "A + C: 550 mil e VPL de 115 mil",
+       "en": "A + C: 550k and 115k NPV"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Não cabe: passa do orçamento de 500 mil.",
+       "en": "It doesn't fit: it exceeds the 500k budget."
+      }
+     },
+     {
+      "texto": {
+       "pt": "B + C + D: 600 mil",
+       "en": "B + C + D: 600k"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Passa do orçamento.",
+       "en": "Over budget."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Liste as duplas que cabem em 500 mil e some os VPLs.",
+     "en": "List the pairs that fit in 500k and add their NPVs."
+    },
+    {
+     "pt": "A + B = 500; B + C = 450; A + D = 450; C + D = 400.",
+     "en": "A + B = 500; B + C = 450; A + D = 450; C + D = 400."
+    },
+    {
+     "pt": "Exemplo resolvido: VPLs 110, 105, 90 e 85. A + B ganha.",
+     "en": "Worked example: NPVs 110, 105, 90 and 85. A + B wins."
+    }
+   ],
+   "regra": {
+    "pt": "Com caixa limitado, maximize o VPL total da combinação que cabe. O índice de lucratividade é um atalho, não a resposta.",
+    "en": "With limited cash, maximise the total NPV of the combination that fits. The profitability index is a shortcut, not the answer."
+   }
+  },
+  {
+   "quem": "fox",
+   "pergunta": [
+    {
+     "pt": "A expansão aprovada custa **R$ 300 mil** e passa **3 meses** perdendo **R$ 20 mil por mês** antes de engrenar. O instituto separou **R$ 350 mil**. Basta?",
+     "en": "The approved expansion costs **R$ 300k** and spends **3 months** losing **R$ 20k a month** before taking off. The institute set aside **R$ 350k**. Is that enough?"
+    }
+   ],
+   "previsao": {
+    "pergunta": {
+     "pt": "O pico de necessidade de caixa é…",
+     "en": "The peak cash need is…"
+    },
+    "opcoes": [
+     {
+      "pt": "R$ 300 mil, a obra",
+      "en": "R$ 300k, the build-out"
+     },
+     {
+      "pt": "R$ 360 mil",
+      "en": "R$ 360k"
+     },
+     {
+      "pt": "R$ 350 mil",
+      "en": "R$ 350k"
+     }
+    ],
+    "certa": 1,
+    "explica": {
+     "pt": "Obra de 300 mil + 3 meses de 20 mil de prejuízo = 360 mil no fundo do vale. Faltam 10 mil.",
+     "en": "300k build-out + 3 months of 20k losses = 360k at the valley bottom. 10k short."
+    }
+   },
+   "bancada": {
+    "tipo": "planilha",
+    "titulo": {
+     "pt": "Vale do caixa da expansão",
+     "en": "The expansion's cash valley"
+    },
+    "instrucao": {
+     "pt": "Ajuste **só o aporte extra** até a folga no fundo do vale ficar entre R$ 0 e R$ 5 mil.",
+     "en": "Adjust **only the extra funding** until the headroom at the valley bottom is between R$ 0 and R$ 5k."
+    },
+    "celulas": [
+     {
+      "ref": "B2",
+      "rotulo": {
+       "pt": "Investimento na obra",
+       "en": "Build-out investment"
+      },
+      "fmt": "moeda",
+      "valor": 300000,
+      "entrada": true
+     },
+     {
+      "ref": "B3",
+      "rotulo": {
+       "pt": "Prejuízo mensal na rampa",
+       "en": "Monthly loss during ramp-up"
+      },
+      "fmt": "moeda",
+      "valor": 20000,
+      "entrada": true
+     },
+     {
+      "ref": "B4",
+      "rotulo": {
+       "pt": "Meses de rampa",
+       "en": "Ramp-up months"
+      },
+      "fmt": "int",
+      "valor": 3,
+      "entrada": true
+     },
+     {
+      "ref": "B5",
+      "rotulo": {
+       "pt": "Pico de necessidade de caixa",
+       "en": "Peak cash need"
+      },
+      "fmt": "moeda",
+      "formula": "=B2+B3*B4"
+     },
+     {
+      "ref": "B6",
+      "rotulo": {
+       "pt": "Caixa separado",
+       "en": "Cash set aside"
+      },
+      "fmt": "moeda",
+      "valor": 350000,
+      "entrada": true
+     },
+     {
+      "ref": "B7",
+      "rotulo": {
+       "pt": "Aporte extra",
+       "en": "Extra funding"
+      },
+      "fmt": "moeda",
+      "valor": 0,
+      "entrada": true
+     },
+     {
+      "ref": "B8",
+      "rotulo": {
+       "pt": "Folga no fundo do vale",
+       "en": "Headroom at the valley bottom"
+      },
+      "fmt": "moeda",
+      "formula": "=B6+B7-B5"
+     }
+    ],
+    "editaveis": [
+     "B7"
+    ],
+    "saida": "B8",
+    "meta": {
+     "tipo": "alvo",
+     "celula": "B8",
+     "min": 0,
+     "max": 5000
+    }
+   },
+   "esperarMeta": true,
+   "resposta": {
+    "tipo": "escolha",
+    "pergunta": {
+     "pt": "Com R$ 10 a 15 mil a mais, a folga existe, mas é pequena. O que mais você mostraria ao comitê?",
+     "en": "With R$ 10 to 15k more, there's headroom, but it's small. What else would you show the committee?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Quanto o pico cresce se a rampa durar mais um ou dois meses",
+       "en": "How much the peak grows if ramp-up lasts one or two months longer"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso. A rampa é a premissa mais incerta; cada mês a mais custa 20 mil de caixa.",
+       "en": "Right. Ramp-up is the most uncertain assumption; each extra month costs 20k of cash."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Nada: o VPL é positivo",
+       "en": "Nothing: NPV is positive"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "VPL positivo não paga as contas do mês 3.",
+       "en": "A positive NPV doesn't pay month 3's bills."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Que o pico é só a obra",
+       "en": "That the peak is just the build-out"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "O prejuízo da rampa também sai do caixa.",
+       "en": "The ramp-up losses also come out of cash."
+      }
+     }
+    ]
+   },
+   "pistas": [
+    {
+     "pt": "Pico = obra + prejuízo mensal × meses de rampa.",
+     "en": "Peak = build-out + monthly loss × ramp-up months."
+    },
+    {
+     "pt": "360 mil de pico contra 350 mil separados.",
+     "en": "360k peak against 350k set aside."
+    },
+    {
+     "pt": "Exemplo resolvido: aporte de 12.000 → folga = 350.000 + 12.000 − 360.000 = 2.000. Digite 12000.",
+     "en": "Worked example: 12,000 extra → headroom = 350,000 + 12,000 − 360,000 = 2,000. Type 12000."
+    }
+   ],
+   "regra": {
+    "pt": "O financiamento cobre o pico de necessidade de caixa, não só o investimento. Teste o pico com uma rampa mais longa.",
+    "en": "Funding covers the peak cash need, not just the investment. Test the peak with a longer ramp-up."
+   }
+  }
+ ],
+ "transferencia": {
+  "quem": "comite",
+  "pergunta": [
+   {
+    "pt": "Caso do comitê: uma cozinha central custa **R$ 300 mil** e deve perder **R$ 25 mil por mês** durante **4 meses** de rampa. Qual o **pico de necessidade de caixa**?",
+    "en": "Committee case: a central kitchen costs **R$ 300k** and should lose **R$ 25k a month** for **4 months** of ramp-up. What is the **peak cash need**?"
+   }
+  ],
+  "resposta": {
+   "tipo": "numero",
+   "valor": 400000,
+   "tol": 0.5,
+   "casas": 0,
+   "erros": [
+    {
+     "valor": 300000,
+     "tol": 0.5,
+     "fb": {
+      "pt": "Faltou o prejuízo da rampa.",
+      "en": "The ramp-up losses are missing."
+     }
+    },
+    {
+     "valor": 325000,
+     "tol": 0.5,
+     "fb": {
+      "pt": "A rampa dura 4 meses, não 1.",
+      "en": "Ramp-up lasts 4 months, not 1."
+     }
+    }
+   ],
+   "unidade": {
+    "pt": "R$",
+    "en": "R$"
+   }
+  },
+  "pistas": [
+   {
+    "pt": "Obra + prejuízo de cada mês de rampa.",
+    "en": "Build-out + each ramp-up month's loss."
+   },
+   {
+    "pt": "300 + 25 × 4.",
+    "en": "300 + 25 × 4."
+   },
+   {
+    "pt": "Exemplo resolvido: 300.000 + 100.000 = R$ 400.000.",
+    "en": "Worked example: 300,000 + 100,000 = R$ 400,000."
+   }
+  ],
+  "regra": {
+   "pt": "Pico de caixa = investimento + perdas acumuladas até a operação se pagar.",
+   "en": "Peak cash = investment + accumulated losses until operations pay for themselves."
+  }
+ },
+ "revisao": [
+  {
+   "quem": "vera",
+   "pergunta": {
+    "pt": "Com orçamento limitado, o critério final para escolher projetos é…",
+    "en": "With a limited budget, the final criterion for choosing projects is…"
+   },
+   "resposta": {
+    "tipo": "escolha",
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "O maior VPL total da combinação que cabe",
+       "en": "The highest total NPV of the combination that fits"
+      },
+      "ok": true,
+      "fb": {
+       "pt": "Isso: o índice só ajuda a ordenar.",
+       "en": "Right: the index only helps rank."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Sempre os maiores índices primeiro",
+       "en": "Always the highest indices first"
+      },
+      "ok": false,
+      "fb": {
+       "pt": "Pode deixar caixa parado e criar menos valor.",
+       "en": "It can leave cash idle and create less value."
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "diario": {
+  "pt": "Índice de lucratividade = VPL ÷ investimento: ordena, mas a decisão é o maior VPL total que cabe no orçamento. Pico de necessidade de caixa = investimento + perdas da rampa; é ele que precisa de financiamento, com teste de rampa mais longa.",
+  "en": "Profitability index = NPV ÷ investment: it ranks, but the decision is the highest total NPV that fits the budget. Peak cash need = investment + ramp-up losses; that's what needs funding, tested with a longer ramp-up."
+ }
+}
