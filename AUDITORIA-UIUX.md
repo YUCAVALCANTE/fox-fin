@@ -61,7 +61,7 @@ Pedido: a tela inicial parecia genérica ("um quadradão"); o jogo fala de insti
 
 As espécies de Tino, Vera e do presidente do Comitê não estão no GDD (que só define a Fox); foram escolhidas para não repetir mascotes de outros jogos da coleção.
 
-Conferido depois: axe 0 problemas (computador, celular, 320 px), 320 px sem rolagem lateral, alvos de 44 px no celular, animações novas (vapor, folhas, nuvens, janelas, estrelas, bandeira, sala atual) paradas com "reduzir movimento". As cópias estáticas da Fox (ementa, certificado, imagem de compartilhamento) saem do mesmo desenho por `ferramentas/extrair_raposa.mjs`.
+Conferido depois: axe 0 problemas (computador, celular, 320 px), 320 px sem rolagem lateral, alvos de 44 px no celular, animações novas (vapor, folhas, nuvens, janelas, estrelas, bandeira, sala atual) paradas com "reduzir movimento". As cópias estáticas da Fox (ementa, certificado, imagem de compartilhamento) saem da mesma miniatura 3D (`ferramentas/arte/gerar_maquete.py`, imagens em `img/maquete/`).
 
 Capturas em `docs/capturas/redesenho/`.
 
