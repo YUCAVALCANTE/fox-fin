@@ -332,12 +332,12 @@
      "en": "List the pairs that fit in 500k and add their NPVs."
     },
     {
-     "pt": "A + B = 500; B + C = 450; A + D = 450; C + D = 400.",
-     "en": "A + B = 500; B + C = 450; A + D = 450; C + D = 400."
+     "pt": "A + B = 500; B + C = 450; A + D = 450; C + D = 400; B + D = 350.",
+     "en": "A + B = 500; B + C = 450; A + D = 450; C + D = 400; B + D = 350."
     },
     {
-     "pt": "Exemplo resolvido: VPLs 110, 105, 90 e 85. A + B ganha.",
-     "en": "Worked example: NPVs 110, 105, 90 and 85. A + B wins."
+     "pt": "Exemplo resolvido: VPLs 110, 105, 90, 85 e 80. A + B ganha.",
+     "en": "Worked example: NPVs 110, 105, 90, 85 and 80. A + B wins."
     }
    ],
    "regra": {

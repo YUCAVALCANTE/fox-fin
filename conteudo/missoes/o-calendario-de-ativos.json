@@ -283,8 +283,8 @@
     ],
     "certa": 1,
     "explica": {
-     "pt": "9.000 é 43.000 − 34.000: os dígitos 3 e 4 trocaram de lugar. Diferenças múltiplas de 9 costumam ser dígitos invertidos.",
-     "en": "9,000 is 43,000 − 34,000: the digits 3 and 4 swapped places. Gaps that are multiples of 9 often mean transposed digits."
+     "pt": "9.000 é 43.000 − 34.000: os dígitos 3 e 4 trocaram de lugar. Diferenças múltiplas de 9 costumam ser dígitos trocados ou um zero a mais ou a menos.",
+     "en": "9,000 is 43,000 − 34,000: the digits 3 and 4 swapped places. Gaps that are multiples of 9 often mean swapped digits or one zero too many or too few."
     }
    },
    "bancada": {
@@ -417,8 +417,8 @@
     "en": "With 34,000, the year-2 closing balance is R$ 226,000, matching the balance sheet."
    },
    "regra": {
-    "pt": "O calendário de ativos tem checagem contra o balanço. Diferença múltipla de 9 é pista de dígitos trocados.",
-    "en": "The asset schedule has a check against the balance sheet. A gap that's a multiple of 9 hints at swapped digits."
+    "pt": "O calendário de ativos tem checagem contra o balanço. Diferença múltipla de 9 é pista de dígitos trocados ou de um zero a mais ou a menos.",
+    "en": "The asset schedule has a check against the balance sheet. A gap that's a multiple of 9 hints at swapped digits or one zero too many or too few."
    }
   },
   {

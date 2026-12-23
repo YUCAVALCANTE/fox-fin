@@ -121,7 +121,9 @@ normas = {
         "ideia": [P("No Brasil, as normas contábeis do **CPC** seguem, na essência, o **IFRS** internacional. Nos Estados Unidos vale o **US GAAP**. As duas famílias se parecem muito, mas algumas diferenças mudam números que o comitê usa, como EBITDA e dívida.",
                     "In Brazil, the **CPC** accounting standards essentially follow the international **IFRS**. In the United States, **US GAAP** applies. The two families are very similar, but some differences change figures the committee uses, such as EBITDA and debt."),
                   P("Um exemplo forte, em 2026: no IFRS 16, quase todo **aluguel** vira ativo e dívida, e a despesa sai como depreciação e juros, **fora do EBITDA**. No US GAAP, o arrendamento **operacional** também vai ao balanço, mas a despesa continua como aluguel, **dentro do EBITDA**.",
-                    "A strong example, in 2026: under IFRS 16, almost every **lease** becomes an asset and debt, and the expense shows as depreciation and interest, **outside EBITDA**. Under US GAAP, an **operating** lease also goes on the balance sheet, but the expense stays as rent, **inside EBITDA**.")],
+                    "A strong example, in 2026: under IFRS 16, almost every **lease** becomes an asset and debt, and the expense shows as depreciation and interest, **outside EBITDA**. Under US GAAP, an **operating** lease also goes on the balance sheet, but the expense stays as rent, **inside EBITDA**."),
+                  P("**O que muda em 2027:** o IFRS 18 (no Brasil, CPC 51, aprovado pela Resolução CVM 237) é obrigatório para exercícios iniciados a partir de 1º de janeiro de 2027. A DRE passa a separar receitas e despesas em categorias: **operacional, investimento, financiamento**, tributos sobre o lucro e operações descontinuadas. Ao comparar 2026 com 2027, confira em que formato está cada DRE.",
+                    "**What changes in 2027:** IFRS 18 (CPC 51 in Brazil, approved by CVM Resolution 237) is mandatory for financial years starting on or after 1 January 2027. The income statement then splits income and expenses into categories: **operating, investing, financing**, income taxes and discontinued operations. When comparing 2026 with 2027, check which format each income statement uses.")],
         "termos": [
             termo("CPC", "CPC", "Comitê de Pronunciamentos Contábeis: as normas brasileiras, alinhadas ao IFRS.", "Brazil's Accounting Pronouncements Committee: Brazilian standards, aligned with IFRS."),
             termo("US GAAP", "US GAAP", "Princípios contábeis geralmente aceitos nos Estados Unidos.", "Generally accepted accounting principles in the United States."),
@@ -200,8 +202,8 @@ normas = {
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("Maior que no US GAAP operacional", "Higher than under US GAAP operating", True, "Isso: o aluguel sai do EBITDA.", "Right: rent leaves EBITDA."),
                      op("Menor", "Lower", False, "É o contrário: o aluguel vira depreciação e juros.", "The opposite: rent becomes depreciation and interest.")]}}],
-    "diario": P("CPC ≈ IFRS no Brasil; US GAAP nos EUA. Arrendamento: IFRS 16 tira o aluguel do EBITDA; US GAAP operacional deixa dentro. UEPS só no US GAAP. Ajuste a base antes de aplicar múltiplos e date as regras usadas (referência dez/2026).",
-                "CPC ≈ IFRS in Brazil; US GAAP in the US. Leases: IFRS 16 takes rent out of EBITDA; US GAAP operating keeps it in. LIFO only under US GAAP. Adjust the basis before applying multiples and date the rules used (reference Dec/2026)."),
+    "diario": P("CPC ≈ IFRS no Brasil; US GAAP nos EUA. Arrendamento: IFRS 16 tira o aluguel do EBITDA; US GAAP operacional deixa dentro. UEPS só no US GAAP. Ajuste a base antes de aplicar múltiplos e date as regras usadas (referência dez/2026). Exercícios iniciados a partir de 1/1/2027: IFRS 18/CPC 51, com a DRE em categorias.",
+                "CPC ≈ IFRS in Brazil; US GAAP in the US. Leases: IFRS 16 takes rent out of EBITDA; US GAAP operating keeps it in. LIFO only under US GAAP. Adjust the basis before applying multiples and date the rules used (reference Dec/2026). Years starting on or after 1 Jan 2027: IFRS 18/CPC 51, with the income statement in categories."),
 }
 
 # ===================================================================================================
@@ -222,8 +224,8 @@ auditoria = {
     "licao": {
         "ideia": [P("Auditar um modelo é procurar o que **não deveria estar ali**: números digitados no meio de fórmulas, fórmulas que mudam no meio de uma linha, links para arquivos esquecidos, checagens desligadas, premissas sem fonte.",
                     "Auditing a model is looking for what **shouldn't be there**: numbers typed inside formulas, formulas that change halfway along a row, links to forgotten files, switched-off checks, assumptions without a source."),
-                  P("Um truque antigo: quando dois totais diferem por um valor **divisível por 9**, é comum que dois dígitos tenham sido **trocados de lugar** na digitação (por exemplo, 52.000 digitado como 25.000).",
-                    "An old trick: when two totals differ by an amount **divisible by 9**, it's common that two digits were **swapped** when typing (for example, 52,000 typed as 25,000).")],
+                  P("Um truque antigo: quando dois totais diferem por um valor **divisível por 9**, é comum que dois dígitos tenham sido **trocados de lugar** na digitação (25.000 digitado como 52.000) ou que haja **um zero a mais ou a menos** (3.000 digitado como 30.000).",
+                    "An old trick: when two totals differ by an amount **divisible by 9**, it's common that two digits were **swapped** when typing (25,000 typed as 52,000) or that there's **one zero too many or too few** (3,000 typed as 30,000).")],
         "termos": [
             termo("Hardcode", "Hardcode", "Número digitado direto dentro de uma fórmula, em vez de vir de uma célula de entrada.", "A number typed straight into a formula, instead of coming from an input cell.",
                   "Escrever o preço na etiqueta à mão em vez de puxar do sistema: quando o preço muda, a etiqueta fica velha.", "Writing the price on the label by hand instead of pulling it from the system: when the price changes, the label goes stale."),
@@ -233,7 +235,7 @@ auditoria = {
         "exemplo": {
             "contexto": P("O total da DRE dá **R$ 27.000** a mais que o do relatório do banco.", "The income statement total comes out **R$ 27,000** above the bank report's."),
             "passos": [P("27.000 ÷ 9 = 3.000: a diferença é divisível por 9.", "27,000 ÷ 9 = 3,000: the difference is divisible by 9."),
-                       P("Suspeita: dígitos trocados. Procure, por exemplo, 52.000 digitado como 25.000 ou 41.000 como 14.000.", "Suspicion: swapped digits. Look, for example, for 52,000 typed as 25,000 or 41,000 as 14,000."),
+                       P("Suspeita: dígitos trocados ou um zero a mais. O total está a mais, então procure um número digitado maior: 25.000 como 52.000, 14.000 como 41.000 ou 3.000 como 30.000.", "Suspicion: swapped digits or an extra zero. The total is too high, so look for a number typed too big: 25,000 as 52,000, 14,000 as 41,000 or 3,000 as 30,000."),
                        P("Achou? Corrija na fonte e veja a checagem zerar.", "Found it? Fix it at the source and watch the check go to zero.")],
             "conclusao": P("Auditoria é método: checagens, rastreio e hipóteses, não sorte.", "Auditing is method: checks, tracing and hypotheses, not luck."),
         },
@@ -299,20 +301,20 @@ auditoria = {
         "pergunta": [P("Na revisão final, o total de receita do modelo dá **R$ 27.000** a mais que o relatório do banco. Qual a hipótese mais provável para começar?", "In the final review, the model's revenue total comes out **R$ 27,000** above the bank report. What's the most likely hypothesis to start with?")],
         "resposta": {"tipo": "escolha", "opcoes": [
             op("Dígitos trocados na digitação: a diferença é divisível por 9", "Swapped digits when typing: the difference is divisible by 9", True,
-               "Isso. 27.000 ÷ 9 = 3.000. Procure números como 52.000 e 25.000, ou 41.000 e 14.000.", "Right. 27,000 ÷ 9 = 3,000. Look for numbers like 52,000 and 25,000, or 41,000 and 14,000."),
+               "Isso. 27.000 ÷ 9 = 3.000. O modelo está a mais: procure 25.000 digitado como 52.000, ou 14.000 como 41.000. Um zero a mais (3.000 como 30.000) dá a mesma diferença.", "Right. 27,000 ÷ 9 = 3,000. The model is too high: look for 25,000 typed as 52,000, or 14,000 as 41,000. An extra zero (3,000 as 30,000) gives the same difference."),
             op("Fraude", "Fraud", False, "Comece pela hipótese mais simples e comum; o método diz onde olhar.", "Start with the simplest, most common hypothesis; the method says where to look."),
             op("Arredondamento: o balanço soma muitos valores com centavos", "Rounding: the balance sheet adds up many values with cents", False, "Arredondamento não dá R$ 27 mil.", "Rounding doesn't make R$ 27k.")]},
         "pistas": [P("27.000 é divisível por algum número especial?", "Is 27,000 divisible by any special number?"),
-                   P("Trocar dois dígitos sempre gera uma diferença múltipla de 9.", "Swapping two digits always creates a difference that's a multiple of 9."),
+                   P("Trocar dois dígitos sempre gera uma diferença múltipla de 9; um zero a mais ou a menos também.", "Swapping two digits always creates a difference that's a multiple of 9; so does one zero too many or too few."),
                    P("Exemplo resolvido: 52.000 − 25.000 = 27.000 = 9 × 3.000.", "Worked example: 52,000 − 25,000 = 27,000 = 9 × 3,000.")],
-        "regra": P("Diferença divisível por 9 sugere transposição de dígitos. Diferença igual a um lançamento sugere item duplicado ou esquecido.", "A difference divisible by 9 suggests digit transposition. A difference equal to one entry suggests a duplicated or missing item."),
+        "regra": P("Diferença divisível por 9 sugere dígitos trocados ou um zero a mais ou a menos. Diferença igual a um lançamento sugere item duplicado ou esquecido.", "A difference divisible by 9 suggests swapped digits or one zero too many or too few. A difference equal to one entry suggests a duplicated or missing item."),
     },
     "revisao": [{"quem": "vera", "pergunta": P("Taxa digitada dentro de uma fórmula é…", "A rate typed inside a formula is…"),
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("Um alerta: a fórmula não acompanha a entrada", "A warning: the formula doesn't follow the input", True, "Isso.", "Right."),
                      op("Uma forma de deixar o modelo mais rápido e fácil de ler", "A way to make the model faster and easier to read", False, "Rápido para errar.", "Fast at being wrong.")]}}],
-    "diario": P("Auditar: premissas com fonte e data, fórmulas iguais ao longo da linha, nada de número digitado dentro de fórmula, nada de link externo, checagens vivas. Diferença divisível por 9 → dígitos trocados.",
-                "Auditing: sourced, dated assumptions, consistent formulas along the row, no numbers typed inside formulas, no external links, live checks. Difference divisible by 9 → swapped digits."),
+    "diario": P("Auditar: premissas com fonte e data, fórmulas iguais ao longo da linha, nada de número digitado dentro de fórmula, nada de link externo, checagens vivas. Diferença divisível por 9 → dígitos trocados ou um zero a mais ou a menos.",
+                "Auditing: sourced, dated assumptions, consistent formulas along the row, no numbers typed inside formulas, no external links, live checks. Difference divisible by 9 → swapped digits or one zero too many or too few."),
 }
 
 # ---------------------------------------------------------------------------------------------------

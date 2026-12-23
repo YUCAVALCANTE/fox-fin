@@ -30,6 +30,10 @@
    {
     "pt": "Um exemplo forte, em 2026: no IFRS 16, quase todo **aluguel** vira ativo e dívida, e a despesa sai como depreciação e juros, **fora do EBITDA**. No US GAAP, o arrendamento **operacional** também vai ao balanço, mas a despesa continua como aluguel, **dentro do EBITDA**.",
     "en": "A strong example, in 2026: under IFRS 16, almost every **lease** becomes an asset and debt, and the expense shows as depreciation and interest, **outside EBITDA**. Under US GAAP, an **operating** lease also goes on the balance sheet, but the expense stays as rent, **inside EBITDA**."
+   },
+   {
+    "pt": "**O que muda em 2027:** o IFRS 18 (no Brasil, CPC 51, aprovado pela Resolução CVM 237) é obrigatório para exercícios iniciados a partir de 1º de janeiro de 2027. A DRE passa a separar receitas e despesas em categorias: **operacional, investimento, financiamento**, tributos sobre o lucro e operações descontinuadas. Ao comparar 2026 com 2027, confira em que formato está cada DRE.",
+    "en": "**What changes in 2027:** IFRS 18 (CPC 51 in Brazil, approved by CVM Resolution 237) is mandatory for financial years starting on or after 1 January 2027. The income statement then splits income and expenses into categories: **operating, investing, financing**, income taxes and discontinued operations. When comparing 2026 with 2027, check which format each income statement uses."
    }
   ],
   "termos": [
@@ -448,7 +452,7 @@
   }
  ],
  "diario": {
-  "pt": "CPC ≈ IFRS no Brasil; US GAAP nos EUA. Arrendamento: IFRS 16 tira o aluguel do EBITDA; US GAAP operacional deixa dentro. UEPS só no US GAAP. Ajuste a base antes de aplicar múltiplos e date as regras usadas (referência dez/2026).",
-  "en": "CPC ≈ IFRS in Brazil; US GAAP in the US. Leases: IFRS 16 takes rent out of EBITDA; US GAAP operating keeps it in. LIFO only under US GAAP. Adjust the basis before applying multiples and date the rules used (reference Dec/2026)."
+  "pt": "CPC ≈ IFRS no Brasil; US GAAP nos EUA. Arrendamento: IFRS 16 tira o aluguel do EBITDA; US GAAP operacional deixa dentro. UEPS só no US GAAP. Ajuste a base antes de aplicar múltiplos e date as regras usadas (referência dez/2026). Exercícios iniciados a partir de 1/1/2027: IFRS 18/CPC 51, com a DRE em categorias.",
+  "en": "CPC ≈ IFRS in Brazil; US GAAP in the US. Leases: IFRS 16 takes rent out of EBITDA; US GAAP operating keeps it in. LIFO only under US GAAP. Adjust the basis before applying multiples and date the rules used (reference Dec/2026). Years starting on or after 1 Jan 2027: IFRS 18/CPC 51, with the income statement in categories."
  }
 }

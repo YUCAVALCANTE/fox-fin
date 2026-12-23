@@ -240,13 +240,14 @@ wacc_m = {
 # ===================================================================================================
 # MUNDO 15 · VALUATION
 # ===================================================================================================
-TV_1 = 100000 * 1.03 / (0.11 - 0.03)
-assert abs(TV_1 - 1287500) < 1e-6
-TV5 = 110000 * 1.03 / 0.08
+# Rota Fresca em reais nominais: WACC de 15% (acima da taxa livre de risco de 11% do Mundo 14) e g de 5%
+TV_1 = 100000 * 1.05 / (0.15 - 0.05)
+assert abs(TV_1 - 1050000) < 1e-6
+TV5 = 110000 * 1.05 / 0.10
 FCFF = [0, 80000, 90000, 100000, 105000, round(110000 + TV5)]
-EV = vpl(0.11, FCFF)
-PCT_TV = TV5 / 1.11 ** 5 / EV * 100
-assert 70 < PCT_TV < 71
+EV = vpl(0.15, FCFF)
+PCT_TV = TV5 / 1.15 ** 5 / EV * 100
+assert 64 < PCT_TV < 65
 TV_T = 50000 * 1.02 / 0.08
 assert abs(TV_T - 637500) < 1e-6
 
@@ -272,11 +273,11 @@ dcf = {
                   "Uma árvore adulta: cresce, mas devagar.", "A grown tree: it grows, but slowly."),
         ],
         "exemplo": {
-            "contexto": P("O FCF do último ano projetado é **R$ 50 mil**. WACC de **12%** e g de **2%**.", "The last projected year's FCF is **R$ 50k**. WACC **12%** and g **2%**."),
-            "passos": [P("FCF do ano seguinte = 50.000 × 1,02 = **R$ 51.000**.", "Next year's FCF = 50,000 × 1.02 = **R$ 51,000**."),
-                       P("TV = 51.000 ÷ (12% − 2%) = **R$ 510.000**, no fim do horizonte.", "TV = 51,000 ÷ (12% − 2%) = **R$ 510,000**, at the end of the horizon."),
+            "contexto": P("Numa empresa americana, com tudo em dólares, o FCF do último ano projetado é **US$ 50 mil**. WACC de **12%** e g de **2%**.", "For a US company, with everything in dollars, the last projected year's FCF is **US$ 50k**. WACC **12%** and g **2%**."),
+            "passos": [P("FCF do ano seguinte = 50.000 × 1,02 = **US$ 51.000**.", "Next year's FCF = 50,000 × 1.02 = **US$ 51,000**."),
+                       P("TV = 51.000 ÷ (12% − 2%) = **US$ 510.000**, no fim do horizonte.", "TV = 51,000 ÷ (12% − 2%) = **US$ 510,000**, at the end of the horizon."),
                        P("Esse valor ainda precisa ser trazido a hoje, como o fluxo do último ano.", "That value still has to be brought to today, like the last year's flow.")],
-            "conclusao": P("Com g de 3% em vez de 2%, o TV iria a 51.500 ÷ 9% ≈ R$ 572 mil: 12% a mais por um ponto de crescimento.", "With g at 3% instead of 2%, TV would go to 51,500 ÷ 9% ≈ R$ 572k: 12% more for one point of growth."),
+            "conclusao": P("Com g de 3% em vez de 2%, o TV iria a 51.500 ÷ 9% ≈ US$ 572 mil: 12% a mais por um ponto de crescimento.", "With g at 3% instead of 2%, TV would go to 51,500 ÷ 9% ≈ US$ 572k: 12% more for one point of growth."),
         },
         "confira": {
             "pergunta": P("No crescimento perpétuo, o g precisa ser…", "In perpetual growth, g must be…"),
@@ -288,32 +289,32 @@ dcf = {
     "etapas": [
         {
             "quem": "fox",
-            "pergunta": [P("A Rota Fresca tem FCF de **R$ 100 mil** no ano 5. Com WACC de **11%** e g de **3%**, qual o **valor terminal** no fim do ano 5?", "Rota Fresca has **R$ 100k** FCF in year 5. With **11%** WACC and **3%** g, what is the **terminal value** at the end of year 5?")],
-            "resposta": num(TV_1, 1, [(1250000, 1, "Faltou crescer o fluxo um ano: use o FCF do ano 6 (100.000 × 1,03).", "You need to grow the flow one year: use year-6 FCF (100,000 × 1.03)."),
-                                      (909090.91, 1, "Você dividiu só pelo WACC. Tire o crescimento: 11% − 3%.", "You divided by WACC only. Subtract growth: 11% − 3%.")], casas=0, unidade=("R$", "R$")),
+            "pergunta": [P("A Rota Fresca tem FCF de **R$ 100 mil** no ano 5. Em reais nominais, com WACC de **15%** e g de **5%**, qual o **valor terminal** no fim do ano 5?", "Rota Fresca has **R$ 100k** FCF in year 5. In nominal reais, with **15%** WACC and **5%** g, what is the **terminal value** at the end of year 5?")],
+            "resposta": num(TV_1, 1, [(1000000, 1, "Faltou crescer o fluxo um ano: use o FCF do ano 6 (100.000 × 1,05).", "You need to grow the flow one year: use year-6 FCF (100,000 × 1.05)."),
+                                      (666666.67, 1, "Você dividiu só pelo WACC. Tire o crescimento: 15% − 5%.", "You divided by WACC only. Subtract growth: 15% − 5%.")], casas=0, unidade=("R$", "R$")),
             "pistas": [P("O TV usa o fluxo do ano seguinte ao horizonte.", "TV uses the flow for the year after the horizon."),
-                       P("FCF₆ = 100.000 × 1,03; divida por (11% − 3%).", "FCF₆ = 100,000 × 1.03; divide by (11% − 3%)."),
-                       P("Exemplo resolvido: 103.000 ÷ 0,08 = R$ 1.287.500.", "Worked example: 103,000 ÷ 0.08 = R$ 1,287,500.")],
+                       P("FCF₆ = 100.000 × 1,05; divida por (15% − 5%).", "FCF₆ = 100,000 × 1.05; divide by (15% − 5%)."),
+                       P("Exemplo resolvido: 105.000 ÷ 0,10 = R$ 1.050.000.", "Worked example: 105,000 ÷ 0.10 = R$ 1,050,000.")],
             "regra": P("Valor terminal = FCF do ano seguinte ÷ (WACC − g), com g abaixo do WACC.", "Terminal value = next year's FCF ÷ (WACC − g), with g below WACC."),
         },
         {
             "quem": "tino",
             "pergunta": [P("Projetei cinco anos da Rota Fresca com todo o capricho: R$ 80, 90, 100, 105 e 110 mil. O valor terminal é só um detalhe no fim, né?", "I projected Rota Fresca's five years with great care: R$ 80, 90, 100, 105 and 110k. The terminal value is just a detail at the end, right?")],
-            "previsao": {"pergunta": P("Com WACC de 11% e g de 3%, quanto do EV vem do valor terminal?", "With 11% WACC and 3% g, how much of EV comes from the terminal value?"),
-                         "opcoes": [P("Uns 20%", "About 20%"), P("Uns 45%", "About 45%"), P("Uns 70%", "About 70%")], "certa": 2,
-                         "explica": P("O terminal de uns R$ 1,4 milhão, trazido a hoje, vale perto de R$ 840 mil num EV de R$ 1,19 milhão: uns 70%. O “detalhe” é quase tudo.", "The terminal of about R$ 1.4 million, brought to today, is worth nearly R$ 840k in an EV of R$ 1.19 million: about 70%. The “detail” is almost everything.")},
-            "bancada": {"tipo": "fluxo", "fluxos": FCFF, "taxa": 11, "taxaMax": 20, "passo": 0.5, "periodo": P("ano", "year"), "editavel": False,
+            "previsao": {"pergunta": P("Com WACC de 15% e g de 5%, quanto do EV vem do valor terminal?", "With 15% WACC and 5% g, how much of EV comes from the terminal value?"),
+                         "opcoes": [P("Uns 20%", "About 20%"), P("Uns 45%", "About 45%"), P("Uns 65%", "About 65%")], "certa": 2,
+                         "explica": P("O terminal de uns R$ 1,16 milhão, trazido a hoje, vale perto de R$ 574 mil num EV de R$ 892 mil: uns 64%. O “detalhe” é quase dois terços do valor.", "The terminal of about R$ 1.16 million, brought to today, is worth nearly R$ 574k in an EV of R$ 892k: about 64%. The “detail” is almost two thirds of the value.")},
+            "bancada": {"tipo": "fluxo", "fluxos": FCFF, "taxa": 15, "taxaMax": 20, "passo": 0.5, "periodo": P("ano", "year"), "editavel": False,
                         "titulo": P("DCF da Rota Fresca (o último fluxo inclui o valor terminal)", "Rota Fresca DCF (the last flow includes the terminal value)")},
             "resposta": num(PCT_TV, 0.5, [(TV5 / EV * 100, 1, "Você usou o terminal sem descontar. Traga-o a hoje, como o fluxo do ano 5.", "You used the terminal undiscounted. Bring it to today, like the year-5 flow.")],
-                            casas=1, unidade=("% do EV", "% of EV"), pergunta=("Que **porcentagem do EV** vem do valor terminal? (Terminal no ano 5 = 110.000 × 1,03 ÷ 8% ≈ R$ 1.416.250.)", "What **percentage of EV** comes from the terminal value? (Terminal in year 5 = 110,000 × 1.03 ÷ 8% ≈ R$ 1,416,250.)")),
+                            casas=1, unidade=("% do EV", "% of EV"), pergunta=("Que **porcentagem do EV** vem do valor terminal? (Terminal no ano 5 = 110.000 × 1,05 ÷ 10% = R$ 1.155.000.)", "What **percentage of EV** comes from the terminal value? (Terminal in year 5 = 110,000 × 1.05 ÷ 10% = R$ 1,155,000.)")),
             "pistas": [P("Na tabela da bancada, o valor presente do ano 5 tem o fluxo do ano e o terminal juntos.", "In the workbench table, year 5's present value has the year's flow and the terminal together."),
-                       P("Valor presente do terminal = 1.416.250 ÷ 1,11⁵. Divida pelo VPL total (o EV).", "Terminal present value = 1,416,250 ÷ 1.11⁵. Divide by the total NPV (the EV)."),
-                       P("Exemplo resolvido: 1.416.250 ÷ 1,685 ≈ 840.500; ÷ EV de ≈ 1.193.000 ≈ 70,4%.", "Worked example: 1,416,250 ÷ 1.685 ≈ 840,500; ÷ EV of ≈ 1,193,000 ≈ 70.4%.")],
+                       P("Valor presente do terminal = 1.155.000 ÷ 1,15⁵. Divida pelo VPL total (o EV).", "Terminal present value = 1,155,000 ÷ 1.15⁵. Divide by the total NPV (the EV)."),
+                       P("Exemplo resolvido: 1.155.000 ÷ 2,0114 ≈ 574.200; ÷ EV de ≈ 892.300 ≈ 64,4%.", "Worked example: 1,155,000 ÷ 2.0114 ≈ 574,200; ÷ EV of ≈ 892,300 ≈ 64.4%.")],
             "regra": P("O valor terminal costuma ser a maior parte do DCF. As premissas dele (g e WACC) pedem mais justificativa, não menos.", "The terminal value is usually most of a DCF. Its assumptions (g and WACC) call for more justification, not less."),
         },
         {
             "quem": "vera",
-            "pergunta": [P("O Tino gostou e pôs **g de 12%**, igual ao crescimento dos primeiros anos, com WACC de **11%**. O que acontece?", "Tino liked it and set **g at 12%**, matching the early years' growth, with an **11%** WACC. What happens?")],
+            "pergunta": [P("O Tino gostou e pôs **g de 16%**, maior até que o crescimento dos primeiros anos, com WACC de **15%**. O que acontece?", "Tino liked it and set **g at 16%**, even higher than the early years' growth, with a **15%** WACC. What happens?")],
             "resposta": {"tipo": "escolha", "opcoes": [
                 op("A fórmula quebra (g acima do WACC); e nenhuma empresa cresce acima da economia para sempre", "The formula breaks (g above WACC); and no company outgrows the economy forever", True,
                    "Isso. O g perpétuo fica perto do crescimento de longo prazo da economia, na mesma moeda e base do fluxo.", "Right. Perpetual g stays near the economy's long-run growth, in the flow's currency and basis."),
@@ -321,18 +322,18 @@ dcf = {
                 op("Nada muda: g não importa", "Nothing changes: g doesn't matter", False, "g é a premissa mais sensível do terminal.", "g is the terminal's most sensitive assumption.")]},
             "pistas": [P("Quanto dá WACC − g?", "What is WACC − g?"),
                        P("Uma empresa que cresce mais que a economia para sempre acabaria maior que a economia.", "A company growing faster than the economy forever would end up bigger than the economy."),
-                       P("Exemplo resolvido: 11% − 12% = −1%: o TV dá negativo. Use um g de longo prazo, como 2% a 4% em termos nominais, conforme o caso.", "Worked example: 11% − 12% = −1%: TV turns negative. Use a long-run g, such as 2% to 4% in nominal terms, depending on the case.")],
+                       P("Exemplo resolvido: 15% − 16% = −1%: o TV dá negativo. Use um g de longo prazo. Em reais nominais, algo perto da inflação de longo prazo mais um crescimento real modesto (aqui, 5%); 2% a 4% costuma servir para fluxos em dólar.", "Worked example: 15% − 16% = −1%: TV turns negative. Use a long-run g. In nominal reais, something near long-run inflation plus modest real growth (here, 5%); 2% to 4% usually suits dollar flows.")],
             "regra": P("g perpétuo < WACC, e perto do crescimento de longo prazo da economia. Crescimento alto fica na projeção explícita.", "Perpetual g < WACC, and near the economy's long-run growth. High growth stays in the explicit projection."),
         },
     ],
     "transferencia": {
         "quem": "comite",
-        "pergunta": [P("Caso do comitê: o FCF do último ano é **R$ 50 mil**, WACC de **10%** e g de **2%**. Qual o **valor terminal**?", "Committee case: the last year's FCF is **R$ 50k**, WACC **10%** and g **2%**. What is the **terminal value**?")],
+        "pergunta": [P("Caso do comitê, uma empresa americana em dólares: o FCF do último ano é **US$ 50 mil**, WACC de **10%** e g de **2%**. Qual o **valor terminal**?", "Committee case, a US company in dollars: the last year's FCF is **US$ 50k**, WACC **10%** and g **2%**. What is the **terminal value**?")],
         "resposta": num(TV_T, 1, [(625000, 1, "Faltou crescer um ano: 50.000 × 1,02.", "You need to grow one year: 50,000 × 1.02."),
-                                  (500000, 1, "Você dividiu só pelo WACC. Use 10% − 2%.", "You divided by WACC only. Use 10% − 2%.")], casas=0, unidade=("R$", "R$")),
+                                  (500000, 1, "Você dividiu só pelo WACC. Use 10% − 2%.", "You divided by WACC only. Use 10% − 2%.")], casas=0, unidade=("US$", "US$")),
         "pistas": [P("FCF do ano seguinte ÷ (WACC − g).", "Next year's FCF ÷ (WACC − g)."),
                    P("51.000 ÷ 8%.", "51,000 ÷ 8%."),
-                   P("Exemplo resolvido: 51.000 ÷ 0,08 = R$ 637.500.", "Worked example: 51,000 ÷ 0.08 = R$ 637,500.")],
+                   P("Exemplo resolvido: 51.000 ÷ 0,08 = US$ 637.500.", "Worked example: 51,000 ÷ 0.08 = US$ 637,500.")],
         "regra": P("A mesma fórmula serve em qualquer mercado; WACC e g é que mudam com a moeda e o país.", "The same formula works in any market; WACC and g change with the currency and country."),
     },
     "revisao": [{"quem": "fox", "pergunta": P("Num DCF típico, o valor terminal costuma ser…", "In a typical DCF, the terminal value is usually…"),

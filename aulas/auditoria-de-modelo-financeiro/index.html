@@ -100,7 +100,7 @@
     <section aria-labelledby="t-ideia">
       <h2 id="t-ideia">A ideia</h2>
       <p>Auditar um modelo é procurar o que <strong>não deveria estar ali</strong>: números digitados no meio de fórmulas, fórmulas que mudam no meio de uma linha, links para arquivos esquecidos, checagens desligadas, premissas sem fonte.</p>
-      <p>Um truque antigo: quando dois totais diferem por um valor <strong>divisível por 9</strong>, é comum que dois dígitos tenham sido <strong>trocados de lugar</strong> na digitação (por exemplo, 52.000 digitado como 25.000).</p>
+      <p>Um truque antigo: quando dois totais diferem por um valor <strong>divisível por 9</strong>, é comum que dois dígitos tenham sido <strong>trocados de lugar</strong> na digitação (25.000 digitado como 52.000) ou que haja <strong>um zero a mais ou a menos</strong> (3.000 digitado como 30.000).</p>
     </section>
 
     <section aria-labelledby="t-termos">
@@ -117,7 +117,7 @@
       <p>O total da DRE dá <strong>R$ 27.000</strong> a mais que o do relatório do banco.</p>
       <ol>
         <li>27.000 ÷ 9 = 3.000: a diferença é divisível por 9.</li>
-        <li>Suspeita: dígitos trocados. Procure, por exemplo, 52.000 digitado como 25.000 ou 41.000 como 14.000.</li>
+        <li>Suspeita: dígitos trocados ou um zero a mais. O total está a mais, então procure um número digitado maior: 25.000 como 52.000, 14.000 como 41.000 ou 3.000 como 30.000.</li>
         <li>Achou? Corrija na fonte e veja a checagem zerar.</li>
       </ol>
       <p class="conclusao">Auditoria é método: checagens, rastreio e hipóteses, não sorte.</p>
@@ -125,12 +125,12 @@
 
     <section class="diario" aria-labelledby="t-diario">
       <h2 id="t-diario">Para levar no caderno</h2>
-      <p class="regra">Auditar: premissas com fonte e data, fórmulas iguais ao longo da linha, nada de número digitado dentro de fórmula, nada de link externo, checagens vivas. Diferença divisível por 9 → dígitos trocados.</p>
+      <p class="regra">Auditar: premissas com fonte e data, fórmulas iguais ao longo da linha, nada de número digitado dentro de fórmula, nada de link externo, checagens vivas. Diferença divisível por 9 → dígitos trocados ou um zero a mais ou a menos.</p>
       <ul>
         <li>Primeira passada da auditoria: premissas com fonte, fórmulas consistentes nas linhas, nenhum link externo, checagens vivas e zeradas.</li>
         <li>Número de premissa nunca vai digitado dentro de fórmula. Ele mora numa célula de entrada, e a fórmula aponta para ela.</li>
         <li>Depois de corrigir, confira: a checagem zerou e o número mudou na direção esperada?</li>
-        <li>Diferença divisível por 9 sugere transposição de dígitos. Diferença igual a um lançamento sugere item duplicado ou esquecido.</li>
+        <li>Diferença divisível por 9 sugere dígitos trocados ou um zero a mais ou a menos. Diferença igual a um lançamento sugere item duplicado ou esquecido.</li>
       </ul>
     </section>
 
@@ -145,8 +145,8 @@
       <div>
         <p>Learn to audit a financial model: numbers typed inside formulas, checks, source tracing and the trick of a difference divisible by 9.</p>
         <p>Auditing a model is looking for what <strong>shouldn&#x27;t be there</strong>: numbers typed inside formulas, formulas that change halfway along a row, links to forgotten files, switched-off checks, assumptions without a source.</p>
-        <p>An old trick: when two totals differ by an amount <strong>divisible by 9</strong>, it&#x27;s common that two digits were <strong>swapped</strong> when typing (for example, 52,000 typed as 25,000).</p>
-        <p class="regra">Auditing: sourced, dated assumptions, consistent formulas along the row, no numbers typed inside formulas, no external links, live checks. Difference divisible by 9 → swapped digits.</p>
+        <p>An old trick: when two totals differ by an amount <strong>divisible by 9</strong>, it&#x27;s common that two digits were <strong>swapped</strong> when typing (25,000 typed as 52,000) or that there&#x27;s <strong>one zero too many or too few</strong> (3,000 typed as 30,000).</p>
+        <p class="regra">Auditing: sourced, dated assumptions, consistent formulas along the row, no numbers typed inside formulas, no external links, live checks. Difference divisible by 9 → swapped digits or one zero too many or too few.</p>
         <p><a href="../../?lang=en#/licao/o-auditor-de-modelos">Practise it in the game</a></p>
       </div>
     </details>

@@ -74,17 +74,17 @@
   ],
   "exemplo": {
    "contexto": {
-    "pt": "O FCF do último ano projetado é **R$ 50 mil**. WACC de **12%** e g de **2%**.",
-    "en": "The last projected year's FCF is **R$ 50k**. WACC **12%** and g **2%**."
+    "pt": "Numa empresa americana, com tudo em dólares, o FCF do último ano projetado é **US$ 50 mil**. WACC de **12%** e g de **2%**.",
+    "en": "For a US company, with everything in dollars, the last projected year's FCF is **US$ 50k**. WACC **12%** and g **2%**."
    },
    "passos": [
     {
-     "pt": "FCF do ano seguinte = 50.000 × 1,02 = **R$ 51.000**.",
-     "en": "Next year's FCF = 50,000 × 1.02 = **R$ 51,000**."
+     "pt": "FCF do ano seguinte = 50.000 × 1,02 = **US$ 51.000**.",
+     "en": "Next year's FCF = 50,000 × 1.02 = **US$ 51,000**."
     },
     {
-     "pt": "TV = 51.000 ÷ (12% − 2%) = **R$ 510.000**, no fim do horizonte.",
-     "en": "TV = 51,000 ÷ (12% − 2%) = **R$ 510,000**, at the end of the horizon."
+     "pt": "TV = 51.000 ÷ (12% − 2%) = **US$ 510.000**, no fim do horizonte.",
+     "en": "TV = 51,000 ÷ (12% − 2%) = **US$ 510,000**, at the end of the horizon."
     },
     {
      "pt": "Esse valor ainda precisa ser trazido a hoje, como o fluxo do último ano.",
@@ -92,8 +92,8 @@
     }
    ],
    "conclusao": {
-    "pt": "Com g de 3% em vez de 2%, o TV iria a 51.500 ÷ 9% ≈ R$ 572 mil: 12% a mais por um ponto de crescimento.",
-    "en": "With g at 3% instead of 2%, TV would go to 51,500 ÷ 9% ≈ R$ 572k: 12% more for one point of growth."
+    "pt": "Com g de 3% em vez de 2%, o TV iria a 51.500 ÷ 9% ≈ US$ 572 mil: 12% a mais por um ponto de crescimento.",
+    "en": "With g at 3% instead of 2%, TV would go to 51,500 ÷ 9% ≈ US$ 572k: 12% more for one point of growth."
    }
   },
   "confira": {
@@ -143,30 +143,30 @@
    "quem": "fox",
    "pergunta": [
     {
-     "pt": "A Rota Fresca tem FCF de **R$ 100 mil** no ano 5. Com WACC de **11%** e g de **3%**, qual o **valor terminal** no fim do ano 5?",
-     "en": "Rota Fresca has **R$ 100k** FCF in year 5. With **11%** WACC and **3%** g, what is the **terminal value** at the end of year 5?"
+     "pt": "A Rota Fresca tem FCF de **R$ 100 mil** no ano 5. Em reais nominais, com WACC de **15%** e g de **5%**, qual o **valor terminal** no fim do ano 5?",
+     "en": "Rota Fresca has **R$ 100k** FCF in year 5. In nominal reais, with **15%** WACC and **5%** g, what is the **terminal value** at the end of year 5?"
     }
    ],
    "resposta": {
     "tipo": "numero",
-    "valor": 1287500.0,
+    "valor": 1050000.0,
     "tol": 1,
     "casas": 0,
     "erros": [
      {
-      "valor": 1250000,
+      "valor": 1000000,
       "tol": 1,
       "fb": {
-       "pt": "Faltou crescer o fluxo um ano: use o FCF do ano 6 (100.000 × 1,03).",
-       "en": "You need to grow the flow one year: use year-6 FCF (100,000 × 1.03)."
+       "pt": "Faltou crescer o fluxo um ano: use o FCF do ano 6 (100.000 × 1,05).",
+       "en": "You need to grow the flow one year: use year-6 FCF (100,000 × 1.05)."
       }
      },
      {
-      "valor": 909090.91,
+      "valor": 666666.67,
       "tol": 1,
       "fb": {
-       "pt": "Você dividiu só pelo WACC. Tire o crescimento: 11% − 3%.",
-       "en": "You divided by WACC only. Subtract growth: 11% − 3%."
+       "pt": "Você dividiu só pelo WACC. Tire o crescimento: 15% − 5%.",
+       "en": "You divided by WACC only. Subtract growth: 15% − 5%."
       }
      }
     ],
@@ -181,12 +181,12 @@
      "en": "TV uses the flow for the year after the horizon."
     },
     {
-     "pt": "FCF₆ = 100.000 × 1,03; divida por (11% − 3%).",
-     "en": "FCF₆ = 100,000 × 1.03; divide by (11% − 3%)."
+     "pt": "FCF₆ = 100.000 × 1,05; divida por (15% − 5%).",
+     "en": "FCF₆ = 100,000 × 1.05; divide by (15% − 5%)."
     },
     {
-     "pt": "Exemplo resolvido: 103.000 ÷ 0,08 = R$ 1.287.500.",
-     "en": "Worked example: 103,000 ÷ 0.08 = R$ 1,287,500."
+     "pt": "Exemplo resolvido: 105.000 ÷ 0,10 = R$ 1.050.000.",
+     "en": "Worked example: 105,000 ÷ 0.10 = R$ 1,050,000."
     }
    ],
    "regra": {
@@ -204,8 +204,8 @@
    ],
    "previsao": {
     "pergunta": {
-     "pt": "Com WACC de 11% e g de 3%, quanto do EV vem do valor terminal?",
-     "en": "With 11% WACC and 3% g, how much of EV comes from the terminal value?"
+     "pt": "Com WACC de 15% e g de 5%, quanto do EV vem do valor terminal?",
+     "en": "With 15% WACC and 5% g, how much of EV comes from the terminal value?"
     },
     "opcoes": [
      {
@@ -217,14 +217,14 @@
       "en": "About 45%"
      },
      {
-      "pt": "Uns 70%",
-      "en": "About 70%"
+      "pt": "Uns 65%",
+      "en": "About 65%"
      }
     ],
     "certa": 2,
     "explica": {
-     "pt": "O terminal de uns R$ 1,4 milhão, trazido a hoje, vale perto de R$ 840 mil num EV de R$ 1,19 milhão: uns 70%. O “detalhe” é quase tudo.",
-     "en": "The terminal of about R$ 1.4 million, brought to today, is worth nearly R$ 840k in an EV of R$ 1.19 million: about 70%. The “detail” is almost everything."
+     "pt": "O terminal de uns R$ 1,16 milhão, trazido a hoje, vale perto de R$ 574 mil num EV de R$ 892 mil: uns 64%. O “detalhe” é quase dois terços do valor.",
+     "en": "The terminal of about R$ 1.16 million, brought to today, is worth nearly R$ 574k in an EV of R$ 892k: about 64%. The “detail” is almost two thirds of the value."
     }
    },
    "bancada": {
@@ -235,9 +235,9 @@
      90000,
      100000,
      105000,
-     1526250
+     1265000
     ],
-    "taxa": 11,
+    "taxa": 15,
     "taxaMax": 20,
     "passo": 0.5,
     "periodo": {
@@ -252,12 +252,12 @@
    },
    "resposta": {
     "tipo": "numero",
-    "valor": 70.44119,
+    "valor": 64.352601,
     "tol": 0.5,
     "casas": 1,
     "erros": [
      {
-      "valor": 118.697501,
+      "valor": 129.436067,
       "tol": 1,
       "fb": {
        "pt": "Você usou o terminal sem descontar. Traga-o a hoje, como o fluxo do ano 5.",
@@ -270,8 +270,8 @@
      "en": "% of EV"
     },
     "pergunta": {
-     "pt": "Que **porcentagem do EV** vem do valor terminal? (Terminal no ano 5 = 110.000 × 1,03 ÷ 8% ≈ R$ 1.416.250.)",
-     "en": "What **percentage of EV** comes from the terminal value? (Terminal in year 5 = 110,000 × 1.03 ÷ 8% ≈ R$ 1,416,250.)"
+     "pt": "Que **porcentagem do EV** vem do valor terminal? (Terminal no ano 5 = 110.000 × 1,05 ÷ 10% = R$ 1.155.000.)",
+     "en": "What **percentage of EV** comes from the terminal value? (Terminal in year 5 = 110,000 × 1.05 ÷ 10% = R$ 1,155,000.)"
     }
    },
    "pistas": [
@@ -280,12 +280,12 @@
      "en": "In the workbench table, year 5's present value has the year's flow and the terminal together."
     },
     {
-     "pt": "Valor presente do terminal = 1.416.250 ÷ 1,11⁵. Divida pelo VPL total (o EV).",
-     "en": "Terminal present value = 1,416,250 ÷ 1.11⁵. Divide by the total NPV (the EV)."
+     "pt": "Valor presente do terminal = 1.155.000 ÷ 1,15⁵. Divida pelo VPL total (o EV).",
+     "en": "Terminal present value = 1,155,000 ÷ 1.15⁵. Divide by the total NPV (the EV)."
     },
     {
-     "pt": "Exemplo resolvido: 1.416.250 ÷ 1,685 ≈ 840.500; ÷ EV de ≈ 1.193.000 ≈ 70,4%.",
-     "en": "Worked example: 1,416,250 ÷ 1.685 ≈ 840,500; ÷ EV of ≈ 1,193,000 ≈ 70.4%."
+     "pt": "Exemplo resolvido: 1.155.000 ÷ 2,0114 ≈ 574.200; ÷ EV de ≈ 892.300 ≈ 64,4%.",
+     "en": "Worked example: 1,155,000 ÷ 2.0114 ≈ 574,200; ÷ EV of ≈ 892,300 ≈ 64.4%."
     }
    ],
    "regra": {
@@ -297,8 +297,8 @@
    "quem": "vera",
    "pergunta": [
     {
-     "pt": "O Tino gostou e pôs **g de 12%**, igual ao crescimento dos primeiros anos, com WACC de **11%**. O que acontece?",
-     "en": "Tino liked it and set **g at 12%**, matching the early years' growth, with an **11%** WACC. What happens?"
+     "pt": "O Tino gostou e pôs **g de 16%**, maior até que o crescimento dos primeiros anos, com WACC de **15%**. O que acontece?",
+     "en": "Tino liked it and set **g at 16%**, even higher than the early years' growth, with a **15%** WACC. What happens?"
     }
    ],
    "resposta": {
@@ -349,8 +349,8 @@
      "en": "A company growing faster than the economy forever would end up bigger than the economy."
     },
     {
-     "pt": "Exemplo resolvido: 11% − 12% = −1%: o TV dá negativo. Use um g de longo prazo, como 2% a 4% em termos nominais, conforme o caso.",
-     "en": "Worked example: 11% − 12% = −1%: TV turns negative. Use a long-run g, such as 2% to 4% in nominal terms, depending on the case."
+     "pt": "Exemplo resolvido: 15% − 16% = −1%: o TV dá negativo. Use um g de longo prazo. Em reais nominais, algo perto da inflação de longo prazo mais um crescimento real modesto (aqui, 5%); 2% a 4% costuma servir para fluxos em dólar.",
+     "en": "Worked example: 15% − 16% = −1%: TV turns negative. Use a long-run g. In nominal reais, something near long-run inflation plus modest real growth (here, 5%); 2% to 4% usually suits dollar flows."
     }
    ],
    "regra": {
@@ -363,8 +363,8 @@
   "quem": "comite",
   "pergunta": [
    {
-    "pt": "Caso do comitê: o FCF do último ano é **R$ 50 mil**, WACC de **10%** e g de **2%**. Qual o **valor terminal**?",
-    "en": "Committee case: the last year's FCF is **R$ 50k**, WACC **10%** and g **2%**. What is the **terminal value**?"
+    "pt": "Caso do comitê, uma empresa americana em dólares: o FCF do último ano é **US$ 50 mil**, WACC de **10%** e g de **2%**. Qual o **valor terminal**?",
+    "en": "Committee case, a US company in dollars: the last year's FCF is **US$ 50k**, WACC **10%** and g **2%**. What is the **terminal value**?"
    }
   ],
   "resposta": {
@@ -391,8 +391,8 @@
     }
    ],
    "unidade": {
-    "pt": "R$",
-    "en": "R$"
+    "pt": "US$",
+    "en": "US$"
    }
   },
   "pistas": [
@@ -405,8 +405,8 @@
     "en": "51,000 ÷ 8%."
    },
    {
-    "pt": "Exemplo resolvido: 51.000 ÷ 0,08 = R$ 637.500.",
-    "en": "Worked example: 51,000 ÷ 0.08 = R$ 637,500."
+    "pt": "Exemplo resolvido: 51.000 ÷ 0,08 = US$ 637.500.",
+    "en": "Worked example: 51,000 ÷ 0.08 = US$ 637,500."
    }
   ],
   "regra": {
