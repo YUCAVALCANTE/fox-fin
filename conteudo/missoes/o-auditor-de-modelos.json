@@ -28,8 +28,8 @@
     "en": "Auditing a model is looking for what **shouldn't be there**: numbers typed inside formulas, formulas that change halfway along a row, links to forgotten files, switched-off checks, assumptions without a source."
    },
    {
-    "pt": "Um truque antigo: quando dois totais diferem por um valor **divisível por 9**, é comum que dois dígitos tenham sido **trocados de lugar** na digitação (por exemplo, 52.000 digitado como 25.000).",
-    "en": "An old trick: when two totals differ by an amount **divisible by 9**, it's common that two digits were **swapped** when typing (for example, 52,000 typed as 25,000)."
+    "pt": "Um truque antigo: quando dois totais diferem por um valor **divisível por 9**, é comum que dois dígitos tenham sido **trocados de lugar** na digitação (25.000 digitado como 52.000) ou que haja **um zero a mais ou a menos** (3.000 digitado como 30.000).",
+    "en": "An old trick: when two totals differ by an amount **divisible by 9**, it's common that two digits were **swapped** when typing (25,000 typed as 52,000) or that there's **one zero too many or too few** (3,000 typed as 30,000)."
    }
   ],
   "termos": [
@@ -79,8 +79,8 @@
      "en": "27,000 ÷ 9 = 3,000: the difference is divisible by 9."
     },
     {
-     "pt": "Suspeita: dígitos trocados. Procure, por exemplo, 52.000 digitado como 25.000 ou 41.000 como 14.000.",
-     "en": "Suspicion: swapped digits. Look, for example, for 52,000 typed as 25,000 or 41,000 as 14,000."
+     "pt": "Suspeita: dígitos trocados ou um zero a mais. O total está a mais, então procure um número digitado maior: 25.000 como 52.000, 14.000 como 41.000 ou 3.000 como 30.000.",
+     "en": "Suspicion: swapped digits or an extra zero. The total is too high, so look for a number typed too big: 25,000 as 52,000, 14,000 as 41,000 or 3,000 as 30,000."
     },
     {
      "pt": "Achou? Corrija na fonte e veja a checagem zerar.",
@@ -437,8 +437,8 @@
      },
      "ok": true,
      "fb": {
-      "pt": "Isso. 27.000 ÷ 9 = 3.000. Procure números como 52.000 e 25.000, ou 41.000 e 14.000.",
-      "en": "Right. 27,000 ÷ 9 = 3,000. Look for numbers like 52,000 and 25,000, or 41,000 and 14,000."
+      "pt": "Isso. 27.000 ÷ 9 = 3.000. O modelo está a mais: procure 25.000 digitado como 52.000, ou 14.000 como 41.000. Um zero a mais (3.000 como 30.000) dá a mesma diferença.",
+      "en": "Right. 27,000 ÷ 9 = 3,000. The model is too high: look for 25,000 typed as 52,000, or 14,000 as 41,000. An extra zero (3,000 as 30,000) gives the same difference."
      }
     },
     {
@@ -471,8 +471,8 @@
     "en": "Is 27,000 divisible by any special number?"
    },
    {
-    "pt": "Trocar dois dígitos sempre gera uma diferença múltipla de 9.",
-    "en": "Swapping two digits always creates a difference that's a multiple of 9."
+    "pt": "Trocar dois dígitos sempre gera uma diferença múltipla de 9; um zero a mais ou a menos também.",
+    "en": "Swapping two digits always creates a difference that's a multiple of 9; so does one zero too many or too few."
    },
    {
     "pt": "Exemplo resolvido: 52.000 − 25.000 = 27.000 = 9 × 3.000.",
@@ -480,8 +480,8 @@
    }
   ],
   "regra": {
-   "pt": "Diferença divisível por 9 sugere transposição de dígitos. Diferença igual a um lançamento sugere item duplicado ou esquecido.",
-   "en": "A difference divisible by 9 suggests digit transposition. A difference equal to one entry suggests a duplicated or missing item."
+   "pt": "Diferença divisível por 9 sugere dígitos trocados ou um zero a mais ou a menos. Diferença igual a um lançamento sugere item duplicado ou esquecido.",
+   "en": "A difference divisible by 9 suggests swapped digits or one zero too many or too few. A difference equal to one entry suggests a duplicated or missing item."
   }
  },
  "revisao": [
@@ -521,7 +521,7 @@
   }
  ],
  "diario": {
-  "pt": "Auditar: premissas com fonte e data, fórmulas iguais ao longo da linha, nada de número digitado dentro de fórmula, nada de link externo, checagens vivas. Diferença divisível por 9 → dígitos trocados.",
-  "en": "Auditing: sourced, dated assumptions, consistent formulas along the row, no numbers typed inside formulas, no external links, live checks. Difference divisible by 9 → swapped digits."
+  "pt": "Auditar: premissas com fonte e data, fórmulas iguais ao longo da linha, nada de número digitado dentro de fórmula, nada de link externo, checagens vivas. Diferença divisível por 9 → dígitos trocados ou um zero a mais ou a menos.",
+  "en": "Auditing: sourced, dated assumptions, consistent formulas along the row, no numbers typed inside formulas, no external links, live checks. Difference divisible by 9 → swapped digits or one zero too many or too few."
  }
 }

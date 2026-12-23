@@ -250,7 +250,7 @@ giro_mensal = {
     "revisao": [{"quem": "vera", "pergunta": P("Fornecedores a pagar caíram R$ 8 mil no mês. No caixa operacional, isso entra como…", "Payables fell R$ 8k in the month. In operating cash, that goes in as…"),
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("−R$ 8 mil: a empresa pagou mais do que comprou a prazo", "−R$ 8k: the company paid more than it bought on credit", True, "Isso: passivo que cai consome caixa.", "Right: a liability that falls consumes cash."),
-                     op("+R$ 8 milR$ 8 mil: a empresa ficou com uma dívida menor, e isso é bom para o caixa", "+R$ 8kR$ 8k: the company ended up with less debt, and that's good for cash", False, "Passivo que cai é dinheiro que saiu para pagar.", "A falling liability is money that went out to pay.")]}}],
+                     op("+R$ 8 mil: a empresa ficou com uma dívida menor, e isso é bom para o caixa", "+R$ 8k: the company ended up with less debt, and that's good for cash", False, "Passivo que cai é dinheiro que saiu para pagar.", "A falling liability is money that went out to pay.")]}}],
     "diario": P("Caixa operacional = lucro + depreciação − aumento do capital de giro. Ativo de giro que sobe tira caixa; passivo de giro que sobe dá caixa (e o contrário quando caem). O caixa sente a variação, não o saldo.",
                 "Operating cash = profit + depreciation − increase in working capital. A working-capital asset that rises takes cash; a liability that rises gives cash (and the reverse when they fall). Cash feels the change, not the balance."),
 }
@@ -450,8 +450,8 @@ calendario = {
                       "linhas": [["1", 50000, 30000, 220000], ["2", 40000, 34000, 226000]]},
             "previsao": {"pergunta": P("A checagem mostra **−9.000**. O que você suspeita?", "The check shows **−9,000**. What do you suspect?"),
                          "opcoes": [P("CAPEX do ano 2 digitado a menos", "Year-2 CAPEX typed too low"), P("Depreciação do ano 2 com dígitos trocados", "Year-2 depreciation with swapped digits"), P("Saldo inicial errado", "Wrong opening balance")], "certa": 1,
-                         "explica": P("9.000 é 43.000 − 34.000: os dígitos 3 e 4 trocaram de lugar. Diferenças múltiplas de 9 costumam ser dígitos invertidos.",
-                                      "9,000 is 43,000 − 34,000: the digits 3 and 4 swapped places. Gaps that are multiples of 9 often mean transposed digits.")},
+                         "explica": P("9.000 é 43.000 − 34.000: os dígitos 3 e 4 trocaram de lugar. Diferenças múltiplas de 9 costumam ser dígitos trocados ou um zero a mais ou a menos.",
+                                      "9,000 is 43,000 − 34,000: the digits 3 and 4 swapped places. Gaps that are multiples of 9 often mean swapped digits or one zero too many or too few.")},
             "bancada": {"tipo": "planilha", "titulo": P("Calendário de ativos da Rota Fresca", "Rota Fresca's asset schedule"),
                         "instrucao": P("Compare com o relatório e corrija a entrada errada até a checagem dar zero.", "Compare with the report and fix the wrong input until the check shows zero."),
                         "celulas": [cel("B2", "Saldo inicial do ano 1", "Year 1 opening balance", 200000), cel("B3", "CAPEX do ano 1", "Year 1 CAPEX", 50000),
@@ -466,7 +466,7 @@ calendario = {
                        P("Diferença de 9.000 com dígitos 3 e 4: procure 34.000 escrito ao contrário.", "A 9,000 gap with digits 3 and 4: look for 34,000 written backwards."),
                        P("Exemplo resolvido: a depreciação do ano 2 está 43.000 e devia ser 34.000. Corrija B7.", "Worked example: year-2 depreciation is 43,000 and should be 34,000. Fix B7.")],
             "concluir": P("Com 34.000, o saldo final do ano 2 é R$ 226.000, igual ao balanço.", "With 34,000, the year-2 closing balance is R$ 226,000, matching the balance sheet."),
-            "regra": P("O calendário de ativos tem checagem contra o balanço. Diferença múltipla de 9 é pista de dígitos trocados.", "The asset schedule has a check against the balance sheet. A gap that's a multiple of 9 hints at swapped digits."),
+            "regra": P("O calendário de ativos tem checagem contra o balanço. Diferença múltipla de 9 é pista de dígitos trocados ou de um zero a mais ou a menos.", "The asset schedule has a check against the balance sheet. A gap that's a multiple of 9 hints at swapped digits or one zero too many or too few."),
         },
         {
             "quem": "fox",

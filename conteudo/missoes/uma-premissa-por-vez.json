@@ -198,8 +198,8 @@
    "quem": "tino",
    "pergunta": [
     {
-     "pt": "Fiz a sensibilidade das quatro premissas da Praça, ±10% cada (na taxa, ±1,2 ponto). Qual delas manda mais?",
-     "en": "I ran sensitivity on the food court's four assumptions, ±10% each (on the rate, ±1.2 points). Which one matters most?"
+     "pt": "Fiz a sensibilidade das quatro premissas da Praça, ±10% em três delas (na taxa, ±1,2 ponto). No prazo, que o contrato conta em anos inteiros, usei ±1 ano. Qual delas manda mais?",
+     "en": "I ran sensitivity on the food court's four assumptions, ±10% on three of them (on the rate, ±1.2 points). For the term, which the contract counts in whole years, I used ±1 year. Which one matters most?"
     }
    ],
    "dados": {
@@ -213,12 +213,12 @@
       "en": "assumption"
      },
      {
-      "pt": "VPL com −10%",
-      "en": "NPV at −10%"
+      "pt": "VPL no valor menor",
+      "en": "NPV at the lower value"
      },
      {
-      "pt": "VPL com +10%",
-      "en": "NPV at +10%"
+      "pt": "VPL no valor maior",
+      "en": "NPV at the higher value"
      },
      {
       "pt": "largura da barra",
@@ -228,8 +228,8 @@
     "linhas": [
      [
       {
-       "pt": "fluxo anual",
-       "en": "annual flow"
+       "pt": "fluxo anual (±10%)",
+       "en": "annual flow (±10%)"
       },
       -26639,
       34108,
@@ -237,8 +237,8 @@
      ],
      [
       {
-       "pt": "investimento",
-       "en": "investment"
+       "pt": "investimento (±10%)",
+       "en": "investment (±10%)"
       },
       33735,
       -26265,
@@ -285,8 +285,8 @@
     ],
     "certa": 2,
     "explica": {
-     "pt": "O prazo de 3 ou 5 anos tira ou põe um ano inteiro de fluxo: a barra dele (≈ R$ 120 mil) é a maior. Logo depois vem o fluxo anual (≈ R$ 61 mil).",
-     "en": "A 3- or 5-year term removes or adds a whole year of flow: its bar (≈ R$ 120k) is the largest. Right after comes the annual flow (≈ R$ 61k)."
+     "pt": "O prazo de 3 ou 5 anos tira ou põe um ano inteiro de fluxo: a barra dele (≈ R$ 120 mil) é a maior. Logo depois vem o fluxo anual (≈ R$ 61 mil). Mas repare no tamanho do choque: 1 ano em 4 é 25%, não 10%. Com ±10% no prazo (3,6 a 4,4 anos), a barra teria uns R$ 48 mil e ficaria atrás do fluxo e do investimento.",
+     "en": "A 3- or 5-year term removes or adds a whole year of flow: its bar (≈ R$ 120k) is the largest. Right after comes the annual flow (≈ R$ 61k). But look at the size of the shock: 1 year in 4 is 25%, not 10%. With ±10% on the term (3.6 to 4.4 years), its bar would be about R$ 48k, behind the flow and the investment."
     }
    },
    "resposta": {
@@ -341,13 +341,13 @@
      "en": "Rank from largest to smallest."
     },
     {
-     "pt": "Exemplo resolvido: prazo ≈ 120 mil, fluxo ≈ 61 mil, investimento 60 mil, taxa ≈ 15 mil. Prazo e fluxo no topo.",
-     "en": "Worked example: term ≈ 120k, flow ≈ 61k, investment 60k, rate ≈ 15k. Term and flow on top."
+     "pt": "Exemplo resolvido: prazo ≈ 120 mil, fluxo ≈ 61 mil, investimento 60 mil, taxa ≈ 15 mil. Com estas faixas, prazo e fluxo no topo.",
+     "en": "Worked example: term ≈ 120k, flow ≈ 61k, investment 60k, rate ≈ 15k. With these ranges, term and flow on top."
     }
    ],
    "regra": {
-    "pt": "O tornado ordena as premissas pelo impacto. As do topo pedem as melhores fontes e entram na conversa com o comitê.",
-    "en": "The tornado ranks assumptions by impact. Those on top need the best sources and go into the committee discussion."
+    "pt": "O tornado ordena as premissas pelo impacto. As do topo pedem as melhores fontes e entram na conversa com o comitê. Escreva a faixa de cada barra: choques de tamanhos diferentes não se comparam direto.",
+    "en": "The tornado ranks assumptions by impact. Those on top need the best sources and go into the committee discussion. Write down each bar's range: shocks of different sizes don't compare directly."
    }
   },
   {

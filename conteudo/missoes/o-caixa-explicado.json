@@ -30,6 +30,10 @@
    {
     "pt": "A soma dos três é a **variação do caixa** do período. Um negócio saudável gera caixa na operação; se ele vive de financiamento, a pergunta é até quando.",
     "en": "The sum of the three is the period's **change in cash**. A healthy business generates cash from operations; if it lives off financing, the question is for how long."
+   },
+   {
+    "pt": "**O que muda em 2027:** com o IFRS 18 (no Brasil, CPC 51), obrigatório para exercícios iniciados a partir de 1º de janeiro de 2027, o método indireto parte do **lucro operacional**. Em empresas não financeiras, juros pagos vão para financiamento; juros e dividendos recebidos, para investimento. Aqui usamos a forma comum até 2026, que parte do lucro do ano.",
+    "en": "**What changes in 2027:** under IFRS 18 (CPC 51 in Brazil), mandatory for financial years starting on or after 1 January 2027, the indirect method starts from **operating profit**. In non-financial companies, interest paid goes to financing; interest and dividends received go to investing. Here we use the common form up to 2026, which starts from the year's profit."
    }
   ],
   "termos": [
@@ -515,8 +519,8 @@
      },
      {
       "texto": {
-       "pt": "O lucro do período: se a DRE mostra R$ 30 mil, tudo isso pode ser distribuído aos sócios",
-       "en": "Profit for the period: if the income statement shows R$ 30k, it can all be paid out"
+       "pt": "O lucro do período: se a DRE mostra R$ 50 mil, tudo isso pode ser distribuído aos sócios",
+       "en": "Profit for the period: if the income statement shows R$ 50k, it can all be paid out"
       },
       "ok": false,
       "fb": {
@@ -552,8 +556,8 @@
     }
    ],
    "regra": {
-    "pt": "Variação do caixa = operacional + investimento + financiamento. Dividendos dependem do caixa disponível, não do lucro.",
-    "en": "Change in cash = operating + investing + financing. Dividends depend on available cash, not profit."
+    "pt": "Variação do caixa = operacional + investimento + financiamento. Dividendos dependem do caixa disponível, não do lucro. No Brasil, desde janeiro de 2026, se a empresa paga mais de R$ 50 mil de dividendos no mês à mesma pessoa física, retém 10% de imposto sobre o total pago (Lei 15.270/2025; há exceções, como lucros até 2025 com distribuição aprovada até 31/12/2025).",
+    "en": "Change in cash = operating + investing + financing. Dividends depend on available cash, not profit. In Brazil, since January 2026, a company paying the same individual more than R$ 50k of dividends in a month withholds 10% tax on the total paid (Law 15,270/2025; there are exceptions, such as profits up to 2025 whose distribution was approved by 31 Dec 2025)."
    }
   }
  ],
