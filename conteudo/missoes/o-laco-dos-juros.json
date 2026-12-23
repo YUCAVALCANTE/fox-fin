@@ -232,8 +232,8 @@
      },
      {
       "texto": {
-       "pt": "Em B3: a taxa deveria ser 0,12",
-       "en": "In B3: the rate should be 0.12"
+       "pt": "Em B3: a taxa deveria ser 0,12, e com 0,01 o Excel não consegue terminar a conta",
+       "en": "In B3: the rate should be 0.12, and with 0.01 Excel can't finish the calculation"
       },
       "ok": false,
       "fb": {
@@ -341,8 +341,8 @@
      },
      {
       "texto": {
-       "pt": "Ligar e esquecer",
-       "en": "Turn it on and forget it"
+       "pt": "Ligar e esquecer: o iterativo existe para isso, sempre chega ao valor certo e ainda poupa o trabalho de procurar onde os laços começam",
+       "en": "Turn it on and forget it: that's what iterative mode is for, it always reaches the right value and saves you hunting for where loops begin"
       },
       "ok": false,
       "fb": {
@@ -465,8 +465,8 @@
      },
      {
       "texto": {
-       "pt": "Sim",
-       "en": "Yes"
+       "pt": "Sim: juros sempre criam um laço no modelo",
+       "en": "Yes: interest always creates a loop in the model"
       },
       "ok": false,
       "fb": {

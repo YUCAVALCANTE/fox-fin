@@ -491,8 +491,8 @@
      },
      {
       "texto": {
-       "pt": "Precisa ser somado sempre",
-       "en": "Must always be added"
+       "pt": "Precisa ser somado sempre, qualquer que seja a base",
+       "en": "Must always be added on top, whatever the base rate is"
       },
       "ok": false,
       "fb": {

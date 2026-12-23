@@ -388,8 +388,8 @@
     },
     {
      "texto": {
-      "pt": "A: a TIR é maior",
-      "en": "A: the IRR is higher"
+      "pt": "A: a TIR é maior, e a TIR mostra quantos reais cada projeto cria para a empresa",
+      "en": "A: the IRR is higher, and the IRR shows how many reais each project creates for the company"
      },
      "ok": false,
      "fb": {

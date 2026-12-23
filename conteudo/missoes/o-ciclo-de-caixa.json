@@ -149,8 +149,8 @@
     },
     {
      "texto": {
-      "pt": "Aumenta",
-      "en": "Rises"
+      "pt": "Aumenta: a dívida com os fornecedores fica no caixa por mais tempo",
+      "en": "Rises: the debt to suppliers weighs on cash for longer"
      },
      "ok": false,
      "fb": {
@@ -402,8 +402,8 @@
      },
      {
       "texto": {
-       "pt": "Atrasar os pagamentos sem avisar",
-       "en": "Pay late without telling anyone"
+       "pt": "Atrasar os pagamentos sem avisar: em 39 dias quase ninguém vai cobrar de verdade",
+       "en": "Pay late without telling anyone: within 39 days hardly any supplier will complain"
       },
       "ok": false,
       "fb": {
@@ -566,8 +566,8 @@
      },
      {
       "texto": {
-       "pt": "O lucro está errado",
-       "en": "Profit is wrong"
+       "pt": "O lucro está errado: vendas maiores sempre trazem mais caixa",
+       "en": "Profit is wrong: higher sales always bring in more cash right away"
       },
       "ok": false,
       "fb": {

@@ -108,7 +108,7 @@ competencia = {
             "resposta": {"tipo": "escolha", "pergunta": P("Com 30% a prazo o caixa para de cair. E o lucro de março, o que aconteceu com ele?", "With 30% on credit cash stops falling. And March profit, what happened to it?"), "opcoes": [
                 op("Continuou R$ 15 mil: o prazo muda quando o dinheiro chega, não o resultado", "It stayed at R$ 15k: credit terms change when the money arrives, not the result", True,
                    "Isso. Competência e caixa contam o mesmo mês de jeitos diferentes. Ninguém pegou dinheiro: ele está nas contas a receber.", "Right. Accrual and cash tell the same month in different ways. Nobody took money: it's in receivables."),
-                op("Subiu, porque entrou mais dinheiro", "It rose, because more money came in", False, "Entrou mais dinheiro, mas as vendas e os custos de março são os mesmos.", "More money came in, but March's sales and costs are the same."),
+                op("Subiu para uns R$ 20 mil, porque entrou mais dinheiro no caixa durante o mês", "It rose to about R$ 20k, because more money came into the bank during the month", False, "Entrou mais dinheiro, mas as vendas e os custos de março são os mesmos.", "More money came in, but March's sales and costs are the same."),
                 op("Caiu, porque vender a prazo é prejuízo", "It fell, because selling on credit is a loss", False, "Vender a prazo adia o dinheiro; o lucro não muda.", "Selling on credit delays the money; profit doesn't change.")]},
             "pistas": [P("Recebido em março = vendas × (1 − parte a prazo).", "Received in March = sales × (1 − credit share)."),
                        P("O caixa zera quando o recebido de março iguala os R$ 35 mil de custos.", "Cash breaks even when March receipts equal the R$ 35k of costs."),
@@ -140,7 +140,7 @@ competencia = {
     "revisao": [{"quem": "fox", "pergunta": P("Uma empresa teve lucro em todos os meses do ano, mas o caixa terminou menor que no começo. Isso é possível?", "A company made a profit every month of the year, but cash ended lower than it started. Is that possible?"),
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("Sim: vendas a prazo, estoque e compras de ativos consomem caixa sem passar pela DRE", "Yes: credit sales, inventory and asset purchases consume cash without going through the income statement", True, "Isso: lucro e caixa andam em ritmos diferentes.", "Right: profit and cash move at different paces."),
-                     op("Não: se tem lucro, o caixa sobe", "No: if there's profit, cash goes up", False, "Lucro é competência; o caixa depende de quando o dinheiro entra e sai.", "Profit is accrual; cash depends on when money comes in and goes out.")]}}],
+                     op("Não: se tem lucro, o caixa sobe no mesmo valor; quando isso não acontece, a DRE está errada", "No: if there's profit, cash goes up by the same amount; when it doesn't, the income statement is wrong", False, "Lucro é competência; o caixa depende de quando o dinheiro entra e sai.", "Profit is accrual; cash depends on when money comes in and goes out.")]}}],
     "diario": P("A DRE segue a competência: o fato conta no mês em que acontece. O caixa só se mexe quando o dinheiro passa. Venda a prazo vira contas a receber; dinheiro adiantado vira receita antecipada. Comprar ativo e pagar principal de dívida não são despesa. Lucro não é caixa.",
                 "The income statement follows accrual: the event counts in the month it happens. Cash only moves when money changes hands. A credit sale becomes receivables; money paid in advance becomes deferred revenue. Buying assets and repaying principal aren't expenses. Profit is not cash."),
 }
@@ -281,7 +281,7 @@ balanco = {
     "revisao": [{"quem": "vera", "pergunta": P("A empresa comprou R$ 10.000 de equipamento à vista. O lucro do mês cai R$ 10.000?", "The company bought R$ 10,000 of equipment upfront. Does the month's profit fall R$ 10,000?"),
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("Não: o equipamento vira ativo e vai para a DRE aos poucos, pela depreciação", "No: the equipment becomes an asset and reaches the income statement little by little, through depreciation", True, "Isso: o caixa cai 10.000 agora; o lucro sente aos poucos.", "Right: cash falls 10,000 now; profit feels it gradually."),
-                     op("Sim, todo gasto é despesa", "Yes, every outlay is an expense", False, "Comprar um bem durável troca caixa por ativo. A despesa vem com o uso.", "Buying a durable asset swaps cash for an asset. The expense comes with use.")]}}],
+                     op("Sim: todo gasto é despesa no mês em que o dinheiro sai, qualquer que seja a compra", "Yes: every outlay is an expense in the month the money leaves, whatever is being bought and for how long", False, "Comprar um bem durável troca caixa por ativo. A despesa vem com o uso.", "Buying a durable asset swaps cash for an asset. The expense comes with use.")]}}],
     "diario": P("Ativo = passivo + patrimônio líquido, sempre; no modelo, uma checagem que dá zero. A diferença costuma apontar o erro. Caixa final = inicial + lucro − aumento de recebíveis e estoque − investimentos ± financiamentos. DRE é filme do resultado, balanço é foto, DFC é filme do dinheiro.",
                 "Assets = liabilities + equity, always; in the model, a check that comes to zero. The gap often points to the mistake. Closing cash = opening + profit − increase in receivables and inventory − investments ± financing. Income statement is the film of the result, balance sheet the snapshot, cash flow statement the film of the money."),
 }
@@ -376,7 +376,7 @@ volume_preco = {
                 op("Ela dá o mesmo peso aos dois produtos, mas se vendem quantidades diferentes de cada um", "It gives both products the same weight, but different quantities of each are sold", True,
                    "Isso: o preço médio depende do mix. Mudar o mix muda a receita, mesmo com os mesmos preços.", "Right: the average price depends on the mix. Changing the mix changes revenue, even with the same prices."),
                 op("Porque devia usar o preço mais alto", "Because it should use the highest price", False, "Usar só o lanche ignora as sobremesas vendidas.", "Using only the meal ignores the desserts sold."),
-                op("Não erra: média é média", "It's not wrong: an average is an average", False, "Com 70% de lanches, a receita real é 17% maior que a do Tino.", "With 70% meals, real revenue is 17% higher than Tino's.")]},
+                op("Não erra: média é média, e a diferença que apareceu vem do arredondamento dos preços", "It's not wrong: an average is an average, and the gap you saw comes from rounding the prices", False, "Com 70% de lanches, a receita real é 17% maior que a do Tino.", "With 70% meals, real revenue is 17% higher than Tino's.")]},
             "pistas": [P("Preço médio = preço do lanche × parte de lanches + preço da sobremesa × o resto.", "Average price = meal price × meal share + dessert price × the rest."),
                        P("Cada ponto a mais de lanches soma 18 × 1% = R$ 0,18 ao preço médio.", "Each extra point of meals adds 18 × 1% = R$ 0.18 to the average price."),
                        P("Exemplo resolvido: com 78% de lanches, 30 × 0,78 + 12 × 0,22 = R$ 26,04. Digite 78.", "Worked example: with 78% meals, 30 × 0.78 + 12 × 0.22 = R$ 26.04. Type 78.")],
@@ -408,7 +408,7 @@ volume_preco = {
     "revisao": [{"quem": "tino", "pergunta": P("Os preços não mudaram, mas a receita caiu: as pessoas passaram a pedir mais sobremesa e menos lanche. Faz sentido?", "Prices didn't change, but revenue fell: people started ordering more dessert and fewer meals. Does that make sense?"),
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("Sim: o mix mudou para o produto mais barato e o preço médio caiu", "Yes: the mix shifted to the cheaper product and the average price fell", True, "Isso: o mix é um motor da receita.", "Right: the mix is a revenue driver."),
-                     op("Não: sem mudar preço, a receita não muda", "No: without changing prices, revenue doesn't change", False, "Com o mesmo número de pedidos, um mix mais barato reduz o preço médio.", "With the same number of orders, a cheaper mix lowers the average price.")]}}],
+                     op("Não: sem mudar preço, a receita não muda; o sistema deve ter perdido vendas", "No: without changing prices, revenue doesn't change; the system must have lost some sales", False, "Com o mesmo número de pedidos, um mix mais barato reduz o preço médio.", "With the same number of orders, a cheaper mix lowers the average price.")]}}],
     "diario": P("Receita = volume × conversão × tíquete, cada motor numa entrada com fonte. Preço médio é ponderado pelo mix. Mês = média anual × índice de sazonalidade (índices somam 12). Preço e volume se multiplicam: (1 + Δp) × (1 + Δv) − 1.",
                 "Revenue = volume × conversion × ticket, each driver in an input with a source. The average price is weighted by the mix. Month = annual average × seasonality index (indices add to 12). Price and volume multiply: (1 + Δp) × (1 + Δv) − 1."),
 }
@@ -536,7 +536,7 @@ churn = {
     "revisao": [{"quem": "fox", "pergunta": P("Churn de 4% ao mês. Para estimar o churn anual, o Tino fez 4% × 12 = 48%. O que você diz?", "4% monthly churn. To estimate annual churn, Tino did 4% × 12 = 48%. What do you say?"),
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("Exagera: o churn se compõe, 1 − 0,96¹² ≈ 38,7%", "It overstates: churn compounds, 1 − 0.96¹² ≈ 38.7%", True, "Isso: cada mês perde 4% de uma base menor.", "Right: each month loses 4% of a smaller base."),
-                     op("Está certo", "It's right", False, "× 12 trata a base como se não diminuísse.", "× 12 treats the base as if it didn't shrink.")]}}],
+                     op("Está certo: 4% vezes 12 meses dá 48%, e a conta é essa mesma", "It's right: 4% times 12 months is 48%, and that's how it works", False, "× 12 trata a base como se não diminuísse.", "× 12 treats the base as if it didn't shrink.")]}}],
     "diario": P("Base nova = base × (1 − churn) + novos. Para a base ficar estável, novos = base × churn. Churn se compõe: perda em n meses = 1 − (1 − churn)ⁿ, nunca × n. Receita recorrente = base × mensalidade, com cancelamentos, ampliações e novos separados.",
                 "New base = base × (1 − churn) + new. For a stable base, new = base × churn. Churn compounds: loss over n months = 1 − (1 − churn)ⁿ, never × n. Recurring revenue = base × fee, with cancellations, upgrades and new customers kept apart."),
 }
@@ -638,7 +638,7 @@ custos = {
             "resposta": {"tipo": "escolha", "pergunta": P("São uns 9.641 lanches, 20,5% a mais. O que você diz ao Tino?", "That's about 9,641 meals, 20.5% more. What do you tell Tino?"), "opcoes": [
                 op("O desconto só compensa se o volume subir uns 20%: é preciso justificar essa premissa antes de baixar o preço", "The discount only pays if volume rises about 20%: that assumption needs justifying before cutting the price", True,
                    "Isso. Um desconto pequeno no preço vira um corte grande na margem, e a premissa de volume tem que aguentar isso.", "Right. A small price discount becomes a big margin cut, and the volume assumption has to carry that."),
-                op("Pode baixar: 10% de desconto pede 10% de volume", "Go ahead: a 10% discount needs 10% more volume", False, "Com 8.800 lanches o lucro cai para uns R$ 4.900.", "With 8,800 meals profit drops to about R$ 4,900."),
+                op("Pode baixar: 10% de desconto pede só 10% a mais de volume, e isso qualquer promoção consegue", "Go ahead: a 10% discount only needs 10% more volume, and any promotion can manage that", False, "Com 8.800 lanches o lucro cai para uns R$ 4.900.", "With 8,800 meals profit drops to about R$ 4,900."),
                 op("Desconto sempre aumenta o lucro, porque vende mais", "Discounts always raise profit, because you sell more", False, "Só se o volume extra cobrir a margem perdida em todos os lanches.", "Only if the extra volume covers the margin lost on every meal.")]},
             "pistas": [P("Com R$ 27, quanto sobra de cada lanche? 27 − 12 − 3% de 27.", "At R$ 27, how much is left from each meal? 27 − 12 − 3% of 27."),
                        P("Lanches necessários = (fixos + lucro desejado) ÷ margem por lanche.", "Meals needed = (fixed costs + target profit) ÷ margin per meal."),
@@ -766,7 +766,7 @@ equilibrio = {
                 op("40%: os fixos já estavam pagos, então os 400 doces extras são margem pura", "40%: fixed costs were already paid, so the 400 extra sweets are pure margin", True,
                    "Isso é alavancagem operacional. Ela também funciona ao contrário: vendas −10% derrubam o lucro 40%.", "That's operating leverage. It also works in reverse: sales −10% knock profit down 40%."),
                 op("10%, igual às vendas", "10%, same as sales", False, "O lucro subiu R$ 4.800 sobre R$ 12.000: 40%.", "Profit rose R$ 4,800 on R$ 12,000: 40%."),
-                op("Subiu porque o preço aumentou", "It rose because the price went up", False, "O preço continuou R$ 20. Só o volume mudou.", "The price stayed at R$ 20. Only volume changed.")]},
+                op("40%, porque o preço de cada doce aumentou junto com o volume vendido no período", "40%, because the price of each sweet went up along with the volume sold", False, "O preço continuou R$ 20. Só o volume mudou.", "The price stayed at R$ 20. Only volume changed.")]},
             "pistas": [P("Doces necessários = (fixos + lucro desejado) ÷ margem por doce.", "Sweets needed = (fixed costs + target profit) ÷ margin per sweet."),
                        P("(36.000 + 12.000) ÷ 12 = ?", "(36,000 + 12,000) ÷ 12 = ?"),
                        P("Exemplo resolvido: 48.000 ÷ 12 = 4.000 doces. Digite 4000.", "Worked example: 48,000 ÷ 12 = 4,000 sweets. Type 4000.")],

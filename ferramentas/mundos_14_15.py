@@ -126,7 +126,7 @@ capm = {
     "revisao": [{"quem": "fox", "pergunta": P("Com taxa livre de risco de um título brasileiro em reais, o risco país…", "With a risk-free rate from a Brazilian bond in reais, country risk…"),
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("Já está dentro da base: não se soma de novo", "Is already inside the base: don't add it again", True, "Isso: somar duplicaria o risco.", "Right: adding it would double the risk."),
-                     op("Precisa ser somado sempre", "Must always be added", False, "Só quando a base é de outro país.", "Only when the base is from another country.")]}}],
+                     op("Precisa ser somado sempre, qualquer que seja a base", "Must always be added on top, whatever the base rate is", False, "Só quando a base é de outro país.", "Only when the base is from another country.")]}}],
     "diario": P("CAPM: Ke = taxa livre de risco + beta × prêmio de mercado. Risco país só se soma a uma base de outro país; com base local, já está dentro. Taxa e fluxo na mesma moeda e na mesma base. Cada degrau com fonte e data.",
                 "CAPM: Ke = risk-free rate + beta × market premium. Country risk is only added to a foreign base; with a local base, it's already inside. Rate and flow in the same currency and basis. Each step with a source and a date."),
 }
@@ -164,7 +164,7 @@ wacc_m = {
         "confira": {
             "pergunta": P("O WACC desconta qual fluxo?", "Which flow does WACC discount?"),
             "opcoes": [op("O fluxo livre da empresa, antes dos juros", "Free cash flow to the firm, before interest", True, "Isso: os juros já estão na taxa.", "Right: interest is already in the rate."),
-                       op("O fluxo depois de pagar juros e dívida", "The flow after paying interest and debt", False, "Esse é o fluxo do acionista, descontado pelo Ke.", "That's the equity flow, discounted at Ke."),
+                       op("O fluxo que sobra para os sócios depois de pagar juros e dívida", "The flow left for the partners after paying interest and debt", False, "Esse é o fluxo do acionista, descontado pelo Ke.", "That's the equity flow, discounted at Ke."),
                        op("O lucro da DRE", "Income-statement profit", False, "Lucro não é caixa.", "Profit is not cash.")],
         },
     },
@@ -198,7 +198,7 @@ wacc_m = {
             "resposta": {"tipo": "escolha", "pergunta": P("A dívida quase igualou o equity para cortar meio ponto do WACC. O que você diz ao Tino?", "Debt almost matched equity to cut half a point off WACC. What do you tell Tino?"), "opcoes": [
                 op("Com mais dívida, Ke e Kd deveriam subir; o modelo precisa refletir o risco novo, e os covenants também limitam", "With more debt, Ke and Kd should rise; the model must reflect the new risk, and covenants also limit it", True,
                    "Isso. O WACC não é um botão: mudar a estrutura muda o custo de cada parte.", "Right. WACC isn't a button: changing the structure changes each part's cost."),
-                op("Ótimo: quanto mais dívida, melhor", "Great: the more debt, the better", False, "Até o banco cobrar mais, o covenant estourar e o sócio exigir mais retorno.", "Until the bank charges more, the covenant breaks and the owners demand more return."),
+                op("Ótimo: quanto mais dívida, melhor, porque ela custa menos que o equity e o Ke fica parado do mesmo jeito", "Great: the more debt, the better, because it costs less than equity and Ke stays the same all along", False, "Até o banco cobrar mais, o covenant estourar e o sócio exigir mais retorno.", "Until the bank charges more, the covenant breaks and the owners demand more return."),
                 op("O WACC não muda com a dívida", "WACC doesn't change with debt", False, "Na fórmula muda, sim; o cuidado é com as premissas que deveriam mudar junto.", "In the formula it does; the care is with the assumptions that should change along with it.")]},
             "pistas": [P("O WACC cai conforme a dívida, mais barata, pesa mais.", "WACC falls as cheaper debt weighs more."),
                        P("Experimente entre 510 mil e 580 mil de dívida.", "Try between 510k and 580k of debt."),
@@ -212,7 +212,7 @@ wacc_m = {
                 op("Três: juros no fluxo descontado pelo WACC, moeda diferente e nominal contra real", "Three: interest in a flow discounted at WACC, different currency and nominal against real", True,
                    "Isso. O fluxo do WACC é antes dos juros, e taxa e fluxo precisam estar na mesma moeda e na mesma base.", "Right. The WACC flow is before interest, and rate and flow must be in the same currency and basis."),
                 op("Um: só a moeda", "One: just the currency", False, "Também há juros contados duas vezes e mistura de nominal com real.", "There's also interest counted twice and nominal mixed with real."),
-                op("Nenhum: WACC serve para qualquer fluxo", "None: WACC works for any flow", False, "Cada taxa casa com um tipo de fluxo.", "Each rate matches one kind of flow.")]},
+                op("Nenhum: WACC serve para qualquer fluxo, desde que a taxa seja anual e a conta feche", "None: WACC works for any flow, as long as the rate is annual and the calculation adds up", False, "Cada taxa casa com um tipo de fluxo.", "Each rate matches one kind of flow.")]},
             "pistas": [P("O WACC já cobra os juros da dívida. O fluxo deveria tê-los?", "WACC already charges debt interest. Should the flow include it?"),
                        P("Reais com dólar? Nominal com real?", "Reais with dollars? Nominal with real?"),
                        P("Exemplo resolvido: tire os juros do fluxo (FCFF) e use um WACC em reais nominais, ou converta o fluxo para dólar real.", "Worked example: remove interest from the flow (FCFF) and use a WACC in nominal reais, or convert the flow to real dollars.")],
@@ -232,7 +232,7 @@ wacc_m = {
     "revisao": [{"quem": "vera", "pergunta": P("O fluxo descontado pelo WACC deve incluir os juros da dívida?", "Should the flow discounted at WACC include debt interest?"),
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("Não: o WACC já cobra a dívida; o fluxo é antes dos juros", "No: WACC already charges for debt; the flow is before interest", True, "Isso: senão a dívida conta duas vezes.", "Right: otherwise debt counts twice."),
-                     op("Sim, juros são uma saída de caixa", "Yes, interest is a cash outflow", False, "São, mas já estão na taxa.", "It is, but it's already in the rate.")]}}],
+                     op("Sim: juros são uma saída de caixa, então precisam aparecer no fluxo", "Yes: interest is a cash outflow, so it has to appear in the flow", False, "São, mas já estão na taxa.", "It is, but it's already in the rate.")]}}],
     "diario": P("WACC = E/(D+E) × Ke + D/(D+E) × Kd × (1 − t). Desconta o FCFF, antes dos juros. Taxa e fluxo na mesma moeda e base. Mais dívida baixa o WACC na conta, mas sobe Ke e Kd na vida real.",
                 "WACC = E/(D+E) × Ke + D/(D+E) × Kd × (1 − t). It discounts FCFF, before interest. Rate and flow in the same currency and basis. More debt lowers WACC on paper but raises Ke and Kd in real life."),
 }
@@ -317,7 +317,7 @@ dcf = {
             "resposta": {"tipo": "escolha", "opcoes": [
                 op("A fórmula quebra (g acima do WACC); e nenhuma empresa cresce acima da economia para sempre", "The formula breaks (g above WACC); and no company outgrows the economy forever", True,
                    "Isso. O g perpétuo fica perto do crescimento de longo prazo da economia, na mesma moeda e base do fluxo.", "Right. Perpetual g stays near the economy's long-run growth, in the flow's currency and basis."),
-                op("O valor fica muito alto, mas é válido", "The value gets very high, but it's valid", False, "Com g > WACC o denominador é negativo: o valor não tem sentido.", "With g > WACC the denominator is negative: the value is meaningless."),
+                op("O valor fica muito alto, mas é válido: empresas boas crescem acima da economia todos os anos", "The value gets very high, but it's valid: good companies outgrow the economy every single year", False, "Com g > WACC o denominador é negativo: o valor não tem sentido.", "With g > WACC the denominator is negative: the value is meaningless."),
                 op("Nada muda: g não importa", "Nothing changes: g doesn't matter", False, "g é a premissa mais sensível do terminal.", "g is the terminal's most sensitive assumption.")]},
             "pistas": [P("Quanto dá WACC − g?", "What is WACC − g?"),
                        P("Uma empresa que cresce mais que a economia para sempre acabaria maior que a economia.", "A company growing faster than the economy forever would end up bigger than the economy."),
@@ -436,7 +436,7 @@ multiplos = {
         "resposta": {"tipo": "escolha", "opcoes": [
             op("Só como referência: o comparável difere em tamanho, risco, crescimento, moeda e liquidez; é preciso ajustar e conferir com o DCF", "Only as a reference: the comparable differs in size, risk, growth, currency and liquidity; it must be adjusted and checked against the DCF", True,
                "Isso. Múltiplo é segunda opinião, não verdade. O mercado e o país mudam o preço do risco.", "Right. A multiple is a second opinion, not the truth. The market and country change the price of risk."),
-            op("Pode: restaurante é restaurante", "Yes: a restaurant is a restaurant", False, "Um ponto num mercado com outro risco e outro custo de capital não vale o mesmo múltiplo.", "A spot in a market with different risk and cost of capital doesn't get the same multiple."),
+            op("Pode: restaurante é restaurante, e o múltiplo já traz dentro dele o tamanho, o risco e o crescimento de qualquer empresa do setor", "Yes: a restaurant is a restaurant, and the multiple already contains the size, risk and growth of any company in the sector", False, "Um ponto num mercado com outro risco e outro custo de capital não vale o mesmo múltiplo.", "A spot in a market with different risk and cost of capital doesn't get the same multiple."),
             op("Não pode usar múltiplo nunca", "Multiples can never be used", False, "Múltiplos ajudam a checar o DCF, com comparáveis bem escolhidos.", "Multiples help check the DCF, with well-chosen comparables.")]},
         "pistas": [P("O que torna duas empresas comparáveis?", "What makes two companies comparable?"),
                    P("Uma rede grande e listada nos EUA tem o mesmo risco e crescimento de um ponto no Brasil?", "Does a large listed US chain have the same risk and growth as one spot in Brazil?"),

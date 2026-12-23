@@ -119,8 +119,8 @@
     },
     {
      "texto": {
-      "pt": "O fluxo depois de pagar juros e dívida",
-      "en": "The flow after paying interest and debt"
+      "pt": "O fluxo que sobra para os sócios depois de pagar juros e dívida",
+      "en": "The flow left for the partners after paying interest and debt"
      },
      "ok": false,
      "fb": {
@@ -352,8 +352,8 @@
      },
      {
       "texto": {
-       "pt": "Ótimo: quanto mais dívida, melhor",
-       "en": "Great: the more debt, the better"
+       "pt": "Ótimo: quanto mais dívida, melhor, porque ela custa menos que o equity e o Ke fica parado do mesmo jeito",
+       "en": "Great: the more debt, the better, because it costs less than equity and Ke stays the same all along"
       },
       "ok": false,
       "fb": {
@@ -428,8 +428,8 @@
      },
      {
       "texto": {
-       "pt": "Nenhum: WACC serve para qualquer fluxo",
-       "en": "None: WACC works for any flow"
+       "pt": "Nenhum: WACC serve para qualquer fluxo, desde que a taxa seja anual e a conta feche",
+       "en": "None: WACC works for any flow, as long as the rate is annual and the calculation adds up"
       },
       "ok": false,
       "fb": {
@@ -537,8 +537,8 @@
      },
      {
       "texto": {
-       "pt": "Sim, juros são uma saída de caixa",
-       "en": "Yes, interest is a cash outflow"
+       "pt": "Sim: juros são uma saída de caixa, então precisam aparecer no fluxo",
+       "en": "Yes: interest is a cash outflow, so it has to appear in the flow"
       },
       "ok": false,
       "fb": {

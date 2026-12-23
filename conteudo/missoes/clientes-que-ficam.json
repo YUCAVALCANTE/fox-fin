@@ -520,8 +520,8 @@
      },
      {
       "texto": {
-       "pt": "Está certo",
-       "en": "It's right"
+       "pt": "Está certo: 4% vezes 12 meses dá 48%, e a conta é essa mesma",
+       "en": "It's right: 4% times 12 months is 48%, and that's how it works"
       },
       "ok": false,
       "fb": {

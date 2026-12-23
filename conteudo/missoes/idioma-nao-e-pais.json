@@ -324,8 +324,8 @@
      },
      {
       "texto": {
-       "pt": "Sim: a empresa é uma só",
-       "en": "Yes: it's one company"
+       "pt": "Sim: a empresa é uma só, e a taxa mede o risco dela, não o da moeda em que o fluxo está",
+       "en": "Yes: it's one company, and the rate measures its risk, not that of the currency of the flow"
       },
       "ok": false,
       "fb": {

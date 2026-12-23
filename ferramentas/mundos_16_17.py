@@ -86,7 +86,7 @@ cenarios = {
                 op("Que a decisão é frágil: o projeto quase não tem folga, e a recomendação depende de reduzir o investimento ou de provar a demanda", "That the decision is fragile: the project has almost no slack, and the recommendation depends on cutting the investment or proving demand", True,
                    "Isso. Um VPL positivo com folga de 1% é quase um empate; o comitê precisa saber.", "Right. A positive NPV with 1% slack is almost a tie; the committee needs to know."),
                 op("Que está aprovado, porque o VPL base é positivo", "That it's approved, because base NPV is positive", False, "Esconder o ponto de virada tira do comitê a informação mais importante.", "Hiding the tipping point takes away the committee's most important information."),
-                op("Que é só aumentar os pedidos na planilha", "That orders can just be raised in the spreadsheet", False, "A planilha não cria clientes.", "The spreadsheet doesn't create customers.")]},
+                op("Que é só aumentar os pedidos na planilha: com 5% a mais a folga aparece e a recomendação fica bem mais fácil de defender", "That orders can just be raised in the spreadsheet: with 5% more, the slack appears and the recommendation is easier to defend", False, "A planilha não cria clientes.", "The spreadsheet doesn't create customers.")]},
             "pistas": [P("Cada pedido deixa 32 × 5% = R$ 1,60 por ano.", "Each order leaves 32 × 5% = R$ 1.60 a year."),
                        P("O VPL zera quando o fluxo anual × 3,0373 = 300.000.", "NPV hits zero when annual flow × 3.0373 = 300,000."),
                        P("Exemplo resolvido: 300.000 ÷ 3,0373 ÷ 1,60 ≈ 61.733. Com 61.500 pedidos, VPL ≈ −R$ 1.125. Digite 61500.", "Worked example: 300,000 ÷ 3.0373 ÷ 1.60 ≈ 61,733. With 61,500 orders, NPV ≈ −R$ 1,125. Type 61500.")],
@@ -98,7 +98,7 @@ cenarios = {
             "resposta": {"tipo": "escolha", "opcoes": [
                 op("Não é coerente: num cenário ruim, as premissas pioram juntas; o tíquete subindo precisa de uma história que o justifique", "It's not coherent: in a bad scenario, assumptions worsen together; a rising ticket needs a story to justify it", True,
                    "Isso. Cenário é uma história; misturar premissas otimistas no adverso esconde o risco.", "Right. A scenario is a story; mixing upside assumptions into the downside hides the risk."),
-                op("Está ótimo: um compensa o outro", "It's great: one offsets the other", False, "Compensar dentro do adverso deixa ele parecido com o base, e o comitê não vê o risco.", "Offsetting within the downside makes it look like the base, and the committee doesn't see the risk."),
+                op("Está ótimo: um compensa o outro, e é isso que um bom cenário adverso faz: mostra que o projeto aguenta", "It's great: one offsets the other, and that's what a good adverse scenario does: it shows the project holds", False, "Compensar dentro do adverso deixa ele parecido com o base, e o comitê não vê o risco.", "Offsetting within the downside makes it look like the base, and the committee doesn't see the risk."),
                 op("Tanto faz: cenário é chute", "It doesn't matter: scenarios are guesses", False, "Cenários bons são justificados com fontes e histórias.", "Good scenarios are justified with sources and stories.")]},
             "pistas": [P("O que acontece com o tíquete numa recessão?", "What happens to the ticket in a recession?"),
                        P("As premissas de um cenário precisam contar a mesma história.", "A scenario's assumptions have to tell the same story."),
@@ -120,7 +120,7 @@ cenarios = {
     "revisao": [{"quem": "fox", "pergunta": P("O que é um cenário adverso bem feito?", "What is a well-built downside scenario?"),
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("Premissas que pioram juntas, com uma história e uma fonte", "Assumptions that worsen together, with a story and a source", True, "Isso.", "Right."),
-                     op("O base com tudo 50% pior", "The base with everything 50% worse", False, "Isso é um choque extremo sem história.", "That's an extreme shock with no story.")]}}],
+                     op("O base com tudo 50% pior, sem precisar explicar o motivo", "The base with everything 50% worse, with no need to explain why", False, "Isso é um choque extremo sem história.", "That's an extreme shock with no story.")]}}],
     "diario": P("Cenários são histórias coerentes (base, otimista, adverso). O ponto de virada diz quanto uma premissa aguenta antes de o VPL zerar; perto do base = decisão frágil. Valor esperado = Σ chance × VPL; mostre também a perda possível.",
                 "Scenarios are coherent stories (base, upside, downside). The tipping point says how much an assumption can take before NPV hits zero; close to the base = a fragile decision. Expected value = Σ chance × NPV; also show the possible loss."),
 }
@@ -191,7 +191,7 @@ sensibilidade = {
             "resposta": {"tipo": "escolha", "pergunta": P("Com o tornado em mãos, onde o analista deve gastar mais pesquisa?", "With the tornado in hand, where should the analyst spend the most research?"), "opcoes": [
                 op("No prazo do contrato e no fluxo anual: são as barras maiores", "On the contract term and the annual flow: they're the biggest bars", True,
                    "Isso. Confirmar a concessão e a demanda vale mais que discutir décimos da taxa.", "Right. Confirming the concession and demand is worth more than arguing tenths of the rate."),
-                op("Na taxa de desconto, porque é a mais técnica", "On the discount rate, because it's the most technical", False, "Ela importa, mas a barra dela é a menor das quatro.", "It matters, but its bar is the smallest of the four."),
+                op("Na taxa de desconto: é a mais técnica e a que o comitê mais costuma questionar", "On the discount rate: it's the most technical one and the one committees question most", False, "Ela importa, mas a barra dela é a menor das quatro.", "It matters, but its bar is the smallest of the four."),
                 op("Em todas igualmente", "On all of them equally", False, "O tornado existe justamente para priorizar.", "The tornado exists precisely to prioritise.")]},
             "pistas": [P("Compare a coluna “largura da barra”.", "Compare the “bar width” column."),
                        P("Ordene da maior para a menor.", "Rank from largest to smallest."),
@@ -214,7 +214,7 @@ sensibilidade = {
         "resposta": {"tipo": "escolha", "opcoes": [
             op("Não: isso é um choque combinado; sensibilidade isola uma premissa por vez para saber qual pesa mais", "No: that's a combined shock; sensitivity isolates one assumption at a time to know which weighs most", True,
                "Isso. O choque combinado pode ser útil como estresse, mas não diz onde está o risco.", "Right. A combined shock can be useful as a stress test, but it doesn't say where the risk is."),
-            op("Sim: é mais conservador", "Yes: it's more conservative", False, "Conservador, talvez; mas não mostra qual premissa causa o efeito.", "Conservative, maybe; but it doesn't show which assumption causes the effect."),
+            op("Sim: é mais conservador, e assim uma só conta já mostra o pior caso e também a premissa que pesa mais", "Yes: it's more conservative, and a single calculation shows both the worst case and which assumption weighs most", False, "Conservador, talvez; mas não mostra qual premissa causa o efeito.", "Conservative, maybe; but it doesn't show which assumption causes the effect."),
             op("Sim, se for 20%", "Yes, if it's 20%", False, "O tamanho do choque não é o problema; o problema é mexer em tudo junto.", "The shock's size isn't the problem; moving everything at once is.")]},
         "pistas": [P("Se tudo muda junto, dá para saber qual premissa causou o quê?", "If everything changes together, can you tell which assumption caused what?"),
                    P("Sensibilidade: uma por vez. Cenário ou estresse: várias juntas.", "Sensitivity: one at a time. Scenario or stress: several together."),
@@ -309,7 +309,7 @@ monte_carlo = {
                 op("Aumentar a folga: negociar um investimento menor, um contrato mais longo ou comprovar a demanda antes de investir", "Increase the slack: negotiate a smaller investment, a longer contract or prove demand before investing", True,
                    "Isso. Risco se reduz mudando o projeto ou o que se sabe sobre ele, não a planilha.", "Right. Risk is reduced by changing the project or what's known about it, not the spreadsheet."),
                 op("Diminuir o desvio na bancada", "Lower the deviation on the workbench", False, "Diminuir o desvio sem novas informações é fingir que a incerteza sumiu.", "Lowering the deviation without new information is pretending the uncertainty vanished."),
-                op("Usar uma taxa de desconto menor", "Use a lower discount rate", False, "A taxa vem do custo de capital, não do desejo de aprovar.", "The rate comes from the cost of capital, not the wish to approve.")]},
+                op("Usar uma taxa de desconto menor, que aumenta o VPL de todos os futuros de uma vez e afasta o zero", "Use a lower discount rate, which raises the NPV of every future at once and moves them away from zero", False, "A taxa vem do custo de capital, não do desejo de aprovar.", "The rate comes from the cost of capital, not the wish to approve.")]},
             "pistas": [P("O que faz o VPL base ficar mais longe do zero?", "What moves base NPV further from zero?"),
                        P("E o que diminui a incerteza de verdade, e não só na planilha?", "And what reduces uncertainty for real, not just in the spreadsheet?"),
                        P("Exemplo resolvido: um investimento de R$ 270 mil daria VPL base de uns R$ 34 mil, e a chance de perda cairia muito.", "Worked example: a R$ 270k investment would give a base NPV of about R$ 34k, and the chance of loss would fall a lot.")],
@@ -330,7 +330,7 @@ monte_carlo = {
     "revisao": [{"quem": "fox", "pergunta": P("Rodar mais simulações de Monte Carlo reduz o risco do projeto?", "Does running more Monte Carlo simulations reduce the project's risk?"),
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("Não: só deixa a estimativa da distribuição mais precisa", "No: it only makes the distribution estimate more precise", True, "Isso.", "Right."),
-                     op("Sim", "Yes", False, "O risco é do projeto, não da simulação.", "The risk belongs to the project, not the simulation.")]}}],
+                     op("Sim: com mais sorteios, os resultados ruins vão sendo compensados", "Yes: with more draws, the bad results are gradually offset by good ones", False, "O risco é do projeto, não da simulação.", "The risk belongs to the project, not the simulation.")]}}],
     "diario": P("Premissa incerta é uma distribuição. Valor esperado = Σ probabilidade × resultado; chance de perda = soma das probabilidades negativas. Monte Carlo sorteia muitos cenários e mostra a média, a chance de VPL negativo e os piores casos. Risco cai com folga e informação, não com otimismo.",
                 "An uncertain assumption is a distribution. Expected value = Σ probability × outcome; chance of loss = sum of negative probabilities. Monte Carlo draws many scenarios and shows the mean, the chance of negative NPV and the worst cases. Risk falls with slack and information, not optimism."),
 }
@@ -407,7 +407,7 @@ estresse = {
             "resposta": {"tipo": "escolha", "pergunta": P("O ponto de quebra é uma queda de uns 37%. Como apresentar isso ao banco?", "The breaking point is a drop of about 37%. How do you present it to the bank?"), "opcoes": [
                 op("Comparar com quedas plausíveis (uma crise forte, uma obra no shopping) e mostrar a reserva ou o corte de custos que aumenta a folga", "Compare with plausible drops (a severe crisis, works at the mall) and show the reserve or cost cuts that widen the slack", True,
                    "Isso. O ponto de quebra só vira argumento quando comparado com choques que podem acontecer.", "Right. The breaking point only becomes an argument when compared with shocks that can happen."),
-                op("Dizer que a receita nunca cai tanto", "Say revenue never falls that much", False, "Afirmar sem fonte é exatamente o que o estresse quer evitar.", "Asserting without a source is exactly what stress testing aims to avoid."),
+                op("Dizer que a receita nunca cai tanto: nos últimos meses ela só subiu, e o banco também pode olhar o histórico de vendas", "Say revenue never falls that much: in recent months it has only gone up, and the bank can look at the sales history too", False, "Afirmar sem fonte é exatamente o que o estresse quer evitar.", "Asserting without a source is exactly what stress testing aims to avoid."),
                 op("Mostrar só o cenário base", "Show only the base scenario", False, "O banco pediu o estresse para ver além do base.", "The bank asked for stress to see beyond the base.")]},
             "pistas": [P("O caixa depois de 6 meses = caixa inicial + 6 × resultado mensal.", "Cash after 6 months = opening cash + 6 × monthly result."),
                        P("Para o caixa ficar perto de zero, o resultado mensal fica perto de −20 mil: 200.000 × (1 − queda) × 0,4 ≈ 50.000.", "For cash to be near zero, the monthly result is near −20k: 200,000 × (1 − drop) × 0.4 ≈ 50,000."),
@@ -432,7 +432,7 @@ estresse = {
             op("Monte Carlo mostra a distribuição do que é provável; o estresse testa um choque severo e plausível para ver se a empresa sobrevive", "Monte Carlo shows the distribution of what's likely; stress tests a severe, plausible shock to see whether the company survives", True,
                "Isso. Um responde “qual a chance?”, o outro “e se acontecer o pior plausível?”. O memorando usa os dois.", "Right. One answers “what's the chance?”, the other “what if the plausible worst happens?”. The memo uses both."),
             op("São a mesma coisa", "They're the same thing", False, "Um olha probabilidades; o outro, sobrevivência num caso extremo.", "One looks at probabilities; the other, survival in an extreme case."),
-            op("O estresse é mais preciso", "Stress testing is more precise", False, "Não se trata de precisão: as perguntas são diferentes.", "It's not about precision: the questions are different.")]},
+            op("O estresse é mais preciso: ele calcula a chance exata de cada queda, enquanto o Monte Carlo só sorteia números ao acaso", "Stress testing is more precise: it works out the exact chance of each drop, while Monte Carlo only draws numbers at random", False, "Não se trata de precisão: as perguntas são diferentes.", "It's not about precision: the questions are different.")]},
         "pistas": [P("Qual dos dois sorteia muitos cenários?", "Which of the two draws many scenarios?"),
                    P("Qual escolhe um caso ruim de propósito?", "Which picks a bad case on purpose?"),
                    P("Exemplo resolvido: Monte Carlo = chance de perda; estresse = o caixa aguenta o pior plausível?", "Worked example: Monte Carlo = chance of loss; stress = can cash withstand the plausible worst?")],

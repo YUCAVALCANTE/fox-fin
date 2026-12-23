@@ -309,8 +309,8 @@
      },
      {
       "texto": {
-       "pt": "Na taxa de desconto, porque é a mais técnica",
-       "en": "On the discount rate, because it's the most technical"
+       "pt": "Na taxa de desconto: é a mais técnica e a que o comitê mais costuma questionar",
+       "en": "On the discount rate: it's the most technical one and the one committees question most"
       },
       "ok": false,
       "fb": {
@@ -422,8 +422,8 @@
     },
     {
      "texto": {
-      "pt": "Sim: é mais conservador",
-      "en": "Yes: it's more conservative"
+      "pt": "Sim: é mais conservador, e assim uma só conta já mostra o pior caso e também a premissa que pesa mais",
+      "en": "Yes: it's more conservative, and a single calculation shows both the worst case and which assumption weighs most"
      },
      "ok": false,
      "fb": {

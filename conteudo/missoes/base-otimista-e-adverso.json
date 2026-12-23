@@ -354,8 +354,8 @@
      },
      {
       "texto": {
-       "pt": "Que é só aumentar os pedidos na planilha",
-       "en": "That orders can just be raised in the spreadsheet"
+       "pt": "Que é só aumentar os pedidos na planilha: com 5% a mais a folga aparece e a recomendação fica bem mais fácil de defender",
+       "en": "That orders can just be raised in the spreadsheet: with 5% more, the slack appears and the recommendation is easier to defend"
       },
       "ok": false,
       "fb": {
@@ -408,8 +408,8 @@
      },
      {
       "texto": {
-       "pt": "Está ótimo: um compensa o outro",
-       "en": "It's great: one offsets the other"
+       "pt": "Está ótimo: um compensa o outro, e é isso que um bom cenário adverso faz: mostra que o projeto aguenta",
+       "en": "It's great: one offsets the other, and that's what a good adverse scenario does: it shows the project holds"
       },
       "ok": false,
       "fb": {
@@ -528,8 +528,8 @@
      },
      {
       "texto": {
-       "pt": "O base com tudo 50% pior",
-       "en": "The base with everything 50% worse"
+       "pt": "O base com tudo 50% pior, sem precisar explicar o motivo",
+       "en": "The base with everything 50% worse, with no need to explain why"
       },
       "ok": false,
       "fb": {

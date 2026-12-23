@@ -341,8 +341,8 @@
      },
      {
       "texto": {
-       "pt": "Dizer que a receita nunca cai tanto",
-       "en": "Say revenue never falls that much"
+       "pt": "Dizer que a receita nunca cai tanto: nos últimos meses ela só subiu, e o banco também pode olhar o histórico de vendas",
+       "en": "Say revenue never falls that much: in recent months it has only gone up, and the bank can look at the sales history too"
       },
       "ok": false,
       "fb": {
@@ -473,8 +473,8 @@
     },
     {
      "texto": {
-      "pt": "O estresse é mais preciso",
-      "en": "Stress testing is more precise"
+      "pt": "O estresse é mais preciso: ele calcula a chance exata de cada queda, enquanto o Monte Carlo só sorteia números ao acaso",
+      "en": "Stress testing is more precise: it works out the exact chance of each drop, while Monte Carlo only draws numbers at random"
      },
      "ok": false,
      "fb": {

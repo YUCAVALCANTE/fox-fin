@@ -475,8 +475,8 @@
     },
     {
      "texto": {
-      "pt": "Se o lucro foi inventado",
-      "en": "Whether the profit was made up"
+      "pt": "Se o lucro foi inventado: quando a DRE está certa, caixa e lucro andam sempre juntos no mês",
+      "en": "Whether the profit was made up: when the income statement is right, cash and profit always move together"
      },
      "ok": false,
      "fb": {
@@ -539,8 +539,8 @@
      },
      {
       "texto": {
-       "pt": "+R$ 8 mil",
-       "en": "+R$ 8k"
+       "pt": "+R$ 8 milR$ 8 mil: a empresa ficou com uma dívida menor, e isso é bom para o caixa",
+       "en": "+R$ 8kR$ 8k: the company ended up with less debt, and that's good for cash"
       },
       "ok": false,
       "fb": {

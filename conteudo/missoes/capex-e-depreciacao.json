@@ -366,8 +366,8 @@
      },
      {
       "texto": {
-       "pt": "Só o caixa: depreciação é invenção contábil",
-       "en": "Only cash: depreciation is an accounting invention"
+       "pt": "Só o caixa: depreciação é invenção contábil e não corresponde a nada",
+       "en": "Only cash: depreciation is an accounting invention that means nothing real"
       },
       "ok": false,
       "fb": {
@@ -596,8 +596,8 @@
      },
      {
       "texto": {
-       "pt": "Sim, todo mês",
-       "en": "Yes, every month"
+       "pt": "Sim: todo mês sai do banco a parcela da depreciação, até o forno ser pago",
+       "en": "Yes: every month the depreciation instalment leaves the bank, until the oven is paid"
       },
       "ok": false,
       "fb": {

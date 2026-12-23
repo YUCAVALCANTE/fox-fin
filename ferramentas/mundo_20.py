@@ -123,7 +123,7 @@ o_modelo = {
     "revisao": [{"quem": "fox", "pergunta": P("Para comparar VPLs de dois países, você…", "To compare NPVs from two countries, you…"),
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("Desconta cada um na própria moeda e converte o VPL pelo câmbio de hoje", "Discount each in its own currency and convert the NPV at today's rate", True, "Isso.", "Right."),
-                     op("Desconta os dois com a mesma taxa", "Discount both at the same rate", False, "Moeda do fluxo e da taxa precisam casar.", "Flow and rate currencies must match.")]}}],
+                     op("Desconta os dois com a mesma taxa, para a comparação dos VPLs ser justa", "Discount both at the same rate, so that the comparison of NPVs is a fair one", False, "Moeda do fluxo e da taxa precisam casar.", "Flow and rate currencies must match.")]}}],
     "diario": P("Projeto final, parte 1: premissas de mercado com fonte e data-base; TIR e VPL de São Paulo em reais; VPL de Miami em dólares a 9%, convertido pelo câmbio de hoje. Memorando: número, data-base, limite, sem promessa.",
                 "Final project, part 1: market assumptions with source and base date; São Paulo IRR and NPV in reais; Miami NPV in dollars at 9%, converted at today's rate. Memo: number, base date, limit, no promises."),
 }
@@ -159,7 +159,7 @@ o_comite = {
         "confira": {
             "pergunta": P("Qual destas é uma condição verificável?", "Which of these is a verifiable condition?"),
             "opcoes": [op("Abrir o segundo quiosque só se o primeiro vender 9 mil pedidos por mês por três meses", "Open the second kiosk only if the first sells 9,000 orders a month for three months", True, "Isso: dá para medir e decidir.", "Right: it can be measured and decided."),
-                       op("Torcer para a demanda ir bem", "Hope demand goes well", False, "Torcer não é condição.", "Hoping isn't a condition."),
+                       op("Seguir com os dois quiosques e torcer para a demanda ir bem nos primeiros três meses", "Go ahead with both kiosks and hope demand goes well over the first three months", False, "Torcer não é condição.", "Hoping isn't a condition."),
                        op("Ficar atento ao mercado", "Keep an eye on the market", False, "Vago demais para alguém conferir.", "Too vague for anyone to check.")],
         },
     },
@@ -170,7 +170,7 @@ o_comite = {
             "resposta": {"tipo": "escolha", "opcoes": [
                 op("Recomendação e pergunta de decisão → números principais → premissas que mais pesam → riscos e limites", "Recommendation and decision question → main numbers → heaviest assumptions → risks and limits", True,
                    "Isso: o comitê sabe logo o que se pede e por quê.", "Right: the committee knows straight away what is asked and why."),
-                op("Todas as abas da planilha, na ordem em que foram feitas", "Every spreadsheet tab, in the order they were made", False, "O memorando resume; a planilha vai como anexo.", "The memo summarises; the spreadsheet goes as an appendix."),
+                op("Todas as abas da planilha, na ordem em que foram feitas, para o comitê acompanhar cada conta até o resultado", "Every spreadsheet tab, in the order they were made, so the committee can follow each sum to the result", False, "O memorando resume; a planilha vai como anexo.", "The memo summarises; the spreadsheet goes as an appendix."),
                 op("Riscos primeiro, recomendação no fim, como suspense", "Risks first, recommendation at the end, as suspense", False, "Suspense é bom em filme, não em comitê.", "Suspense is good in films, not in committees.")]},
             "pistas": [P("O que o comitê precisa saber na primeira linha?", "What does the committee need to know in the first line?"),
                        P("Depois da recomendação, o que a sustenta e o que a ameaça.", "After the recommendation, what supports it and what threatens it."),
@@ -215,7 +215,7 @@ o_comite = {
     "revisao": [{"quem": "vera", "pergunta": P("Uma boa recomendação ao comitê tem…", "A good committee recommendation has…"),
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("Decisão, condições verificáveis e limites", "A decision, verifiable conditions and limits", True, "Isso.", "Right."),
-                     op("Uma promessa de retorno", "A promise of return", False, "Nada de promessa.", "No promises.")]}}],
+                     op("Uma promessa de retorno, para os sócios ficarem tranquilos", "A promise of return, so that the partners feel at ease", False, "Nada de promessa.", "No promises.")]}}],
     "diario": P("Projeto final, parte 2: memorando começa pela recomendação; objeções de premissa, risco e mercado se respondem com números, limites e folgas. Recomendação = decisão + condições verificáveis + limites, sem promessa e sem conselho de investimento.",
                 "Final project, part 2: the memo starts with the recommendation; objections on assumptions, risk and market are answered with numbers, limits and slack. Recommendation = decision + verifiable conditions + limits, no promises and no investment advice."),
 }
