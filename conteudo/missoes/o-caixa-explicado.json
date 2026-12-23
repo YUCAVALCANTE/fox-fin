@@ -515,8 +515,8 @@
      },
      {
       "texto": {
-       "pt": "O lucro: pode distribuir tudo",
-       "en": "Profit: all of it can be paid out"
+       "pt": "O lucro do período: se a DRE mostra R$ 30 mil, tudo isso pode ser distribuído aos sócios",
+       "en": "Profit for the period: if the income statement shows R$ 30k, it can all be paid out"
       },
       "ok": false,
       "fb": {
@@ -581,8 +581,8 @@
     },
     {
      "texto": {
-      "pt": "Está ótimo: o caixa está subindo",
-      "en": "It's great: cash is rising"
+      "pt": "Está ótimo: o caixa está subindo, e não importa de onde vem o dinheiro, desde que o saldo final seja maior",
+      "en": "It's great: cash is rising, and it doesn't matter where the money comes from, as long as the closing balance is higher"
      },
      "ok": false,
      "fb": {

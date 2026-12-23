@@ -338,8 +338,8 @@
     "opcoes": [
      {
       "texto": {
-       "pt": "Fica alto demais",
-       "en": "It comes out too high"
+       "pt": "Fica alto demais: a taxa nominal é maior que a real, e taxa maior aumenta o VPL",
+       "en": "It comes out too high: the nominal rate is above the real one, and that raises NPV"
       },
       "ok": false,
       "fb": {

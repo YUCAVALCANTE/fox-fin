@@ -58,7 +58,7 @@ ciclo = {
         "confira": {
             "pergunta": P("Uma empresa passa a pagar os fornecedores em 40 dias, em vez de 20. O capital de giro…", "A company starts paying suppliers in 40 days instead of 20. Working capital…"),
             "opcoes": [op("Diminui: os fornecedores financiam mais tempo da operação", "Falls: suppliers fund more of the operation's time", True, "Isso: mais dias a pagar seguram o dinheiro mais tempo na empresa.", "Right: more payable days keep the money in the company longer."),
-                       op("Aumenta", "Rises", False, "Pagar mais tarde segura o caixa: o giro diminui.", "Paying later holds on to cash: working capital falls."),
+                       op("Aumenta: a dívida com os fornecedores fica no caixa por mais tempo", "Rises: the debt to suppliers weighs on cash for longer", False, "Pagar mais tarde segura o caixa: o giro diminui.", "Paying later holds on to cash: working capital falls."),
                        op("Não muda", "Doesn't change", False, "Fornecedores entram na conta com sinal de menos.", "Payables enter the calculation with a minus sign.")],
         },
     },
@@ -98,7 +98,7 @@ ciclo = {
                 op("Confirmar que os fornecedores aceitam o prazo, sem cobrar mais caro por ele", "Confirm suppliers accept the terms, without charging more for them", True,
                    "Isso. Prazo maior pode vir com preço maior ou desconto perdido. É uma premissa a justificar, não um botão.", "Right. Longer terms may come with a higher price or a lost discount. It's an assumption to justify, not a button."),
                 op("Nenhum: é só mudar o número na planilha", "None: just change the number in the spreadsheet", False, "Mudar a planilha não convence o fornecedor.", "Changing the spreadsheet doesn't convince the supplier."),
-                op("Atrasar os pagamentos sem avisar", "Pay late without telling anyone", False, "Atraso não é prazo negociado: gera multa e quebra a confiança.", "Late payment isn't negotiated terms: it brings penalties and breaks trust.")]},
+                op("Atrasar os pagamentos sem avisar: em 39 dias quase ninguém vai cobrar de verdade", "Pay late without telling anyone: within 39 days hardly any supplier will complain", False, "Atraso não é prazo negociado: gera multa e quebra a confiança.", "Late payment isn't negotiated terms: it brings penalties and breaks trust.")]},
             "pistas": [P("Cada dia a mais de prazo com fornecedor vale 2.160.000 ÷ 360 = R$ 6.000.", "Each extra day of supplier terms is worth 2,160,000 ÷ 360 = R$ 6,000."),
                        P("Faltam uns R$ 110 mil a R$ 120 mil para chegar à faixa.", "You need about R$ 110k to R$ 120k to reach the range."),
                        P("Exemplo resolvido: com 39 dias, fornecedores = 234.000 e o giro = 450.000 + 180.000 − 234.000 = R$ 396.000. Digite 39.", "Worked example: with 39 days, payables = 234,000 and working capital = 450,000 + 180,000 − 234,000 = R$ 396,000. Type 39.")],
@@ -130,7 +130,7 @@ ciclo = {
     "revisao": [{"quem": "fox", "pergunta": P("Uma empresa vende cada vez mais, o lucro sobe, mas o caixa aperta. Qual a explicação mais provável?", "A company sells more and more, profit rises, but cash gets tight. What's the most likely explanation?"),
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("O capital de giro cresce com as vendas e prende caixa", "Working capital grows with sales and ties up cash", True, "Isso: mais vendas a prazo e mais estoque antes do dinheiro voltar.", "Right: more credit sales and more stock before the money comes back."),
-                     op("O lucro está errado", "Profit is wrong", False, "O lucro pode estar certo; o caixa segue outro ritmo.", "Profit can be right; cash follows a different pace.")]}}],
+                     op("O lucro está errado: vendas maiores sempre trazem mais caixa", "Profit is wrong: higher sales always bring in more cash right away", False, "O lucro pode estar certo; o caixa segue outro ritmo.", "Profit can be right; cash follows a different pace.")]}}],
     "diario": P("Capital de giro = clientes + estoque − fornecedores; ciclo de caixa = dias de estoque + dias a receber − dias a pagar. Clientes sobre as vendas; estoque e fornecedores sobre o custo das mercadorias. Com os mesmos prazos, o giro cresce com as vendas: crescer consome caixa.",
                 "Working capital = receivables + inventory − payables; cash cycle = inventory days + receivable days − payable days. Receivables on sales; inventory and payables on cost of goods. With the same terms, working capital grows with sales: growth consumes cash."),
 }
@@ -240,7 +240,7 @@ giro_mensal = {
         "resposta": {"tipo": "escolha", "opcoes": [
             op("A variação do capital de giro: clientes e estoque podem ter crescido mais rápido que o caixa", "The change in working capital: receivables and inventory may have grown faster than cash", True,
                "Isso. Crescimento forte com caixa apertado quase sempre passa pelo giro.", "Right. Strong growth with tight cash almost always runs through working capital."),
-            op("Se o lucro foi inventado", "Whether the profit was made up", False, "Antes de suspeitar de fraude, veja onde o lucro ficou preso.", "Before suspecting fraud, see where the profit got stuck."),
+            op("Se o lucro foi inventado: quando a DRE está certa, caixa e lucro andam sempre juntos no mês", "Whether the profit was made up: when the income statement is right, cash and profit always move together", False, "Antes de suspeitar de fraude, veja onde o lucro ficou preso.", "Before suspecting fraud, see where the profit got stuck."),
             op("A depreciação", "Depreciation", False, "Depreciação não sai do caixa; ela não explica a falta de dinheiro.", "Depreciation doesn't leave cash; it doesn't explain the shortage.")]},
         "pistas": [P("Lucro alto, caixa baixo: onde o dinheiro pode estar parado?", "High profit, low cash: where could the money be sitting?"),
                    P("Vender 40% mais pede mais estoque e gera mais contas a receber.", "Selling 40% more needs more stock and generates more receivables."),
@@ -250,7 +250,7 @@ giro_mensal = {
     "revisao": [{"quem": "vera", "pergunta": P("Fornecedores a pagar caíram R$ 8 mil no mês. No caixa operacional, isso entra como…", "Payables fell R$ 8k in the month. In operating cash, that goes in as…"),
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("−R$ 8 mil: a empresa pagou mais do que comprou a prazo", "−R$ 8k: the company paid more than it bought on credit", True, "Isso: passivo que cai consome caixa.", "Right: a liability that falls consumes cash."),
-                     op("+R$ 8 mil", "+R$ 8k", False, "Passivo que cai é dinheiro que saiu para pagar.", "A falling liability is money that went out to pay.")]}}],
+                     op("+R$ 8 milR$ 8 mil: a empresa ficou com uma dívida menor, e isso é bom para o caixa", "+R$ 8kR$ 8k: the company ended up with less debt, and that's good for cash", False, "Passivo que cai é dinheiro que saiu para pagar.", "A falling liability is money that went out to pay.")]}}],
     "diario": P("Caixa operacional = lucro + depreciação − aumento do capital de giro. Ativo de giro que sobe tira caixa; passivo de giro que sobe dá caixa (e o contrário quando caem). O caixa sente a variação, não o saldo.",
                 "Operating cash = profit + depreciation − increase in working capital. A working-capital asset that rises takes cash; a liability that rises gives cash (and the reverse when they fall). Cash feels the change, not the balance."),
 }
@@ -340,7 +340,7 @@ capex = {
                                                           "After 36 months the oven is worth R$ 24k on the books. In January, profit fell R$ 1k and cash fell R$ 60k. What's true?"), "opcoes": [
                 op("Os dois: o caixa conta a compra, o lucro conta o uso mês a mês", "Both: cash counts the purchase, profit counts the use month by month", True,
                    "Isso. Um modelo precisa das duas linhas: CAPEX no caixa, depreciação na DRE.", "Right. A model needs both lines: CAPEX in cash, depreciation in the income statement."),
-                op("Só o caixa: depreciação é invenção contábil", "Only cash: depreciation is an accounting invention", False, "A depreciação mostra o custo de usar o forno; sem ela, os meses seguintes pareceriam lucrar mais do que lucram.", "Depreciation shows the cost of using the oven; without it, later months would look more profitable than they are."),
+                op("Só o caixa: depreciação é invenção contábil e não corresponde a nada", "Only cash: depreciation is an accounting invention that means nothing real", False, "A depreciação mostra o custo de usar o forno; sem ela, os meses seguintes pareceriam lucrar mais do que lucram.", "Depreciation shows the cost of using the oven; without it, later months would look more profitable than they are."),
                 op("Só o lucro: o caixa se recupera sozinho", "Only profit: cash recovers on its own", False, "O dinheiro saiu de verdade em janeiro.", "The money really left in January.")]},
             "pistas": [P("Cada mês tira R$ 1.000 do valor contábil.", "Each month takes R$ 1,000 off book value."),
                        P("Faltam 60.000 − 24.000 = 36.000 de depreciação.", "You need 60,000 − 24,000 = 36,000 of depreciation."),
@@ -378,7 +378,7 @@ capex = {
     "revisao": [{"quem": "tino", "pergunta": P("A depreciação de R$ 5 mil do mês apareceu na DRE. Ela também sai do caixa?", "This month's R$ 5k depreciation showed up on the income statement. Does it also leave cash?"),
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("Não: o dinheiro saiu na compra; a depreciação só distribui o custo no tempo", "No: the money left at purchase; depreciation only spreads the cost over time", True, "Isso: por isso ela volta somada no caixa operacional.", "Right: that's why it's added back in operating cash."),
-                     op("Sim, todo mês", "Yes, every month", False, "Nenhum dinheiro sai por depreciar.", "No money leaves through depreciation.")]}}],
+                     op("Sim: todo mês sai do banco a parcela da depreciação, até o forno ser pago", "Yes: every month the depreciation instalment leaves the bank, until the oven is paid", False, "Nenhum dinheiro sai por depreciar.", "No money leaves through depreciation.")]}}],
     "diario": P("CAPEX sai do caixa na compra e vira ativo. A depreciação leva o custo à DRE aos poucos: (custo − residual) ÷ vida útil. Valor contábil = custo − depreciação acumulada. Conserto de rotina é despesa; o que cria ou amplia por mais de um ano é CAPEX.",
                 "CAPEX leaves cash at purchase and becomes an asset. Depreciation carries the cost to the income statement gradually: (cost − residual) ÷ useful life. Book value = cost − accumulated depreciation. Routine repairs are expenses; what creates or expands for over a year is CAPEX."),
 }
@@ -476,7 +476,7 @@ calendario = {
                 op("Os ativos estão envelhecendo: logo vai ser preciso repor, e o caixa futuro vai sentir", "The assets are ageing: replacement will be needed soon, and future cash will feel it", True,
                    "Isso. CAPEX muito abaixo da depreciação por anos é um sinal de alerta, não uma economia.", "Right. CAPEX far below depreciation for years is a warning sign, not a saving."),
                 op("A empresa está economizando muito bem", "The company is saving very well", False, "Adiar a reposição só empurra o gasto para frente, e às vezes cobra juros em quebra de máquina.", "Postponing replacement only pushes the outlay forward, sometimes with interest in breakdowns."),
-                op("A depreciação está errada e deveria ser R$ 5 mil", "Depreciation is wrong and should be R$ 5k", False, "A depreciação reflete o desgaste dos ativos que existem, não o quanto se investe.", "Depreciation reflects the wear on existing assets, not how much is invested.")]},
+                op("A depreciação está errada e deveria ser R$ 5 mil, para ficar igual ao que foi investido no ano", "Depreciation is wrong and should be R$ 5k, to match exactly what was invested during the year", False, "A depreciação reflete o desgaste dos ativos que existem, não o quanto se investe.", "Depreciation reflects the wear on existing assets, not how much is invested.")]},
             "pistas": [P("O que a depreciação mede? E o CAPEX de manutenção, o que repõe?", "What does depreciation measure? And what does maintenance CAPEX replace?"),
                        P("Se o desgaste é 30 e a reposição é 5, o que acontece com a idade dos equipamentos?", "If wear is 30 and replacement is 5, what happens to the equipment's age?"),
                        P("Exemplo resolvido: em quatro anos, 120 mil de desgaste e 20 mil de reposição. Os ativos ficam velhos e uma conta grande de reposição está chegando.", "Worked example: over four years, 120k of wear and 20k of replacement. The assets get old and a big replacement bill is coming.")],
@@ -591,7 +591,7 @@ divida = {
             "resposta": {"tipo": "escolha", "pergunta": P("Com 18 ou 19 meses a parcela cabe. O que vai para a DRE do mês 1?", "With 18 or 19 months the instalment fits. What goes to month 1's income statement?"), "opcoes": [
                 op("Só os juros de R$ 1.200; a amortização reduz a dívida e sai do caixa", "Only the R$ 1,200 interest; repayment reduces debt and leaves cash", True,
                    "Isso. Na DRE, juros; no caixa, a parcela inteira; no balanço, a dívida menor.", "Right. Income statement: interest; cash: the whole instalment; balance sheet: a smaller debt."),
-                op("A parcela inteira", "The whole instalment", False, "Devolver o principal não é despesa: é devolver o que era dos outros.", "Returning principal isn't an expense: it's giving back what belonged to others."),
+                op("A parcela inteira, porque foi esse o valor que saiu da conta no mês", "The whole instalment, because that's the amount that left the account that month", False, "Devolver o principal não é despesa: é devolver o que era dos outros.", "Returning principal isn't an expense: it's giving back what belonged to others."),
                 op("Nada, porque é dívida", "Nothing, because it's debt", False, "Os juros são o custo do dinheiro emprestado: entram na DRE.", "Interest is the cost of borrowed money: it goes on the income statement.")]},
             "pistas": [P("Os juros do mês 1 são R$ 1.200 com qualquer prazo. Sobra quanto para a amortização?", "Month 1 interest is R$ 1,200 with any term. How much is left for repayment?"),
                        P("Amortização até 8.000 − 1.200 = 6.800; prazo ≥ 120.000 ÷ 6.800.", "Repayment up to 8,000 − 1,200 = 6,800; term ≥ 120,000 ÷ 6,800."),
@@ -618,7 +618,7 @@ divida = {
             op("A SAC: devolve mais principal no começo, então os juros incidem sobre um saldo menor", "SAC: it returns more principal early, so interest applies to a smaller balance", True,
                "Isso: R$ 7.800 de juros na SAC contra uns R$ 7.942 na Price. Em troca, a SAC aperta mais o caixa no começo.", "Right: R$ 7,800 of interest in SAC against about R$ 7,942 in Price. In exchange, SAC squeezes cash harder at first."),
             op("A Price, porque a parcela é menor", "Price, because the instalment is lower", False, "A parcela é menor no começo porque devolve menos principal, e os juros incidem por mais tempo.", "The instalment is lower at first because it returns less principal, and interest applies for longer."),
-            op("As duas pagam o mesmo, porque a taxa é igual", "Both pay the same, because the rate is the same", False, "Mesma taxa, saldos diferentes ao longo do tempo: juros diferentes.", "Same rate, different balances over time: different interest.")]},
+            op("As duas pagam o mesmo, porque a taxa é igual, o prazo é igual e a dívida também", "Both pay the same total, because the rate, the term and the initial debt are the same", False, "Mesma taxa, saldos diferentes ao longo do tempo: juros diferentes.", "Same rate, different balances over time: different interest.")]},
         "pistas": [P("Os juros de cada mês dependem do saldo devedor.", "Each month's interest depends on the outstanding balance."),
                    P("Em qual tabela o saldo cai mais rápido no começo?", "In which table does the balance fall faster at first?"),
                    P("Exemplo resolvido: SAC devolve 10.000 por mês desde o início; a Price devolve uns 9.462 no mês 1. O saldo da SAC é sempre menor, e os juros também.", "Worked example: SAC repays 10,000 a month from the start; Price repays about 9,462 in month 1. The SAC balance is always lower, and so is the interest.")],
@@ -716,7 +716,7 @@ covenants = {
                 op("Não: sem folga, uma pequena queda do EBITDA estoura o covenant", "No: without headroom, a small drop in EBITDA breaches the covenant", True,
                    "Isso. Com 2,5 vezes, um EBITDA 2% menor já estoura. A reforma talvez precise de equity.", "Right. At 2.5 times, an EBITDA 2% lower already breaches it. The refit may need equity."),
                 op("Sim: o limite é para ser usado", "Yes: the limit is there to be used", False, "O limite é o ponto de quebra, não a meta.", "The limit is the breaking point, not the target."),
-                op("Sim, e se estourar é só pedir ao banco", "Yes, and if it's breached just ask the bank", False, "Estourar pode antecipar a dívida inteira e encarecer a renegociação.", "A breach can bring the whole debt forward and make renegotiation expensive.")]},
+                op("Sim, e se estourar é só pedir ao banco, que nesses casos sempre perdoa", "Yes, and if it's breached just ask the bank, which always forgives it in such cases", False, "Estourar pode antecipar a dívida inteira e encarecer a renegociação.", "A breach can bring the whole debt forward and make renegotiation expensive.")]},
             "pistas": [P("Teto de dívida líquida = 2,5 × EBITDA.", "Net-debt ceiling = 2.5 × EBITDA."),
                        P("Dívida nova máxima = teto − dívida líquida atual.", "Maximum new debt = ceiling − current net debt."),
                        P("Exemplo resolvido: 375.000 − 360.000 = 15.000; com 10.000, a alavancagem fica em 2,47 vezes. Digite 10000.", "Worked example: 375,000 − 360,000 = 15,000; with 10,000, leverage is 2.47 times. Type 10000.")],
@@ -740,7 +740,7 @@ covenants = {
         "resposta": {"tipo": "escolha", "opcoes": [
             op("Depende: dívida é mais barata, mas exige parcelas e covenants; o modelo testa quanto de dívida o caixa aguenta em cenário ruim e o resto vem de equity", "It depends: debt is cheaper but demands instalments and covenants; the model tests how much debt cash can bear in a bad scenario and the rest comes from equity", True,
                "Isso. A resposta é condicional e vem dos números: capacidade de pagamento, folga de covenant e custo de cada fonte.", "Right. The answer is conditional and comes from the numbers: ability to pay, covenant headroom and the cost of each source."),
-            op("Sempre dívida, porque é mais barata", "Always debt, because it's cheaper", False, "Barata até o caixa não aguentar a parcela.", "Cheap until cash can't bear the instalment."),
+            op("Sempre dívida, porque é mais barata: o equity só entra quando o banco recusa, e nesse caso o melhor é tentar outro banco antes de chamar um sócio", "Always debt, because it's cheaper: equity only comes in when the bank refuses, and then it's best to try another bank before bringing in a partner", False, "Barata até o caixa não aguentar a parcela.", "Cheap until cash can't bear the instalment."),
             op("Sempre equity, porque não tem parcela", "Always equity, because there's no instalment", False, "Equity também tem custo: os sócios esperam retorno maior que o banco.", "Equity has a cost too: owners expect a higher return than the bank.")]},
         "pistas": [P("Quais as obrigações de cada fonte? E o custo?", "What are each source's obligations? And the cost?"),
                    P("Quanto de parcela o caixa da expansão aguenta, mesmo num mês ruim?", "How much instalment can the expansion's cash bear, even in a bad month?"),
@@ -750,7 +750,7 @@ covenants = {
     "revisao": [{"quem": "vera", "pergunta": P("Covenant de 3 vezes dívida líquida ÷ EBITDA. A dívida não mudou, mas o EBITDA caiu 25%. O que pode acontecer?", "Covenant of 3 times net debt ÷ EBITDA. Debt didn't change, but EBITDA fell 25%. What can happen?"),
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("A alavancagem sobe e pode estourar o covenant, mesmo sem dívida nova", "Leverage rises and can breach the covenant, even without new debt", True, "Isso: o denominador caiu.", "Right: the denominator fell."),
-                     op("Nada: o covenant só olha a dívida", "Nothing: the covenant only looks at debt", False, "Ele olha a dívida em relação ao EBITDA.", "It looks at debt relative to EBITDA.")]}}],
+                     op("Nada: o covenant só olha o valor da dívida, e a dívida não mudou", "Nothing: the covenant only looks at the amount of debt, which didn't change", False, "Ele olha a dívida em relação ao EBITDA.", "It looks at debt relative to EBITDA.")]}}],
     "diario": P("Dívida é mais barata e exigente; equity é mais paciente e mais cara. Alavancagem = (dívida − caixa) ÷ EBITDA; cobertura = EBIT ÷ juros. Capacidade de dívida = limite × EBITDA − dívida líquida atual. Deixe folga e teste o covenant em cenário ruim.",
                 "Debt is cheaper and demanding; equity is more patient and more expensive. Leverage = (debt − cash) ÷ EBITDA; cover = EBIT ÷ interest. Debt capacity = limit × EBITDA − current net debt. Leave headroom and test the covenant in a bad scenario."),
 }

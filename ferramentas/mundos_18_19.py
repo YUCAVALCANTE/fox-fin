@@ -81,7 +81,7 @@ moeda = {
             "resposta": {"tipo": "escolha", "opcoes": [
                 op("Não: fluxo em dólares se desconta com taxa em dólares; a taxa em reais embute a inflação e o risco do real", "No: dollar flows are discounted at a dollar rate; the reais rate embeds the real's inflation and risk", True,
                    "Isso. Moeda do fluxo e moeda da taxa precisam casar.", "Right. The flow's currency and the rate's currency must match."),
-                op("Sim: a empresa é uma só", "Yes: it's one company", False, "A taxa é da moeda e do risco do fluxo, não do CNPJ.", "The rate belongs to the flow's currency and risk, not the legal entity."),
+                op("Sim: a empresa é uma só, e a taxa mede o risco dela, não o da moeda em que o fluxo está", "Yes: it's one company, and the rate measures its risk, not that of the currency of the flow", False, "A taxa é da moeda e do risco do fluxo, não do CNPJ.", "The rate belongs to the flow's currency and risk, not the legal entity."),
                 op("Sim, se converter o resultado no fim", "Yes, if the result is converted at the end", False, "Converter no fim não corrige a taxa errada no meio.", "Converting at the end doesn't fix the wrong rate in the middle.")]},
             "pistas": [P("Uma taxa de 15% em reais inclui uma inflação de uns 4,5%.", "A 15% reais rate includes inflation of about 4.5%."),
                        P("Os dólares têm outra inflação e outros juros.", "Dollars have different inflation and interest."),
@@ -163,7 +163,7 @@ normas = {
                 op("Não: primeiro coloco os dois EBITDAs na mesma base (por exemplo, tirando o aluguel do nosso) e só depois aplico o múltiplo", "No: first I put both EBITDAs on the same basis (e.g. deducting rent from ours) and only then apply the multiple", True,
                    "Isso. E se usar o EBITDA em IFRS 16, some a dívida de arrendamento na ponte do EV para o equity.", "Right. And if you use IFRS 16 EBITDA, include the lease debt in the EV-to-equity bridge."),
                 op("Sim: múltiplo é múltiplo", "Yes: a multiple is a multiple", False, "Múltiplo só compara bases iguais.", "A multiple only compares like with like."),
-                op("Sim, mas com um desconto de 10% “de segurança”", "Yes, but with a 10% “safety” discount", False, "Um desconto arbitrário não corrige a diferença de norma.", "An arbitrary discount doesn't fix the difference in standards.")]},
+                op("Sim, mas com um desconto de 10% “de segurança” no valor final, que já cobre qualquer diferença entre as normas", "Yes, but with a 10% “safety” discount on the final value, which already covers any difference between standards", False, "Um desconto arbitrário não corrige a diferença de norma.", "An arbitrary discount doesn't fix the difference in standards.")]},
             "pistas": [P("Os dois EBITDAs incluem o aluguel do mesmo jeito?", "Do both EBITDAs treat rent the same way?"),
                        P("O múltiplo americano foi calculado com o aluguel dentro do EBITDA.", "The US multiple was computed with rent inside EBITDA."),
                        P("Exemplo resolvido: 10 × 380 mil (com o aluguel descontado) = R$ 3,8 milhões, e não 10 × 500 mil = R$ 5 milhões.", "Worked example: 10 × 380k (with rent deducted) = R$ 3.8 million, not 10 × 500k = R$ 5 million.")],
@@ -190,7 +190,7 @@ normas = {
             op("Porque normas e impostos mudam; datar as regras mostra o que valia quando o modelo foi feito e o que precisa ser revisto", "Because standards and taxes change; dating the rules shows what applied when the model was built and what needs reviewing", True,
                "Isso. Regra sem data envelhece em silêncio.", "Right. An undated rule ages silently."),
             op("Por enfeite", "For decoration", False, "É uma informação de auditoria importante.", "It's important audit information."),
-            op("Porque o comitê não confia na Fox", "Because the committee doesn't trust Fox", False, "Não é desconfiança: é rastreabilidade.", "It's not distrust: it's traceability.")]},
+            op("Porque o comitê não confia na Fox e precisa saber em que dia ela trabalhou em cada parte do modelo", "Because the committee doesn't trust Fox and needs to know which day each part of the model was worked on", False, "Não é desconfiança: é rastreabilidade.", "It's not distrust: it's traceability.")]},
         "pistas": [P("Uma regra de 2026 vale em 2030?", "Does a 2026 rule hold in 2030?"),
                    P("Quem revisar o modelo depois precisa saber o que conferir.", "Whoever reviews the model later needs to know what to check."),
                    P("Exemplo resolvido: datar normas e impostos deixa claro o que conferir na próxima revisão.", "Worked example: dating standards and taxes makes clear what to check at the next review.")],
@@ -301,7 +301,7 @@ auditoria = {
             op("Dígitos trocados na digitação: a diferença é divisível por 9", "Swapped digits when typing: the difference is divisible by 9", True,
                "Isso. 27.000 ÷ 9 = 3.000. Procure números como 52.000 e 25.000, ou 41.000 e 14.000.", "Right. 27,000 ÷ 9 = 3,000. Look for numbers like 52,000 and 25,000, or 41,000 and 14,000."),
             op("Fraude", "Fraud", False, "Comece pela hipótese mais simples e comum; o método diz onde olhar.", "Start with the simplest, most common hypothesis; the method says where to look."),
-            op("Arredondamento", "Rounding", False, "Arredondamento não dá R$ 27 mil.", "Rounding doesn't make R$ 27k.")]},
+            op("Arredondamento: o balanço soma muitos valores com centavos", "Rounding: the balance sheet adds up many values with cents", False, "Arredondamento não dá R$ 27 mil.", "Rounding doesn't make R$ 27k.")]},
         "pistas": [P("27.000 é divisível por algum número especial?", "Is 27,000 divisible by any special number?"),
                    P("Trocar dois dígitos sempre gera uma diferença múltipla de 9.", "Swapping two digits always creates a difference that's a multiple of 9."),
                    P("Exemplo resolvido: 52.000 − 25.000 = 27.000 = 9 × 3.000.", "Worked example: 52,000 − 25,000 = 27,000 = 9 × 3,000.")],
@@ -310,7 +310,7 @@ auditoria = {
     "revisao": [{"quem": "vera", "pergunta": P("Taxa digitada dentro de uma fórmula é…", "A rate typed inside a formula is…"),
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("Um alerta: a fórmula não acompanha a entrada", "A warning: the formula doesn't follow the input", True, "Isso.", "Right."),
-                     op("Uma forma de deixar o modelo mais rápido", "A way to make the model faster", False, "Rápido para errar.", "Fast at being wrong.")]}}],
+                     op("Uma forma de deixar o modelo mais rápido e fácil de ler", "A way to make the model faster and easier to read", False, "Rápido para errar.", "Fast at being wrong.")]}}],
     "diario": P("Auditar: premissas com fonte e data, fórmulas iguais ao longo da linha, nada de número digitado dentro de fórmula, nada de link externo, checagens vivas. Diferença divisível por 9 → dígitos trocados.",
                 "Auditing: sourced, dated assumptions, consistent formulas along the row, no numbers typed inside formulas, no external links, live checks. Difference divisible by 9 → swapped digits."),
 }
@@ -363,7 +363,7 @@ circular = {
                 op("B4 usa B6, B6 usa B5 e B5 usa B4: os juros dependem deles mesmos", "B4 uses B6, B6 uses B5 and B5 uses B4: interest depends on itself", True,
                    "Isso. Os juros usam o saldo médio; o saldo final depende da amortização, que depende dos juros.", "Right. Interest uses the average balance; the closing balance depends on repayment, which depends on interest."),
                 op("Em B2: o número 100000 está digitado", "In B2: the number 100000 is typed", False, "B2 é uma entrada; digitar ali está certo.", "B2 is an input; typing there is right."),
-                op("Em B3: a taxa deveria ser 0,12", "In B3: the rate should be 0.12", False, "12% e 0,12 são o mesmo número.", "12% and 0.12 are the same number.")]},
+                op("Em B3: a taxa deveria ser 0,12, e com 0,01 o Excel não consegue terminar a conta", "In B3: the rate should be 0.12, and with 0.01 Excel can't finish the calculation", False, "12% e 0,12 são o mesmo número.", "12% and 0.12 are the same number.")]},
             "pistas": [P("Siga as setas: de onde B4 puxa? De onde essas puxam?", "Follow the arrows: where does B4 pull from? Where do those pull from?"),
                        P("B4 → B6 → B5 → …", "B4 → B6 → B5 → …"),
                        P("Exemplo resolvido: B4 → B6 → B5 → B4. Um círculo.", "Worked example: B4 → B6 → B5 → B4. A circle.")],
@@ -385,7 +385,7 @@ circular = {
             "resposta": {"tipo": "escolha", "opcoes": [
                 op("Evitar: o iterativo esconde novos laços que surgirem por engano; se o laço for mesmo necessário, deixe-o documentado e com um interruptor que zera os juros", "Avoid it: iterative mode hides new loops created by mistake; if the loop is truly needed, keep it documented with a switch that zeroes interest", True,
                    "Isso. Com o iterativo ligado, a planilha para de avisar de qualquer laço, inclusive os acidentais.", "Right. With iterative mode on, the spreadsheet stops warning about any loop, including accidental ones."),
-                op("Ligar e esquecer", "Turn it on and forget it", False, "O próximo laço acidental passa sem aviso.", "The next accidental loop goes by without warning."),
+                op("Ligar e esquecer: o iterativo existe para isso, sempre chega ao valor certo e ainda poupa o trabalho de procurar onde os laços começam", "Turn it on and forget it: that's what iterative mode is for, it always reaches the right value and saves you hunting for where loops begin", False, "O próximo laço acidental passa sem aviso.", "The next accidental loop goes by without warning."),
                 op("Apagar a fórmula dos juros", "Delete the interest formula", False, "Os juros existem; apagar só esconde a despesa.", "Interest exists; deleting it only hides the expense.")]},
             "pistas": [P("O que a planilha deixa de avisar quando o iterativo está ligado?", "What does the spreadsheet stop warning about when iterative mode is on?"),
                        P("Um laço acidental pode dar número errado sem nenhum aviso.", "An accidental loop can give a wrong number with no warning."),
@@ -407,7 +407,7 @@ circular = {
     "revisao": [{"quem": "fox", "pergunta": P("Juros sobre o saldo de abertura criam referência circular?", "Does interest on the opening balance create a circular reference?"),
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("Não: o saldo de abertura já é conhecido", "No: the opening balance is already known", True, "Isso.", "Right."),
-                     op("Sim", "Yes", False, "O laço aparece com o saldo final, quando ele depende dos juros.", "The loop comes with the closing balance, when it depends on interest.")]}}],
+                     op("Sim: juros sempre criam um laço no modelo", "Yes: interest always creates a loop in the model", False, "O laço aparece com o saldo final, quando ele depende dos juros.", "The loop comes with the closing balance, when it depends on interest.")]}}],
     "diario": P("Referência circular: uma fórmula que depende de si mesma (juros ↔ saldo final). Quebre o laço com juros sobre a abertura ou amortização definida antes. Iterativo esconde laços acidentais; se precisar de laço, documente e ponha um interruptor.",
                 "Circular reference: a formula that depends on itself (interest ↔ closing balance). Break the loop with interest on the opening balance or repayment set beforehand. Iterative mode hides accidental loops; if a loop is needed, document it and add a switch."),
 }

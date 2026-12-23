@@ -765,8 +765,8 @@
      },
      {
       "texto": {
-       "pt": "Sim, todo gasto é despesa",
-       "en": "Yes, every outlay is an expense"
+       "pt": "Sim: todo gasto é despesa no mês em que o dinheiro sai, qualquer que seja a compra",
+       "en": "Yes: every outlay is an expense in the month the money leaves, whatever is being bought and for how long"
       },
       "ok": false,
       "fb": {

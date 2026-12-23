@@ -380,8 +380,8 @@
    "opcoes": [
     {
      "texto": {
-      "pt": "Nada: com o câmbio, os números ficam comparáveis",
-      "en": "Nothing: with the exchange rate, the numbers become comparable"
+      "pt": "Nada: com o câmbio do dia os números ficam comparáveis, e a taxa em reais já é mais alta, o que deixa a conta conservadora",
+      "en": "Nothing: with today's exchange rate the numbers become comparable, and the reais rate is higher, which keeps it conservative"
      },
      "ok": false,
      "fb": {

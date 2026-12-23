@@ -348,8 +348,8 @@
      },
      {
       "texto": {
-       "pt": "Usar uma taxa de desconto menor",
-       "en": "Use a lower discount rate"
+       "pt": "Usar uma taxa de desconto menor, que aumenta o VPL de todos os futuros de uma vez e afasta o zero",
+       "en": "Use a lower discount rate, which raises the NPV of every future at once and moves them away from zero"
       },
       "ok": false,
       "fb": {
@@ -457,8 +457,8 @@
      },
      {
       "texto": {
-       "pt": "Sim",
-       "en": "Yes"
+       "pt": "Sim: com mais sorteios, os resultados ruins vão sendo compensados",
+       "en": "Yes: with more draws, the bad results are gradually offset by good ones"
       },
       "ok": false,
       "fb": {

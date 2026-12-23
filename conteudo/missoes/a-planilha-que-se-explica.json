@@ -199,8 +199,8 @@
     },
     {
      "texto": {
-      "pt": "A planilha fica mais lenta",
-      "en": "The spreadsheet gets slower"
+      "pt": "A planilha fica mais lenta, porque recalcula o imposto toda hora",
+      "en": "The spreadsheet gets slower, as it keeps recalculating the tax"
      },
      "ok": false,
      "fb": {
@@ -665,8 +665,8 @@
      },
      {
       "texto": {
-       "pt": "Só por estética",
-       "en": "Just for looks"
+       "pt": "Só por estética: planilha colorida passa mais confiança para quem está avaliando o modelo",
+       "en": "Just for looks: a colourful spreadsheet gives more confidence to those who are assessing the model"
       },
       "ok": false,
       "fb": {

@@ -51,7 +51,7 @@ ligadas = {
         "confira": {
             "pergunta": P("A empresa pagou R$ 5 mil de dividendos. O que acontece?", "The company paid R$ 5k of dividends. What happens?"),
             "opcoes": [op("Caixa cai 5 mil e lucros acumulados caem 5 mil", "Cash falls 5k and retained earnings fall 5k", True, "Isso: os dois lados do balanço caem juntos.", "Right: both sides of the balance sheet fall together."),
-                       op("O lucro da DRE cai 5 mil", "Income-statement profit falls 5k", False, "Dividendo é destino do lucro, não despesa.", "A dividend is where profit goes, not an expense."),
+                       op("O lucro da DRE cai 5 mil, porque dividendo é uma despesa", "Income-statement profit falls 5k, because dividends are an expense", False, "Dividendo é destino do lucro, não despesa.", "A dividend is where profit goes, not an expense."),
                        op("Só o caixa cai", "Only cash falls", False, "Aí o balanço não fecharia: o PL também cai.", "Then the balance sheet wouldn't balance: equity falls too.")],
         },
     },
@@ -107,13 +107,13 @@ ligadas = {
             "quem": "vera",
             "pergunta": [P("Pergunta de auditora: se o Tino tivesse digitado a **depreciação** como 1.000 em vez de 10.000, a checagem acenderia?", "Auditor's question: if Tino had typed **depreciation** as 1,000 instead of 10,000, would the check light up?")],
             "previsao": {"pergunta": P("O que você acha?", "What do you think?"),
-                         "opcoes": [P("Sim, qualquer erro acende", "Yes, any error lights it"), P("Não, o erro se compensa", "No, the error cancels out")], "certa": 1,
+                         "opcoes": [P("Sim: qualquer erro acende a luz", "Yes: any single error will light it up"), P("Não, o erro se compensa", "No, the error cancels out")], "certa": 1,
                          "explica": P("A depreciação entra em dois lugares do ativo: soma no caixa e tira do imobilizado. Com 1.000, o caixa cai 9.000 e o imobilizado sobe 9.000: o ativo total não muda e a checagem fica em zero.",
                                       "Depreciation enters two places in assets: it adds to cash and takes from fixed assets. With 1,000, cash falls 9,000 and fixed assets rise 9,000: total assets don't change and the check stays at zero.")},
             "resposta": {"tipo": "escolha", "opcoes": [
                 op("Não: o erro mexe em duas contas do ativo e se compensa. A checagem não pega tudo; é preciso conferir entradas com a fonte", "No: the error moves two asset accounts and cancels out. The check doesn't catch everything; inputs must be checked against the source", True,
                    "Isso. Checagem zerada é necessária, não suficiente. Fontes, revisão e testes de sensibilidade completam.", "Right. A zero check is necessary, not sufficient. Sources, review and sensitivity tests complete it."),
-                op("Sim: qualquer erro desequilibra o balanço", "Yes: any error unbalances the balance sheet", False, "Erros que mexem nas duas pontas de um mesmo lado, ou nos dois lados igualmente, passam.", "Errors that move both ends on the same side, or both sides equally, slip through.")]},
+                op("Sim: qualquer erro desequilibra o balanço, então a checagem em zero garante que todas as entradas foram digitadas certo", "Yes: any error unbalances the balance sheet, so a check at zero guarantees that every input was typed correctly by the team", False, "Erros que mexem nas duas pontas de um mesmo lado, ou nos dois lados igualmente, passam.", "Errors that move both ends on the same side, or both sides equally, slip through.")]},
             "pistas": [P("Onde a depreciação aparece no modelo? Conte as fórmulas que usam B9.", "Where does depreciation appear in the model? Count the formulas that use B9."),
                        P("Ela soma no caixa final e tira do imobilizado. Os dois são ativo.", "It adds to closing cash and takes from fixed assets. Both are assets."),
                        P("Exemplo resolvido: caixa −9.000 e imobilizado +9.000. Ativo total igual, checagem zero, e o modelo errado.", "Worked example: cash −9,000 and fixed assets +9,000. Same total assets, zero check, and a wrong model.")],
@@ -134,7 +134,7 @@ ligadas = {
     "revisao": [{"quem": "fox", "pergunta": P("Num modelo integrado, o caixa do balanço deve vir de onde?", "In an integrated model, where should the balance sheet's cash come from?"),
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("Do caixa final da DFC, por fórmula", "From the cash flow's closing cash, by formula", True, "Isso: digitar o caixa à mão quebra a integração.", "Right: typing cash by hand breaks the integration."),
-                     op("Digitado do extrato todo mês", "Typed from the statement every month", False, "Num modelo de projeção não há extrato futuro; o caixa sai da DFC.", "A projection model has no future statement; cash comes from the cash flow.")]}}],
+                     op("Digitado do extrato do banco, todo fim de mês", "Typed in from the bank statement at every month end", False, "Num modelo de projeção não há extrato futuro; o caixa sai da DFC.", "A projection model has no future statement; cash comes from the cash flow.")]}}],
     "diario": P("Lucro − dividendos vai aos lucros acumulados; caixa final da DFC é o caixa do balanço; CAPEX − depreciação move o imobilizado; dívida move o passivo. A checagem ativo − (passivo + PL) = 0 pega erros de um lado só, mas não pega erros que se compensam: confira as fontes.",
                 "Profit − dividends goes to retained earnings; the cash flow's closing cash is the balance sheet's cash; CAPEX − depreciation moves fixed assets; debt moves liabilities. The check assets − (liabilities + equity) = 0 catches one-sided errors but not offsetting ones: check the sources."),
 }
@@ -235,7 +235,7 @@ dfc = {
             "resposta": {"tipo": "escolha", "pergunta": P("Cabem uns R$ 15 mil. O que limita os dividendos?", "About R$ 15k fits. What limits dividends?"), "opcoes": [
                 op("O caixa, depois da operação, dos investimentos e da reserva mínima, não o lucro", "Cash, after operations, investments and the minimum reserve, not profit", True,
                    "Isso. Lucro é competência; dividendo é dinheiro. O modelo mostra quanto cabe.", "Right. Profit is accrual; a dividend is money. The model shows how much fits."),
-                op("O lucro: pode distribuir tudo", "Profit: all of it can be paid out", False, "Com R$ 50 mil, o caixa terminaria negativo.", "With R$ 50k, cash would end negative."),
+                op("O lucro do período: se a DRE mostra R$ 30 mil, tudo isso pode ser distribuído aos sócios", "Profit for the period: if the income statement shows R$ 30k, it can all be paid out", False, "Com R$ 50 mil, o caixa terminaria negativo.", "With R$ 50k, cash would end negative."),
                 op("Nada limita: o banco cobre", "Nothing limits it: the bank covers it", False, "Pegar dívida para pagar dividendo é uma escolha arriscada, não um detalhe.", "Borrowing to pay dividends is a risky choice, not a detail.")]},
             "pistas": [P("Caixa final = inicial + operacional − CAPEX + empréstimo − dividendos.", "Closing cash = opening + operating − CAPEX + loan − dividends."),
                        P("Sem dividendos, o caixa final seria R$ 46 mil.", "Without dividends, closing cash would be R$ 46k."),
@@ -250,7 +250,7 @@ dfc = {
         "resposta": {"tipo": "escolha", "opcoes": [
             op("A operação ainda consome caixa e o negócio depende de novos aportes; a pergunta é quando a operação se paga", "Operations still consume cash and the business depends on new funding; the question is when operations pay for themselves", True,
                "Isso. Pode ser normal numa fase, mas o modelo precisa mostrar o caminho até o fluxo operacional positivo.", "Right. It can be normal for a phase, but the model must show the path to positive operating cash flow."),
-            op("Está ótimo: o caixa está subindo", "It's great: cash is rising", False, "O caixa sobe pelo dinheiro dos sócios, não pela operação.", "Cash rises from the owners' money, not from operations."),
+            op("Está ótimo: o caixa está subindo, e não importa de onde vem o dinheiro, desde que o saldo final seja maior", "It's great: cash is rising, and it doesn't matter where the money comes from, as long as the closing balance is higher", False, "O caixa sobe pelo dinheiro dos sócios, não pela operação.", "Cash rises from the owners' money, not from operations."),
             op("A empresa está investindo demais", "The company is investing too much", False, "O investimento é pequeno; quem consome é a operação.", "Investing is small; operations are the consumer.")]},
         "pistas": [P("Qual gaveta enche e qual esvazia?", "Which drawer fills and which empties?"),
                    P("Financiamento positivo = dinheiro de bancos ou sócios entrando.", "Positive financing = money from banks or owners coming in."),
@@ -461,7 +461,7 @@ forecast = {
                 op("Manter o orçamento e mostrar a variação esperada, com as ações para reduzi-la", "Keep the budget and show the expected variance, with actions to reduce it", True,
                    "Isso. O orçamento é a referência; o forecast avisa cedo e a variação vira plano de ação.", "Right. The budget is the reference; the forecast warns early and the variance becomes an action plan."),
                 op("Mudar o orçamento: assim a planilha fica bonita", "Change the budget: that way the sheet looks good", False, "Esconder a variação tira do comitê a chance de agir.", "Hiding the variance takes away the committee's chance to act."),
-                op("Voltar a projetar 100 mil por mês, porque é a meta", "Go back to projecting 100k a month, because that's the target", False, "Meta não é estimativa. O forecast tem que ser a melhor estimativa.", "A target isn't an estimate. The forecast has to be the best estimate.")]},
+                op("Voltar a projetar 100 mil por mês, porque é a meta, e esperar o fim do ano para ver", "Go back to projecting 100k a month, because that's the target, and wait for the year end", False, "Meta não é estimativa. O forecast tem que ser a melhor estimativa.", "A target isn't an estimate. The forecast has to be the best estimate.")]},
             "pistas": [P("Qual foi a média mensal do realizado?", "What was actuals' monthly average?"),
                        P("270.000 ÷ 3 meses.", "270,000 ÷ 3 months."),
                        P("Exemplo resolvido: 90.000 por mês; 270.000 + 9 × 90.000 = R$ 1.080.000. Digite 90000.", "Worked example: 90,000 a month; 270,000 + 9 × 90,000 = R$ 1,080,000. Type 90000.")],
@@ -493,7 +493,7 @@ forecast = {
     "revisao": [{"quem": "vera", "pergunta": P("Qual a diferença entre orçamento e forecast?", "What's the difference between budget and forecast?"),
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("O orçamento é o plano acordado; o forecast é a melhor estimativa atual", "The budget is the agreed plan; the forecast is the current best estimate", True, "Isso: um é régua, o outro é bússola.", "Right: one is a ruler, the other a compass."),
-                     op("São a mesma coisa com nomes diferentes", "They're the same thing with different names", False, "Se fossem, não haveria variação a explicar.", "If they were, there'd be no variance to explain.")]}}],
+                     op("São a mesma coisa com nomes diferentes: os dois mudam a cada mês fechado", "They're the same thing with different names: both change with every closed month", False, "Se fossem, não haveria variação a explicar.", "If they were, there'd be no variance to explain.")]}}],
     "diario": P("Forecast = realizado + projeção do que falta, com o ritmo real ajustado pela sazonalidade. O orçamento fica como régua; o forecast avisa cedo. Rolling forecast: sempre os próximos 12 meses a partir do último mês fechado.",
                 "Forecast = actuals + projection of what's left, at the actual pace adjusted for seasonality. The budget stays as the ruler; the forecast warns early. Rolling forecast: always the next 12 months from the last closed month."),
 }
@@ -597,7 +597,7 @@ payback = {
         "resposta": {"tipo": "escolha", "opcoes": [
             op("B: com projetos excludentes, vale o maior VPL, que é o valor criado em reais", "B: with exclusive projects, the highest NPV wins, which is the value created in reais", True,
                "Isso. A TIR maior de A vem de um projeto menor; B cria R$ 30 mil a mais de valor.", "Right. A's higher IRR comes from a smaller project; B creates R$ 30k more value."),
-            op("A: a TIR é maior", "A: the IRR is higher", False, "TIR é porcentagem, não diz quanto valor o projeto cria.", "IRR is a percentage; it doesn't say how much value the project creates."),
+            op("A: a TIR é maior, e a TIR mostra quantos reais cada projeto cria para a empresa", "A: the IRR is higher, and the IRR shows how many reais each project creates for the company", False, "TIR é porcentagem, não diz quanto valor o projeto cria.", "IRR is a percentage; it doesn't say how much value the project creates."),
             op("Os dois", "Both", False, "Só há um ponto: são excludentes.", "There's only one spot: they're exclusive.")]},
         "pistas": [P("Qual medida está em reais e qual em %?", "Which measure is in reais and which in %?"),
                    P("Se só dá para fazer um, qual cria mais valor à taxa exigida?", "If only one can be done, which creates more value at the required rate?"),
@@ -706,7 +706,7 @@ restricao = {
                 op("Quanto o pico cresce se a rampa durar mais um ou dois meses", "How much the peak grows if ramp-up lasts one or two months longer", True,
                    "Isso. A rampa é a premissa mais incerta; cada mês a mais custa 20 mil de caixa.", "Right. Ramp-up is the most uncertain assumption; each extra month costs 20k of cash."),
                 op("Nada: o VPL é positivo", "Nothing: NPV is positive", False, "VPL positivo não paga as contas do mês 3.", "A positive NPV doesn't pay month 3's bills."),
-                op("Que o pico é só a obra", "That the peak is just the build-out", False, "O prejuízo da rampa também sai do caixa.", "The ramp-up losses also come out of cash.")]},
+                op("Que o pico é só a obra: depois da inauguração o caixa nunca volta a cair", "That the peak is just the build-out: after opening day, cash never falls again", False, "O prejuízo da rampa também sai do caixa.", "The ramp-up losses also come out of cash.")]},
             "pistas": [P("Pico = obra + prejuízo mensal × meses de rampa.", "Peak = build-out + monthly loss × ramp-up months."),
                        P("360 mil de pico contra 350 mil separados.", "360k peak against 350k set aside."),
                        P("Exemplo resolvido: aporte de 12.000 → folga = 350.000 + 12.000 − 360.000 = 2.000. Digite 12000.", "Worked example: 12,000 extra → headroom = 350,000 + 12,000 − 360,000 = 2,000. Type 12000.")],
@@ -726,7 +726,7 @@ restricao = {
     "revisao": [{"quem": "vera", "pergunta": P("Com orçamento limitado, o critério final para escolher projetos é…", "With a limited budget, the final criterion for choosing projects is…"),
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("O maior VPL total da combinação que cabe", "The highest total NPV of the combination that fits", True, "Isso: o índice só ajuda a ordenar.", "Right: the index only helps rank."),
-                     op("Sempre os maiores índices primeiro", "Always the highest indices first", False, "Pode deixar caixa parado e criar menos valor.", "It can leave cash idle and create less value.")]}}],
+                     op("Sempre os maiores índices primeiro, até acabar o orçamento", "Always the highest indices first, until the budget is used up", False, "Pode deixar caixa parado e criar menos valor.", "It can leave cash idle and create less value.")]}}],
     "diario": P("Índice de lucratividade = VPL ÷ investimento: ordena, mas a decisão é o maior VPL total que cabe no orçamento. Pico de necessidade de caixa = investimento + perdas da rampa; é ele que precisa de financiamento, com teste de rampa mais longa.",
                 "Profitability index = NPV ÷ investment: it ranks, but the decision is the highest total NPV that fits the budget. Peak cash need = investment + ramp-up losses; that's what needs funding, tested with a longer ramp-up."),
 }

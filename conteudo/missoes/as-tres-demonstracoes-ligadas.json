@@ -123,8 +123,8 @@
     },
     {
      "texto": {
-      "pt": "O lucro da DRE cai 5 mil",
-      "en": "Income-statement profit falls 5k"
+      "pt": "O lucro da DRE cai 5 mil, porque dividendo é uma despesa",
+      "en": "Income-statement profit falls 5k, because dividends are an expense"
      },
      "ok": false,
      "fb": {
@@ -574,8 +574,8 @@
     },
     "opcoes": [
      {
-      "pt": "Sim, qualquer erro acende",
-      "en": "Yes, any error lights it"
+      "pt": "Sim: qualquer erro acende a luz",
+      "en": "Yes: any single error will light it up"
      },
      {
       "pt": "Não, o erro se compensa",
@@ -604,8 +604,8 @@
      },
      {
       "texto": {
-       "pt": "Sim: qualquer erro desequilibra o balanço",
-       "en": "Yes: any error unbalances the balance sheet"
+       "pt": "Sim: qualquer erro desequilibra o balanço, então a checagem em zero garante que todas as entradas foram digitadas certo",
+       "en": "Yes: any error unbalances the balance sheet, so a check at zero guarantees that every input was typed correctly by the team"
       },
       "ok": false,
       "fb": {
@@ -713,8 +713,8 @@
      },
      {
       "texto": {
-       "pt": "Digitado do extrato todo mês",
-       "en": "Typed from the statement every month"
+       "pt": "Digitado do extrato do banco, todo fim de mês",
+       "en": "Typed in from the bank statement at every month end"
       },
       "ok": false,
       "fb": {

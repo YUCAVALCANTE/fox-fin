@@ -120,8 +120,8 @@
    "opcoes": [
     {
      "texto": {
-      "pt": "Arredondamento normal, pode ignorar",
-      "en": "Normal rounding, ignore it"
+      "pt": "Arredondamento normal: em doze meses de contas, uma diferença dessas pode ser ignorada",
+      "en": "Normal rounding: over twelve months of sums, a difference like that can simply be ignored"
      },
      "ok": false,
      "fb": {
@@ -722,8 +722,8 @@
      },
      {
       "texto": {
-       "pt": "Em lugar nenhum: basta revisar à mão uma vez por ano",
-       "en": "Nowhere: reviewing by hand once a year is enough"
+       "pt": "Em lugar nenhum: basta uma pessoa experiente revisar o modelo à mão uma vez por ano",
+       "en": "Nowhere: it's enough for an experienced person to review the model by hand once a year"
       },
       "ok": false,
       "fb": {

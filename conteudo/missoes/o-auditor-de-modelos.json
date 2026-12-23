@@ -454,8 +454,8 @@
     },
     {
      "texto": {
-      "pt": "Arredondamento",
-      "en": "Rounding"
+      "pt": "Arredondamento: o balanço soma muitos valores com centavos",
+      "en": "Rounding: the balance sheet adds up many values with cents"
      },
      "ok": false,
      "fb": {
@@ -507,8 +507,8 @@
      },
      {
       "texto": {
-       "pt": "Uma forma de deixar o modelo mais rápido",
-       "en": "A way to make the model faster"
+       "pt": "Uma forma de deixar o modelo mais rápido e fácil de ler",
+       "en": "A way to make the model faster and easier to read"
       },
       "ok": false,
       "fb": {

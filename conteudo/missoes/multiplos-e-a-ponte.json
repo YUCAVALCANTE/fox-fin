@@ -420,8 +420,8 @@
     },
     {
      "texto": {
-      "pt": "Pode: restaurante é restaurante",
-      "en": "Yes: a restaurant is a restaurant"
+      "pt": "Pode: restaurante é restaurante, e o múltiplo já traz dentro dele o tamanho, o risco e o crescimento de qualquer empresa do setor",
+      "en": "Yes: a restaurant is a restaurant, and the multiple already contains the size, risk and growth of any company in the sector"
      },
      "ok": false,
      "fb": {

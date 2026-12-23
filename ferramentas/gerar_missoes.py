@@ -82,7 +82,7 @@ pergunta = {
             "pergunta": P("Você digitou **12%** numa célula chamada “taxa de juros do empréstimo”. Essa célula é…", "You typed **12%** in a cell called “loan interest rate”. That cell is…"),
             "opcoes": [op("Uma entrada (premissa)", "An input (assumption)", True, "Isso: foi digitada e pode mudar de cenário para cenário.", "Right: it was typed in and can change from scenario to scenario."),
                        op("Um cálculo", "A calculation", False, "Cálculo é fórmula. Aqui alguém digitou o número.", "A calculation is a formula. Here someone typed the number."),
-                       op("A saída do modelo", "The model's output", False, "A saída responde à pergunta de decisão. A taxa é um ingrediente.", "The output answers the decision question. The rate is an ingredient.")],
+                       op("A saída final do modelo", "The model's final output", False, "A saída responde à pergunta de decisão. A taxa é um ingrediente.", "The output answers the decision question. The rate is an ingredient.")],
         },
     },
     "etapas": [
@@ -125,7 +125,7 @@ pergunta = {
                 op("O resultado só vale se as premissas valerem: falta dizer de onde vêm os 200 cafés por dia", "The result only holds if the assumptions hold: we still need to say where the 200 coffees a day come from", True,
                    "Isso. O modelo não garante nada: ele mostra o que acontece SE as premissas forem verdade.", "Right. The model guarantees nothing: it shows what happens IF the assumptions are true."),
                 op("O modelo está errado e deve ir para o lixo", "The model is wrong and should be thrown away", False, "As contas estão certas. O que falta é justificar as premissas e mostrar a margem de segurança.", "The maths is right. What's missing is justifying the assumptions and showing the safety margin."),
-                op("É só pôr mais cafés por dia na planilha para lucrar mais", "Just put more coffees per day in the spreadsheet to earn more", False, "Mudar a planilha não muda o mundo: os clientes precisam aparecer de verdade.", "Changing the spreadsheet doesn't change the world: the customers have to actually show up.")]},
+                op("É só pôr mais cafés por dia na planilha: com 300 cafés o lucro fica garantido de verdade", "Just put more coffees per day in the spreadsheet: with 300 coffees the profit is truly guaranteed", False, "Mudar a planilha não muda o mundo: os clientes precisam aparecer de verdade.", "Changing the spreadsheet doesn't change the world: the customers have to actually show up.")]},
             "pistas": [P("Cada café a mais traz R$ 6 e custa R$ 2: sobram R$ 4. Por mês, são 26 dias.", "Each extra coffee brings R$ 6 and costs R$ 2: R$ 4 left over. Per month, that's 26 days."),
                        P("O lucro zera quando 4 × cafés × 26 = 12.000 de custo fixo.", "Profit hits zero when 4 × coffees × 26 = 12,000 of fixed cost."),
                        P("Exemplo resolvido: 12.000 ÷ (4 × 26) ≈ 115,4. Com 116 cafés por dia o lucro fica em R$ 64. Abaixo disso, prejuízo.", "Worked example: 12,000 ÷ (4 × 26) ≈ 115.4. At 116 coffees a day profit is R$ 64. Below that, a loss.")],
@@ -137,7 +137,7 @@ pergunta = {
                            "I'm Vera, field mentor. Café Lume is considering a **second shop**, in a spot with a **5-year lease**. What horizon does the model need?")],
             "resposta": {"tipo": "escolha", "opcoes": [
                 op("Um mês, como o modelo de agora", "One month, like the current model", False, "Um mês não mostra o aluguel dos outros 59 nem a reforma que se paga aos poucos.", "One month doesn't show the rent for the other 59 or the refit that pays back slowly."),
-                op("12 meses, porque orçamento é anual", "12 months, because budgets are annual", False, "O compromisso dura 5 anos: depois do primeiro ano o aluguel continua.", "The commitment lasts 5 years: after the first year the rent continues."),
+                op("12 meses, porque todo orçamento é anual e o resto se repete", "12 months, because every budget is annual and the rest repeats itself", False, "O compromisso dura 5 anos: depois do primeiro ano o aluguel continua.", "The commitment lasts 5 years: after the first year the rent continues."),
                 op("60 meses, mês a mês, cobrindo o contrato inteiro", "60 months, month by month, covering the whole lease", True, "Isso: o horizonte acompanha a decisão. O passo mensal mostra a sazonalidade e o caixa.", "Right: the horizon follows the decision. The monthly step shows seasonality and cash."),
                 op("30 anos, para garantir", "30 years, just in case", False, "Ir muito além do contrato mistura premissas que ninguém consegue justificar.", "Going far beyond the lease mixes in assumptions nobody can justify.")]},
             "pistas": [P("Quanto tempo dura o compromisso que a decisão cria?", "How long does the commitment created by the decision last?"),
@@ -165,7 +165,7 @@ pergunta = {
     },
     "revisao": [{"quem": "vera", "pergunta": P("Numa planilha, a célula “receita” mostra R$ 31.200, mas não tem fórmula: alguém digitou o número. Qual o problema?", "In a spreadsheet, the “revenue” cell shows R$ 31,200 but has no formula: someone typed the number. What's the problem?"),
                  "resposta": {"tipo": "escolha", "opcoes": [
-                     op("Nenhum, o número está certo", "None, the number is right", False, "Está certo hoje. Quando o preço mudar, ela não acompanha.", "It's right today. When the price changes, it won't follow."),
+                     op("Nenhum: o número está certo, e digitar é mais rápido que montar uma fórmula", "None: the number is right, and typing it is quicker than building a formula", False, "Está certo hoje. Quando o preço mudar, ela não acompanha.", "It's right today. When the price changes, it won't follow."),
                      op("Se uma entrada mudar, a receita não se atualiza: devia ser um cálculo", "If an input changes, revenue won't update: it should be a calculation", True, "Isso: resultado digitado à mão quebra a ligação entre premissas e saída.", "Right: a hand-typed result breaks the link between assumptions and output.")]}}],
     "diario": P("Um modelo responde a uma pergunta de decisão. Entradas (premissas) ficam separadas e à vista; cálculos usam só fórmulas; a saída responde à pergunta, num horizonte que acompanha a decisão. O resultado vale SE as premissas valerem.",
                 "A model answers a decision question. Inputs (assumptions) stay apart and visible; calculations use formulas only; the output answers the question, over a horizon that follows the decision. The result holds IF the assumptions hold."),
@@ -278,7 +278,7 @@ unidades = {
     },
     "revisao": [{"quem": "fox", "pergunta": P("Um custo é de R$ 1.500 por **semana**. Para somar com custos **mensais**, o que fazer?", "A cost is R$ 1,500 per **week**. To add it to **monthly** costs, what do you do?"),
                  "resposta": {"tipo": "escolha", "opcoes": [
-                     op("Somar direto, R$ 1.500", "Add it directly, R$ 1,500", False, "Semana e mês são períodos diferentes.", "Week and month are different periods."),
+                     op("Somar direto, R$ 1.500: o total do mês já junta todas as despesas, qualquer que seja a unidade", "Add it directly, R$ 1,500: the month's total already gathers every expense, whatever its unit", False, "Semana e mês são períodos diferentes.", "Week and month are different periods."),
                      op("Converter para o mês (cerca de 1.500 × 52 ÷ 12 ≈ R$ 6.500) e depois somar", "Convert to the month (about 1,500 × 52 ÷ 12 ≈ R$ 6,500) and then add", True, "Isso: o ano tem 52 semanas, então o mês tem cerca de 4,33.", "Right: a year has 52 weeks, so a month has about 4.33.")]}}],
     "diario": P("Todo número tem unidade e, se for movimento, período. Escreva os dois no rótulo e converta antes de somar: R$ mil com R$ mil, mês com mês. Saldo é foto numa data; fluxo é filme de um período.",
                 "Every number has a unit and, if it's a movement, a period. Write both in the label and convert before adding: R$ thousand with R$ thousand, month with month. A balance is a snapshot on a date; a flow is a film of a period."),
@@ -331,7 +331,7 @@ planilha = {
             "pergunta": P("A célula do imposto está **=B4*0,06**. Qual o risco?", "The tax cell is **=B4*0.06**. What's the risk?"),
             "opcoes": [op("Nenhum, 6% é a alíquota certa", "None, 6% is the right rate", False, "Hoje. Quando a alíquota mudar, ninguém vai achar o 6% escondido.", "Today. When the rate changes, nobody will find the hidden 6%."),
                        op("A alíquota fica escondida: se mudar, a fórmula não acompanha", "The rate is hidden: if it changes, the formula won't follow", True, "Isso: o certo é pôr 6% numa célula de entrada e referenciar.", "Right: the proper way is to put 6% in an input cell and reference it."),
-                       op("A planilha fica mais lenta", "The spreadsheet gets slower", False, "Não é questão de velocidade, e sim de premissa escondida.", "It isn't about speed, it's about a hidden assumption.")],
+                       op("A planilha fica mais lenta, porque recalcula o imposto toda hora", "The spreadsheet gets slower, as it keeps recalculating the tax", False, "Não é questão de velocidade, e sim de premissa escondida.", "It isn't about speed, it's about a hidden assumption.")],
         },
     },
     "etapas": [
@@ -413,7 +413,7 @@ planilha = {
     "revisao": [{"quem": "fox", "pergunta": P("Por que as entradas ficam em azul e as fórmulas em preto?", "Why are inputs blue and formulas black?"),
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("Para quem abre a planilha saber na hora onde pode mexer e o que é calculado", "So whoever opens the spreadsheet knows at once where they can change things and what's calculated", True, "Isso: a cor separa premissa de cálculo.", "Right: colour separates assumption from calculation."),
-                     op("Só por estética", "Just for looks", False, "É uma convenção de auditoria: evita digitar por cima de fórmulas.", "It's an auditing convention: it stops people typing over formulas.")]}}],
+                     op("Só por estética: planilha colorida passa mais confiança para quem está avaliando o modelo", "Just for looks: a colourful spreadsheet gives more confidence to those who are assessing the model", False, "É uma convenção de auditoria: evita digitar por cima de fórmulas.", "It's an auditing convention: it stops people typing over formulas.")]}}],
     "diario": P("Planilha auditável: premissas em células de entrada (azuis), fórmulas só com referências (pretas). Nada de número de negócio digitado dentro de fórmula: é premissa escondida. Mude uma entrada e tudo se atualiza.",
                 "Auditable spreadsheet: assumptions in input cells (blue), formulas with references only (black). No business number typed inside a formula: that's a hidden assumption. Change an input and everything updates."),
 }
@@ -455,7 +455,7 @@ checagens = {
         },
         "confira": {
             "pergunta": P("A checagem “soma dos meses − total do ano” deu **900**. O que isso quer dizer?", "The “sum of months − year total” check came out as **900**. What does that mean?"),
-            "opcoes": [op("Arredondamento normal, pode ignorar", "Normal rounding, ignore it", False, "Arredondamento dá centavos, não 900. Investigue.", "Rounding gives cents, not 900. Investigate."),
+            "opcoes": [op("Arredondamento normal: em doze meses de contas, uma diferença dessas pode ser ignorada", "Normal rounding: over twelve months of sums, a difference like that can simply be ignored", False, "Arredondamento dá centavos, não 900. Investigue.", "Rounding gives cents, not 900. Investigate."),
                        op("Tem um erro de 900 em algum lugar (num mês ou no total): é preciso investigar", "There's a 900 error somewhere (in a month or in the total): you need to investigate", True, "Isso: a checagem acendeu e já diz o tamanho do erro.", "Right: the check lit up and already tells you the size of the error."),
                        op("O modelo está todo errado", "The whole model is wrong", False, "Não necessariamente: pode ser um único número digitado errado.", "Not necessarily: it may be a single mistyped number.")],
         },
@@ -540,7 +540,7 @@ checagens = {
     "revisao": [{"quem": "vera", "pergunta": P("Num modelo de 60 meses, onde as checagens ajudam mais?", "In a 60-month model, where do checks help most?"),
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("Numa aba de checagens que junta todas e mostra um alerta geral no topo", "In a checks tab that gathers them all and shows an overall alert at the top", True, "Isso: um único sinal diz se algo, em qualquer lugar, deixou de fechar.", "Right: a single signal tells you if anything, anywhere, stopped adding up."),
-                     op("Em lugar nenhum: basta revisar à mão uma vez por ano", "Nowhere: reviewing by hand once a year is enough", False, "Em centenas de fórmulas, a revisão à mão deixa passar erros.", "Across hundreds of formulas, manual review lets errors slip through.")]}}],
+                     op("Em lugar nenhum: basta uma pessoa experiente revisar o modelo à mão uma vez por ano", "Nowhere: it's enough for an experienced person to review the model by hand once a year", False, "Em centenas de fórmulas, a revisão à mão deixa passar erros.", "Across hundreds of formulas, manual review lets errors slip through.")]}}],
     "diario": P("Checagem é uma fórmula que deve dar zero: soma das partes − total, calculado − extrato, soma das partes − 100%. Se acender, a diferença diz o tamanho do erro. Concilie com o documento e siga uma convenção de sinal única (erro de sinal aparece em dobro).",
                 "A check is a formula that should be zero: sum of parts − total, calculated − statement, sum of shares − 100%. If it lights up, the difference tells you the size of the error. Reconcile with the document and follow a single sign convention (a sign error shows up doubled)."),
 }
@@ -647,7 +647,7 @@ juros = {
     "revisao": [{"quem": "fox", "pergunta": P("Por que R$ 100 hoje valem mais que R$ 100 daqui a um ano?", "Why is R$ 100 today worth more than R$ 100 a year from now?"),
                  "resposta": {"tipo": "escolha", "opcoes": [
                      op("Porque hoje o dinheiro pode render juros até lá", "Because today the money can earn interest until then", True, "Isso: é o valor do dinheiro no tempo (e ainda há inflação e risco).", "Right: that's the time value of money (and there's also inflation and risk)."),
-                     op("Não valem: R$ 100 são sempre R$ 100", "They aren't: R$ 100 is always R$ 100", False, "Em datas diferentes, não. Hoje ele pode render.", "Not on different dates. Today it can earn.")]}}],
+                     op("Não valem mais: R$ 100 são sempre R$ 100, hoje ou depois", "They aren't worth more: R$ 100 is always R$ 100, now or later", False, "Em datas diferentes, não. Hoje ele pode render.", "Not on different dates. Today it can earn.")]}}],
     "diario": P("Um real hoje vale mais que um real amanhã. Juros compostos rendem sobre o saldo: VF = VP × (1 + i)ⁿ, e o caminho de volta é VP = VF ÷ (1 + i)ⁿ. Taxa e prazo no mesmo período. Regra de 72: anos para dobrar ≈ 72 ÷ taxa.",
                 "A real today is worth more than a real tomorrow. Compound interest earns on the balance: FV = PV × (1 + i)ⁿ, and the way back is PV = FV ÷ (1 + i)ⁿ. Rate and term in the same period. Rule of 72: years to double ≈ 72 ÷ rate."),
 }
@@ -853,7 +853,7 @@ inflacao = {
             "pergunta": [P("O Tino projetou os fluxos de caixa **a preços de hoje** (sem inflação) e descontou a **12% nominais**. O que acontece com o VPL?",
                            "Tino projected the cash flows **at today's prices** (no inflation) and discounted at **12% nominal**. What happens to the NPV?")],
             "resposta": {"tipo": "escolha", "opcoes": [
-                op("Fica alto demais", "It comes out too high", False, "É o contrário: a taxa tem inflação e os fluxos não, então o desconto pesa demais.", "It's the opposite: the rate has inflation and the flows don't, so the discount weighs too much."),
+                op("Fica alto demais: a taxa nominal é maior que a real, e taxa maior aumenta o VPL", "It comes out too high: the nominal rate is above the real one, and that raises NPV", False, "É o contrário: a taxa tem inflação e os fluxos não, então o desconto pesa demais.", "It's the opposite: the rate has inflation and the flows don't, so the discount weighs too much."),
                 op("Fica baixo demais: a taxa tem inflação e os fluxos não", "It comes out too low: the rate has inflation and the flows don't", True,
                    "Isso. Ou inflaciona os fluxos e usa a taxa nominal, ou mantém preços de hoje e usa a taxa real.", "Right. Either inflate the flows and use the nominal rate, or keep today's prices and use the real rate."),
                 op("Não muda nada", "It doesn't change anything", False, "Misturar bases distorce o VPL.", "Mixing bases distorts the NPV.")]},
@@ -970,7 +970,7 @@ equivalente = {
         "pergunta": [P("Caso novo: a Praça Aurora quer avaliar um ponto nos **EUA**: **US$ 60 mil** de investimento e **US$ 17 mil por ano**, por 4 anos. O Tino converteu tudo para reais a **R$ 5 por dólar** e descontou a **12%**, a taxa em reais do caso brasileiro.",
                        "New case: Praça Aurora wants to appraise a site in the **US**: **US$ 60k** invested and **US$ 17k a year** for 4 years. Tino converted everything to reais at **R$ 5 per dollar** and discounted at **12%**, the Brazilian case's reais rate.")],
         "resposta": {"tipo": "escolha", "pergunta": P("O que está errado?", "What's wrong?"), "opcoes": [
-            op("Nada: com o câmbio, os números ficam comparáveis", "Nothing: with the exchange rate, the numbers become comparable", False,
+            op("Nada: com o câmbio do dia os números ficam comparáveis, e a taxa em reais já é mais alta, o que deixa a conta conservadora", "Nothing: with today's exchange rate the numbers become comparable, and the reais rate is higher, which keeps it conservative", False,
                "Câmbio troca a unidade, mas não traz a inflação, os juros e os impostos americanos.", "The exchange rate swaps the unit, but doesn't bring in US inflation, rates and taxes."),
             op("A taxa precisa estar na moeda do fluxo (dólar) e as premissas devem ser do mercado americano; converter para reais, só no fim, se precisar", "The rate must be in the cash flow's currency (dollars) and the assumptions must be the US market's; convert to reais only at the end, if needed", True,
                "Isso. Converter pelo câmbio de hoje não “localiza” o modelo: o mercado americano tem outra inflação, outros juros e outros impostos.", "Right. Converting at today's exchange rate doesn't “localise” the model: the US market has different inflation, rates and taxes."),

@@ -250,8 +250,8 @@
      },
      {
       "texto": {
-       "pt": "Sim, mas com um desconto de 10% “de segurança”",
-       "en": "Yes, but with a 10% “safety” discount"
+       "pt": "Sim, mas com um desconto de 10% “de segurança” no valor final, que já cobre qualquer diferença entre as normas",
+       "en": "Yes, but with a 10% “safety” discount on the final value, which already covers any difference between standards"
       },
       "ok": false,
       "fb": {
@@ -381,8 +381,8 @@
     },
     {
      "texto": {
-      "pt": "Porque o comitê não confia na Fox",
-      "en": "Because the committee doesn't trust Fox"
+      "pt": "Porque o comitê não confia na Fox e precisa saber em que dia ela trabalhou em cada parte do modelo",
+      "en": "Because the committee doesn't trust Fox and needs to know which day each part of the model was worked on"
      },
      "ok": false,
      "fb": {

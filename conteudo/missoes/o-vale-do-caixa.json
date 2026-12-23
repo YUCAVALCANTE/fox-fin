@@ -501,8 +501,8 @@
      },
      {
       "texto": {
-       "pt": "Que o pico é só a obra",
-       "en": "That the peak is just the build-out"
+       "pt": "Que o pico é só a obra: depois da inauguração o caixa nunca volta a cair",
+       "en": "That the peak is just the build-out: after opening day, cash never falls again"
       },
       "ok": false,
       "fb": {
@@ -610,8 +610,8 @@
      },
      {
       "texto": {
-       "pt": "Sempre os maiores índices primeiro",
-       "en": "Always the highest indices first"
+       "pt": "Sempre os maiores índices primeiro, até acabar o orçamento",
+       "en": "Always the highest indices first, until the budget is used up"
       },
       "ok": false,
       "fb": {

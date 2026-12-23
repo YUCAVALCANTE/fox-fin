@@ -456,8 +456,8 @@
      },
      {
       "texto": {
-       "pt": "A depreciação está errada e deveria ser R$ 5 mil",
-       "en": "Depreciation is wrong and should be R$ 5k"
+       "pt": "A depreciação está errada e deveria ser R$ 5 mil, para ficar igual ao que foi investido no ano",
+       "en": "Depreciation is wrong and should be R$ 5k, to match exactly what was invested during the year"
       },
       "ok": false,
       "fb": {

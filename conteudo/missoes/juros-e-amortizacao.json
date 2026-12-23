@@ -385,8 +385,8 @@
      },
      {
       "texto": {
-       "pt": "A parcela inteira",
-       "en": "The whole instalment"
+       "pt": "A parcela inteira, porque foi esse o valor que saiu da conta no mês",
+       "en": "The whole instalment, because that's the amount that left the account that month"
       },
       "ok": false,
       "fb": {
@@ -517,8 +517,8 @@
     },
     {
      "texto": {
-      "pt": "As duas pagam o mesmo, porque a taxa é igual",
-      "en": "Both pay the same, because the rate is the same"
+      "pt": "As duas pagam o mesmo, porque a taxa é igual, o prazo é igual e a dívida também",
+      "en": "Both pay the same total, because the rate, the term and the initial debt are the same"
      },
      "ok": false,
      "fb": {

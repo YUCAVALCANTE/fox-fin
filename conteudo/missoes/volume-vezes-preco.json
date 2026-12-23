@@ -374,8 +374,8 @@
      },
      {
       "texto": {
-       "pt": "Não erra: média é média",
-       "en": "It's not wrong: an average is an average"
+       "pt": "Não erra: média é média, e a diferença que apareceu vem do arredondamento dos preços",
+       "en": "It's not wrong: an average is an average, and the gap you saw comes from rounding the prices"
       },
       "ok": false,
       "fb": {
@@ -538,8 +538,8 @@
      },
      {
       "texto": {
-       "pt": "Não: sem mudar preço, a receita não muda",
-       "en": "No: without changing prices, revenue doesn't change"
+       "pt": "Não: sem mudar preço, a receita não muda; o sistema deve ter perdido vendas",
+       "en": "No: without changing prices, revenue doesn't change; the system must have lost some sales"
       },
       "ok": false,
       "fb": {

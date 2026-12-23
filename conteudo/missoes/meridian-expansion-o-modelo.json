@@ -576,8 +576,8 @@
      },
      {
       "texto": {
-       "pt": "Desconta os dois com a mesma taxa",
-       "en": "Discount both at the same rate"
+       "pt": "Desconta os dois com a mesma taxa, para a comparação dos VPLs ser justa",
+       "en": "Discount both at the same rate, so that the comparison of NPVs is a fair one"
       },
       "ok": false,
       "fb": {

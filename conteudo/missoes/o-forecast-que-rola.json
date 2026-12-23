@@ -352,8 +352,8 @@
      },
      {
       "texto": {
-       "pt": "Voltar a projetar 100 mil por mês, porque é a meta",
-       "en": "Go back to projecting 100k a month, because that's the target"
+       "pt": "Voltar a projetar 100 mil por mês, porque é a meta, e esperar o fim do ano para ver",
+       "en": "Go back to projecting 100k a month, because that's the target, and wait for the year end"
       },
       "ok": false,
       "fb": {
@@ -526,8 +526,8 @@
      },
      {
       "texto": {
-       "pt": "São a mesma coisa com nomes diferentes",
-       "en": "They're the same thing with different names"
+       "pt": "São a mesma coisa com nomes diferentes: os dois mudam a cada mês fechado",
+       "en": "They're the same thing with different names: both change with every closed month"
       },
       "ok": false,
       "fb": {

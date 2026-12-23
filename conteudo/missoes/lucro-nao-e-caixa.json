@@ -417,8 +417,8 @@
      },
      {
       "texto": {
-       "pt": "Subiu, porque entrou mais dinheiro",
-       "en": "It rose, because more money came in"
+       "pt": "Subiu para uns R$ 20 mil, porque entrou mais dinheiro no caixa durante o mês",
+       "en": "It rose to about R$ 20k, because more money came into the bank during the month"
       },
       "ok": false,
       "fb": {
@@ -592,8 +592,8 @@
      },
      {
       "texto": {
-       "pt": "Não: se tem lucro, o caixa sobe",
-       "en": "No: if there's profit, cash goes up"
+       "pt": "Não: se tem lucro, o caixa sobe no mesmo valor; quando isso não acontece, a DRE está errada",
+       "en": "No: if there's profit, cash goes up by the same amount; when it doesn't, the income statement is wrong"
       },
       "ok": false,
       "fb": {

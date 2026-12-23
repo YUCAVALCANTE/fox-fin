@@ -160,8 +160,8 @@
     },
     {
      "texto": {
-      "pt": "A saída do modelo",
-      "en": "The model's output"
+      "pt": "A saída final do modelo",
+      "en": "The model's final output"
      },
      "ok": false,
      "fb": {
@@ -433,8 +433,8 @@
      },
      {
       "texto": {
-       "pt": "É só pôr mais cafés por dia na planilha para lucrar mais",
-       "en": "Just put more coffees per day in the spreadsheet to earn more"
+       "pt": "É só pôr mais cafés por dia na planilha: com 300 cafés o lucro fica garantido de verdade",
+       "en": "Just put more coffees per day in the spreadsheet: with 300 coffees the profit is truly guaranteed"
       },
       "ok": false,
       "fb": {
@@ -487,8 +487,8 @@
      },
      {
       "texto": {
-       "pt": "12 meses, porque orçamento é anual",
-       "en": "12 months, because budgets are annual"
+       "pt": "12 meses, porque todo orçamento é anual e o resto se repete",
+       "en": "12 months, because every budget is annual and the rest repeats itself"
       },
       "ok": false,
       "fb": {
@@ -669,8 +669,8 @@
     "opcoes": [
      {
       "texto": {
-       "pt": "Nenhum, o número está certo",
-       "en": "None, the number is right"
+       "pt": "Nenhum: o número está certo, e digitar é mais rápido que montar uma fórmula",
+       "en": "None: the number is right, and typing it is quicker than building a formula"
       },
       "ok": false,
       "fb": {

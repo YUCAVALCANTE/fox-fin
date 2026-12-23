@@ -507,8 +507,8 @@
     "opcoes": [
      {
       "texto": {
-       "pt": "Somar direto, R$ 1.500",
-       "en": "Add it directly, R$ 1,500"
+       "pt": "Somar direto, R$ 1.500: o total do mês já junta todas as despesas, qualquer que seja a unidade",
+       "en": "Add it directly, R$ 1,500: the month's total already gathers every expense, whatever its unit"
       },
       "ok": false,
       "fb": {
