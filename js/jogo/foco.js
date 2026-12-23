@@ -2,7 +2,7 @@
 // topo com "fechar", trilha e contador; barra de progresso; conteúdo no centro; botão principal fixo embaixo.
 // Tudo acontece dentro de uma sala do Instituto Meridian: parede com janela e estante, e o botão fica na mesa, ao lado da Fox.
 import { L } from './i18n.js';
-import { h, limpar } from './ui.js';
+import { h, limpar, icone } from './ui.js';
 import { foxAnimado } from './mascote.js';
 import { paredeEsquerda, paredeDireita } from './cena.js';
 
@@ -14,7 +14,7 @@ export function abrirFoco(raiz, { trilha, contador, fechar = '#/' }) {
   const cont = h('p', { class: 'foco-contador' }, contador || '');
   limpar(raiz).append(h('div', { class: 'foco' },
     h('header', { class: 'foco-topo' },
-      h('a', { class: 'foco-fechar', href: fechar, 'aria-label': L('Fechar e voltar ao início', 'Close and go back home') }, h('span', { 'aria-hidden': 'true' }, '×')),
+      h('a', { class: 'foco-fechar', href: fechar, 'aria-label': L('Fechar e voltar ao início', 'Close and go back home') }, icone('fechar')),
       h('a', { class: 'voltar-cf foco-cf', href: '/code-fauna/', 'aria-label': L('Voltar para a Code Fauna', 'Back to Code Fauna') }, h('span', { 'aria-hidden': 'true' }, '<'), h('span', { class: 'vt', 'aria-hidden': 'true' }, ' Code Fauna')),
       h('p', { class: 'foco-trilha' }, h('b', {}, 'Fox.fin'), h('span', { 'aria-hidden': 'true' }, ' / '), h('span', { class: 'visualmente-oculto' }, ' · '), trilha || ''),
       cont),

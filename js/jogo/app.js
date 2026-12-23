@@ -2,9 +2,9 @@
 // #/ (início: cena, jornada e os 20 mundos), #/diagnostico, #/diario, #/revisao, #/certificado,
 // #/licao/<missao> e #/missao/<missao> (tela focada). #/mapa e #/antes, de versões antigas, abrem o início.
 import { t, tx, L, setLang, getLang } from './i18n.js';
-import { h, s, anunciar, limpar, retrato, rico, retorno } from './ui.js';
+import { h, s, anunciar, limpar, retrato, rico, retorno, icone } from './ui.js';
 import { foxAnimado, retratoVivo } from './mascote.js';
-import { escritorio, predio, estadosMundos, sala, ANDARES, faixaSala } from './cena.js';
+import { escritorio, predio, estadosMundos, sala, ANDARES, faixaSala, vistaSala } from './cena.js';
 import { abrirFoco, fecharFoco } from './foco.js';
 import { xpTotal, nivelAtual, sequencia, liberada, proxima, feita } from './jornada.js';
 import * as E from './estado.js';
@@ -86,7 +86,7 @@ function abrirAjustes() {
   } }, t('apagarProgresso'));
   const fechar = () => { dlg.close(); dlg.remove(); voltar?.focus?.(); };
   const dlg = h('dialog', { class: 'ajustes', 'aria-labelledby': 'aj-t' },
-    h('div', { class: 'aj-cab' }, h('h2', { id: 'aj-t' }, t('ajustes')), h('button', { class: 'botao-icone', type: 'button', 'aria-label': t('fechar'), onclick: () => fechar() }, '✕')),
+    h('div', { class: 'aj-cab' }, h('h2', { id: 'aj-t' }, t('ajustes')), h('button', { class: 'botao-icone', type: 'button', 'aria-label': t('fechar'), onclick: () => fechar() }, icone('fechar'))),
     caixa(t('textoMaior'), !!a.textoMaior, v => E.ajustar('textoMaior', v)),
     caixa(t('contraste'), !!a.contraste, v => E.ajustar('contraste', v)),
     caixa(t('animacoes'), !document.documentElement.classList.contains('sem-movimento'), v => E.ajustar('animacoes', v)),
@@ -111,11 +111,11 @@ function statusMissao(id) {
   const st = E.estado();
   const r = st.missoes[id];
   const total = C.missoes[id].etapas.length;
-  if (r?.concluida) return { classe: 'concluida', texto: `${t('concluida')} · ${t(`nivel${nivel(r, total) || 1}`)}`, icone: '✓' };
-  if (!liberada(C, st, id)) return { classe: 'travada', texto: L('Conclua a missão anterior', 'Finish the previous mission'), icone: '🔒' };
-  if (r?.pulada && !(r.passo > 0)) return { classe: 'pulada', texto: L('Você já sabe · pode jogar quando quiser', 'You already know it · play any time'), icone: '✓' };
-  if (r && (r.passo > 0 || Object.keys(r.etapas || {}).length)) return { classe: 'andamento', texto: t('emAndamento'), icone: '▶' };
-  return { classe: 'nova', texto: t('nova'), icone: '▶' };
+  if (r?.concluida) return { classe: 'concluida', texto: `${t('concluida')} · ${t(`nivel${nivel(r, total) || 1}`)}`, icone: 'visto' };
+  if (!liberada(C, st, id)) return { classe: 'travada', texto: L('Conclua a missão anterior', 'Finish the previous mission'), icone: 'cadeado' };
+  if (r?.pulada && !(r.passo > 0)) return { classe: 'pulada', texto: L('Você já sabe · pode jogar quando quiser', 'You already know it · play any time'), icone: 'visto' };
+  if (r && (r.passo > 0 || Object.keys(r.etapas || {}).length)) return { classe: 'andamento', texto: t('emAndamento'), icone: 'seguir' };
+  return { classe: 'nova', texto: t('nova'), icone: 'seguir' };
 }
 
 const minutos = def => 6 + def.etapas.length * 4 + 4; // lição curta + etapas + caso novo
@@ -139,7 +139,7 @@ function telaInicio() {
 
   const ave = retratoVivo('inicio-ave');
   const botao = def
-    ? h('a', { class: 'btn primario btn-jornada', href: destinoMissao(id), onclick: () => E.marcarAntes() }, h('span', { 'aria-hidden': 'true' }, '▶ '), primeiraVez ? L('Começar a jornada', 'Start the journey') : L('Continuar a jornada', 'Continue the journey'))
+    ? h('a', { class: 'btn primario btn-jornada', href: destinoMissao(id), onclick: () => E.marcarAntes() }, icone('seguir'), primeiraVez ? L('Começar a jornada', 'Start the journey') : L('Continuar a jornada', 'Continue the journey'))
     : h('a', { class: 'btn primario btn-jornada', href: '#/certificado' }, L('Ver o certificado', 'See the certificate'));
   const fracNivel = nv.prox ? (total - nv.base) / (nv.prox - nv.base) : 1;
 
@@ -155,7 +155,7 @@ function telaInicio() {
     h('p', { class: 'placar' },
       nv.prox ? L(`${total}/${nv.prox} XP · próximo: ${nv.proxNome}`, `${total}/${nv.prox} XP · next: ${nv.proxNome}`) : `${total} XP`,
       ` · ${L(`${concluidas}/${C.ordem.length} missões`, `${concluidas}/${C.ordem.length} missions`)} · `,
-      h('span', { class: 'sequencia' }, h('span', { 'aria-hidden': 'true' }, '🔥 '), seq === 1 ? L('1 dia seguido', '1 day in a row') : L(`${seq} dias seguidos`, `${seq} days in a row`))),
+      h('span', { class: 'sequencia' }, icone('dias'), ' ', seq === 1 ? L('1 dia seguido', '1 day in a row') : L(`${seq} dias seguidos`, `${seq} days in a row`))),
     h('div', { class: 'jornada-botoes' },
       def ? h('a', { class: 'btn alt', href: '#/diagnostico' }, L('Já sei um pouco: diagnóstico', 'I know a bit: diagnostic')) : null,
       h('a', { class: 'btn alt', href: '#/diario' }, t('diario')),
@@ -185,11 +185,12 @@ function telaInicio() {
   const painelSala = numero => {
     const m = jogaveis[numero], e = est[numero];
     return h('div', { class: `sala-painel sala-painel-${e.estado}`, id: `painel-sala-${numero}`, role: 'region', 'aria-label': `${L('Sala', 'Room')} ${numero}: ${sala(numero)}`, hidden: e.estado === 'atual' ? null : '' },
+      vistaSala(numero, 'vista-painel'),
       h('p', { class: 'sala-painel-tit' }, h('span', { class: 'foco-placa' }, `${L('Sala', 'Room')} ${numero}`), ' ', h('b', {}, sala(numero)), ' · ', h('span', { lang: 'en' }, m.nome), ` · ${tx(m.tema)}`),
       h('ol', { class: 'trilha-missoes' }, m.missoes.map(x => {
         const sm = statusMissao(x);
         const atual = x === id;
-        const conteudo = [h('span', { class: 'no-icone', 'aria-hidden': 'true' }, sm.icone), h('span', { class: 'no-texto' }, h('b', {}, tx(C.missoes[x].titulo)), h('span', { class: 'ml-status' }, atual ? L('Próxima da jornada', 'Next on the journey') : sm.texto))];
+        const conteudo = [h('span', { class: 'no-icone', 'aria-hidden': 'true' }, icone(sm.icone)), h('span', { class: 'no-texto' }, h('b', {}, tx(C.missoes[x].titulo)), h('span', { class: 'ml-status' }, atual ? L('Próxima da jornada', 'Next on the journey') : sm.texto))];
         return h('li', {}, sm.classe === 'travada'
           ? h('span', { class: `missao-link ${sm.classe}`, 'aria-disabled': 'true' }, ...conteudo)
           : h('a', { class: `missao-link ${sm.classe}${atual ? ' atual' : ''}`, href: destinoMissao(x), 'aria-current': atual ? 'step' : null }, ...conteudo));
@@ -215,8 +216,7 @@ function telaInicio() {
 
   limpar(raiz).append(h('article', { class: 'inicio envelope' },
     h('h1', { class: 'visualmente-oculto', tabindex: '-1' }, L('Fox.fin: sua jornada no Instituto Meridian', 'Fox.fin: your journey at the Meridian Institute')),
-    h('div', { class: 'inicio-topo' }, cena, painel),
-    cartaoRevisao(C),
+    h('div', { class: 'inicio-topo' }, cena, painel, cartaoRevisao(C)),
     h('section', { class: 'instituto', 'aria-labelledby': 'mapa-t' },
       h('div', { class: 'instituto-cab' },
         h('p', { class: 'sobre' }, L('O mapa do jogo', 'The game map')),

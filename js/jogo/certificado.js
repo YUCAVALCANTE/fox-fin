@@ -3,6 +3,7 @@
 // Sem conta, o certificado aparece sem código, com o aviso de que só o emitido pela conta é validável.
 import { t, tx, L, getLang } from './i18n.js';
 import { h, anunciar, limpar, svgUso } from './ui.js';
+import { faixaSala } from './cena.js';
 import * as E from './estado.js';
 import { usuario, nomeUsuario, abrirConta, emitirCertificado, carregarAjudanteCert } from './conta.js';
 import { calcularConquistas, seloSVG } from './conquistas.js';
@@ -32,7 +33,7 @@ export function telaCertificado(C, raiz) {
   const titulo = L('Certificado', 'Certificate');
 
   if (feitas < total) {
-    limpar(raiz).append(h('article', { class: 'pagina-cert envelope' }, voltar,
+    limpar(raiz).append(h('article', { class: 'pagina-cert envelope' }, faixaSala('certificado'), voltar,
       h('p', { class: 'sobre' }, 'Fox.fin'), h('h1', { tabindex: '-1' }, titulo),
       h('p', { class: 'lead' }, L(`Você concluiu ${feitas} de ${total} missões. O certificado sai quando as ${total} estiverem concluídas.`, `You have completed ${feitas} of ${total} missions. The certificate is available once all ${total} are complete.`)),
       h('p', { class: 'small' }, L('Com a conta Code Fauna, ele vem com um código e um QR code que qualquer pessoa pode conferir.', 'With a Code Fauna account, it comes with a code and a QR code anyone can verify.')),
@@ -99,7 +100,7 @@ export function telaCertificado(C, raiz) {
 
   const conquistas = calcularConquistas(C, st).filter(c => c.ganha);
   const certificado = h('section', { class: 'certificado', 'aria-labelledby': 'cert-h' },
-    svgUso('raposa-fox', '84 14 230 276', 'cert-ave'),
+    svgUso('raposa-fox', '0 0 600 720', 'cert-ave'),
     h('p', { class: 'cert-marca' }, 'Code Fauna · Fox.fin'),
     h('h2', { id: 'cert-h' }, L('Certificado de conclusão', 'Certificate of completion')),
     h('p', { class: 'cert-texto' }, L('Certificamos que', 'This certifies that'), ' ', nomeTxt, ' ',
@@ -120,7 +121,7 @@ export function telaCertificado(C, raiz) {
     if (hrs) { carga.textContent = L(`Carga horária: ${hrs} h`, `Workload: ${hrs} h`); carga.hidden = false; }
   }).catch(() => {});
 
-  limpar(raiz).append(h('article', { class: 'pagina-cert envelope' }, voltar,
+  limpar(raiz).append(h('article', { class: 'pagina-cert envelope' }, faixaSala('certificado'), voltar,
     h('p', { class: 'sobre' }, 'Fox.fin'), h('h1', { tabindex: '-1' }, titulo),
     blocoEmitir, certificado,
     h('div', { class: 'acoes esq' }, h('button', { class: 'btn alt', type: 'button', onclick: () => print() }, L('Imprimir ou salvar em PDF', 'Print or save as PDF')))));

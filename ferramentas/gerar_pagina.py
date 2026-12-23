@@ -18,7 +18,7 @@ JOGO = "https://yucavalcante.com/fox-fin/"
 TITULO = "Curso de modelagem financeira e Excel grátis · Fox.fin"
 DESC = ("Aprenda modelagem financeira do zero, de graça e jogando: planilha, juros, VPL, TIR, "
         "três demonstrações, valuation e risco. 20 mundos, em português e inglês.")
-OG_ALT = "A raposa Fox, de óculos e gravata azul, diante de uma planilha com um gráfico de valor presente, com o nome Fox.fin."
+OG_ALT = "A raposa Fox, de óculos e colete verde, diante de uma planilha com um gráfico de valor presente, com o nome Fox.fin."
 
 
 def e(s):
@@ -52,7 +52,6 @@ def topografia():
 
 
 # ---------- ilustração do herói: a Fox diante da planilha ----------
-RAPOSA = open(os.path.join(AQUI, "raposa.svg.inc"), encoding="utf-8").read().split("\n", 1)[1]
 
 
 def prancha():
@@ -64,7 +63,7 @@ def prancha():
     pts = [(268, 316), (318, 300), (368, 286), (418, 276), (468, 268)]
     dots = "".join(f'<circle class="pt" cx="{x}" cy="{y}" r="3.4"/>' for x, y in pts)
     return f'''<svg class="prancha" viewBox="0 0 520 440" role="img" aria-labelledby="prancha-tit">
-          <title id="prancha-tit" data-pt="A raposa Fox, de óculos e gravata azul, diante de uma planilha de valor presente líquido" data-en="Fox the fox, with glasses and a blue tie, in front of a net present value spreadsheet">A raposa Fox, de óculos e gravata azul, diante de uma planilha de valor presente líquido</title>
+          <title id="prancha-tit" data-pt="A raposa Fox, de óculos e colete verde, diante de uma planilha de valor presente líquido" data-en="Fox the fox, with glasses and a green vest, in front of a net present value spreadsheet">A raposa Fox, de óculos e colete verde, diante de uma planilha de valor presente líquido</title>
           <g class="papel-planilha">
             <rect class="mini-papel" x="196" y="40" width="296" height="300" rx="6"/>
             <path class="grade" d="M196 60H492M196 90H492M196 120H492M196 150H492M196 180H492M236 40V180"/>
@@ -75,7 +74,7 @@ def prancha():
             {dots}
             <text x="252" y="204" class="rot" data-pt="valor presente acumulado" data-en="cumulative present value">valor presente acumulado</text>
           </g>
-          <svg class="raposa" x="0" y="96" width="230" height="276" viewBox="84 14 230 276">{RAPOSA}</svg>
+          <image class="raposa" href="../img/maquete/fox.webp" x="-14" y="84" width="258" height="310"/>
           <g class="anotacoes">
             <path class="guia" d="M300 40L280 22H250"/>
             <text x="120" y="20" class="rot" data-pt="toda conta tem fórmula visível" data-en="every number shows its formula">toda conta tem fórmula visível</text>
