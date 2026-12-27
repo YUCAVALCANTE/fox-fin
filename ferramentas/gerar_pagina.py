@@ -271,10 +271,10 @@ def pagina():
         <p class="lema" lang="en">Model. Forecast. Decide.</p>
         <p class="lead" data-pt="No Instituto Meridian, cada caso começa com uma decisão e termina numa recomendação que você precisa defender. Ao lado da raposa Fox, você aprende modelagem financeira do zero: montar planilhas que se explicam, trazer dinheiro do futuro para hoje, ligar as três demonstrações, avaliar projetos e testar o risco. Sem decorar fórmulas soltas e sem recomendação de investimento." data-en="At the Meridian Institute, every case starts with a decision and ends with a recommendation you have to defend. Alongside Fox the fox, you learn financial modelling from zero: build spreadsheets that explain themselves, bring future money back to today, link the three statements, value projects and test the risk. No memorizing loose formulas and no investment advice.">No Instituto Meridian, cada caso começa com uma decisão e termina numa recomendação que você precisa defender. Ao lado da raposa Fox, você aprende modelagem financeira do zero: montar planilhas que se explicam, trazer dinheiro do futuro para hoje, ligar as três demonstrações, avaliar projetos e testar o risco. Sem decorar fórmulas soltas e sem recomendação de investimento.</p>
         <div class="heroi-acoes">
-          <a class="cta" href="jogar/"><span data-pt="Jogar os mundos 01 a 04" data-en="Play worlds 01 to 04">Jogar os mundos 01 a 04</span> <span aria-hidden="true">→</span></a>
+          <a class="cta" href="jogar/"><span data-pt="Jogar os mundos 01 a 20" data-en="Play worlds 01 to 20">Jogar os mundos 01 a 20</span> <span aria-hidden="true">→</span></a>
           <a class="cta fantasma" href="#ementa"><span data-pt="Ver a ementa" data-en="See the syllabus">Ver a ementa</span> <span aria-hidden="true">↓</span></a>
         </div>
-        <p class="selo"><span class="ponto" aria-hidden="true"></span><span data-pt="Mundos 01 a 04 jogáveis · gratuito, open source, em português e inglês" data-en="Worlds 01 to 04 playable · free, open source, in Portuguese and English">Mundos 01 a 04 jogáveis · gratuito, open source, em português e inglês</span></p>
+        <p class="selo"><span class="ponto" aria-hidden="true"></span><span data-pt="Mundos 01 a 20 jogáveis · gratuito, open source, em português e inglês" data-en="Worlds 01 to 20 playable · free, open source, in Portuguese and English">Mundos 01 a 20 jogáveis · gratuito, open source, em português e inglês</span></p>
       </div>
       <figure class="heroi-arte">
         {prancha()}
