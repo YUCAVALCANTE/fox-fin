@@ -1,6 +1,7 @@
 // Fox.fin: entrada do jogo. Carrega o conteúdo, aplica os ajustes e troca de tela pelo endereço:
 // #/ (início: cena, jornada e os 20 mundos), #/diagnostico, #/diario, #/revisao, #/certificado,
 // #/licao/<missao> e #/missao/<missao> (tela focada). #/mapa e #/antes, de versões antigas, abrem o início.
+import { nomeDoMundo } from './nomes.js';
 import { t, tx, L, setLang, getLang } from './i18n.js';
 import { h, s, anunciar, limpar, retrato, rico, retorno, icone } from './ui.js';
 import { foxAnimado, retratoVivo } from './mascote.js';
@@ -147,7 +148,8 @@ function telaInicio() {
   const painel = h('section', { class: 'painel-jornada', 'aria-labelledby': 'jornada-t' },
     h('div', { class: 'jornada-fala' }, ave,
       h('div', { class: 'jornada-balao' },
-        def ? h('p', { class: 'sobre' }, `${t('mundo', { n: mundo.numero })} · `, h('span', { lang: 'en' }, mundo.nome), ` · ${L('cerca de', 'about')} ${minutos(def)} min`) : h('p', { class: 'sobre' }, L('Jornada concluída', 'Journey complete')),
+        def ? h('p', { class: 'sobre' }, `${t('mundo', { n: mundo.numero })} · `, nomeDoMundo(mundo.nome)) : h('p', { class: 'sobre' }, L('Jornada concluída', 'Journey complete')),
+        def ? h('p', { class: 'jornada-tempo' }, primeiraVez ? L(`1ª pergunta em 1 min · missão de uns ${minutos(def)} min`, `1st question in 1 min · about ${minutos(def)} min in all`) : L(`Uns ${minutos(def)} minutos`, `About ${minutos(def)} minutes`)) : null,
         h('h2', { id: 'jornada-t' }, def ? tx(def.titulo) : L('Mundos 01 a 04 concluídos', 'Worlds 01 to 04 completed')),
         h('p', {}, fala))),
     botao,
@@ -187,7 +189,7 @@ function telaInicio() {
     const m = jogaveis[numero], e = est[numero];
     return h('div', { class: `sala-painel sala-painel-${e.estado}`, id: `painel-sala-${numero}`, role: 'region', 'aria-label': `${L('Sala', 'Room')} ${numero}: ${sala(numero)}`, hidden: e.estado === 'atual' ? null : '' },
       vistaSala(numero, 'vista-painel'),
-      h('p', { class: 'sala-painel-tit' }, h('span', { class: 'foco-placa' }, `${L('Sala', 'Room')} ${numero}`), ' ', h('b', {}, sala(numero)), ' · ', h('span', { lang: 'en' }, m.nome), ` · ${tx(m.tema)}`),
+      h('p', { class: 'sala-painel-tit' }, h('span', { class: 'foco-placa' }, `${L('Sala', 'Room')} ${numero}`), ' ', h('b', {}, sala(numero)), ' · ', nomeDoMundo(m.nome), ` · ${tx(m.tema)}`),
       h('ol', { class: 'trilha-missoes' }, m.missoes.map(x => {
         const sm = statusMissao(x);
         const atual = x === id;
@@ -225,7 +227,7 @@ function telaInicio() {
         h('p', { class: 'instituto-sub' }, L(`Quatro andares, vinte salas. Cada sala é um mundo: entre, resolva as missões e a próxima porta se abre. ${nCompletos} de 20 salas concluídas; ${nAbertas === 20 ? 'as vinte já construídas, da primeira pergunta ao comitê.' : `${nAbertas} já construídas, as outras abrem nas próximas versões.`}`, `Four floors, twenty rooms. Each room is a world: go in, solve the missions and the next door opens. ${nCompletos} of 20 rooms completed; ${nAbertas === 20 ? 'all twenty built, from the first question to the committee.' : `${nAbertas} already built, the rest open in future versions.`}`))),
       h('div', { class: 'predio-moldura' }, predio(C, st, irParaSala)),
       (C.atos || []).map((a, andar) => h('section', { class: `andar andar-${andar}`, 'aria-labelledby': `andar-${andar}` },
-        h('h3', { class: 'andar-tit', id: `andar-${andar}` }, h('span', { class: 'andar-placa' }, L(...ANDARES[andar])), ' ', h('span', { lang: 'en' }, a.nome), h('span', { class: 'ato-sub' }, ` · ${tx(a.sub)}`)),
+        h('h3', { class: 'andar-tit', id: `andar-${andar}` }, h('span', { class: 'andar-placa' }, L(...ANDARES[andar])), ' ', nomeDoMundo(a.nome), h('span', { class: 'ato-sub' }, ` · ${tx(a.sub)}`)),
         h('div', { class: 'corredor' }, h('ol', { class: 'portas' }, a.mundos.map(portaSala))),
         a.mundos.filter(n => jogaveis[n]).map(painelSala)))),
     secaoConquistas(C, st),
@@ -327,7 +329,7 @@ function telaDiario() {
     else leitura = L('Ainda poucas previsões para dizer muito. Continue registrando a sua certeza com honestidade.', 'Still too few predictions to say much. Keep recording your confidence honestly.');
   }
   const blocosRegras = C.mundos.map(m => h('section', { class: 'diario-mundo' },
-    h('h2', {}, `${t('mundo', { n: m.numero })} · `, h('span', { lang: 'en' }, m.nome)),
+    h('h2', {}, `${t('mundo', { n: m.numero })} · `, nomeDoMundo(m.nome)),
     m.missoes.map(id => {
       const def = C.missoes[id], r = st.missoes[id];
       const regras = [...def.etapas, def.transferencia].map((et, i) => (r?.etapas?.[i] || (et === def.transferencia && r?.transf)) && et.regra ? et.regra : null).filter(Boolean);

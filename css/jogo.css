@@ -1005,3 +1005,19 @@ body.em-foco::before { content: none; }
   .calibracao .tab-mini :is(th, td) { padding: 6px 4px; font-size: .8rem; letter-spacing: 0; white-space: normal; }
   .calibracao progress { min-width: 32px; }
 }
+.nome-en { font-size: max(.68em, .75rem); font-weight: 500; margin-left: .3em; letter-spacing: 0; text-transform: none; }
+.jornada-balao .jornada-tempo { margin: 0 0 6px; font-size: .88rem; }
+
+/* ---------- o bicho dá um oi quando a pessoa fica parada (js/jogo/espera.js) ---------- */
+.oi { position: fixed; z-index: 40; padding: 4px 12px; border-radius: 14px 14px 14px 3px; font-weight: 700; font-size: 1rem; line-height: 1.3; white-space: nowrap; background: #FFF8EC; color: #7A3B1D; border: 1.5px solid currentColor; pointer-events: none; animation: oi 2.6s ease both; }
+@keyframes oi { 0% { opacity: 0; transform: translateY(8px) scale(.8); } 12%, 82% { opacity: 1; transform: none; } 100% { opacity: 0; transform: translateY(-4px); } }
+@media (prefers-reduced-motion: reduce) { .oi { display: none; } }
+.sem-movimento .oi { display: none; }
+/* ---------- a sala do mundo no espaço que sobrava embaixo da lição ---------- */
+body.em-foco #app { padding-bottom: 0; }
+.foco { min-height: calc(100svh - 96px); display: flex; flex-direction: column; }
+.foco > .foco-conteudo { width: 100%; box-sizing: border-box; }
+.foco-paisagem { flex: 1 0 200px; max-height: 380px; margin: auto auto -18px; width: min(100%, 860px); overflow: hidden; position: relative; -webkit-mask: linear-gradient(transparent, #000 80px), linear-gradient(90deg, transparent, #000 13%, #000 87%, transparent); -webkit-mask-composite: source-in; mask: linear-gradient(transparent, #000 80px), linear-gradient(90deg, transparent, #000 13%, #000 87%, transparent); mask-composite: intersect; }
+.foco-paisagem img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 76%; }
+@media (max-width: 760px) { .foco-paisagem { -webkit-mask: linear-gradient(transparent, #000 80px); mask: linear-gradient(transparent, #000 80px); } }
+@media print { .foco-paisagem { display: none; } }
