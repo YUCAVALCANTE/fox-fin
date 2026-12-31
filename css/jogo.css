@@ -1021,3 +1021,10 @@ body.em-foco #app { padding-bottom: 0; }
 .foco-paisagem img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 76%; }
 @media (max-width: 760px) { .foco-paisagem { -webkit-mask: linear-gradient(transparent, #000 80px); mask: linear-gradient(transparent, #000 80px); } }
 @media print { .foco-paisagem { display: none; } }
+
+/* clicar no bicho faz ele falar */
+.fox-vivo { cursor: pointer; }
+/* a Fox anda pelo corredor até a porta da sala atual */
+.porta { position: relative; } .porta-atual { z-index: 3; }
+.marco-anda { position: absolute; z-index: 3; right: 8px; bottom: calc(100% - 16px); width: 50px; } .marco-anda svg { display: block; width: 100%; height: auto; }
+@media (max-width: 700px) { .marco-anda { right: -9px; width: 38px; bottom: calc(100% - 18px); } }

@@ -3,6 +3,7 @@
 import { t, tx, L, getLang } from './i18n.js';
 import { h, anunciar, limpar, fala, retorno, escolha, rico } from './ui.js';
 import { foxAnimado } from './mascote.js';
+import { vozDoBicho } from './voz.js';
 import { sala, vistaSala } from './cena.js';
 import { abrirFoco } from './foco.js';
 import * as E from './estado.js';
@@ -339,6 +340,7 @@ export function abrirMissao(C, id, raiz, { aoTerminar, aoProxima }) {
     passo = etapas.length; atualizarPassos();
     const ave = foxAnimado({ tamanho: 'medio', chegar: true });
     setTimeout(() => ave.reagir('feliz', 1400), 950);
+    setTimeout(() => { if (ave.el.isConnected) { vozDoBicho(); ave.reagir('feliz', 1400); } }, 2100); // depois da música, o bicho comemora
     const festa = h('div', { class: 'festa', 'aria-hidden': 'true' }, Array.from({ length: 14 }, (_, n) => h('span', { class: `folha folha-${n % 7}` })));
     limpar(area).append(h('div', { class: 'resultado resultado-com-ave' },
       h('div', { class: 'resultado-ave' }, festa, ave.el),

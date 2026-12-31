@@ -4,7 +4,9 @@
 import { nomeDoMundo } from './nomes.js';
 import { t, tx, L, setLang, getLang } from './i18n.js';
 import { h, s, anunciar, limpar, retrato, rico, retorno, icone } from './ui.js';
-import { foxAnimado, retratoVivo } from './mascote.js';
+import { foxAnimado, retratoVivo, reagirTodos } from './mascote.js';
+import { vozDoBicho, ligarVoz, vozLigada } from './voz.js';
+import { andarNoMapa } from './caminho.js';
 import { escritorio, predio, estadosMundos, sala, ANDARES, faixaSala, vistaSala } from './cena.js';
 import { abrirFoco, fecharFoco } from './foco.js';
 import { xpTotal, nivelAtual, sequencia, liberada, proxima, feita } from './jornada.js';
@@ -30,9 +32,11 @@ async function carregarConteudo() {
   return { mundos: j.mundos, missoes, ordem: ids, atos: j.atos, futuros: j.futuros };
 }
 
+document.addEventListener('click', e => { if (e.target.closest?.('.fox-vivo')) { reagirTodos('feliz'); vozDoBicho(); } });
 function aplicarAjustes() {
   const a = E.estado().ajustes;
   const reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  ligarVoz(a.somBicho ?? a.sons !== false); // quem já jogava sem som continua sem som
   document.documentElement.classList.toggle('texto-maior', !!a.textoMaior);
   document.documentElement.classList.toggle('alto-contraste', !!a.contraste);
   document.documentElement.classList.toggle('sem-movimento', a.animacoes === false || (a.animacoes == null && reduz));
@@ -89,6 +93,8 @@ function abrirAjustes() {
   const fechar = () => { dlg.close(); dlg.remove(); voltar?.focus?.(); };
   const dlg = h('dialog', { class: 'ajustes', 'aria-labelledby': 'aj-t' },
     h('div', { class: 'aj-cab' }, h('h2', { id: 'aj-t' }, t('ajustes')), h('button', { class: 'botao-icone', type: 'button', 'aria-label': t('fechar'), onclick: () => fechar() }, icone('fechar'))),
+    caixa(L('Sons do jogo', 'Game sounds'), a.sons !== false, v => { E.ajustar('somBicho', vozLigada()); E.ajustar('sons', v); }),
+    caixa(L('Som do bicho', 'Animal sounds'), vozLigada(), v => { E.ajustar('somBicho', v); if (v) { ligarVoz(true); vozDoBicho(); } }),
     caixa(t('textoMaior'), !!a.textoMaior, v => E.ajustar('textoMaior', v)),
     caixa(t('contraste'), !!a.contraste, v => E.ajustar('contraste', v)),
     caixa(t('animacoes'), !document.documentElement.classList.contains('sem-movimento'), v => E.ajustar('animacoes', v)),
@@ -182,8 +188,9 @@ function telaInicio() {
     const placa = h('span', { class: 'porta-placa' }, h('span', { class: 'porta-nome' }, sala(numero)),
       h('span', { class: 'porta-estado' }, !m ? t('emBreve') : { completo: L('Concluída', 'Completed'), atual: L('Você está aqui', 'You are here'), travado: L('Trancada', 'Locked') }[e.estado] + (m ? ` · ${e.feitos}/${e.total}` : '')));
     if (!m) return h('li', { class: 'porta porta-breve', id: `sala-${numero}` }, h('span', { class: 'porta-moldura' }, folha, placa));
-    return h('li', { class: `porta porta-${e.estado}`, id: `sala-${numero}` },
-      h('button', { type: 'button', class: 'porta-moldura', 'aria-expanded': String(e.estado === 'atual'), 'aria-controls': `painel-sala-${numero}`, onclick: ev => abrirSala(numero, ev.currentTarget) }, folha, placa));
+    return h('li', { class: `porta porta-${e.estado}`, id: `sala-${numero}`, 'data-mundo': numero },
+      h('button', { type: 'button', class: 'porta-moldura', 'aria-expanded': String(e.estado === 'atual'), 'aria-controls': `painel-sala-${numero}`, onclick: ev => abrirSala(numero, ev.currentTarget) }, folha, placa),
+      e.estado === 'atual' ? h('span', { class: 'marco-anda', 'aria-hidden': 'true' }, foxAnimado({ tamanho: 'mapa' }).el) : null);
   };
   const painelSala = numero => {
     const m = jogaveis[numero], e = est[numero];
@@ -239,6 +246,7 @@ function telaInicio() {
       h('a', { href: '/code-fauna/termos/' + L('', '#en') }, L('Termos de uso', 'Terms of use')))));
   const int = raiz.querySelector('.barra-nivel-int');
   int.style.width = `${(fracNivel * 100).toFixed(1)}%`;
+  andarNoMapa(raiz.querySelector('.marco-anda'), [...raiz.querySelectorAll('.porta[data-mundo]')].map(el => ({ id: el.dataset.mundo, el })), mundo?.numero);
 }
 
 // Diagnóstico "Já sei um pouco": uma pergunta por missão, em tela focada. Quem acerta libera a missão.
