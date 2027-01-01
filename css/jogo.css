@@ -1028,3 +1028,11 @@ body.em-foco #app { padding-bottom: 0; }
 .porta { position: relative; } .porta-atual { z-index: 3; }
 .marco-anda { position: absolute; z-index: 3; right: 8px; bottom: calc(100% - 16px); width: 50px; } .marco-anda svg { display: block; width: 100%; height: auto; }
 @media (max-width: 700px) { .marco-anda { right: -9px; width: 38px; bottom: calc(100% - 18px); } }
+
+/* conquista nova: o selo espia de um lado, some, e aparece de vez no lugar; uma vez só */
+.conq-nova-item > :first-child { animation: selo-espia 1.25s ease-out 0.35s both; }
+.conq-nova-item:nth-child(2) > :first-child { animation-delay: 0.8s; }
+.conq-nova-item:nth-child(3) > :first-child { animation-delay: 1.25s; }
+@keyframes selo-espia { 0% { opacity: 0; transform: translateX(-20px) rotate(-16deg) scale(.9); } 20% { opacity: 1; transform: translateX(-13px) rotate(-11deg) scale(.95); } 44% { opacity: 1; transform: translateX(-13px) rotate(-11deg) scale(.95); } 56% { opacity: 0; transform: translateX(-20px) rotate(-16deg) scale(.9); } 57% { opacity: 0; transform: translateY(16px) scale(.85); } 82% { opacity: 1; transform: translateY(-5px) scale(1.05); } 100% { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .conq-nova-item > :first-child { animation: none; } }
+.sem-movimento .conq-nova-item > :first-child { animation: none; }
